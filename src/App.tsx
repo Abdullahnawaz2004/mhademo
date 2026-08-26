@@ -240,6 +240,15 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
               <Route path="/process" element={<MaterialsPage />} />
               <Route path="/contact" element={<Contact isPakistan={isPakistan} />} />
               <Route path="/quote" element={<QuotePage />} />
+              {/* Legacy WooCommerce 301/Fallback Redirect Routes */}
+              <Route path="/product-category/tactical-gear/police-law-enforcement-gear/*" element={<Navigate to="/police-gear-manufacturer" replace />} />
+              <Route path="/product-category/tactical-gear/bags-packs/*" element={<Navigate to="/blog/tactical-backpack-bags-guide" replace />} />
+              <Route path="/product-category/tactical-gear/modular-pouches/*" element={<Navigate to="/blog/tactical-molle-pouches-manufacturing-guide" replace />} />
+              <Route path="/product-category/tactical-gear/gloves/*" element={<Navigate to="/capabilities" replace />} />
+              <Route path="/product-category/tactical-gear/accessories/*" element={<Navigate to="/law-enforcement-gear-manufacturer" replace />} />
+              <Route path="/product-category/tactical-gear/flannel-shirts/*" element={<Navigate to="/military-gear-manufacturer" replace />} />
+              <Route path="/product-category/*" element={<Navigate to="/capabilities" replace />} />
+              <Route path="/product/*" element={<Navigate to="/capabilities" replace />} />
               <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
           </Suspense>
