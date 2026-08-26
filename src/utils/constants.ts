@@ -1,0 +1,2 @@
+export const PREMIUM_EASE = [0.16, 1, 0.3, 1];
+export const SLIDE_EASE = PREMIUM_EASE;
