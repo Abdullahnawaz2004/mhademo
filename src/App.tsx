@@ -52,6 +52,8 @@ const TacticalGearExporterUSBlogPost = lazy(() => import('./blog/TacticalGearExp
 const SourceTacticalGearInternationallyBlogPost = lazy(() => import('./blog/SourceTacticalGearInternationallyBlogPost').then(m => ({ default: m.SourceTacticalGearInternationallyBlogPost })));
 const TacticalMollePouchesBlogPost = lazy(() => import('./blog/TacticalMollePouchesBlogPost').then(m => ({ default: m.TacticalMollePouchesBlogPost })));
 const PlateCarrierArmorVestBlogPost = lazy(() => import('./blog/PlateCarrierArmorVestBlogPost').then(m => ({ default: m.PlateCarrierArmorVestBlogPost })));
+const TacticalGearsAndBagsGuideBlogPost = lazy(() => import('./blog/TacticalGearsAndBagsGuideBlogPost').then(m => ({ default: m.TacticalGearsAndBagsGuideBlogPost })));
+
 
 export default function App() {
   const [isLoading, setIsLoading] = useState<boolean>(() => {
@@ -208,6 +210,7 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
               <Route path="/capabilities" element={<CapabilitiesPage />} />
               <Route path="/about" element={<AboutPage />} />
               <Route path="/blog" element={<BlogPage />} />
+              <Route path="/blog/ultimate-guide-tactical-gears-and-bags" element={<TacticalGearsAndBagsGuideBlogPost />} />
               <Route path="/blog/essential-tactical-gear-buyers-guide" element={<TacticalGearBuyersGuideBlogPost />} />
               <Route path="/blog/tactical-gear-manufacturing-for-us-brands" element={<TacticalGearManufacturingUSBrandsBlogPost />} />
               <Route path="/blog/tactical-gear-supplier-for-us-distributors" element={<TacticalGearSupplierUSDistributorsBlogPost />} />

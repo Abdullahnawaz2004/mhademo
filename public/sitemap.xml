@@ -97,6 +97,12 @@
 
   <!-- ─── Detailed Blog Articles ────────────────────────────────────── -->
   <url>
+    <loc>https://mhaindustry.com/blog/ultimate-guide-tactical-gears-and-bags</loc>
+    <lastmod>2026-08-27</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
     <loc>https://mhaindustry.com/blog/essential-tactical-gear-buyers-guide</loc>
     <lastmod>2026-08-13</lastmod>
     <changefreq>monthly</changefreq>
