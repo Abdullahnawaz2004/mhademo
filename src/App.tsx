@@ -249,6 +249,9 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
               <Route path="/product-category/tactical-gear/flannel-shirts/*" element={<Navigate to="/military-gear-manufacturer" replace />} />
               <Route path="/product-category/*" element={<Navigate to="/capabilities" replace />} />
               <Route path="/product/*" element={<Navigate to="/capabilities" replace />} />
+              <Route path="/hello-world/*" element={<Navigate to="/blog" replace />} />
+              <Route path="/shows/*" element={<Navigate to="/about" replace />} />
+              <Route path="/shop/*" element={<Navigate to="/capabilities" replace />} />
               <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
           </Suspense>

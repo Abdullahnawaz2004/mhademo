@@ -74,6 +74,36 @@
       "source": "/product/:path*",
       "destination": "/capabilities",
       "permanent": true
+    },
+    {
+      "source": "/hello-world/:path*",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/shows/:path*",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/shop/:path*",
+      "destination": "/capabilities",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-includes/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-admin/:path*",
+      "destination": "/",
+      "permanent": true
     }
   ],
   "rewrites": [
