@@ -711,20 +711,123 @@ export const ProductsPage = () => {
   }, [activeCategory]);
 
   useSEO({
-    title: 'Products | Tactical Vests, Plate Carriers, Military Bags, Pouches & Accessories | MHA Industry',
-    description: 'Explore MHA Industry complete product catalogue — OEM tactical vests, plate carriers, combat carrier systems, military medical bags, IFAK pouches, rescue stretchers, riot control suits, shemagh scarves, sniper veils, police duty belts, and law enforcement gear. Factory-direct MIL-SPEC manufacturing for US and global buyers.',
-    keywords: 'tactical vests manufacturer, plate carrier manufacturer, tactical bags manufacturer, military pouches supplier, OEM tactical gear, IFAK pouch supplier, military medical bag manufacturer, trauma bag manufacturer, tactical duffel bag, police duty bag, deployment bag manufacturer, military backpack supplier, modular plate carrier, combat vest manufacturer, armor vest supplier, law enforcement gear manufacturer, custom tactical bags OEM, military gear exporter, tactical equipment supplier USA, police gear manufacturer, MOLLE pouch manufacturer, medical tactical bag, EMS gear manufacturer, combat medic bag, tactical gear wholesale, tactical rescue stretcher manufacturer, riot control suit supplier, shemagh scarf wholesale, camouflage net manufacturer, sniper veil supplier, police duty belt manufacturer, tactical rifle case manufacturer, military accessories supplier, OEM field accessories, combat rescue stretcher, military scrim net, tactical belt manufacturer',
+    title: 'Tactical Backpack Manufacturer | Tactical Vest Manufacturer | OEM Military Bags & Plate Carriers | MHA Industry',
+    description: 'MHA Industry is a factory-direct tactical backpack manufacturer and tactical vest manufacturer supplying OEM plate carriers, military bags, IFAK pouches, combat vests, trauma backpacks, and law enforcement gear. MIL-SPEC manufacturing with 100% custom branding for US and global buyers.',
+    keywords: [
+      // Backpack Manufacturing Keywords
+      'tactical backpack manufacturer',
+      'military backpack manufacturer',
+      'OEM tactical backpack supplier',
+      'custom military backpack manufacturer',
+      'tactical bag manufacturer',
+      'military bag manufacturer',
+      'tactical bag OEM supplier',
+      'custom tactical bag manufacturer',
+      'military tactical bag supplier',
+      'MOLLE backpack manufacturer',
+      'tactical assault pack manufacturer',
+      'military rucksack manufacturer',
+      'combat backpack manufacturer',
+      'trauma bag manufacturer',
+      'EMS backpack manufacturer',
+      'medical backpack manufacturer',
+      'paramedic bag manufacturer',
+      'military gear bag supplier',
+      'tactical duffel bag manufacturer',
+      'deployment bag manufacturer',
+      'police range bag manufacturer',
+      'law enforcement bag supplier',
+      'IFAK pouch manufacturer',
+      'medical pouch manufacturer',
+      'tactical pouch supplier',
+      'MOLLE pouch manufacturer',
+      'military utility pouch supplier',
+      'custom tactical bag OEM',
+      'wholesale tactical backpack manufacturer',
+      'military backpack wholesale supplier',
+      'bulk tactical bags manufacturer',
+      'Pakistan tactical bag manufacturer',
+      'Pakistan military bag supplier',
+      'tactical gear bag exporter',
+      // Vest Manufacturing Keywords
+      'tactical vest manufacturer',
+      'plate carrier manufacturer',
+      'OEM tactical vest supplier',
+      'custom tactical vest manufacturer',
+      'military vest manufacturer',
+      'combat vest manufacturer',
+      'armor vest manufacturer',
+      'body armor vest manufacturer',
+      'law enforcement vest manufacturer',
+      'police vest manufacturer',
+      'tactical vest supplier USA',
+      'plate carrier supplier',
+      'modular plate carrier manufacturer',
+      'laser cut plate carrier manufacturer',
+      'ballistic plate carrier manufacturer',
+      'MIL-SPEC plate carrier manufacturer',
+      'combat plate carrier OEM',
+      'tactical vest OEM manufacturer',
+      'custom plate carrier manufacturer',
+      'wholesale plate carrier supplier',
+      'security vest manufacturer',
+      'utility vest manufacturer',
+      'duty vest manufacturer',
+      'law enforcement vest supplier',
+      'tactical chest rig manufacturer',
+      'combat carrier system manufacturer',
+      'private label tactical vest',
+      'bulk plate carrier manufacturer',
+      'Pakistan plate carrier manufacturer',
+      'Pakistan tactical vest supplier',
+      'tactical gear manufacturer USA',
+      'military equipment manufacturer',
+      'OEM tactical gear supplier'
+    ].join(', '),
     canonical: 'https://mhaindustry.com/products',
     ogImage: '/hero-1.webp',
     jsonLd: [
       {
         "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "MHA Industry",
+        "url": "https://mhaindustry.com",
+        "description": "OEM tactical backpack manufacturer, tactical vest manufacturer, military bags supplier, and plate carrier manufacturer. Factory-direct MIL-SPEC manufacturing for defense buyers worldwide.",
+        "areaServed": "Worldwide",
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Tactical Backpacks & Vests Manufacturing Catalogue",
+          "itemListElement": [
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tactical Backpack Manufacturing" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Military Bag Manufacturing" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tactical Vest Manufacturing" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Plate Carrier Manufacturing" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "MOLLE Pouch Manufacturing" } },
+            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Medical Bag Manufacturing" } }
+          ]
+        }
+      },
+      {
+        "@context": "https://schema.org",
         "@type": "Service",
-        "name": "Products | Tactical Vests & Plate Carriers OEM Manufacturing",
-        "description": "Direct factory tactical vest manufacturer producing OEM plate carriers, combat vests, and ballistic armor vest systems built to MIL-SPEC requirements.",
+        "name": "OEM Tactical Backpack & Military Bag Manufacturing",
+        "description": "Factory-direct tactical backpack manufacturer producing custom OEM military bags, trauma backpacks, IFAK pouches, police duty bags, and deployment duffel bags to MIL-SPEC standards.",
         "provider": {
           "@type": "Organization",
-          "name": "MHA Industry Tactical Gear Manufacturer",
+          "name": "MHA Industry",
+          "url": "https://mhaindustry.com"
+        },
+        "areaServed": "Worldwide",
+        "url": "https://mhaindustry.com/products"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "OEM Tactical Vest & Plate Carrier Manufacturing",
+        "description": "Premier tactical vest manufacturer and plate carrier supplier. Producing OEM combat vests, modular plate carriers, armor vest systems, and law enforcement utility vests to strict MIL-SPEC requirements.",
+        "provider": {
+          "@type": "Organization",
+          "name": "MHA Industry",
           "url": "https://mhaindustry.com"
         },
         "areaServed": "Worldwide",
@@ -741,7 +844,7 @@ export const ProductsPage = () => {
       {
         "@context": "https://schema.org",
         "@type": "ItemList",
-        "name": "MHA Industry Tactical Vests & Plate Carriers Lineup",
+        "name": "MHA Industry Tactical Backpacks, Vests & Military Gear Catalogue",
         "itemListElement": PRODUCTS_LIST.map((prod, index) => ({
           "@type": "ListItem",
           "position": index + 1,
@@ -923,6 +1026,101 @@ export const ProductsPage = () => {
           onClose={() => setSelectedProduct(null)}
         />
       )}
+
+      {/* ─── SEO Content Section ─────────────────────────────────────────── */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 pt-4 pb-20 relative z-10">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 border-t border-white/5 pt-16">
+
+          {/* Backpack / Bags Manufacturing */}
+          <div className="space-y-4">
+            <h2 className="font-display text-2xl sm:text-3xl text-white-pure uppercase tracking-tight">
+              TACTICAL BACKPACK &amp; BAG MANUFACTURER
+            </h2>
+            <p className="font-sans text-steel-gray text-sm leading-relaxed">
+              MHA Industry is a leading <strong className="text-white/70">tactical backpack manufacturer</strong> and{' '}
+              <strong className="text-white/70">military bag manufacturer</strong> producing fully customized OEM gear for
+              defense contractors, law enforcement agencies, and wholesale distributors worldwide. Our factory produces
+              MIL-SPEC military bags including{' '}
+              <strong className="text-white/70">trauma backpacks</strong>,{' '}
+              <strong className="text-white/70">MOLLE backpacks</strong>,{' '}
+              <strong className="text-white/70">tactical assault packs</strong>,{' '}
+              <strong className="text-white/70">police duty bags</strong>,{' '}
+              <strong className="text-white/70">deployment duffel bags</strong>,{' '}
+              <strong className="text-white/70">IFAK pouches</strong>, and{' '}
+              <strong className="text-white/70">medical tactical bags</strong>.
+            </p>
+            <p className="font-sans text-steel-gray text-sm leading-relaxed">
+              As a direct <strong className="text-white/70">OEM tactical bag supplier</strong>, we offer 100% private
+              label branding, laser-cut MOLLE panel options, custom colorways, and low minimum order quantities for
+              wholesale buyers. Whether you need a{' '}
+              <strong className="text-white/70">custom military backpack manufacturer</strong> or a{' '}
+              <strong className="text-white/70">bulk tactical bag supplier</strong>, MHA Industry delivers certified
+              1000D Cordura quality directly from our Pakistan factory to US, EU, and global markets.
+            </p>
+            <div className="grid grid-cols-2 gap-2 pt-2">
+              {[
+                'Tactical Backpack Manufacturing',
+                'Military Bag OEM Supplier',
+                'MOLLE Backpack Manufacturer',
+                'Trauma Bag Manufacturer',
+                'Police Duty Bag Supplier',
+                'Deployment Bag Manufacturer',
+                'IFAK Pouch Manufacturer',
+                'Medical Bag Manufacturing',
+                'Tactical Duffel Bag Supplier',
+                'Custom Bag Branding & Labeling'
+              ].map(kw => (
+                <span key={kw} className="font-mono text-[9px] text-amber-fire/60 uppercase tracking-wider border border-amber-fire/10 px-2 py-1 bg-amber-fire/5">{kw}</span>
+              ))}
+            </div>
+          </div>
+
+          {/* Vest / Plate Carrier Manufacturing */}
+          <div className="space-y-4">
+            <h2 className="font-display text-2xl sm:text-3xl text-white-pure uppercase tracking-tight">
+              TACTICAL VEST &amp; PLATE CARRIER MANUFACTURER
+            </h2>
+            <p className="font-sans text-steel-gray text-sm leading-relaxed">
+              MHA Industry is a certified{' '}
+              <strong className="text-white/70">tactical vest manufacturer</strong> and{' '}
+              <strong className="text-white/70">plate carrier manufacturer</strong> supplying OEM combat vests and
+              ballistic carrier systems to military, police, and private security forces across the USA, Europe, and
+              the Middle East. Our product range includes{' '}
+              <strong className="text-white/70">modular plate carriers</strong>,{' '}
+              <strong className="text-white/70">laser-cut plate carriers</strong>,{' '}
+              <strong className="text-white/70">combat carrier systems</strong>,{' '}
+              <strong className="text-white/70">utility tactical vests</strong>, and{' '}
+              <strong className="text-white/70">law enforcement duty vests</strong>.
+            </p>
+            <p className="font-sans text-steel-gray text-sm leading-relaxed">
+              All vests and plate carriers are built to strict{' '}
+              <strong className="text-white/70">MIL-SPEC standards</strong> using 1000D CORDURA nylon, YKK hardware,
+              and heavy-duty MOLLE webbing. We offer{' '}
+              <strong className="text-white/70">OEM tactical vest manufacturing</strong>,{' '}
+              <strong className="text-white/70">private label plate carriers</strong>, and{' '}
+              <strong className="text-white/70">wholesale armor vest supply</strong> with fast lead times and
+              direct-from-factory pricing for bulk orders starting at 50 pieces.
+            </p>
+            <div className="grid grid-cols-2 gap-2 pt-2">
+              {[
+                'Tactical Vest Manufacturer',
+                'Plate Carrier OEM Supplier',
+                'Combat Vest Manufacturing',
+                'Modular Plate Carrier Supplier',
+                'Armor Vest Manufacturer',
+                'Law Enforcement Vest Supplier',
+                'MIL-SPEC Vest Manufacturing',
+                'Laser-Cut Plate Carrier OEM',
+                'Police Vest Manufacturer',
+                'Private Label Plate Carriers'
+              ].map(kw => (
+                <span key={kw} className="font-mono text-[9px] text-amber-fire/60 uppercase tracking-wider border border-amber-fire/10 px-2 py-1 bg-amber-fire/5">{kw}</span>
+              ))}
+            </div>
+          </div>
+
+        </div>
+      </section>
     </div>
   );
 };
