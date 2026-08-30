@@ -364,7 +364,7 @@ export const ProductTable = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
 
           {/* Header */}
-          <div className="mb-16 border-b border-white/5 pb-8">
+          <div className="mb-16 border-b border-white/5 pb-8 flex items-center justify-between flex-wrap gap-4">
             <SlideIn from="left">
               <div className="flex items-center gap-4">
                 <div className="h-8 w-[2px] bg-amber-fire hidden sm:block" />
@@ -373,13 +373,19 @@ export const ProductTable = () => {
                 </h2>
               </div>
             </SlideIn>
+            <Link
+              to="/products"
+              className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-widest text-amber-fire hover:text-forge-black border border-amber-fire/40 hover:bg-amber-fire px-5 py-3 transition-all bg-steel-dark/40 shadow-[0_0_15px_rgba(255,106,0,0.15)] font-bold"
+            >
+              VIEW ALL PRODUCTS CATALOGUE <ArrowRight size={14} />
+            </Link>
           </div>
 
           <RevolvingStrip
             items={filteredMainCategories}
             activeIndex={activeMainIndex}
             setActiveIndex={setActiveMainIndex}
-            titlePrefix="REQUEST CATALOGUE →"
+            titlePrefix="VIEW PRODUCT DETAILS →"
           />
         </div>
 

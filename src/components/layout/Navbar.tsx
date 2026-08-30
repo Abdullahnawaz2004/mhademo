@@ -51,6 +51,7 @@ export const Navbar = ({ isPakistan = false }: { isPakistan?: boolean }) => {
     return [
       { name: 'Home', path: '/' },
       { name: 'Capabilities', path: '/capabilities' },
+      { name: 'Products', path: '/products' },
       { name: 'Services', path: '/process' },
       { name: 'Blogs', path: '/blog' },
       { name: 'OEM', path: '/oem' },

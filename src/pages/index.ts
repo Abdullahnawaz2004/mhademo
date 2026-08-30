@@ -12,3 +12,5 @@ export { PoliceGearPage } from './PoliceGearPage';
 export { LawEnforcementGearPage } from './LawEnforcementGearPage';
 export { TacticalWholesalePage } from './TacticalWholesalePage';
 export { TacticalExporterPage } from './TacticalExporterPage';
+export { ProductsPage } from './ProductsPage';
+
