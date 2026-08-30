@@ -497,6 +497,159 @@ export const PRODUCTS_LIST: ProductItem[] = [
       "Interior Mesh Organizer Pocket",
       "Water-Resistant Fabric Treatment"
     ]
+  },
+  {
+    id: "tactical-rescue-stretcher",
+    name: "Tactical Rescue Stretcher",
+    category: "ACCESSORIES & EQUIPMENT",
+    tag: "RESCUE GEAR",
+    desc: "High-strength, lightweight tactical rescue stretcher designed for rapid casualty evacuation in active combat zones and emergency rescue scenarios. Features reinforced carry handles and heavy-duty webbing attachment points.",
+    img: "/stretcher-removebg-preview.webp",
+    material: "REINFORCED TPU / HEAVY-DUTY WEBBING",
+    moq: "50 PCS",
+    leadTime: "10 DAYS",
+    features: [
+      "Reinforced TPU Load-Bearing Frame",
+      "4-Point Heavy-Duty Carry Handles",
+      "MOLLE Compatible Side Attachment Loops",
+      "Compact Roll-Up Storage Design"
+    ]
+  },
+  {
+    id: "mha-combat-rescue-stretcher",
+    name: "MHA Combat Rescue Stretcher",
+    category: "ACCESSORIES & EQUIPMENT",
+    tag: "COMBAT RESCUE",
+    desc: "Heavy-duty, lightweight tactical rescue stretcher designed for rapid casualty evacuation in active combat zones. Built for military, law enforcement, and search-and-rescue teams.",
+    img: "/pp-9-removebg-preview.webp",
+    material: "500D CORDURA / REINFORCED NYLON",
+    moq: "50 PCS",
+    leadTime: "14 DAYS",
+    features: [
+      "Military-Grade 500D Cordura Shell",
+      "Foldable Compact Field Storage",
+      "Drag Handle & Shoulder Carry System",
+      "Waterproof & Chemical-Resistant Surface"
+    ]
+  },
+  {
+    id: "mha-tactical-rifle-transport-case",
+    name: "MHA Tactical Rifle Transport Case",
+    category: "ACCESSORIES & EQUIPMENT",
+    tag: "TRANSPORT CASE",
+    desc: "Heavy-duty MultiCam padded rifle transport bag equipped with laser-cut MOLLE webbing and reinforced carry straps. Designed for safe and discreet transport of rifles and carbines for military and LE operators.",
+    img: "/pp-29.webp",
+    material: "1000D MULTICAM CORDURA NYLON",
+    moq: "50 PCS",
+    leadTime: "15 DAYS",
+    features: [
+      "Thick Foam Padded Rifle Protection",
+      "Laser-Cut MOLLE Side Webbing",
+      "Dual Reinforced Carry Handles & Shoulder Strap",
+      "MultiCam Tactical Pattern Exterior"
+    ]
+  },
+  {
+    id: "mha-gen2-police-utility-gear-belt",
+    name: "MHA Gen 2 Police Utility & Gear Belt",
+    category: "ACCESSORIES & EQUIPMENT",
+    tag: "DUTY BELT",
+    desc: "Reinforced Gen 2 duty belt equipped with modular quick-access gear pouches for law enforcement and tactical security operators. Compatible with all standard police duty belt accessories.",
+    img: "/pp-20.webp",
+    material: "REINFORCED BALLISTIC NYLON WEBBING",
+    moq: "100 PCS",
+    leadTime: "12 DAYS",
+    features: [
+      "Gen 2 Modular Loop-Lining System",
+      "Quick-Release Buckle with Load Distribution",
+      "Compatible with MOLLE Pouch Attachments",
+      "High-Tensile Non-Stretch Nylon Webbing"
+    ]
+  },
+  {
+    id: "mha-police-duty-belt",
+    name: "MHA Police Duty Pouch Belt",
+    category: "ACCESSORIES & EQUIPMENT",
+    tag: "DUTY SYSTEM",
+    desc: "Complete law enforcement duty belt system including integrated pouch holders, handcuff sleeve, radio mount, and utility tool compartments for full operational readiness.",
+    img: "/pp-33.webp",
+    material: "REINFORCED NYLON WEBBING",
+    moq: "100 PCS",
+    leadTime: "12 DAYS",
+    features: [
+      "Integrated Handcuff & Radio Holder Slots",
+      "Modular Pouch & Tool Attachment System",
+      "Anti-Sag Stiffener Inner Frame",
+      "Hook-and-Loop Inner Belt Liner"
+    ]
+  },
+  {
+    id: "mha-full-body-riot-control-suit",
+    name: "MHA Full Body Riot Control Suit",
+    category: "ACCESSORIES & EQUIPMENT",
+    tag: "RIOT CONTROL",
+    desc: "Comprehensive tactical body protection system designed for law enforcement, featuring impact-resistant hard plates, trauma-dampening padding, and integrated joint guards for full-body riot protection.",
+    img: "/riot-suit-removebg-preview.webp",
+    material: "HIGH-IMPACT POLYCARBONATE / EVA FOAM",
+    moq: "10 PCS",
+    leadTime: "15 DAYS",
+    features: [
+      "Full-Body Impact-Resistant Plate Coverage",
+      "EVA Trauma-Dampening Padding Layer",
+      "Integrated Elbow & Knee Joint Guards",
+      "Adjustable Strapping System for All Builds"
+    ]
+  },
+  {
+    id: "mha-shemagh",
+    name: "MHA SHEMAGH",
+    category: "ACCESSORIES & EQUIPMENT",
+    tag: "FIELD ACCESSORY",
+    desc: "Traditional desert operator shemagh in classic black and tan pattern. Provides climate control, sand and dust protection, and tactical concealment for military operators and field personnel worldwide.",
+    img: "/pp-23.webp",
+    material: "100% PREMIUM COTTON WEAVE",
+    moq: "200 PCS",
+    leadTime: "10 DAYS",
+    features: [
+      "Classic Black & Tan Tactical Pattern",
+      "100% Breathable Premium Cotton",
+      "Sand, Dust & Climate Protection",
+      "Customizable Branding & Colors Available"
+    ]
+  },
+  {
+    id: "mha-camouflage-net-scrim-woodland",
+    name: "MHA Camouflage Net Scrim – Woodland",
+    category: "ACCESSORIES & EQUIPMENT",
+    tag: "CONCEALMENT",
+    desc: "Woodland camouflage scrim net scarf designed for tactical concealment and climate protection in forested environments. Used by military snipers, scouts, and field reconnaissance teams.",
+    img: "/pp-26.webp",
+    material: "POLY-COTTON MESH / JUTE BLEND",
+    moq: "200 PCS",
+    leadTime: "10 DAYS",
+    features: [
+      "Woodland Camo Concealment Pattern",
+      "Breathable Poly-Cotton Mesh Base",
+      "Lightweight & Packable Field Accessory",
+      "Drapes Over Helmet, Rifle & Equipment"
+    ]
+  },
+  {
+    id: "mha-camouflage-net-scrim-sniper",
+    name: "MHA Camouflage Net Scrim – Sniper Veil",
+    category: "ACCESSORIES & EQUIPMENT",
+    tag: "SNIPER VEIL",
+    desc: "Woodland camo sniper concealment veil designed to drape over helmets or gear for maximum battlefield stealth. Essential equipment for military snipers, forward observers, and reconnaissance units.",
+    img: "/pp-28.webp",
+    material: "BREATHABLE COTTON MESH / SCRIM NETTING",
+    moq: "200 PCS",
+    leadTime: "10 DAYS",
+    features: [
+      "Full Helmet & Upper Body Drape Design",
+      "Natural Fiber Jute Scrim for 3D Foliage Effect",
+      "Ultra-Lightweight & Packable",
+      "Custom Color & Pattern Options Available"
+    ]
   }
 ];
 
@@ -524,6 +677,7 @@ export const ProductsPage = () => {
     'TACTICAL VESTS',
     'COMBAT CARRIERS',
     'BAGS & POUCHES',
+    'ACCESSORIES & EQUIPMENT',
     'SECURITY & RESCUE'
   ];
 
@@ -546,6 +700,9 @@ export const ProductsPage = () => {
       if (selCat === 'BAGS & POUCHES') {
         return cat.includes('BAGS') || cat.includes('POUCH');
       }
+      if (selCat === 'ACCESSORIES & EQUIPMENT') {
+        return cat.includes('ACCESSORIES') || cat.includes('EQUIPMENT');
+      }
       if (selCat === 'SECURITY & RESCUE') {
         return cat.includes('SECURITY') || cat.includes('RESCUE') || name.includes('RESPONDER') || name.includes('SECURITY');
       }
@@ -554,9 +711,9 @@ export const ProductsPage = () => {
   }, [activeCategory]);
 
   useSEO({
-    title: 'Products | Tactical Vests, Plate Carriers, Military Bags & Medical Pouches | MHA Industry',
-    description: 'Explore MHA Industry complete product catalogue — OEM tactical vests, plate carriers, combat carrier systems, military medical bags, IFAK pouches, tactical duffel bags, trauma kit bags, and law enforcement gear. Factory-direct MIL-SPEC manufacturing for US and global buyers.',
-    keywords: 'tactical vests manufacturer, plate carrier manufacturer, tactical bags manufacturer, military pouches supplier, OEM tactical gear, IFAK pouch supplier, military medical bag manufacturer, trauma bag manufacturer, tactical duffel bag, police duty bag, deployment bag manufacturer, military backpack supplier, modular plate carrier, combat vest manufacturer, armor vest supplier, law enforcement gear manufacturer, custom tactical bags OEM, military gear exporter, tactical equipment supplier USA, police gear manufacturer, MOLLE pouch manufacturer, medical tactical bag, EMS gear manufacturer, combat medic bag, tactical gear wholesale',
+    title: 'Products | Tactical Vests, Plate Carriers, Military Bags, Pouches & Accessories | MHA Industry',
+    description: 'Explore MHA Industry complete product catalogue — OEM tactical vests, plate carriers, combat carrier systems, military medical bags, IFAK pouches, rescue stretchers, riot control suits, shemagh scarves, sniper veils, police duty belts, and law enforcement gear. Factory-direct MIL-SPEC manufacturing for US and global buyers.',
+    keywords: 'tactical vests manufacturer, plate carrier manufacturer, tactical bags manufacturer, military pouches supplier, OEM tactical gear, IFAK pouch supplier, military medical bag manufacturer, trauma bag manufacturer, tactical duffel bag, police duty bag, deployment bag manufacturer, military backpack supplier, modular plate carrier, combat vest manufacturer, armor vest supplier, law enforcement gear manufacturer, custom tactical bags OEM, military gear exporter, tactical equipment supplier USA, police gear manufacturer, MOLLE pouch manufacturer, medical tactical bag, EMS gear manufacturer, combat medic bag, tactical gear wholesale, tactical rescue stretcher manufacturer, riot control suit supplier, shemagh scarf wholesale, camouflage net manufacturer, sniper veil supplier, police duty belt manufacturer, tactical rifle case manufacturer, military accessories supplier, OEM field accessories, combat rescue stretcher, military scrim net, tactical belt manufacturer',
     canonical: 'https://mhaindustry.com/products',
     ogImage: '/hero-1.webp',
     jsonLd: [
