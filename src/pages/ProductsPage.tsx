@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'motion/react';
 import {
@@ -193,40 +193,6 @@ export const PRODUCTS_LIST: ProductItem[] = [
     ]
   },
   {
-    id: "mha-shield-concealable-armor-vest",
-    name: "MHA SHIELD™ Concealable Armor Vest",
-    category: "CONCEALABLE VESTS",
-    tag: "EXECUTIVE PROTECTION",
-    desc: "Ultra-lightweight concealable body armor vest carrier designed for executive protection, undercover law enforcement, and private security detail.",
-    img: "/pp-8-removebg-preview.webp",
-    material: "RIPSTOP NYLON / HYPALON",
-    moq: "50 PCS",
-    leadTime: "12 DAYS",
-    features: [
-      "Ultra-Thin Concealable Carrier Design",
-      "Moisture-Wicking Antimicrobial Interior",
-      "Flexible Elastic Side Adjusters",
-      "Discreet Under-Shirt Profile"
-    ]
-  },
-  {
-    id: "mha-vanguard-tactical-chest-rig",
-    name: "MHA Vanguard Tactical Chest Rig",
-    category: "CHEST RIGS",
-    tag: "LIGHTWEIGHT RIG",
-    desc: "Lightweight, high-capacity chest rig system with H-harness configuration, integrated mag inserts, and rapid-detach utility buckles.",
-    img: "/c-888.webp",
-    material: "500D CORDURA LAMINATE",
-    moq: "50 PCS",
-    leadTime: "10 DAYS",
-    features: [
-      "Ergonomic H-Harness Shoulder Rig",
-      "Triple Open-Top Rifle Mag Inserts",
-      "Utility GP Storage Zipper Pouch",
-      "Quick-Detach Swift-Clip Buckles"
-    ]
-  },
-  {
     id: "mha-security-operations-vest",
     name: "MHA Security Operations Vest",
     category: "SECURITY GEAR",
@@ -242,11 +208,301 @@ export const PRODUCTS_LIST: ProductItem[] = [
       "Duty Belt Attachment Straps",
       "High-Reflective Safety Accents"
     ]
+  },
+  {
+    id: "mha-quick-response-medical-pouch",
+    name: "MHA Quick Response Medical Pouch",
+    category: "BAGS & POUCHES",
+    tag: "TACTICAL MEDICAL",
+    desc: "Compact, ruggedized tactical medical pouch engineered for rapid one-hand access to trauma supplies. MOLLE-compatible attachment, tear-away design, and color-coded internal organizers for mission-critical speed.",
+    img: "/n14.webp",
+    material: "1000D CORDURA NYLON",
+    moq: "100 PCS",
+    leadTime: "14-21 DAYS",
+    features: [
+      "Rapid One-Hand Access Pull Tab",
+      "MOLLE Compatible Attachment System",
+      "Tear-Away Emergency Release",
+      "Color-Coded Internal Organizers"
+    ]
+  },
+  {
+    id: "mha-tacmedic-elite-pouch",
+    name: "MHA TacMedic Elite Pouch",
+    category: "BAGS & POUCHES",
+    tag: "ELITE MEDICAL",
+    desc: "Premium, high-capacity combat medical pouch designed for professional responders. Includes quick-pull tab, modular interior layout, and heavy-duty water-resistant construction for critical environments.",
+    img: "/n12.webp",
+    material: "1000D CORDURA NYLON",
+    moq: "100 PCS",
+    leadTime: "14-21 DAYS",
+    features: [
+      "High-Capacity Modular Interior",
+      "Heavy-Duty Water-Resistant Coating",
+      "Quick-Pull Emergency Access Tab",
+      "Dual MOLLE Attachment Panel"
+    ]
+  },
+  {
+    id: "mha-medic-pro-pouch",
+    name: "MHA Medic Pro Pouch",
+    category: "BAGS & POUCHES",
+    tag: "PRO SERIES",
+    desc: "Professional-grade modular medical utility pouch for tactical first responders. Secure zip closure, reinforced MOLLE webbing, and segmented interior pockets optimized for field-ready gear organization.",
+    img: "/n13-removebg-preview.webp",
+    material: "1000D CORDURA NYLON",
+    moq: "100 PCS",
+    leadTime: "14-21 DAYS",
+    features: [
+      "YKK Secure Double-Zip Closure",
+      "Reinforced MOLLE Webbing Panel",
+      "Segmented Field-Ready Interior",
+      "Hook-and-Loop Patch Mounting"
+    ]
+  },
+  {
+    id: "mha-medic-x-first-aid-backpack",
+    name: "MHA MEDIC-X™ First Aid Backpack",
+    category: "BAGS & POUCHES",
+    tag: "TRAUMA RESPONSE",
+    desc: "Battlefield-tested trauma response backpack with modular quick-access compartments for first aid kits and evacuation gear. TCCC-compliant construction for frontline medics and rescue teams.",
+    img: "/pp-2-removebg-preview.webp",
+    material: "TCCC COMPLIANT 1000D NYLON",
+    moq: "50 PCS",
+    leadTime: "14-25 DAYS",
+    features: [
+      "TCCC-Compliant Medical Backpack Design",
+      "Modular Quick-Access Main Compartment",
+      "Side Panel Admin Organizer Pockets",
+      "Padded Shoulder Harness & Lumbar Support"
+    ]
+  },
+  {
+    id: "mha-medic-x-trauma-backpack",
+    name: "MHA MEDIC-X™ Trauma Backpack",
+    category: "BAGS & POUCHES",
+    tag: "EMS SERIES",
+    desc: "High-visibility emergency medical response backpack designed for paramedics and critical rescue operations. Water-resistant and highly visible for rapid deployment in disaster zones.",
+    img: "/pp-3-removebg-preview.webp",
+    material: "HIGH-VIS 500D WATERPROOF NYLON",
+    moq: "50 PCS",
+    leadTime: "10-21 DAYS",
+    features: [
+      "High-Visibility Safety Yellow Exterior",
+      "Waterproof Seam-Sealed Main Compartment",
+      "Reflective Paramedic Cross Accents",
+      "Integrated Stretcher & Handle Carry System"
+    ]
+  },
+  {
+    id: "mha-rapid-aid-ifak-pouch",
+    name: "MHA RAPID-AID™ IFAK Pouch",
+    category: "BAGS & POUCHES",
+    tag: "IFAK SYSTEM",
+    desc: "Compact, rapid-access Individual First Aid Kit (IFAK) pouch designed for quick deployment of lifesaving trauma supplies. Used by law enforcement, military, and first responders worldwide.",
+    img: "/pp-4-removebg-preview.webp",
+    material: "REINFORCED BALLISTIC 500D NYLON",
+    moq: "100 PCS",
+    leadTime: "14-21 DAYS",
+    features: [
+      "IFAK Rapid-Deploy Tear-Away System",
+      "Tourniquet External Bungee Retention",
+      "MOLLE & Belt Loop Dual Mount",
+      "Reflective Medical Cross ID Strip"
+    ]
+  },
+  {
+    id: "tactical-medical-bag",
+    name: "Tactical Medical Bag",
+    category: "BAGS & POUCHES",
+    tag: "FIELD MEDIC",
+    desc: "Specialized tactical medical bag with modular internal organization for field-ready first responders. Built for law enforcement, military, and EMS teams requiring organized gear access.",
+    img: "/pp-15-removebg-preview.webp",
+    material: "NOMEX / 500D NYLON",
+    moq: "50 PCS",
+    leadTime: "10 DAYS",
+    features: [
+      "Modular Interior Divider System",
+      "Front Admin Quick-Access Pocket",
+      "Heavy-Duty Grab Handle",
+      "MOLLE Side Attachment Rails"
+    ]
+  },
+  {
+    id: "mha-critical-care-trauma-kit-bag",
+    name: "MHA Critical Care Trauma Kit Bag",
+    category: "BAGS & POUCHES",
+    tag: "TRAUMA KIT",
+    desc: "A comprehensive tactical medical backpack featuring rapid-access modular color-coded organizer pouches for emergency triage. Designed for critical care scenarios and frontline medical support.",
+    img: "/pp-16.webp",
+    material: "1000D CORDURA NYLON",
+    moq: "100 PCS",
+    leadTime: "14 DAYS",
+    features: [
+      "Color-Coded Modular Interior Pouches",
+      "Padded Medical Equipment Dividers",
+      "Oxygen Tank Holder Side Pocket",
+      "Rapid-Access Front Trauma Panel"
+    ]
+  },
+  {
+    id: "mha-rapid-aid-responder-kit",
+    name: "MHA RAPID-AID™ Responder Kit",
+    category: "BAGS & POUCHES",
+    tag: "FIRST RESPONDER",
+    desc: "Compact, quick-tear tactical medical pouch in safety red, complete with trauma shear slot and reflective warning strips. Designed for police, EMS, and tactical medics.",
+    img: "/pp-18.webp",
+    material: "500D CORDURA / RIPSTOP NYLON",
+    moq: "150 PCS",
+    leadTime: "10 DAYS",
+    features: [
+      "Safety Red High-Visibility Exterior",
+      "Trauma Shear Slot & Tool Pockets",
+      "Reflective Warning Strip Accents",
+      "Quick-Tear MOLLE Attachment"
+    ]
+  },
+  {
+    id: "mha-responder-tq-pouch",
+    name: "MHA Responder TQ Pouch",
+    category: "BAGS & POUCHES",
+    tag: "TOURNIQUET",
+    desc: "High-visibility MultiCam tourniquet holder with embroidered red TQ markings for rapid life-saving medical access. Designed for fast single-hand tourniquet retrieval in combat and rescue situations.",
+    img: "/pp-22.webp",
+    material: "500D MULTICAM NYLON",
+    moq: "200 PCS",
+    leadTime: "10 DAYS",
+    features: [
+      "Single-Hand Rapid Tourniquet Access",
+      "Embroidered TQ Red Medical Marking",
+      "MultiCam Pattern for Concealment",
+      "MOLLE and Belt Attachment Compatible"
+    ]
+  },
+  {
+    id: "mha-medic-x-gen2-trauma-bag",
+    name: "MHA MEDIC-X™ Gen 2 Trauma Bag",
+    category: "BAGS & POUCHES",
+    tag: "GEN 2 SERIES",
+    desc: "Expandable MultiCam modular backpack featuring detachable side organizers and lower utility compartments for combat medics. Next-generation field trauma bag with expanded carry capacity.",
+    img: "/pp-25.webp",
+    material: "1000D MULTICAM CORDURA NYLON",
+    moq: "50 PCS",
+    leadTime: "15 DAYS",
+    features: [
+      "Expandable Main Compartment Design",
+      "Detachable Side Organizer Modules",
+      "Lower Utility Gear Compartment",
+      "MultiCam Pattern for Tactical Concealment"
+    ]
+  },
+  {
+    id: "mha-police-range-bag",
+    name: "MHA Police Range Bag",
+    category: "BAGS & POUCHES",
+    tag: "LAW ENFORCEMENT",
+    desc: "Spacious black tactical range bag with dual handles, side compartments, and ID panel for ammunition and gear transport. Trusted by police departments and law enforcement agencies.",
+    img: "/pp-24.webp",
+    material: "1000D BALLISTIC NYLON",
+    moq: "100 PCS",
+    leadTime: "14 DAYS",
+    features: [
+      "Heavy-Duty Dual Carry Handles",
+      "Side Zippered Ammo Compartments",
+      "Hook-and-Loop ID Panel Window",
+      "Reinforced Bottom Drainage Eyelets"
+    ]
+  },
+  {
+    id: "mha-titan-police-duty-bag",
+    name: "MHA TITAN Police Duty Bag",
+    category: "BAGS & POUCHES",
+    tag: "TITAN SERIES",
+    desc: "Heavy-duty black tactical gear bag featuring a front laser-cut MOLLE panel, large loop area for ID patches, and dual zippered side pockets. Built for police, special forces, and tactical operators.",
+    img: "/pp-31.webp",
+    material: "1000D BALLISTIC NYLON",
+    moq: "100 PCS",
+    leadTime: "14 DAYS",
+    features: [
+      "Front Laser-Cut MOLLE Attachment Panel",
+      "Large Hook-and-Loop ID Patch Area",
+      "Dual Reinforced Zippered Side Pockets",
+      "Waterproof YKK Zipper Closures"
+    ]
+  },
+  {
+    id: "mha-police-duty-bag",
+    name: "MHA Police Duty Bag",
+    category: "BAGS & POUCHES",
+    tag: "PATROL DUTY",
+    desc: "Spacious tactical duffel bag with interior tool loops, mesh organizing pockets, and dual pistol sleeves. Ideal for patrol officers and law enforcement gear transport.",
+    img: "/pp-34.webp",
+    material: "1000D BALLISTIC NYLON",
+    moq: "100 PCS",
+    leadTime: "14 DAYS",
+    features: [
+      "Interior Tool Loop Organization System",
+      "Dual Padded Pistol Sleeve Compartments",
+      "Mesh Side Organizing Pockets",
+      "Anti-Abrasion Reinforced Base Panel"
+    ]
+  },
+  {
+    id: "mha-deployment-gear-duffel-bag",
+    name: "MHA Deployment Gear Duffel Bag",
+    category: "BAGS & POUCHES",
+    tag: "DEPLOYMENT BAG",
+    desc: "Heavy-duty tactical deployment gear duffel bag in camouflage pattern featuring reinforced carry straps, multiple compartments, and advanced MOLLE webbing for custom attachments.",
+    img: "/duffel-bag.webp",
+    material: "1000D CORDURA NYLON",
+    moq: "50 PCS",
+    leadTime: "15 DAYS",
+    features: [
+      "Camouflage 1000D CORDURA Exterior",
+      "Heavy-Duty Padded Carry & Shoulder Straps",
+      "MOLLE Side Webbing for Attachments",
+      "Multiple Internal & External Pockets"
+    ]
+  },
+  {
+    id: "gen2-laser-molle-military-medical-backpack",
+    name: "Gen 2 Laser MOLLE Military Medical Backpack",
+    category: "BAGS & POUCHES",
+    tag: "GEN 2 LASER",
+    desc: "Next-generation laser-cut MOLLE military medical backpack with modular organization for combat medics. Featuring advanced laser-cut panel MOLLE and optimized load distribution for long-duration field use.",
+    img: "/pp-8-removebg-preview.webp",
+    material: "NYCO RIPSTOP / 1000D NYLON",
+    moq: "200 PCS",
+    leadTime: "21 DAYS",
+    features: [
+      "Gen 2 Laser-Cut MOLLE Panel System",
+      "Modular Medical Compartment Layout",
+      "Padded Back Panel & Lumbar Support",
+      "Quick-Access Top Handle & Admin Panel"
+    ]
+  },
+  {
+    id: "mha-core-utility-pouch",
+    name: "MHA CORE™ Utility Pouch",
+    category: "BAGS & POUCHES",
+    tag: "UTILITY POUCH",
+    desc: "Heavy-duty tactical utility pouch designed for organizing essential accessories, tools, and field gear. Universal MOLLE attachment for seamless integration on any plate carrier, vest, or rig.",
+    img: "/pp-5-removebg-preview.webp",
+    material: "TACTICAL GRADE 500D NYLON",
+    moq: "200 PCS",
+    leadTime: "7-14 DAYS",
+    features: [
+      "Universal MOLLE Back Attachment Panel",
+      "YKK Heavy-Duty Zipper Closure",
+      "Interior Mesh Organizer Pocket",
+      "Water-Resistant Fabric Treatment"
+    ]
   }
 ];
 
 export const ProductsPage = () => {
   const [selectedProduct, setSelectedProduct] = useState<ProductItem | null>(null);
+  const [activeCategory, setActiveCategory] = useState<string>('ALL PRODUCTS');
 
   useEffect(() => {
     window.scrollTo(0, 0);
@@ -262,17 +518,73 @@ export const ProductsPage = () => {
     }
   }, []);
 
+  const categories = [
+    'ALL PRODUCTS',
+    'PLATE CARRIERS',
+    'TACTICAL VESTS',
+    'COMBAT CARRIERS',
+    'BAGS & POUCHES',
+    'SECURITY & RESCUE'
+  ];
+
+  const filteredProducts = useMemo(() => {
+    if (activeCategory === 'ALL PRODUCTS') return PRODUCTS_LIST;
+    return PRODUCTS_LIST.filter((product) => {
+      const cat = product.category.toUpperCase();
+      const name = product.name.toUpperCase();
+      const selCat = activeCategory.toUpperCase();
+
+      if (selCat === 'PLATE CARRIERS') {
+        return name.includes('PLATE CARRIER');
+      }
+      if (selCat === 'TACTICAL VESTS') {
+        return cat.includes('VEST') || name.includes('VEST');
+      }
+      if (selCat === 'COMBAT CARRIERS') {
+        return cat.includes('COMBAT') || name.includes('COMBAT') || name.includes('PREDATOR') || name.includes('FUSION');
+      }
+      if (selCat === 'BAGS & POUCHES') {
+        return cat.includes('BAGS') || cat.includes('POUCH');
+      }
+      if (selCat === 'SECURITY & RESCUE') {
+        return cat.includes('SECURITY') || cat.includes('RESCUE') || name.includes('RESPONDER') || name.includes('SECURITY');
+      }
+      return true;
+    });
+  }, [activeCategory]);
+
   useSEO({
-    title: 'Tactical Gear Products & Plate Carriers Catalogue | MHA Industry',
-    description: 'Explore MHA Industry full product line of OEM tactical plate carriers, combat vests, concealable armor vests, chest rigs, and military equipment. Built to MIL-SPEC standards for defense buyers, police, and global distributors.',
-    keywords: 'tactical gear products, plate carriers, tactical vests, armor vest manufacturer, combat carrier system, tactical chest rig, concealable armor vest, OEM tactical gear catalogue, police vest manufacturer',
+    title: 'Products | Tactical Vests, Plate Carriers, Military Bags & Medical Pouches | MHA Industry',
+    description: 'Explore MHA Industry complete product catalogue — OEM tactical vests, plate carriers, combat carrier systems, military medical bags, IFAK pouches, tactical duffel bags, trauma kit bags, and law enforcement gear. Factory-direct MIL-SPEC manufacturing for US and global buyers.',
+    keywords: 'tactical vests manufacturer, plate carrier manufacturer, tactical bags manufacturer, military pouches supplier, OEM tactical gear, IFAK pouch supplier, military medical bag manufacturer, trauma bag manufacturer, tactical duffel bag, police duty bag, deployment bag manufacturer, military backpack supplier, modular plate carrier, combat vest manufacturer, armor vest supplier, law enforcement gear manufacturer, custom tactical bags OEM, military gear exporter, tactical equipment supplier USA, police gear manufacturer, MOLLE pouch manufacturer, medical tactical bag, EMS gear manufacturer, combat medic bag, tactical gear wholesale',
     canonical: 'https://mhaindustry.com/products',
     ogImage: '/hero-1.webp',
     jsonLd: [
       {
         "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Products | Tactical Vests & Plate Carriers OEM Manufacturing",
+        "description": "Direct factory tactical vest manufacturer producing OEM plate carriers, combat vests, and ballistic armor vest systems built to MIL-SPEC requirements.",
+        "provider": {
+          "@type": "Organization",
+          "name": "MHA Industry Tactical Gear Manufacturer",
+          "url": "https://mhaindustry.com"
+        },
+        "areaServed": "Worldwide",
+        "url": "https://mhaindustry.com/products"
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://mhaindustry.com/products" }
+        ]
+      },
+      {
+        "@context": "https://schema.org",
         "@type": "ItemList",
-        "name": "MHA Industry Tactical Gear Product Line",
+        "name": "MHA Industry Tactical Vests & Plate Carriers Lineup",
         "itemListElement": PRODUCTS_LIST.map((prod, index) => ({
           "@type": "ListItem",
           "position": index + 1,
@@ -293,7 +605,7 @@ export const ProductsPage = () => {
         <div className="absolute inset-0 z-0 pointer-events-none">
           <img
             src="/hero-1.webp"
-            alt="Tactical Products Background"
+            alt="Tactical Vests Background"
             loading="lazy"
             decoding="async"
             className="w-full h-full object-cover max-sm:object-right opacity-[0.07] mix-blend-luminosity grayscale"
@@ -307,19 +619,41 @@ export const ProductsPage = () => {
               MHA INDUSTRY · FACTORY DIRECT OEM CATALOGUE
             </span>
             <h1 className="text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-display leading-[0.9] uppercase tracking-tighter text-white-pure">
-              TACTICAL GEAR &amp; <br />
-              <span className="text-amber-fire drop-shadow-[0_0_25px_rgba(255,106,0,0.3)]">ARMOR CARRIERS.</span>
+              TACTICAL VESTS &amp; <br />
+              <span className="text-amber-fire drop-shadow-[0_0_25px_rgba(255,106,0,0.3)]">PLATE CARRIERS.</span>
             </h1>
             <p className="mt-8 max-w-3xl font-sans text-steel-gray text-base md:text-lg font-light leading-relaxed">
-              Explore our complete manufacturing lineup of high-performance plate carriers, tactical vests, combat rigs, and armor systems. Engineered to strict MIL-SPEC guidelines with direct OEM customization for defense contractors, security forces, and wholesale distributors worldwide.
+              Explore our organized product catalogue of high-performance tactical vests, plate carriers, combat carrier systems, and law enforcement utility vests. Built to strict MIL-SPEC guidelines with 100% OEM brand customization.
             </p>
+          </SlideIn>
+
+          <SlideIn from="bottom" delay={0.2}>
+            <div className="mt-10 flex items-center gap-3 border-t border-white/5 pt-8 overflow-x-auto pb-2 max-w-full">
+              {categories.map((cat) => {
+                const isActive = activeCategory === cat;
+                return (
+                  <button
+                    key={cat}
+                    type="button"
+                    onClick={() => setActiveCategory(cat)}
+                    className={`font-mono text-[9px] sm:text-[10px] px-5 py-2.5 border uppercase tracking-widest transition-all whitespace-nowrap cursor-pointer ${
+                      isActive
+                        ? 'border-amber-fire text-amber-fire bg-amber-fire/15 font-bold shadow-[0_0_20px_rgba(255,106,0,0.3)]'
+                        : 'border-white/10 text-white/50 hover:border-amber-fire/40 hover:text-amber-fire bg-steel-dark/20'
+                    }`}
+                  >
+                    {cat}
+                  </button>
+                );
+              })}
+            </div>
           </SlideIn>
         </div>
       </section>
 
       {/* Product Showcase Section (Alternating Left & Right Alignment) */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 py-20 relative z-10 space-y-24 sm:space-y-32">
-        {PRODUCTS_LIST.map((product, index) => {
+        {filteredProducts.map((product, index) => {
           const isEven = index % 2 === 0;
 
           return (
