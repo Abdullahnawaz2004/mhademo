@@ -53,6 +53,7 @@ const TacticalGearExporterUSBlogPost = lazy(() => import('./blog/TacticalGearExp
 const SourceTacticalGearInternationallyBlogPost = lazy(() => import('./blog/SourceTacticalGearInternationallyBlogPost').then(m => ({ default: m.SourceTacticalGearInternationallyBlogPost })));
 const TacticalMollePouchesBlogPost = lazy(() => import('./blog/TacticalMollePouchesBlogPost').then(m => ({ default: m.TacticalMollePouchesBlogPost })));
 const PlateCarrierArmorVestBlogPost = lazy(() => import('./blog/PlateCarrierArmorVestBlogPost').then(m => ({ default: m.PlateCarrierArmorVestBlogPost })));
+const MilitaryBagBackpackManufacturingBlogPost = lazy(() => import('./blog/MilitaryBagBackpackManufacturingBlogPost').then(m => ({ default: m.MilitaryBagBackpackManufacturingBlogPost })));
 
 export default function App() {
   const [isLoading, setIsLoading] = useState<boolean>(() => {
@@ -220,6 +221,7 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
               <Route path="/blog/how-us-businesses-source-tactical-gear-internationally" element={<SourceTacticalGearInternationallyBlogPost />} />
               <Route path="/blog/tactical-molle-pouches-manufacturing-guide" element={<TacticalMollePouchesBlogPost />} />
               <Route path="/blog/plate-carrier-manufacturing-armor-vest-guide" element={<PlateCarrierArmorVestBlogPost />} />
+              <Route path="/blog/military-bag-tactical-backpack-manufacturing" element={<MilitaryBagBackpackManufacturingBlogPost />} />
               <Route path="/blog/tactical-backpack-bags-guide" element={<TacticalBackpackBagsBlogPost />} />
               <Route path="/blog/tactical-vest-police-gear-manufacturing" element={<TacticalVestPoliceGearBlogPost />} />
               <Route path="/blog/military-uniforms-oem-tactical-gear" element={<MilitaryUniformOEMSupplierBlogPost />} />

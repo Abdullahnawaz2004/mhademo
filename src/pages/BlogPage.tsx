@@ -50,6 +50,17 @@ export const BlogPage = () => {
 
   const blogs = [
     {
+      id: 28,
+      tag: 'BAGS & BACKPACKS',
+      date: 'SEP 2026',
+      title: 'Military Bag & Tactical Backpack Manufacturing: OEM Guide to Materials, MOLLE Systems & Custom Branding',
+      excerpt: 'A factory-direct OEM guide to military bag and tactical backpack manufacturing — covering 1000D Cordura materials, laser-cut MOLLE panels, trauma bag construction, IFAK pouches, police duty bags, deployment duffels, and private label branding for wholesale buyers.',
+      img: '/backpack.webp',
+      readTime: '14 MIN READ',
+      link: '/blog/military-bag-tactical-backpack-manufacturing',
+      featured: true,
+    },
+    {
       id: 26,
       tag: 'MOLLE & POUCHES',
       date: 'SEP 2026',
