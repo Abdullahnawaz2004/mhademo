@@ -24,8 +24,11 @@ const routeMap = {
   '/process': { file: 'pages/MaterialsPage.tsx' },
   '/contact': { file: 'pages/ContactPage.tsx' },
   '/quote': { file: 'pages/QuotePage.tsx' },
+  '/products': { file: 'pages/ProductsPage.tsx' },
+  '/tactical-vests': { file: 'pages/ProductsPage.tsx' },
 
   // Blog posts
+  '/blog/military-bag-tactical-backpack-manufacturing': { file: 'blog/MilitaryBagBackpackManufacturingBlogPost.tsx' },
   '/blog/ultimate-guide-tactical-gears-and-bags': { file: 'blog/TacticalGearsAndBagsGuideBlogPost.tsx' },
   '/blog/essential-tactical-gear-buyers-guide': { file: 'blog/TacticalGearBuyersGuideBlogPost.tsx' },
   '/blog/tactical-gear-manufacturing-for-us-brands': { file: 'blog/TacticalGearManufacturingUSBrandsBlogPost.tsx' },

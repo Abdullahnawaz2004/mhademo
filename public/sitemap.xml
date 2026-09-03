@@ -13,8 +13,6 @@
     <priority>1.0</priority>
   </url>
   <url>
-<<<<<<< HEAD
-=======
     <loc>https://mhaindustry.com/tactical-vests</loc>
     <lastmod>2026-08-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -26,8 +24,6 @@
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
-  <url>
->>>>>>> 555b874b5d0c6f2e6acb7132e84c94c4d3a91152
     <loc>https://mhaindustry.com/tactical-gear-manufacturer-usa</loc>
     <lastmod>2026-08-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -112,15 +108,11 @@
 
   <!-- ─── Detailed Blog Articles ────────────────────────────────────── -->
   <url>
-<<<<<<< HEAD
     <loc>https://mhaindustry.com/blog/ultimate-guide-tactical-gears-and-bags</loc>
     <lastmod>2026-08-27</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
-  <url>
-=======
->>>>>>> 555b874b5d0c6f2e6acb7132e84c94c4d3a91152
     <loc>https://mhaindustry.com/blog/essential-tactical-gear-buyers-guide</loc>
     <lastmod>2026-08-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -234,14 +226,11 @@
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
   </url>
-<<<<<<< HEAD
-=======
   <url>
     <loc>https://mhaindustry.com/blog/military-bag-tactical-backpack-manufacturing</loc>
     <lastmod>2026-09-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.90</priority>
   </url>
->>>>>>> 555b874b5d0c6f2e6acb7132e84c94c4d3a91152
 
 </urlset>
