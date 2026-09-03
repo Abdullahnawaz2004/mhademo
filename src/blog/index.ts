@@ -20,4 +20,4 @@ export { SourceTacticalGearInternationallyBlogPost } from './SourceTacticalGearI
 export { TacticalMollePouchesBlogPost } from './TacticalMollePouchesBlogPost';
 export { PlateCarrierArmorVestBlogPost } from './PlateCarrierArmorVestBlogPost';
 export { TacticalGearsAndBagsGuideBlogPost } from './TacticalGearsAndBagsGuideBlogPost';
-
+export { MilitaryBagBackpackManufacturingBlogPost } from './MilitaryBagBackpackManufacturingBlogPost';

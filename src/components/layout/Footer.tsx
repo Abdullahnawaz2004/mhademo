@@ -65,6 +65,7 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
               ) : (
                 <>
                   <li><Link to="/capabilities" className="hover:text-amber-fire transition-colors uppercase">CAPABILITIES</Link></li>
+                  <li><Link to="/products" className="hover:text-amber-fire transition-colors uppercase">PRODUCTS</Link></li>
                   <li><Link to="/blog" className="hover:text-amber-fire transition-colors uppercase">BLOGS</Link></li>
                   <li><Link to="/process" className="hover:text-amber-fire transition-colors uppercase">SERVICES</Link></li>
                   <li><Link to="/contact" className="hover:text-amber-fire transition-colors uppercase">CONTACT</Link></li>

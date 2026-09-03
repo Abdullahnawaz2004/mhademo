@@ -27,33 +27,9 @@ const LawEnforcementGearPage = lazy(() => import('./pages/LawEnforcementGearPage
 const TacticalWholesalePage = lazy(() => import('./pages/TacticalWholesalePage').then(m => ({ default: m.TacticalWholesalePage })));
 const TacticalExporterPage = lazy(() => import('./pages/TacticalExporterPage').then(m => ({ default: m.TacticalExporterPage })));
 const MaterialsPage = lazy(() => import('./pages/MaterialsPage').then(m => ({ default: m.MaterialsPage })));
-const Contact = lazy(() => import('./pages/ContactPage').then(m => ({ default: m.ContactPage })));
-const QuotePage = lazy(() => import('./pages/QuotePage').then(m => ({ default: m.QuotePage })));
-
-// Lazy loaded blog posts
-const BerryAmendmentBlogPost = lazy(() => import('./blog/BerryAmendmentBlogPost').then(m => ({ default: m.BerryAmendmentBlogPost })));
-const TacticalGearManufacturingBlogPost = lazy(() => import('./blog/TacticalGearManufacturingBlogPost').then(m => ({ default: m.TacticalGearManufacturingBlogPost })));
-const ChooseOEMManufacturerBlogPost = lazy(() => import('./blog/ChooseOEMManufacturerBlogPost').then(m => ({ default: m.ChooseOEMManufacturerBlogPost })));
-const TacticalGearBuyersGuideBlogPost = lazy(() => import('./blog/TacticalGearBuyersGuideBlogPost').then(m => ({ default: m.TacticalGearBuyersGuideBlogPost })));
-const TacticalBackpackBagsBlogPost = lazy(() => import('./blog/TacticalBackpackBagsBlogPost').then(m => ({ default: m.TacticalBackpackBagsBlogPost })));
-const TacticalVestPoliceGearBlogPost = lazy(() => import('./blog/TacticalVestPoliceGearBlogPost').then(m => ({ default: m.TacticalVestPoliceGearBlogPost })));
-const MilitaryUniformOEMSupplierBlogPost = lazy(() => import('./blog/MilitaryUniformOEMSupplierBlogPost').then(m => ({ default: m.MilitaryUniformOEMSupplierBlogPost })));
-const ManufactureMilspecTacticalBagsBlogPost = lazy(() => import('./blog/ManufactureMilspecTacticalBagsBlogPost').then(m => ({ default: m.ManufactureMilspecTacticalBagsBlogPost })));
-const PrivateLabelVsOEMBlogPost = lazy(() => import('./blog/PrivateLabelVsOEMBlogPost').then(m => ({ default: m.PrivateLabelVsOEMBlogPost })));
-const TacticalFabricSelectionGuideBlogPost = lazy(() => import('./blog/TacticalFabricSelectionGuideBlogPost').then(m => ({ default: m.TacticalFabricSelectionGuideBlogPost })));
-const DesigningEMSParamedicBagsBlogPost = lazy(() => import('./blog/DesigningEMSParamedicBagsBlogPost').then(m => ({ default: m.DesigningEMSParamedicBagsBlogPost })));
-const EMSWorldExpoUSATakeawaysBlogPost = lazy(() => import('./blog/EMSWorldExpoUSATakeawaysBlogPost').then(m => ({ default: m.EMSWorldExpoUSATakeawaysBlogPost })));
-const SevenStageQCProcessBlogPost = lazy(() => import('./blog/SevenStageQCProcessBlogPost').then(m => ({ default: m.SevenStageQCProcessBlogPost })));
-const TacticalGearManufacturingUSBrandsBlogPost = lazy(() => import('./blog/TacticalGearManufacturingUSBrandsBlogPost').then(m => ({ default: m.TacticalGearManufacturingUSBrandsBlogPost })));
-const TacticalGearSupplierUSDistributorsBlogPost = lazy(() => import('./blog/TacticalGearSupplierUSDistributorsBlogPost').then(m => ({ default: m.TacticalGearSupplierUSDistributorsBlogPost })));
-const TacticalGearOEMAmericanBrandsBlogPost = lazy(() => import('./blog/TacticalGearOEMAmericanBrandsBlogPost').then(m => ({ default: m.TacticalGearOEMAmericanBrandsBlogPost })));
-const CustomTacticalGearUSCompaniesBlogPost = lazy(() => import('./blog/CustomTacticalGearUSCompaniesBlogPost').then(m => ({ default: m.CustomTacticalGearUSCompaniesBlogPost })));
-const TacticalGearExporterUSBlogPost = lazy(() => import('./blog/TacticalGearExporterUSBlogPost').then(m => ({ default: m.TacticalGearExporterUSBlogPost })));
-const SourceTacticalGearInternationallyBlogPost = lazy(() => import('./blog/SourceTacticalGearInternationallyBlogPost').then(m => ({ default: m.SourceTacticalGearInternationallyBlogPost })));
-const TacticalMollePouchesBlogPost = lazy(() => import('./blog/TacticalMollePouchesBlogPost').then(m => ({ default: m.TacticalMollePouchesBlogPost })));
-const PlateCarrierArmorVestBlogPost = lazy(() => import('./blog/PlateCarrierArmorVestBlogPost').then(m => ({ default: m.PlateCarrierArmorVestBlogPost })));
+const ProductsPage = lazy(() => import('./pages/ProductsPage').then(m => ({ default: m.ProductsPage })));
 const TacticalGearsAndBagsGuideBlogPost = lazy(() => import('./blog/TacticalGearsAndBagsGuideBlogPost').then(m => ({ default: m.TacticalGearsAndBagsGuideBlogPost })));
-
+const MilitaryBagBackpackManufacturingBlogPost = lazy(() => import('./blog/MilitaryBagBackpackManufacturingBlogPost').then(m => ({ default: m.MilitaryBagBackpackManufacturingBlogPost })));
 
 export default function App() {
   const [isLoading, setIsLoading] = useState<boolean>(() => {
@@ -208,6 +184,8 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
             <Routes>
               <Route path="/" element={<Home isPakistan={isPakistan} />} />
               <Route path="/capabilities" element={<CapabilitiesPage />} />
+              <Route path="/tactical-vests" element={<ProductsPage />} />
+              <Route path="/products" element={<ProductsPage />} />
               <Route path="/about" element={<AboutPage />} />
               <Route path="/blog" element={<BlogPage />} />
               <Route path="/blog/ultimate-guide-tactical-gears-and-bags" element={<TacticalGearsAndBagsGuideBlogPost />} />
@@ -220,6 +198,7 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
               <Route path="/blog/how-us-businesses-source-tactical-gear-internationally" element={<SourceTacticalGearInternationallyBlogPost />} />
               <Route path="/blog/tactical-molle-pouches-manufacturing-guide" element={<TacticalMollePouchesBlogPost />} />
               <Route path="/blog/plate-carrier-manufacturing-armor-vest-guide" element={<PlateCarrierArmorVestBlogPost />} />
+              <Route path="/blog/military-bag-tactical-backpack-manufacturing" element={<MilitaryBagBackpackManufacturingBlogPost />} />
               <Route path="/blog/tactical-backpack-bags-guide" element={<TacticalBackpackBagsBlogPost />} />
               <Route path="/blog/tactical-vest-police-gear-manufacturing" element={<TacticalVestPoliceGearBlogPost />} />
               <Route path="/blog/military-uniforms-oem-tactical-gear" element={<MilitaryUniformOEMSupplierBlogPost />} />

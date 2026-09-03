@@ -172,7 +172,7 @@ export const RevolvingStrip = ({ items, onSelect, activeIndex, setActiveIndex, t
                       </button>
                     ) : (
                       <Link
-                        to={`/contact`}
+                        to={item.id ? `/products#${item.id}` : `/products`}
                         className={`group/btn flex items-center gap-2 font-mono text-[8px] sm:text-[9px] uppercase tracking-widest px-4 py-2 border transition-all duration-300 ${isActive
                           ? 'bg-amber-fire text-forge-black border-amber-fire font-bold hover:shadow-[0_0_15px_rgba(255,106,0,0.2)]'
                           : 'border-white/10 text-steel-gray hover:text-white-pure hover:border-amber-fire/50'
