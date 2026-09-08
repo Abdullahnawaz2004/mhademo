@@ -54,6 +54,7 @@ const TacticalGearExporterUSBlogPost = lazy(() => import('./blog/TacticalGearExp
 const SourceTacticalGearInternationallyBlogPost = lazy(() => import('./blog/SourceTacticalGearInternationallyBlogPost').then(m => ({ default: m.SourceTacticalGearInternationallyBlogPost })));
 const TacticalMollePouchesBlogPost = lazy(() => import('./blog/TacticalMollePouchesBlogPost').then(m => ({ default: m.TacticalMollePouchesBlogPost })));
 const PlateCarrierArmorVestBlogPost = lazy(() => import('./blog/PlateCarrierArmorVestBlogPost').then(m => ({ default: m.PlateCarrierArmorVestBlogPost })));
+const TacticalGearsAndBagsGuideBlogPost = lazy(() => import('./blog/TacticalGearsAndBagsGuideBlogPost').then(m => ({ default: m.TacticalGearsAndBagsGuideBlogPost })));
 const MilitaryBagBackpackManufacturingBlogPost = lazy(() => import('./blog/MilitaryBagBackpackManufacturingBlogPost').then(m => ({ default: m.MilitaryBagBackpackManufacturingBlogPost })));
 
 export default function App() {
@@ -214,6 +215,7 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
               <Route path="/product/:id" element={<ProductDetailPage />} />
               <Route path="/about" element={<AboutPage />} />
               <Route path="/blog" element={<BlogPage />} />
+              <Route path="/blog/ultimate-guide-tactical-gears-and-bags" element={<TacticalGearsAndBagsGuideBlogPost />} />
               <Route path="/blog/essential-tactical-gear-buyers-guide" element={<TacticalGearBuyersGuideBlogPost />} />
               <Route path="/blog/tactical-gear-manufacturing-for-us-brands" element={<TacticalGearManufacturingUSBrandsBlogPost />} />
               <Route path="/blog/tactical-gear-supplier-for-us-distributors" element={<TacticalGearSupplierUSDistributorsBlogPost />} />
@@ -247,6 +249,18 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
               <Route path="/process" element={<MaterialsPage />} />
               <Route path="/contact" element={<Contact isPakistan={isPakistan} />} />
               <Route path="/quote" element={<QuotePage />} />
+              {/* Legacy WooCommerce 301/Fallback Redirect Routes */}
+              <Route path="/product-category/tactical-gear/police-law-enforcement-gear/*" element={<Navigate to="/police-gear-manufacturer" replace />} />
+              <Route path="/product-category/tactical-gear/bags-packs/*" element={<Navigate to="/blog/tactical-backpack-bags-guide" replace />} />
+              <Route path="/product-category/tactical-gear/modular-pouches/*" element={<Navigate to="/blog/tactical-molle-pouches-manufacturing-guide" replace />} />
+              <Route path="/product-category/tactical-gear/gloves/*" element={<Navigate to="/capabilities" replace />} />
+              <Route path="/product-category/tactical-gear/accessories/*" element={<Navigate to="/law-enforcement-gear-manufacturer" replace />} />
+              <Route path="/product-category/tactical-gear/flannel-shirts/*" element={<Navigate to="/military-gear-manufacturer" replace />} />
+              <Route path="/product-category/*" element={<Navigate to="/capabilities" replace />} />
+              <Route path="/product/*" element={<Navigate to="/capabilities" replace />} />
+              <Route path="/hello-world/*" element={<Navigate to="/blog" replace />} />
+              <Route path="/shows/*" element={<Navigate to="/about" replace />} />
+              <Route path="/shop/*" element={<Navigate to="/capabilities" replace />} />
               <Route path="*" element={<Navigate to="/" replace />} />
             </Routes>
           </Suspense>

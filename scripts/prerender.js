@@ -1,0 +1,167 @@
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const distDir = path.resolve(__dirname, '../dist');
+const srcDir = path.resolve(__dirname, '../src');
+
+// Route mapping to source files
+const routeMap = {
+  '/': { file: 'pages/Home.tsx', defaultTitle: 'MHA Industry | Tactical Gear Manufacturer USA & Global | Military Equipment Manufacturer & Tactical Gear OEM Supplier' },
+  '/capabilities': { file: 'pages/CapabilitiesPage.tsx' },
+  '/about': { file: 'pages/AboutPage.tsx' },
+  '/blog': { file: 'pages/BlogPage.tsx' },
+  '/oem': { file: 'pages/OEMPage.tsx' },
+  '/ems': { file: 'pages/OEMPage.tsx' },
+  '/tactical-gear-manufacturer-usa': { file: 'pages/USALandingPage.tsx' },
+  '/military-gear-manufacturer': { file: 'pages/MilitaryGearPage.tsx' },
+  '/police-gear-manufacturer': { file: 'pages/PoliceGearPage.tsx' },
+  '/law-enforcement-gear-manufacturer': { file: 'pages/LawEnforcementGearPage.tsx' },
+  '/tactical-gear-wholesale': { file: 'pages/TacticalWholesalePage.tsx' },
+  '/tactical-gear-exporter': { file: 'pages/TacticalExporterPage.tsx' },
+  '/process': { file: 'pages/MaterialsPage.tsx' },
+  '/contact': { file: 'pages/ContactPage.tsx' },
+  '/quote': { file: 'pages/QuotePage.tsx' },
+  '/products': { file: 'pages/ProductsPage.tsx' },
+  '/tactical-vests': { file: 'pages/ProductsPage.tsx' },
+
+  // Blog posts
+  '/blog/military-bag-tactical-backpack-manufacturing': { file: 'blog/MilitaryBagBackpackManufacturingBlogPost.tsx' },
+  '/blog/ultimate-guide-tactical-gears-and-bags': { file: 'blog/TacticalGearsAndBagsGuideBlogPost.tsx' },
+  '/blog/essential-tactical-gear-buyers-guide': { file: 'blog/TacticalGearBuyersGuideBlogPost.tsx' },
+  '/blog/tactical-gear-manufacturing-for-us-brands': { file: 'blog/TacticalGearManufacturingUSBrandsBlogPost.tsx' },
+  '/blog/tactical-gear-supplier-for-us-distributors': { file: 'blog/TacticalGearSupplierUSDistributorsBlogPost.tsx' },
+  '/blog/tactical-gear-oem-for-american-brands': { file: 'blog/TacticalGearOEMAmericanBrandsBlogPost.tsx' },
+  '/blog/custom-tactical-gear-for-us-companies': { file: 'blog/CustomTacticalGearUSCompaniesBlogPost.tsx' },
+  '/blog/tactical-gear-exporter-to-the-united-states': { file: 'blog/TacticalGearExporterUSBlogPost.tsx' },
+  '/blog/how-us-businesses-source-tactical-gear-internationally': { file: 'blog/SourceTacticalGearInternationallyBlogPost.tsx' },
+  '/blog/tactical-molle-pouches-manufacturing-guide': { file: 'blog/TacticalMollePouchesBlogPost.tsx' },
+  '/blog/plate-carrier-manufacturing-armor-vest-guide': { file: 'blog/PlateCarrierArmorVestBlogPost.tsx' },
+  '/blog/tactical-backpack-bags-guide': { file: 'blog/TacticalBackpackBagsBlogPost.tsx' },
+  '/blog/tactical-vest-police-gear-manufacturing': { file: 'blog/TacticalVestPoliceGearBlogPost.tsx' },
+  '/blog/military-uniforms-oem-tactical-gear': { file: 'blog/MilitaryUniformOEMSupplierBlogPost.tsx' },
+  '/blog/choose-right-oem-tactical-gear-manufacturer': { file: 'blog/ChooseOEMManufacturerBlogPost.tsx' },
+  '/blog/berry-amendment-compliance': { file: 'blog/BerryAmendmentBlogPost.tsx' },
+  '/blog/tactical-gear-manufacturing-guide': { file: 'blog/TacticalGearManufacturingBlogPost.tsx' },
+  '/blog/manufacture-milspec-tactical-bags': { file: 'blog/ManufactureMilspecTacticalBagsBlogPost.tsx' },
+  '/blog/private-label-vs-oem-tactical-gear': { file: 'blog/PrivateLabelVsOEMBlogPost.tsx' },
+  '/blog/tactical-fabric-selection-guide': { file: 'blog/TacticalFabricSelectionGuideBlogPost.tsx' },
+  '/blog/designing-ems-paramedic-bags': { file: 'blog/DesigningEMSParamedicBagsBlogPost.tsx' },
+  '/blog/ems-world-expo-usa-takeaways': { file: 'blog/EMSWorldExpoUSATakeawaysBlogPost.tsx' },
+  '/blog/7-stage-qc-process-tactical-gear': { file: 'blog/SevenStageQCProcessBlogPost.tsx' },
+};
+
+function extractMetadata(filePath) {
+  const fullPath = path.resolve(srcDir, filePath);
+  if (!fs.existsSync(fullPath)) return null;
+
+  const content = fs.readFileSync(fullPath, 'utf-8');
+  const useSEOMatch = content.match(/useSEO\(\s*\{([\s\S]*?)\}\s*\);/);
+  if (!useSEOMatch) return null;
+
+  const seoBlock = useSEOMatch[1];
+
+  const getProp = (propName) => {
+    const regex = new RegExp(`${propName}:\\s*['"\`]([\\s\\S]*?)['"\`]`, 'i');
+    const m = seoBlock.match(regex);
+    return m ? m[1].replace(/\s+/g, ' ').trim() : '';
+  };
+
+  const title = getProp('title');
+  const description = getProp('description');
+  const keywords = getProp('keywords');
+  const canonical = getProp('canonical');
+  const ogImage = getProp('ogImage') || '/hero-1.webp';
+
+  // Extract JSON-LD block if present
+  let jsonLd = null;
+  const jsonLdMatch = seoBlock.match(/jsonLd:\s*(\[[\s\S]*?\]|\{[\s\S]*?\})\s*(?:,|$)/);
+  if (jsonLdMatch) {
+    try {
+      const rawJson = jsonLdMatch[1];
+      jsonLd = eval(`(${rawJson})`);
+    } catch (e) {
+      // Silent fallback
+    }
+  }
+
+  return { title, description, keywords, canonical, ogImage, jsonLd };
+}
+
+function prerender() {
+  const indexHtmlPath = path.resolve(distDir, 'index.html');
+  if (!fs.existsSync(indexHtmlPath)) {
+    console.error('Error: dist/index.html not found. Run vite build first.');
+    process.exit(1);
+  }
+
+  const baseHtml = fs.readFileSync(indexHtmlPath, 'utf-8');
+  let processedCount = 0;
+
+  for (const [route, config] of Object.entries(routeMap)) {
+    const meta = extractMetadata(config.file) || {};
+    const fullCanonical = meta.canonical || `https://mhaindustry.com${route === '/' ? '' : route}`;
+    const pageTitle = meta.title || config.defaultTitle || 'MHA Industry | Tactical Gear Manufacturer & Military Equipment Supplier';
+    const pageDesc = meta.description || 'MHA Industry is a premier tactical gear manufacturer, military gear manufacturer, and tactical equipment supplier.';
+    const pageKeywords = meta.keywords || 'tactical gear manufacturer, military gear manufacturer';
+    const pageOgImage = meta.ogImage || '/hero-1.webp';
+
+    let html = baseHtml;
+
+    // Replace Title
+    html = html.replace(/<title>[\s\S]*?<\/title>/i, `<title>${pageTitle}</title>`);
+
+    // Replace Description
+    html = html.replace(/<meta\s+name="description"\s+content="[\s\S]*?"\s*\/?>/i, `<meta name="description" content="${pageDesc.replace(/"/g, '&quot;')}" />`);
+
+    // Replace Keywords
+    html = html.replace(/<meta\s+name="keywords"\s+content="[\s\S]*?"\s*\/?>/i, `<meta name="keywords" content="${pageKeywords.replace(/"/g, '&quot;')}" />`);
+
+    // Replace or Inject Canonical
+    if (html.includes('rel="canonical"')) {
+      html = html.replace(/<link\s+rel="canonical"\s+href="[\s\S]*?"\s*\/?>/i, `<link rel="canonical" href="${fullCanonical}" />`);
+    } else {
+      html = html.replace('</head>', `  <link rel="canonical" href="${fullCanonical}" />\n</head>`);
+    }
+
+    // Replace OG Tags
+    html = html.replace(/<meta\s+property="og:title"\s+content="[\s\S]*?"\s*\/?>/i, `<meta property="og:title" content="${pageTitle.replace(/"/g, '&quot;')}" />`);
+    html = html.replace(/<meta\s+property="og:description"\s+content="[\s\S]*?"\s*\/?>/i, `<meta property="og:description" content="${pageDesc.replace(/"/g, '&quot;')}" />`);
+    html = html.replace(/<meta\s+property="og:url"\s+content="[\s\S]*?"\s*\/?>/i, `<meta property="og:url" content="${fullCanonical}" />`);
+    html = html.replace(/<meta\s+property="og:image"\s+content="[\s\S]*?"\s*\/?>/i, `<meta property="og:image" content="${pageOgImage}" />`);
+
+    // Replace Twitter Tags
+    html = html.replace(/<meta\s+name="twitter:title"\s+content="[\s\S]*?"\s*\/?>/i, `<meta name="twitter:title" content="${pageTitle.replace(/"/g, '&quot;')}" />`);
+    html = html.replace(/<meta\s+name="twitter:description"\s+content="[\s\S]*?"\s*\/?>/i, `<meta name="twitter:description" content="${pageDesc.replace(/"/g, '&quot;')}" />`);
+    html = html.replace(/<meta\s+name="twitter:image"\s+content="[\s\S]*?"\s*\/?>/i, `<meta name="twitter:image" content="${pageOgImage}" />`);
+
+    // Replace Hreflang
+    html = html.replace(/<link\s+rel="alternate"\s+hreflang="en-US"\s+href="[\s\S]*?"\s*\/?>/i, `<link rel="alternate" hreflang="en-US" href="${fullCanonical}" />`);
+    html = html.replace(/<link\s+rel="alternate"\s+hreflang="x-default"\s+href="[\s\S]*?"\s*\/?>/i, `<link rel="alternate" hreflang="x-default" href="${fullCanonical}" />`);
+
+    // Inject JSON-LD if route has custom jsonLd
+    if (meta.jsonLd) {
+      const jsonLdScript = `\n  <script type="application/ld+json">\n  ${JSON.stringify(meta.jsonLd, null, 2)}\n  </script>\n`;
+      html = html.replace('</head>', `${jsonLdScript}</head>`);
+    }
+
+    // Determine target file path
+    if (route === '/') {
+      fs.writeFileSync(indexHtmlPath, html, 'utf-8');
+    } else {
+      const targetDir = path.resolve(distDir, route.replace(/^\//, ''));
+      if (!fs.existsSync(targetDir)) {
+        fs.mkdirSync(targetDir, { recursive: true });
+      }
+      fs.writeFileSync(path.resolve(targetDir, 'index.html'), html, 'utf-8');
+    }
+
+    processedCount++;
+  }
+
+  console.log(`Successfully pre-rendered ${processedCount} static HTML routes with custom SEO metadata.`);
+}
+
+prerender();

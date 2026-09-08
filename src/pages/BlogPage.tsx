@@ -51,6 +51,17 @@ export const BlogPage = () => {
   const blogs = [
     {
       id: 28,
+      tag: 'FLAGSHIP GUIDE',
+      date: 'SEP 2026',
+      title: 'The Ultimate Guide to Tactical Gears & Tactical Bags: Engineering, Materials & OEM Sourcing',
+      excerpt: 'Comprehensive manufacturer guide on tactical gears, tactical bags, 3-day assault packs, EMS trauma bags, plate carriers, and modular MOLLE pouches by MHA Industry.',
+      img: '/pp-2.webp',
+      readTime: '15 MIN READ',
+      link: '/blog/ultimate-guide-tactical-gears-and-bags',
+      featured: true,
+    },
+    {
+      id: 29,
       tag: 'BAGS & BACKPACKS',
       date: 'SEP 2026',
       title: 'Military Bag & Tactical Backpack Manufacturing: OEM Guide to Materials, MOLLE Systems & Custom Branding',

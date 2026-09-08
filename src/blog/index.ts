@@ -19,4 +19,5 @@ export { TacticalGearExporterUSBlogPost } from './TacticalGearExporterUSBlogPost
 export { SourceTacticalGearInternationallyBlogPost } from './SourceTacticalGearInternationallyBlogPost';
 export { TacticalMollePouchesBlogPost } from './TacticalMollePouchesBlogPost';
 export { PlateCarrierArmorVestBlogPost } from './PlateCarrierArmorVestBlogPost';
+export { TacticalGearsAndBagsGuideBlogPost } from './TacticalGearsAndBagsGuideBlogPost';
 export { MilitaryBagBackpackManufacturingBlogPost } from './MilitaryBagBackpackManufacturingBlogPost';

@@ -42,12 +42,15 @@ export const useSEO = ({ title, description, keywords, ogImage = '/hero-1.webp',
     setMeta('meta[name="twitter:description"]', 'content', description);
     setMeta('meta[name="twitter:image"]', 'content', ogImage);
 
-    // Canonical
-    if (canonical) {
-      let link = document.querySelector('link[rel="canonical"]') as HTMLLinkElement | null;
-      if (!link) { link = document.createElement('link'); link.rel = 'canonical'; document.head.appendChild(link); }
-      link.href = canonical;
+    // Canonical (default to clean current URL if not explicitly provided)
+    const activeCanonical = canonical || (typeof window !== 'undefined' ? window.location.origin + window.location.pathname : 'https://mhaindustry.com');
+    let link = document.querySelector('link[rel="canonical"]') as HTMLLinkElement | null;
+    if (!link) { 
+      link = document.createElement('link'); 
+      link.rel = 'canonical'; 
+      document.head.appendChild(link); 
     }
+    link.href = activeCanonical;
 
     // Dynamic JSON-LD injection
     let jsonLdScript: HTMLScriptElement | null = null;

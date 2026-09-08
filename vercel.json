@@ -1,4 +1,111 @@
 {
+  "redirects": [
+    {
+      "source": "/product-category/tactical-gear/police-law-enforcement-gear/police-belt/:path*",
+      "destination": "/police-gear-manufacturer",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/tactical-gear/police-law-enforcement-gear/police-bag/:path*",
+      "destination": "/police-gear-manufacturer",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/tactical-gear/police-law-enforcement-gear/:path*",
+      "destination": "/police-gear-manufacturer",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/tactical-gear/bags-packs/gear-bags/:path*",
+      "destination": "/blog/tactical-backpack-bags-guide",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/tactical-gear/bags-packs/:path*",
+      "destination": "/blog/tactical-backpack-bags-guide",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/tactical-gear/modular-pouches/utility/:path*",
+      "destination": "/blog/tactical-molle-pouches-manufacturing-guide",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/tactical-gear/modular-pouches/:path*",
+      "destination": "/blog/tactical-molle-pouches-manufacturing-guide",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/tactical-gear/gloves/fire-fighter-gloves/:path*",
+      "destination": "/capabilities",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/tactical-gear/gloves/:path*",
+      "destination": "/capabilities",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/tactical-gear/accessories/belts/:path*",
+      "destination": "/law-enforcement-gear-manufacturer",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/tactical-gear/accessories/:path*",
+      "destination": "/law-enforcement-gear-manufacturer",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/tactical-gear/flannel-shirts/:path*",
+      "destination": "/military-gear-manufacturer",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/tactical-gear/:path*",
+      "destination": "/capabilities",
+      "permanent": true
+    },
+    {
+      "source": "/product-category/:path*",
+      "destination": "/capabilities",
+      "permanent": true
+    },
+    {
+      "source": "/product/:path*",
+      "destination": "/capabilities",
+      "permanent": true
+    },
+    {
+      "source": "/hello-world/:path*",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/shows/:path*",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/shop/:path*",
+      "destination": "/capabilities",
+      "permanent": true
+    },
+    {
+      "source": "/wp-content/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-includes/:path*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/wp-admin/:path*",
+      "destination": "/",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/api/(.*)",

@@ -14,4 +14,3 @@ export { TacticalWholesalePage } from './TacticalWholesalePage';
 export { TacticalExporterPage } from './TacticalExporterPage';
 export { ProductsPage } from './ProductsPage';
 export { ProductDetailPage } from './ProductDetailPage';
-
