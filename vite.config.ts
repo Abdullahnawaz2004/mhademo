@@ -15,6 +15,18 @@ export default defineConfig(({mode}) => {
         '@': path.resolve(__dirname, '.'),
       },
     },
+    optimizeDeps: {
+      include: [
+        'react',
+        'react-dom',
+        'react-router-dom',
+        'motion/react',
+        'lucide-react',
+      ],
+      esbuildOptions: {
+        target: 'esnext',
+      },
+    },
     build: {
       cssCodeSplit: true,
       minify: 'esbuild',

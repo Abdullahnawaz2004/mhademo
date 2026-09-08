@@ -1,14 +1,8 @@
-import React, { useState, useEffect, useRef, FormEvent, useCallback, useMemo, memo } from 'react';
-import { Link, NavLink, useNavigate, useLocation, useSearchParams } from 'react-router-dom';
-import { motion, AnimatePresence, useInView, animate, useMotionValue, useScroll, useMotionValueEvent } from 'motion/react';
-import {
-  Shield, MapPin, Mail, Phone, Globe, Menu, X, ChevronRight, ChevronLeft, Settings,
-  Truck, Zap, Instagram, Facebook, Twitter, Linkedin, Plus, Search, ArrowRight, Factory,
-  Target, Box, Activity, Grid, PenTool, Cpu, FileText, Layers, Tag, FlaskConical,
-  Crosshair, HeartPulse, Siren, Backpack
-} from 'lucide-react';
-import { useSEO } from '../../hooks/useSEO';
-import { handleGlobalNavClick } from '../../utils/navigation';
+import React, { useState, useEffect, memo } from 'react';
+import { Link } from 'react-router-dom';
+import { motion, useMotionValue } from 'motion/react';
+import { ChevronRight } from 'lucide-react';
+
 
 export const RevolvingStrip = ({ items, onSelect, activeIndex, setActiveIndex, titlePrefix = "", isPaused = false }: any) => {
   const [cardWidth, setCardWidth] = useState(360);
@@ -141,8 +135,10 @@ export const RevolvingStrip = ({ items, onSelect, activeIndex, setActiveIndex, t
 
                 <div className="flex flex-col flex-1 p-4 sm:p-5 justify-between">
                   <div>
-                    <h3 className="font-display text-sm sm:text-base leading-tight mb-1 sm:mb-2 uppercase text-white-pure line-clamp-1">
-                      {item.name}
+                    <h3 className="font-display text-sm sm:text-base leading-tight mb-1 sm:mb-2 uppercase text-white-pure line-clamp-1 hover:text-amber-fire transition-colors">
+                      <Link to={item.id ? `/product/${item.id}` : `/products`}>
+                        {item.name}
+                      </Link>
                     </h3>
                     <p className="font-sans text-steel-gray text-[10px] sm:text-xs leading-relaxed mb-2 line-clamp-2">
                       {item.desc}
@@ -172,7 +168,7 @@ export const RevolvingStrip = ({ items, onSelect, activeIndex, setActiveIndex, t
                       </button>
                     ) : (
                       <Link
-                        to={item.id ? `/products#${item.id}` : `/products`}
+                        to={item.id ? `/product/${item.id}` : `/products`}
                         className={`group/btn flex items-center gap-2 font-mono text-[8px] sm:text-[9px] uppercase tracking-widest px-4 py-2 border transition-all duration-300 ${isActive
                           ? 'bg-amber-fire text-forge-black border-amber-fire font-bold hover:shadow-[0_0_15px_rgba(255,106,0,0.2)]'
                           : 'border-white/10 text-steel-gray hover:text-white-pure hover:border-amber-fire/50'
@@ -192,13 +188,13 @@ export const RevolvingStrip = ({ items, onSelect, activeIndex, setActiveIndex, t
         })}
       </motion.div>
 
-      <div className="flex items-center justify-center gap-3 mt-12">
+      <div className="flex items-center justify-center gap-1.5 sm:gap-2 flex-wrap max-w-xl mx-auto mt-12 px-4 select-none">
         {items.map((_: any, i: number) => (
           <button
             key={i}
             onClick={() => setActiveIndex(i)}
             aria-label={`Go to slide ${i + 1}: ${items[i]?.name || 'Featured Item'}`}
-            className={`transition-all duration-500 rounded-full ${i === activeIndex ? 'w-10 h-1.5 bg-amber-fire shadow-[0_0_10px_rgba(255,106,0,0.5)]' : 'w-1.5 h-1.5 bg-steel-gray/30 hover:bg-steel-gray/50'
+            className={`transition-all duration-300 rounded-full ${i === activeIndex ? 'w-8 h-1.5 bg-amber-fire shadow-[0_0_10px_rgba(255,106,0,0.5)]' : 'w-1.5 h-1.5 bg-steel-gray/30 hover:bg-steel-gray/60'
               }`}
           />
         ))}

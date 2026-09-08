@@ -7,9 +7,10 @@ export interface SEOProps {
   ogImage?: string;
   canonical?: string;
   jsonLd?: object | object[];
+  noIndex?: boolean;
 }
 
-export const useSEO = ({ title, description, keywords, ogImage = '/hero-1.webp', canonical, jsonLd }: SEOProps) => {
+export const useSEO = ({ title, description, keywords, ogImage = '/hero-1.webp', canonical, jsonLd, noIndex = false }: SEOProps) => {
   useEffect(() => {
     // Title
     document.title = title;
@@ -28,6 +29,10 @@ export const useSEO = ({ title, description, keywords, ogImage = '/hero-1.webp',
     // Standard
     setMeta('meta[name="description"]', 'content', description);
     setMeta('meta[name="keywords"]', 'content', keywords);
+    
+    // Robots meta tag for canonical/noindex strategy on filtered views
+    setMeta('meta[name="robots"]', 'content', noIndex ? 'noindex, follow' : 'index, follow');
+
     // OG
     setMeta('meta[property="og:title"]', 'content', title);
     setMeta('meta[property="og:description"]', 'content', description);
@@ -59,5 +64,6 @@ export const useSEO = ({ title, description, keywords, ogImage = '/hero-1.webp',
         jsonLdScript.parentNode.removeChild(jsonLdScript);
       }
     };
-  }, [title, description, keywords, ogImage, canonical, jsonLd]);
+  }, [title, description, keywords, ogImage, canonical, jsonLd, noIndex]);
 };
+

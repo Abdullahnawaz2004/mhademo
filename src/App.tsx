@@ -30,6 +30,7 @@ const MaterialsPage = lazy(() => import('./pages/MaterialsPage').then(m => ({ de
 const Contact = lazy(() => import('./pages/ContactPage').then(m => ({ default: m.ContactPage })));
 const QuotePage = lazy(() => import('./pages/QuotePage').then(m => ({ default: m.QuotePage })));
 const ProductsPage = lazy(() => import('./pages/ProductsPage').then(m => ({ default: m.ProductsPage })));
+const ProductDetailPage = lazy(() => import('./pages/ProductDetailPage').then(m => ({ default: m.ProductDetailPage })));
 
 // Lazy loaded blog posts
 const BerryAmendmentBlogPost = lazy(() => import('./blog/BerryAmendmentBlogPost').then(m => ({ default: m.BerryAmendmentBlogPost })));
@@ -210,6 +211,7 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
               <Route path="/capabilities" element={<CapabilitiesPage />} />
               <Route path="/tactical-vests" element={<ProductsPage />} />
               <Route path="/products" element={<ProductsPage />} />
+              <Route path="/product/:id" element={<ProductDetailPage />} />
               <Route path="/about" element={<AboutPage />} />
               <Route path="/blog" element={<BlogPage />} />
               <Route path="/blog/essential-tactical-gear-buyers-guide" element={<TacticalGearBuyersGuideBlogPost />} />

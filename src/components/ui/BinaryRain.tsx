@@ -1,68 +1,46 @@
-import React, { useState, useEffect, useRef, FormEvent, useCallback, useMemo, memo } from 'react';
-import { Link, NavLink, useNavigate, useLocation, useSearchParams } from 'react-router-dom';
-import { motion, AnimatePresence, useInView, animate, useMotionValue, useScroll, useMotionValueEvent } from 'motion/react';
-import {
-  Shield, MapPin, Mail, Phone, Globe, Menu, X, ChevronRight, ChevronLeft, Settings,
-  Truck, Zap, Instagram, Facebook, Twitter, Linkedin, Plus, Search, ArrowRight, Factory,
-  Target, Box, Activity, Grid, PenTool, Cpu, FileText, Layers, Tag, FlaskConical,
-  Crosshair, HeartPulse, Siren, Backpack
-} from 'lucide-react';
-import { useSEO } from '../../hooks/useSEO';
-import { handleGlobalNavClick } from '../../utils/navigation';
+import React, { memo } from 'react';
 
-export const BinaryStream = ({ left, delay, duration }: { left: number, delay: number, duration: number, key?: any }) => {
-  const [stream, setStream] = useState<string[]>([]);
+// Static columns — generated once, never re-rendered
+const COLUMNS = Array.from({ length: 10 }, (_, i) => ({
+  id: i,
+  left: 5 + i * 9.5,
+  delay: (i * 0.37).toFixed(2),
+  duration: (2.8 + (i % 4) * 0.6).toFixed(2),
+  chars: ['0','1','[',']','X','Y','0','1','X','0','1','Y'],
+}));
 
-  useEffect(() => {
-    const chars = ["0", "1", "[", "]", "X", "Y"];
-    setStream(Array.from({ length: 12 }, () => chars[Math.floor(Math.random() * chars.length)]));
-    const interval = setInterval(() => {
-      setStream(prev => [chars[Math.floor(Math.random() * chars.length)], ...prev.slice(0, 11)]);
-    }, 150);
-    return () => clearInterval(interval);
-  }, []);
+// BinaryStream: pure CSS animation — zero JS overhead, zero re-renders
+const BinaryStream = memo(({ left, delay, duration, chars }: { left: number; delay: string; duration: string; chars: string[] }) => (
+  <div
+    className="absolute top-0 flex flex-col font-mono text-[9px] text-amber-fire font-bold leading-none tracking-widest pointer-events-none"
+    style={{
+      left: `${left}%`,
+      opacity: 0.18,
+      animation: `binaryDrop ${duration}s linear ${delay}s infinite`,
+      willChange: 'transform',
+    }}
+  >
+    {chars.map((char, index) => (
+      <span key={index} style={{ opacity: 1 - index * 0.08 }}>{char}</span>
+    ))}
+  </div>
+));
 
-  return (
-    <motion.div
-      className="absolute top-0 flex flex-col font-mono text-[9px] text-amber-fire font-bold leading-none tracking-widest opacity-20"
-      style={{ left: `${left}%` }}
-      initial={{ y: "-100%" }}
-      animate={{ y: "110%" }}
-      transition={{
-        duration,
-        repeat: Infinity,
-        delay,
-        ease: "linear"
-      }}
-    >
-      {stream.map((char, index) => (
-        <span
-          key={index}
-          style={{ opacity: 1 - index * 0.08 }}
-        >
-          {char}
-        </span>
-      ))}
-    </motion.div>
-  );
-};
-
-export const BinaryRain = () => {
-  const columns = useMemo(() => {
-    return Array.from({ length: 12 }, (_, i) => ({
-      id: i,
-      left: 8 + i * 8,
-      delay: Math.random() * 2,
-      duration: Math.random() * 2 + 2.5,
-    }));
-  }, []);
-
-  return (
+export const BinaryRain = memo(() => (
+  <>
+    <style>{`
+      @keyframes binaryDrop {
+        0%   { transform: translateY(-120%); }
+        100% { transform: translateY(110vh); }
+      }
+    `}</style>
     <div className="absolute inset-0 overflow-hidden pointer-events-none z-10">
-      {columns.map((col) => (
-        <BinaryStream key={col.id} left={col.left} delay={col.delay} duration={col.duration} />
+      {COLUMNS.map((col) => (
+        <BinaryStream key={col.id} left={col.left} delay={col.delay} duration={col.duration} chars={col.chars} />
       ))}
     </div>
-  );
-};
+  </>
+));
 
+// Re-export as BinaryStream for backward compat
+export { BinaryStream };

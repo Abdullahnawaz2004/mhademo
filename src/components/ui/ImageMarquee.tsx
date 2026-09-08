@@ -1,14 +1,6 @@
-import React, { useState, useEffect, useRef, FormEvent, useCallback, useMemo, memo } from 'react';
-import { Link, NavLink, useNavigate, useLocation, useSearchParams } from 'react-router-dom';
-import { motion, AnimatePresence, useInView, animate, useMotionValue, useScroll, useMotionValueEvent } from 'motion/react';
-import {
-  Shield, MapPin, Mail, Phone, Globe, Menu, X, ChevronRight, ChevronLeft, Settings,
-  Truck, Zap, Instagram, Facebook, Twitter, Linkedin, Plus, Search, ArrowRight, Factory,
-  Target, Box, Activity, Grid, PenTool, Cpu, FileText, Layers, Tag, FlaskConical,
-  Crosshair, HeartPulse, Siren, Backpack
-} from 'lucide-react';
-import { useSEO } from '../../hooks/useSEO';
-import { handleGlobalNavClick } from '../../utils/navigation';
+import React, { useState, useEffect, useRef, useCallback, memo } from 'react';
+import { motion, AnimatePresence, useMotionValue } from 'motion/react';
+
 
 const GALLERY_IMAGES = [
   { src: '/backpack.webp', name: 'APEX TACTICAL BACKPACK', sku: 'MHA-BP-01', type: 'Load Bearing' },
@@ -60,21 +52,20 @@ export const ImageMarquee = memo(() => {
     >
       {/* Dynamic Background Atmosphere with Parallax */}
       <div className="absolute inset-0 z-0">
-        <AnimatePresence mode="wait">
-          <motion.div
-            key={index}
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 0.12 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 1.5 }}
-            style={{
-              backgroundImage: `url(${images[index].src})`,
-              x: mouseX,
-              y: mouseY,
-            }}
-            className="absolute inset-0 bg-cover bg-center grayscale blur-3xl scale-125"
-          />
-        </AnimatePresence>
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={index}
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 0.1 }}
+              exit={{ opacity: 0 }}
+              transition={{ duration: 1.2 }}
+              style={{
+                backgroundImage: `url(${images[index].src})`,
+              }}
+              className="absolute inset-0 bg-cover bg-center grayscale blur-2xl scale-110"
+            />
+          </AnimatePresence>
+
         <div className="absolute inset-0 bg-gradient-to-b from-forge-black via-transparent to-forge-black" />
         <motion.div
           style={{ x: mouseX, y: mouseY }}
@@ -112,34 +103,27 @@ export const ImageMarquee = memo(() => {
       <div className="max-w-7xl mx-auto px-6 w-full relative z-10 flex flex-col items-center">
         <div className="relative w-full max-w-4xl h-[450px] md:h-[650px] flex items-center justify-center">
           <AnimatePresence mode="wait">
-            <motion.div
-              key={index}
-              initial={{ opacity: 0, scale: 0.95, rotateY: 15 }}
-              animate={{ opacity: 1, scale: 1, rotateY: 0 }}
-              exit={{ opacity: 0, scale: 1.05, rotateY: -15 }}
-              transition={{ duration: 1.4, ease: [0.16, 1, 0.3, 1] }}
-              className="absolute inset-0 flex flex-col items-center justify-center"
-            >
-              <div className="relative group">
-                {/* HUD Corners with dynamic glow */}
-                <div className="absolute -top-12 -left-12 w-24 h-24 border-t-2 border-l-2 border-amber-fire/20 group-hover:border-amber-fire transition-all duration-700" />
-                <div className="absolute -bottom-12 -right-12 w-24 h-24 border-b-2 border-r-2 border-amber-fire/20 group-hover:border-amber-fire transition-all duration-700" />
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, scale: 0.97 }}
+                animate={{ opacity: 1, scale: 1 }}
+                exit={{ opacity: 0, scale: 1.02 }}
+                transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
+                className="absolute inset-0 flex flex-col items-center justify-center"
+              >
+                <div className="relative group">
+                  {/* HUD Corners with dynamic glow */}
+                  <div className="absolute -top-12 -left-12 w-24 h-24 border-t-2 border-l-2 border-amber-fire/20 group-hover:border-amber-fire transition-all duration-700" />
+                  <div className="absolute -bottom-12 -right-12 w-24 h-24 border-b-2 border-r-2 border-amber-fire/20 group-hover:border-amber-fire transition-all duration-700" />
 
-                {/* Scanning Line Effect */}
-                <motion.div
-                  animate={{ top: ["0%", "100%", "0%"] }}
-                  transition={{ duration: 4, repeat: Infinity, ease: "linear" }}
-                  className="absolute left-0 w-full h-[1px] bg-amber-fire/40 blur-[2px] z-20 pointer-events-none"
-                />
-
-                <motion.img
-                  src={images[index].src}
-                  alt={`${images[index].name} (${images[index].type}) - MHA Industry OEM Tactical Gear Manufacturer`}
-                  style={{ x: useMotionValue(0), y: useMotionValue(0), rotateX: useMotionValue(0), rotateY: useMotionValue(0) }}
-                  whileHover={{ scale: 1.05 }}
-                  className="h-[400px] md:h-[600px] w-auto object-contain drop-shadow-[0_0_80px_rgba(255,106,0,0.25)] transform-gpu relative z-10"
-                />
-              </div>
+                  <motion.img
+                    src={images[index].src}
+                    alt={`${images[index].name} (${images[index].type}) - MHA Industry OEM Tactical Gear Manufacturer`}
+                    whileHover={{ scale: 1.04 }}
+                    transition={{ type: 'spring', stiffness: 220, damping: 20 }}
+                    className="h-[400px] md:h-[600px] w-auto object-contain drop-shadow-[0_0_60px_rgba(255,106,0,0.2)] transform-gpu relative z-10"
+                  />
+                </div>
 
               {/* Product Info HUD refined */}
               <motion.div

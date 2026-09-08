@@ -1,837 +1,240 @@
 import React, { useState, useEffect, useMemo } from 'react';
-import { Link } from 'react-router-dom';
-import { motion } from 'motion/react';
+import { Link, useSearchParams } from 'react-router-dom';
+import { motion, AnimatePresence } from 'motion/react';
 import {
-  Shield, ArrowRight, CheckCircle2, ChevronRight, Package, Truck, Clock, Layers
+  Shield, ArrowRight, CheckCircle2, ChevronRight, Package, Truck, Clock, Layers,
+  Search, X, SlidersHorizontal, ChevronLeft, FileText, PhoneCall, Filter, Factory, Crosshair
 } from 'lucide-react';
+import { PRODUCTS, Product, CATEGORIES } from '../data/products';
 import { useSEO } from '../hooks/useSEO';
 import { SlideIn } from '../components/ui';
 import { CategoryEnquireModal } from '../components/modals';
 
-export interface ProductItem {
-  id: string;
-  name: string;
-  category: string;
-  tag: string;
-  desc: string;
-  img: string;
-  material: string;
-  moq: string;
-  leadTime: string;
-  features: string[];
-}
+// Real application domains mapped directly from product applications
+const APPLICATION_DOMAINS = [
+  'ALL APPLICATIONS',
+  'Military & Combat Operations',
+  'Law Enforcement & SWAT',
+  'Combat Medical & Trauma Care',
+  'Security & Active Protection',
+  'Sniper & Tactical Concealment',
+] as const;
 
-export const PRODUCTS_LIST: ProductItem[] = [
-  {
-    id: "mha-phantom-plate-carrier",
-    name: "MHA Phantom Plate Carrier",
-    category: "TACTICAL CARRIERS",
-    tag: "OEM FLAGSHIP",
-    desc: "Advanced, low-profile armor carrier from a direct tactical vest manufacturer. Features heavy-duty load-bearing MOLLE webbing, quick-release buckles, and 3D mesh padding engineered for tactical equipment suppliers.",
-    img: "/n15.webp",
-    material: "1000D CORDURA NYLON",
-    moq: "50 PCS",
-    leadTime: "14-21 DAYS",
-    features: [
-      "MIL-SPEC 1000D Cordura Construction",
-      "Laser-Cut & Heavy Duty MOLLE Webbing",
-      "Quick-Release Emergency Egress System",
-      "Breathable 3D Padded Mesh Lining"
-    ]
-  },
-  {
-    id: "mha-phantom-elite-plate-carrier",
-    name: "MHA PHANTOM™ Elite Plate Carrier",
-    category: "BALLISTIC CARRIERS",
-    tag: "ELITE SERIES",
-    desc: "Sleek, low-profile ballistic carrier crafted by a certified tactical vest manufacturer and custom tactical gear manufacturer for military and police gear buyers.",
-    img: "/pp-12-.webp",
-    material: "KINETIC POLYMER / 1000D CORDURA",
-    moq: "50 PCS",
-    leadTime: "14-21 DAYS",
-    features: [
-      "Low-Profile Ballistic Plate Pockets",
-      "Adjustable Cummerbund with Side Plate Pockets",
-      "Water-Repellent & Abrasion-Resistant Coating",
-      "Reinforced Drag Handle (150kg rated)"
-    ]
-  },
-  {
-    id: "mha-predator-combat-carrier-system",
-    name: "MHA PREDATOR™ Combat Carrier System",
-    category: "COMBAT SYSTEMS",
-    tag: "TACTICAL HEAVY DUTY",
-    desc: "Heavy-duty tactical combat carrier system manufactured by a premier military gear manufacturer, offering modular MOLLE attachment options for law enforcement gear buyers.",
-    img: "/pp-13-.webp",
-    material: "1000D CORDURA NYLON",
-    moq: "50 PCS",
-    leadTime: "10 DAYS",
-    features: [
-      "Integrated Magazine & Utility Pouch Mounts",
-      "Full Front & Rear Hook-and-Loop ID Panels",
-      "Ergonomic Padded Shoulder Straps",
-      "Heavy Load Weight-Distribution Matrix"
-    ]
-  },
-  {
-    id: "mha-sentinel-modular-plate-carrier",
-    name: "MHA SENTINEL™ Modular Plate Carrier",
-    category: "MODULAR CARRIERS",
-    tag: "SYSTEM SPEC",
-    desc: "Premium modular plate carrier system designed by an experienced tactical equipment supplier for global tactical gear wholesale and private label tactical gear brands.",
-    img: "/pp-14-.webp",
-    material: "TCCC GRADE / 500D CORDURA",
-    moq: "50 PCS",
-    leadTime: "12 DAYS",
-    features: [
-      "Modular Front Placard Attachment System",
-      "Compatible with ESAPI Hard Armor Plates",
-      "Reinforced Stitching at Stress Points",
-      "Custom Brand Patch Placement Ready"
-    ]
-  },
-  {
-    id: "mha-fusion-woodland-digital-combat-carrier",
-    name: "MHA FUSION™ Woodland Digital Combat Carrier",
-    category: "CAMO CARRIERS",
-    tag: "DIGITAL WOODLAND",
-    desc: "Heavy-duty combat vest in digital green camo with integrated mag pouches and quick-release modular attachment options.",
-    img: "/pp-17.webp",
-    material: "1000D DIGITAL CAMO NYLON",
-    moq: "50 PCS",
-    leadTime: "15 DAYS",
-    features: [
-      "High-Density Digital Woodland Camo Fabric",
-      "Integrated Triple Rifle Magazine Pouches",
-      "Quick-Detach Side Buckles",
-      "Modular Belt Attachment Loop Rails"
-    ]
-  },
-  {
-    id: "mha-first-responder-plate-carrier",
-    name: "MHA FIRST RESPONDER Plate Carrier",
-    category: "RESCUE CARRIERS",
-    tag: "CIVIL & RESCUE",
-    desc: "High-visibility tactical plate carrier designed for emergency rescue operations, civilian defense, or tactical medics.",
-    img: "/pp-19.webp",
-    material: "1000D BALLISTIC CORDURA",
-    moq: "50 PCS",
-    leadTime: "14 DAYS",
-    features: [
-      "High-Visibility Identification Strips",
-      "Rapid Access Trauma Shear Pocket",
-      "Lightweight Ergonomic Armor Carrier Core",
-      "Dual Side Radio & Comms Wire Guides"
-    ]
-  },
-  {
-    id: "mha-mission-ready-plate-carrier",
-    name: "MHA Mission Ready Plate Carrier",
-    category: "TACTICAL CARRIERS",
-    tag: "COYOTE BROWN",
-    desc: "Professional plate carrier in tactical coyote brown featuring integrated magazine pockets and heavy-duty load webbing.",
-    img: "/pp-21.webp",
-    material: "1000D CORDURA NYLON",
-    moq: "50 PCS",
-    leadTime: "14 DAYS",
-    features: [
-      "Coyote Brown Tactical Colorway",
-      "Integrated Elastic Magazine Compartments",
-      "Adjustable Waist Cummerbund Rail",
-      "Heavy Duty Drag Handle & ID Loop"
-    ]
-  },
-  {
-    id: "mha-modular-combat-plate-carrier",
-    name: "MHA Modular Combat Plate Carrier",
-    category: "LASER-CUT CARRIERS",
-    tag: "BLACK EDITION",
-    desc: "Sleek black combat plate carrier featuring advanced laser-cut MOLLE slots and quick-release tactical buckles.",
-    img: "/pp-27.webp",
-    material: "1000D BALLISTIC NYLON",
-    moq: "50 PCS",
-    leadTime: "14 DAYS",
-    features: [
-      "Precision Laser-Cut MOLLE Matrix",
-      "Tactical Quick-Release Egress Handles",
-      "Slim Profile High-Mobility Design",
-      "Hydro-Pack Attachment Points"
-    ]
-  },
-  {
-    id: "mha-defender-x-tactical-vest",
-    name: "MHA Defender-X Tactical Vest",
-    category: "TACTICAL VESTS",
-    tag: "HEAVY DUTY",
-    desc: "Modular, high-durability tactical vest designed to distribute heavy combat loads and accommodate ballistic plates.",
-    img: "/pp-10.jpeg",
-    material: "1000D CORDURA NYLON",
-    moq: "50 PCS",
-    leadTime: "15 DAYS",
-    features: [
-      "Full Body Load Distribution Frame",
-      "Reinforced Utility & Ammo Pouch Slots",
-      "Adjustable Shoulder Padding Belts",
-      "Heavy Tactical Duty Zipper & Buckles"
-    ]
-  },
-  {
-    id: "mha-tactical-duty-vest",
-    name: "MHA Tactical Duty Vest",
-    category: "UTILITY VESTS",
-    tag: "DUTY MESH",
-    desc: "High-strength mesh combat vest equipped with multiple utility pockets, ammunition slots, and adjustable shoulder straps.",
-    img: "/pp-32-removebg-preview.webp",
-    material: "REINFORCED BALLISTIC MESH",
-    moq: "50 PCS",
-    leadTime: "15 DAYS",
-    features: [
-      "Breathable High-Tenacity Mesh Base",
-      "Multi-Pocket Utility & Mag Slots",
-      "Pistol Holster Mounting Capability",
-      "Adjustable Side Strap Tensioners"
-    ]
-  },
-  {
-    id: "mha-security-operations-vest",
-    name: "MHA Security Operations Vest",
-    category: "SECURITY GEAR",
-    tag: "LAW ENFORCEMENT",
-    desc: "Heavy-duty police & security utility vest featuring ID patch panels, radio holster, tactical belt loops, and high-tenacity reinforced stitching.",
-    img: "/pp-7-removebg-preview.webp",
-    material: "1000D REINFORCED NYLON",
-    moq: "50 PCS",
-    leadTime: "14 DAYS",
-    features: [
-      "Velcro Identification Patch Panels",
-      "Integrated Universal Radio Holder",
-      "Duty Belt Attachment Straps",
-      "High-Reflective Safety Accents"
-    ]
-  },
-  {
-    id: "mha-quick-response-medical-pouch",
-    name: "MHA Quick Response Medical Pouch",
-    category: "BAGS & POUCHES",
-    tag: "TACTICAL MEDICAL",
-    desc: "Compact, ruggedized tactical medical pouch engineered for rapid one-hand access to trauma supplies. MOLLE-compatible attachment, tear-away design, and color-coded internal organizers for mission-critical speed.",
-    img: "/n14.webp",
-    material: "1000D CORDURA NYLON",
-    moq: "100 PCS",
-    leadTime: "14-21 DAYS",
-    features: [
-      "Rapid One-Hand Access Pull Tab",
-      "MOLLE Compatible Attachment System",
-      "Tear-Away Emergency Release",
-      "Color-Coded Internal Organizers"
-    ]
-  },
-  {
-    id: "mha-tacmedic-elite-pouch",
-    name: "MHA TacMedic Elite Pouch",
-    category: "BAGS & POUCHES",
-    tag: "ELITE MEDICAL",
-    desc: "Premium, high-capacity combat medical pouch designed for professional responders. Includes quick-pull tab, modular interior layout, and heavy-duty water-resistant construction for critical environments.",
-    img: "/n12.webp",
-    material: "1000D CORDURA NYLON",
-    moq: "100 PCS",
-    leadTime: "14-21 DAYS",
-    features: [
-      "High-Capacity Modular Interior",
-      "Heavy-Duty Water-Resistant Coating",
-      "Quick-Pull Emergency Access Tab",
-      "Dual MOLLE Attachment Panel"
-    ]
-  },
-  {
-    id: "mha-medic-pro-pouch",
-    name: "MHA Medic Pro Pouch",
-    category: "BAGS & POUCHES",
-    tag: "PRO SERIES",
-    desc: "Professional-grade modular medical utility pouch for tactical first responders. Secure zip closure, reinforced MOLLE webbing, and segmented interior pockets optimized for field-ready gear organization.",
-    img: "/n13-removebg-preview.webp",
-    material: "1000D CORDURA NYLON",
-    moq: "100 PCS",
-    leadTime: "14-21 DAYS",
-    features: [
-      "YKK Secure Double-Zip Closure",
-      "Reinforced MOLLE Webbing Panel",
-      "Segmented Field-Ready Interior",
-      "Hook-and-Loop Patch Mounting"
-    ]
-  },
-  {
-    id: "mha-medic-x-first-aid-backpack",
-    name: "MHA MEDIC-X™ First Aid Backpack",
-    category: "BAGS & POUCHES",
-    tag: "TRAUMA RESPONSE",
-    desc: "Battlefield-tested trauma response backpack with modular quick-access compartments for first aid kits and evacuation gear. TCCC-compliant construction for frontline medics and rescue teams.",
-    img: "/pp-2-removebg-preview.webp",
-    material: "TCCC COMPLIANT 1000D NYLON",
-    moq: "50 PCS",
-    leadTime: "14-25 DAYS",
-    features: [
-      "TCCC-Compliant Medical Backpack Design",
-      "Modular Quick-Access Main Compartment",
-      "Side Panel Admin Organizer Pockets",
-      "Padded Shoulder Harness & Lumbar Support"
-    ]
-  },
-  {
-    id: "mha-medic-x-trauma-backpack",
-    name: "MHA MEDIC-X™ Trauma Backpack",
-    category: "BAGS & POUCHES",
-    tag: "EMS SERIES",
-    desc: "High-visibility emergency medical response backpack designed for paramedics and critical rescue operations. Water-resistant and highly visible for rapid deployment in disaster zones.",
-    img: "/pp-3-removebg-preview.webp",
-    material: "HIGH-VIS 500D WATERPROOF NYLON",
-    moq: "50 PCS",
-    leadTime: "10-21 DAYS",
-    features: [
-      "High-Visibility Safety Yellow Exterior",
-      "Waterproof Seam-Sealed Main Compartment",
-      "Reflective Paramedic Cross Accents",
-      "Integrated Stretcher & Handle Carry System"
-    ]
-  },
-  {
-    id: "mha-rapid-aid-ifak-pouch",
-    name: "MHA RAPID-AID™ IFAK Pouch",
-    category: "BAGS & POUCHES",
-    tag: "IFAK SYSTEM",
-    desc: "Compact, rapid-access Individual First Aid Kit (IFAK) pouch designed for quick deployment of lifesaving trauma supplies. Used by law enforcement, military, and first responders worldwide.",
-    img: "/pp-4-removebg-preview.webp",
-    material: "REINFORCED BALLISTIC 500D NYLON",
-    moq: "100 PCS",
-    leadTime: "14-21 DAYS",
-    features: [
-      "IFAK Rapid-Deploy Tear-Away System",
-      "Tourniquet External Bungee Retention",
-      "MOLLE & Belt Loop Dual Mount",
-      "Reflective Medical Cross ID Strip"
-    ]
-  },
-  {
-    id: "tactical-medical-bag",
-    name: "Tactical Medical Bag",
-    category: "BAGS & POUCHES",
-    tag: "FIELD MEDIC",
-    desc: "Specialized tactical medical bag with modular internal organization for field-ready first responders. Built for law enforcement, military, and EMS teams requiring organized gear access.",
-    img: "/pp-15-removebg-preview.webp",
-    material: "NOMEX / 500D NYLON",
-    moq: "50 PCS",
-    leadTime: "10 DAYS",
-    features: [
-      "Modular Interior Divider System",
-      "Front Admin Quick-Access Pocket",
-      "Heavy-Duty Grab Handle",
-      "MOLLE Side Attachment Rails"
-    ]
-  },
-  {
-    id: "mha-critical-care-trauma-kit-bag",
-    name: "MHA Critical Care Trauma Kit Bag",
-    category: "BAGS & POUCHES",
-    tag: "TRAUMA KIT",
-    desc: "A comprehensive tactical medical backpack featuring rapid-access modular color-coded organizer pouches for emergency triage. Designed for critical care scenarios and frontline medical support.",
-    img: "/pp-16.webp",
-    material: "1000D CORDURA NYLON",
-    moq: "100 PCS",
-    leadTime: "14 DAYS",
-    features: [
-      "Color-Coded Modular Interior Pouches",
-      "Padded Medical Equipment Dividers",
-      "Oxygen Tank Holder Side Pocket",
-      "Rapid-Access Front Trauma Panel"
-    ]
-  },
-  {
-    id: "mha-rapid-aid-responder-kit",
-    name: "MHA RAPID-AID™ Responder Kit",
-    category: "BAGS & POUCHES",
-    tag: "FIRST RESPONDER",
-    desc: "Compact, quick-tear tactical medical pouch in safety red, complete with trauma shear slot and reflective warning strips. Designed for police, EMS, and tactical medics.",
-    img: "/pp-18.webp",
-    material: "500D CORDURA / RIPSTOP NYLON",
-    moq: "150 PCS",
-    leadTime: "10 DAYS",
-    features: [
-      "Safety Red High-Visibility Exterior",
-      "Trauma Shear Slot & Tool Pockets",
-      "Reflective Warning Strip Accents",
-      "Quick-Tear MOLLE Attachment"
-    ]
-  },
-  {
-    id: "mha-responder-tq-pouch",
-    name: "MHA Responder TQ Pouch",
-    category: "BAGS & POUCHES",
-    tag: "TOURNIQUET",
-    desc: "High-visibility MultiCam tourniquet holder with embroidered red TQ markings for rapid life-saving medical access. Designed for fast single-hand tourniquet retrieval in combat and rescue situations.",
-    img: "/pp-22.webp",
-    material: "500D MULTICAM NYLON",
-    moq: "200 PCS",
-    leadTime: "10 DAYS",
-    features: [
-      "Single-Hand Rapid Tourniquet Access",
-      "Embroidered TQ Red Medical Marking",
-      "MultiCam Pattern for Concealment",
-      "MOLLE and Belt Attachment Compatible"
-    ]
-  },
-  {
-    id: "mha-medic-x-gen2-trauma-bag",
-    name: "MHA MEDIC-X™ Gen 2 Trauma Bag",
-    category: "BAGS & POUCHES",
-    tag: "GEN 2 SERIES",
-    desc: "Expandable MultiCam modular backpack featuring detachable side organizers and lower utility compartments for combat medics. Next-generation field trauma bag with expanded carry capacity.",
-    img: "/pp-25.webp",
-    material: "1000D MULTICAM CORDURA NYLON",
-    moq: "50 PCS",
-    leadTime: "15 DAYS",
-    features: [
-      "Expandable Main Compartment Design",
-      "Detachable Side Organizer Modules",
-      "Lower Utility Gear Compartment",
-      "MultiCam Pattern for Tactical Concealment"
-    ]
-  },
-  {
-    id: "mha-police-range-bag",
-    name: "MHA Police Range Bag",
-    category: "BAGS & POUCHES",
-    tag: "LAW ENFORCEMENT",
-    desc: "Spacious black tactical range bag with dual handles, side compartments, and ID panel for ammunition and gear transport. Trusted by police departments and law enforcement agencies.",
-    img: "/pp-24.webp",
-    material: "1000D BALLISTIC NYLON",
-    moq: "100 PCS",
-    leadTime: "14 DAYS",
-    features: [
-      "Heavy-Duty Dual Carry Handles",
-      "Side Zippered Ammo Compartments",
-      "Hook-and-Loop ID Panel Window",
-      "Reinforced Bottom Drainage Eyelets"
-    ]
-  },
-  {
-    id: "mha-titan-police-duty-bag",
-    name: "MHA TITAN Police Duty Bag",
-    category: "BAGS & POUCHES",
-    tag: "TITAN SERIES",
-    desc: "Heavy-duty black tactical gear bag featuring a front laser-cut MOLLE panel, large loop area for ID patches, and dual zippered side pockets. Built for police, special forces, and tactical operators.",
-    img: "/pp-31.webp",
-    material: "1000D BALLISTIC NYLON",
-    moq: "100 PCS",
-    leadTime: "14 DAYS",
-    features: [
-      "Front Laser-Cut MOLLE Attachment Panel",
-      "Large Hook-and-Loop ID Patch Area",
-      "Dual Reinforced Zippered Side Pockets",
-      "Waterproof YKK Zipper Closures"
-    ]
-  },
-  {
-    id: "mha-police-duty-bag",
-    name: "MHA Police Duty Bag",
-    category: "BAGS & POUCHES",
-    tag: "PATROL DUTY",
-    desc: "Spacious tactical duffel bag with interior tool loops, mesh organizing pockets, and dual pistol sleeves. Ideal for patrol officers and law enforcement gear transport.",
-    img: "/pp-34.webp",
-    material: "1000D BALLISTIC NYLON",
-    moq: "100 PCS",
-    leadTime: "14 DAYS",
-    features: [
-      "Interior Tool Loop Organization System",
-      "Dual Padded Pistol Sleeve Compartments",
-      "Mesh Side Organizing Pockets",
-      "Anti-Abrasion Reinforced Base Panel"
-    ]
-  },
-  {
-    id: "mha-deployment-gear-duffel-bag",
-    name: "MHA Deployment Gear Duffel Bag",
-    category: "BAGS & POUCHES",
-    tag: "DEPLOYMENT BAG",
-    desc: "Heavy-duty tactical deployment gear duffel bag in camouflage pattern featuring reinforced carry straps, multiple compartments, and advanced MOLLE webbing for custom attachments.",
-    img: "/duffel-bag.webp",
-    material: "1000D CORDURA NYLON",
-    moq: "50 PCS",
-    leadTime: "15 DAYS",
-    features: [
-      "Camouflage 1000D CORDURA Exterior",
-      "Heavy-Duty Padded Carry & Shoulder Straps",
-      "MOLLE Side Webbing for Attachments",
-      "Multiple Internal & External Pockets"
-    ]
-  },
-  {
-    id: "gen2-laser-molle-military-medical-backpack",
-    name: "Gen 2 Laser MOLLE Military Medical Backpack",
-    category: "BAGS & POUCHES",
-    tag: "GEN 2 LASER",
-    desc: "Next-generation laser-cut MOLLE military medical backpack with modular organization for combat medics. Featuring advanced laser-cut panel MOLLE and optimized load distribution for long-duration field use.",
-    img: "/pp-8-removebg-preview.webp",
-    material: "NYCO RIPSTOP / 1000D NYLON",
-    moq: "200 PCS",
-    leadTime: "21 DAYS",
-    features: [
-      "Gen 2 Laser-Cut MOLLE Panel System",
-      "Modular Medical Compartment Layout",
-      "Padded Back Panel & Lumbar Support",
-      "Quick-Access Top Handle & Admin Panel"
-    ]
-  },
-  {
-    id: "mha-core-utility-pouch",
-    name: "MHA CORE™ Utility Pouch",
-    category: "BAGS & POUCHES",
-    tag: "UTILITY POUCH",
-    desc: "Heavy-duty tactical utility pouch designed for organizing essential accessories, tools, and field gear. Universal MOLLE attachment for seamless integration on any plate carrier, vest, or rig.",
-    img: "/pp-5-removebg-preview.webp",
-    material: "TACTICAL GRADE 500D NYLON",
-    moq: "200 PCS",
-    leadTime: "7-14 DAYS",
-    features: [
-      "Universal MOLLE Back Attachment Panel",
-      "YKK Heavy-Duty Zipper Closure",
-      "Interior Mesh Organizer Pocket",
-      "Water-Resistant Fabric Treatment"
-    ]
-  },
-  {
-    id: "tactical-rescue-stretcher",
-    name: "Tactical Rescue Stretcher",
-    category: "ACCESSORIES & EQUIPMENT",
-    tag: "RESCUE GEAR",
-    desc: "High-strength, lightweight tactical rescue stretcher designed for rapid casualty evacuation in active combat zones and emergency rescue scenarios. Features reinforced carry handles and heavy-duty webbing attachment points.",
-    img: "/stretcher-removebg-preview.webp",
-    material: "REINFORCED TPU / HEAVY-DUTY WEBBING",
-    moq: "50 PCS",
-    leadTime: "10 DAYS",
-    features: [
-      "Reinforced TPU Load-Bearing Frame",
-      "4-Point Heavy-Duty Carry Handles",
-      "MOLLE Compatible Side Attachment Loops",
-      "Compact Roll-Up Storage Design"
-    ]
-  },
-  {
-    id: "mha-combat-rescue-stretcher",
-    name: "MHA Combat Rescue Stretcher",
-    category: "ACCESSORIES & EQUIPMENT",
-    tag: "COMBAT RESCUE",
-    desc: "Heavy-duty, lightweight tactical rescue stretcher designed for rapid casualty evacuation in active combat zones. Built for military, law enforcement, and search-and-rescue teams.",
-    img: "/pp-9-removebg-preview.webp",
-    material: "500D CORDURA / REINFORCED NYLON",
-    moq: "50 PCS",
-    leadTime: "14 DAYS",
-    features: [
-      "Military-Grade 500D Cordura Shell",
-      "Foldable Compact Field Storage",
-      "Drag Handle & Shoulder Carry System",
-      "Waterproof & Chemical-Resistant Surface"
-    ]
-  },
-  {
-    id: "mha-tactical-rifle-transport-case",
-    name: "MHA Tactical Rifle Transport Case",
-    category: "ACCESSORIES & EQUIPMENT",
-    tag: "TRANSPORT CASE",
-    desc: "Heavy-duty MultiCam padded rifle transport bag equipped with laser-cut MOLLE webbing and reinforced carry straps. Designed for safe and discreet transport of rifles and carbines for military and LE operators.",
-    img: "/pp-29.webp",
-    material: "1000D MULTICAM CORDURA NYLON",
-    moq: "50 PCS",
-    leadTime: "15 DAYS",
-    features: [
-      "Thick Foam Padded Rifle Protection",
-      "Laser-Cut MOLLE Side Webbing",
-      "Dual Reinforced Carry Handles & Shoulder Strap",
-      "MultiCam Tactical Pattern Exterior"
-    ]
-  },
-  {
-    id: "mha-gen2-police-utility-gear-belt",
-    name: "MHA Gen 2 Police Utility & Gear Belt",
-    category: "ACCESSORIES & EQUIPMENT",
-    tag: "DUTY BELT",
-    desc: "Reinforced Gen 2 duty belt equipped with modular quick-access gear pouches for law enforcement and tactical security operators. Compatible with all standard police duty belt accessories.",
-    img: "/pp-20.webp",
-    material: "REINFORCED BALLISTIC NYLON WEBBING",
-    moq: "100 PCS",
-    leadTime: "12 DAYS",
-    features: [
-      "Gen 2 Modular Loop-Lining System",
-      "Quick-Release Buckle with Load Distribution",
-      "Compatible with MOLLE Pouch Attachments",
-      "High-Tensile Non-Stretch Nylon Webbing"
-    ]
-  },
-  {
-    id: "mha-police-duty-belt",
-    name: "MHA Police Duty Pouch Belt",
-    category: "ACCESSORIES & EQUIPMENT",
-    tag: "DUTY SYSTEM",
-    desc: "Complete law enforcement duty belt system including integrated pouch holders, handcuff sleeve, radio mount, and utility tool compartments for full operational readiness.",
-    img: "/pp-33.webp",
-    material: "REINFORCED NYLON WEBBING",
-    moq: "100 PCS",
-    leadTime: "12 DAYS",
-    features: [
-      "Integrated Handcuff & Radio Holder Slots",
-      "Modular Pouch & Tool Attachment System",
-      "Anti-Sag Stiffener Inner Frame",
-      "Hook-and-Loop Inner Belt Liner"
-    ]
-  },
-  {
-    id: "mha-full-body-riot-control-suit",
-    name: "MHA Full Body Riot Control Suit",
-    category: "ACCESSORIES & EQUIPMENT",
-    tag: "RIOT CONTROL",
-    desc: "Comprehensive tactical body protection system designed for law enforcement, featuring impact-resistant hard plates, trauma-dampening padding, and integrated joint guards for full-body riot protection.",
-    img: "/riot-suit-removebg-preview.webp",
-    material: "HIGH-IMPACT POLYCARBONATE / EVA FOAM",
-    moq: "10 PCS",
-    leadTime: "15 DAYS",
-    features: [
-      "Full-Body Impact-Resistant Plate Coverage",
-      "EVA Trauma-Dampening Padding Layer",
-      "Integrated Elbow & Knee Joint Guards",
-      "Adjustable Strapping System for All Builds"
-    ]
-  },
-  {
-    id: "mha-shemagh",
-    name: "MHA SHEMAGH",
-    category: "ACCESSORIES & EQUIPMENT",
-    tag: "FIELD ACCESSORY",
-    desc: "Traditional desert operator shemagh in classic black and tan pattern. Provides climate control, sand and dust protection, and tactical concealment for military operators and field personnel worldwide.",
-    img: "/pp-23.webp",
-    material: "100% PREMIUM COTTON WEAVE",
-    moq: "200 PCS",
-    leadTime: "10 DAYS",
-    features: [
-      "Classic Black & Tan Tactical Pattern",
-      "100% Breathable Premium Cotton",
-      "Sand, Dust & Climate Protection",
-      "Customizable Branding & Colors Available"
-    ]
-  },
-  {
-    id: "mha-camouflage-net-scrim-woodland",
-    name: "MHA Camouflage Net Scrim – Woodland",
-    category: "ACCESSORIES & EQUIPMENT",
-    tag: "CONCEALMENT",
-    desc: "Woodland camouflage scrim net scarf designed for tactical concealment and climate protection in forested environments. Used by military snipers, scouts, and field reconnaissance teams.",
-    img: "/pp-26.webp",
-    material: "POLY-COTTON MESH / JUTE BLEND",
-    moq: "200 PCS",
-    leadTime: "10 DAYS",
-    features: [
-      "Woodland Camo Concealment Pattern",
-      "Breathable Poly-Cotton Mesh Base",
-      "Lightweight & Packable Field Accessory",
-      "Drapes Over Helmet, Rifle & Equipment"
-    ]
-  },
-  {
-    id: "mha-camouflage-net-scrim-sniper",
-    name: "MHA Camouflage Net Scrim – Sniper Veil",
-    category: "ACCESSORIES & EQUIPMENT",
-    tag: "SNIPER VEIL",
-    desc: "Woodland camo sniper concealment veil designed to drape over helmets or gear for maximum battlefield stealth. Essential equipment for military snipers, forward observers, and reconnaissance units.",
-    img: "/pp-28.webp",
-    material: "BREATHABLE COTTON MESH / SCRIM NETTING",
-    moq: "200 PCS",
-    leadTime: "10 DAYS",
-    features: [
-      "Full Helmet & Upper Body Drape Design",
-      "Natural Fiber Jute Scrim for 3D Foliage Effect",
-      "Ultra-Lightweight & Packable",
-      "Custom Color & Pattern Options Available"
-    ]
-  }
-];
+// Real material types found in the product database
+const MATERIAL_TYPES = [
+  'ALL MATERIALS',
+  '1000D Cordura Nylon',
+  '500D Cordura / Ripstop',
+  'Ballistic Nylon',
+  'Breathable Cotton Mesh / Scrim',
+] as const;
 
 export const ProductsPage = () => {
-  const [selectedProduct, setSelectedProduct] = useState<ProductItem | null>(null);
-  const [activeCategory, setActiveCategory] = useState<string>('ALL PRODUCTS');
+  const [searchParams, setSearchParams] = useSearchParams();
+  const categoryParam = searchParams.get('category');
 
+  const [activeCategory, setActiveCategory] = useState<string>(() => {
+    if (categoryParam && CATEGORIES.includes(categoryParam as any)) {
+      return categoryParam;
+    }
+    return 'ALL PRODUCTS';
+  });
+
+  const [searchQuery, setSearchQuery] = useState<string>('');
+  const [selectedApplication, setSelectedApplication] = useState<string>('ALL APPLICATIONS');
+  const [selectedMaterial, setSelectedMaterial] = useState<string>('ALL MATERIALS');
+  const [selectedProduct, setSelectedProduct] = useState<Product | null>(null);
+
+  // Sync category param if URL changes
   useEffect(() => {
-    window.scrollTo(0, 0);
-    // Scroll to hash element if anchor URL present
-    if (window.location.hash) {
-      const id = window.location.hash.replace('#', '');
-      const el = document.getElementById(id);
-      if (el) {
-        setTimeout(() => {
-          el.scrollIntoView({ behavior: 'smooth' });
-        }, 150);
+    if (categoryParam && CATEGORIES.includes(categoryParam as any)) {
+      setActiveCategory(categoryParam);
+    } else if (!categoryParam) {
+      setActiveCategory('ALL PRODUCTS');
+    }
+  }, [categoryParam]);
+
+  // When category changes via UI tab, update URL query param
+  const handleCategoryChange = (cat: string) => {
+    setActiveCategory(cat);
+    const newParams = new URLSearchParams(searchParams);
+    if (cat === 'ALL PRODUCTS') {
+      newParams.delete('category');
+    } else {
+      newParams.set('category', cat);
+    }
+    setSearchParams(newParams, { replace: true });
+  };
+
+  // Reset all active filters
+  const handleResetFilters = () => {
+    setSearchQuery('');
+    setSelectedApplication('ALL APPLICATIONS');
+    setSelectedMaterial('ALL MATERIALS');
+    handleCategoryChange('ALL PRODUCTS');
+  };
+
+  // Smooth scroll to catalog from Hero CTA
+  const scrollToCatalog = () => {
+    const catalogEl = document.getElementById('catalog-grid');
+    if (catalogEl) {
+      catalogEl.scrollIntoView({ behavior: 'smooth' });
+    }
+  };
+
+  // Open the global OEM Quote Drawer
+  const openQuoteDrawer = () => {
+    const newParams = new URLSearchParams(searchParams);
+    newParams.set('quote', 'open');
+    setSearchParams(newParams);
+  };
+
+  // Filter products by category, search query, application, and material
+  const filteredProducts = useMemo(() => {
+    let list = PRODUCTS;
+
+    // Category filter
+    if (activeCategory !== 'ALL PRODUCTS') {
+      list = list.filter((product) => product.category === activeCategory);
+    }
+
+    // Application filter
+    if (selectedApplication !== 'ALL APPLICATIONS') {
+      if (selectedApplication === 'Military & Combat Operations') {
+        list = list.filter((p) =>
+          p.category === 'PLATE CARRIERS' ||
+          p.category === 'COMBAT CARRIERS' ||
+          p.applications.some((app) => /military|combat|reconnaissance/i.test(app))
+        );
+      } else if (selectedApplication === 'Law Enforcement & SWAT') {
+        list = list.filter((p) =>
+          p.category === 'TACTICAL VESTS' ||
+          p.applications.some((app) => /swat|police|law enforcement|patrol/i.test(app))
+        );
+      } else if (selectedApplication === 'Combat Medical & Trauma Care') {
+        list = list.filter((p) =>
+          p.id.includes('medic') ||
+          p.id.includes('trauma') ||
+          p.id.includes('ifak') ||
+          p.id.includes('stretcher') ||
+          p.id.includes('tq')
+        );
+      } else if (selectedApplication === 'Security & Active Protection') {
+        list = list.filter((p) =>
+          p.category === 'SECURITY & RESCUE' ||
+          p.applications.some((app) => /security|protection|riot/i.test(app))
+        );
+      } else if (selectedApplication === 'Sniper & Tactical Concealment') {
+        list = list.filter((p) =>
+          p.id.includes('camo') ||
+          p.id.includes('shemagh') ||
+          p.id.includes('sniper')
+        );
       }
     }
-  }, []);
 
-  const categories = [
-    'ALL PRODUCTS',
-    'PLATE CARRIERS',
-    'TACTICAL VESTS',
-    'COMBAT CARRIERS',
-    'BAGS & POUCHES',
-    'ACCESSORIES & EQUIPMENT',
-    'SECURITY & RESCUE'
-  ];
+    // Material filter
+    if (selectedMaterial !== 'ALL MATERIALS') {
+      if (selectedMaterial === '1000D Cordura Nylon') {
+        list = list.filter((p) => /1000D/i.test(p.material));
+      } else if (selectedMaterial === '500D Cordura / Ripstop') {
+        list = list.filter((p) => /500D|ripstop/i.test(p.material));
+      } else if (selectedMaterial === 'Ballistic Nylon') {
+        list = list.filter((p) => /ballistic/i.test(p.material));
+      } else if (selectedMaterial === 'Breathable Cotton Mesh / Scrim') {
+        list = list.filter((p) => /mesh|cotton|scrim|jute/i.test(p.material));
+      }
+    }
 
-  const filteredProducts = useMemo(() => {
-    if (activeCategory === 'ALL PRODUCTS') return PRODUCTS_LIST;
-    return PRODUCTS_LIST.filter((product) => {
-      const cat = product.category.toUpperCase();
-      const name = product.name.toUpperCase();
-      const selCat = activeCategory.toUpperCase();
+    // Free-text search query
+    if (searchQuery.trim()) {
+      const q = searchQuery.toLowerCase().trim();
+      list = list.filter((p) =>
+        p.name.toLowerCase().includes(q) ||
+        p.shortDesc.toLowerCase().includes(q) ||
+        p.material.toLowerCase().includes(q) ||
+        p.tag.toLowerCase().includes(q) ||
+        p.primaryKeyword.toLowerCase().includes(q) ||
+        p.category.toLowerCase().includes(q)
+      );
+    }
 
-      if (selCat === 'PLATE CARRIERS') {
-        return name.includes('PLATE CARRIER');
-      }
-      if (selCat === 'TACTICAL VESTS') {
-        return cat.includes('VEST') || name.includes('VEST');
-      }
-      if (selCat === 'COMBAT CARRIERS') {
-        return cat.includes('COMBAT') || name.includes('COMBAT') || name.includes('PREDATOR') || name.includes('FUSION');
-      }
-      if (selCat === 'BAGS & POUCHES') {
-        return cat.includes('BAGS') || cat.includes('POUCH');
-      }
-      if (selCat === 'ACCESSORIES & EQUIPMENT') {
-        return cat.includes('ACCESSORIES') || cat.includes('EQUIPMENT');
-      }
-      if (selCat === 'SECURITY & RESCUE') {
-        return cat.includes('SECURITY') || cat.includes('RESCUE') || name.includes('RESPONDER') || name.includes('SECURITY');
-      }
-      return true;
-    });
-  }, [activeCategory]);
+    return list;
+  }, [activeCategory, searchQuery, selectedApplication, selectedMaterial]);
 
+  // Determine if non-default filtering is active (for SEO noindex handling)
+  const isFilteringActive = Boolean(
+    searchQuery.trim() ||
+    selectedApplication !== 'ALL APPLICATIONS' ||
+    selectedMaterial !== 'ALL MATERIALS' ||
+    activeCategory !== 'ALL PRODUCTS'
+  );
+
+  // Technical SEO configuration
   useSEO({
-    title: 'Tactical Backpack Manufacturer | Tactical Vest Manufacturer | OEM Military Bags & Plate Carriers | MHA Industry',
-    description: 'MHA Industry is a factory-direct tactical backpack manufacturer and tactical vest manufacturer supplying OEM plate carriers, military bags, IFAK pouches, combat vests, trauma backpacks, and law enforcement gear. MIL-SPEC manufacturing with 100% custom branding for US and global buyers.',
+    title: activeCategory !== 'ALL PRODUCTS'
+      ? `${activeCategory} Manufacturer & OEM Supplier | MHA Industry`
+      : 'Tactical Gear & Military Equipment Manufacturer | B2B OEM Catalog | MHA Industry',
+    description: activeCategory !== 'ALL PRODUCTS'
+      ? `Factory-direct ${activeCategory.toLowerCase()} manufacturer and custom OEM supplier. MIL-SPEC production, wholesale volumes, and custom branding from Sialkot, Pakistan.`
+      : 'MHA Industry is a premier tactical gear and military equipment manufacturer. Explore our factory-direct catalog of plate carriers, tactical vests, combat backpacks, trauma IFAK pouches, and police duty equipment for OEM, private label, and custom manufacturing requirements.',
     keywords: [
-      // Backpack Manufacturing Keywords
+      'tactical gear manufacturer',
+      'tactical gear manufacturing',
+      'tactical backpack manufacturing',
       'tactical backpack manufacturer',
-      'military backpack manufacturer',
-      'OEM tactical backpack supplier',
-      'custom military backpack manufacturer',
-      'tactical bag manufacturer',
-      'military bag manufacturer',
-      'tactical bag OEM supplier',
-      'custom tactical bag manufacturer',
-      'military tactical bag supplier',
-      'MOLLE backpack manufacturer',
-      'tactical assault pack manufacturer',
-      'military rucksack manufacturer',
-      'combat backpack manufacturer',
-      'trauma bag manufacturer',
-      'EMS backpack manufacturer',
-      'medical backpack manufacturer',
-      'paramedic bag manufacturer',
-      'military gear bag supplier',
-      'tactical duffel bag manufacturer',
-      'deployment bag manufacturer',
-      'police range bag manufacturer',
-      'law enforcement bag supplier',
-      'IFAK pouch manufacturer',
-      'medical pouch manufacturer',
-      'tactical pouch supplier',
-      'MOLLE pouch manufacturer',
-      'military utility pouch supplier',
-      'custom tactical bag OEM',
-      'wholesale tactical backpack manufacturer',
-      'military backpack wholesale supplier',
-      'bulk tactical bags manufacturer',
-      'Pakistan tactical bag manufacturer',
-      'Pakistan military bag supplier',
-      'tactical gear bag exporter',
-      // Vest Manufacturing Keywords
-      'tactical vest manufacturer',
       'plate carrier manufacturer',
-      'OEM tactical vest supplier',
-      'custom tactical vest manufacturer',
-      'military vest manufacturer',
-      'combat vest manufacturer',
-      'armor vest manufacturer',
-      'body armor vest manufacturer',
-      'law enforcement vest manufacturer',
-      'police vest manufacturer',
-      'tactical vest supplier USA',
-      'plate carrier supplier',
-      'modular plate carrier manufacturer',
-      'laser cut plate carrier manufacturer',
-      'ballistic plate carrier manufacturer',
-      'MIL-SPEC plate carrier manufacturer',
-      'combat plate carrier OEM',
-      'tactical vest OEM manufacturer',
-      'custom plate carrier manufacturer',
-      'wholesale plate carrier supplier',
-      'security vest manufacturer',
-      'utility vest manufacturer',
-      'duty vest manufacturer',
-      'law enforcement vest supplier',
-      'tactical chest rig manufacturer',
-      'combat carrier system manufacturer',
-      'private label tactical vest',
-      'bulk plate carrier manufacturer',
-      'Pakistan plate carrier manufacturer',
-      'Pakistan tactical vest supplier',
-      'tactical gear manufacturer USA',
+      'plate carrier manufacturing',
+      'tactical vest manufacturer',
+      'tactical vest manufacturing',
       'military equipment manufacturer',
-      'OEM tactical gear supplier'
+      'tactical gear OEM manufacturer',
+      'custom tactical gear factory',
+      'IFAK pouch manufacturer',
+      'law enforcement gear manufacturer',
+      'police gear supplier',
+      'tactical equipment factory Pakistan',
+      'wholesale military gear supplier',
+      'contract tactical gear manufacturing',
+      'MIL-SPEC tactical gear factory',
+      'private label tactical gear manufacturing',
+      'tactical gear factory Sialkot'
     ].join(', '),
     canonical: 'https://mhaindustry.com/products',
     ogImage: '/hero-1.webp',
+    noIndex: isFilteringActive, // Prevent indexing thousands of filter combinations
     jsonLd: [
       {
         "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "MHA Industry",
-        "url": "https://mhaindustry.com",
-        "description": "OEM tactical backpack manufacturer, tactical vest manufacturer, military bags supplier, and plate carrier manufacturer. Factory-direct MIL-SPEC manufacturing for defense buyers worldwide.",
-        "areaServed": "Worldwide",
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "Tactical Backpacks & Vests Manufacturing Catalogue",
-          "itemListElement": [
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tactical Backpack Manufacturing" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Military Bag Manufacturing" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tactical Vest Manufacturing" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Plate Carrier Manufacturing" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "MOLLE Pouch Manufacturing" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Medical Bag Manufacturing" } }
-          ]
+        "@type": "CollectionPage",
+        "name": "Tactical Gear & Military Equipment Manufacturer Catalog",
+        "description": "Comprehensive B2B manufacturing catalog of tactical body armor carriers, modular combat vests, tactical backpacks, trauma IFAKs, and duty accessories manufactured by MHA Industry.",
+        "url": "https://mhaindustry.com/products",
+        "provider": {
+          "@type": "Organization",
+          "name": "MHA Industry",
+          "url": "https://mhaindustry.com",
+          "logo": "https://mhaindustry.com/logo.png",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Sialkot",
+            "addressRegion": "Punjab",
+            "addressCountry": "PK"
+          }
         }
       },
       {
         "@context": "https://schema.org",
         "@type": "Service",
-        "name": "OEM Tactical Backpack & Military Bag Manufacturing",
-        "description": "Factory-direct tactical backpack manufacturer producing custom OEM military bags, trauma backpacks, IFAK pouches, police duty bags, and deployment duffel bags to MIL-SPEC standards.",
+        "name": "OEM Tactical Gear & Equipment Contract Manufacturing",
+        "serviceType": "Tactical Gear Contract Manufacturing",
         "provider": {
           "@type": "Organization",
           "name": "MHA Industry",
           "url": "https://mhaindustry.com"
         },
         "areaServed": "Worldwide",
-        "url": "https://mhaindustry.com/products"
-      },
-      {
-        "@context": "https://schema.org",
-        "@type": "Service",
-        "name": "OEM Tactical Vest & Plate Carrier Manufacturing",
-        "description": "Premier tactical vest manufacturer and plate carrier supplier. Producing OEM combat vests, modular plate carriers, armor vest systems, and law enforcement utility vests to strict MIL-SPEC requirements.",
-        "provider": {
-          "@type": "Organization",
-          "name": "MHA Industry",
-          "url": "https://mhaindustry.com"
-        },
-        "areaServed": "Worldwide",
-        "url": "https://mhaindustry.com/products"
+        "description": "Contract manufacturing, OEM/ODM development, private labeling, and bulk production of tactical backpacks, ballistic plate carriers, and military gear in Sialkot, Pakistan."
       },
       {
         "@context": "https://schema.org",
@@ -844,283 +247,456 @@ export const ProductsPage = () => {
       {
         "@context": "https://schema.org",
         "@type": "ItemList",
-        "name": "MHA Industry Tactical Backpacks, Vests & Military Gear Catalogue",
-        "itemListElement": PRODUCTS_LIST.map((prod, index) => ({
+        "name": "MHA Industry Tactical Products Catalog",
+        "numberOfItems": PRODUCTS.length,
+        "itemListElement": PRODUCTS.map((prod, index) => ({
           "@type": "ListItem",
           "position": index + 1,
           "name": prod.name,
-          "description": prod.desc
+          "url": `https://mhaindustry.com/product/${prod.id}`,
+          "image": `https://mhaindustry.com${prod.img}`,
+          "description": prod.shortDesc
         }))
       }
     ]
   });
 
   return (
-    <div className="bg-forge-black min-h-screen pt-20 pb-20 relative overflow-hidden">
-      {/* Background Grid Accent */}
+    <div className="bg-forge-black min-h-screen pt-20 pb-20 relative overflow-hidden text-white-pure">
+      {/* Background Accent Grid */}
       <div className="absolute inset-0 bg-[radial-gradient(#ffffff05_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none" />
 
-      {/* Header Banner */}
-      <section className="relative overflow-hidden pt-16 pb-24 border-b border-white/5">
+      {/* 1. Page Hero: Requested Exact H1 & B2B Manufacturer Positioning */}
+      <header className="relative overflow-hidden pt-14 pb-20 border-b border-white/10">
         <div className="absolute inset-0 z-0 pointer-events-none">
           <img
             src="/hero-1.webp"
-            alt="Tactical Vests Background"
+            alt="MHA Industry Tactical Gear Manufacturing Facility"
             loading="lazy"
             decoding="async"
-            className="w-full h-full object-cover max-sm:object-right opacity-[0.07] mix-blend-luminosity grayscale"
+            className="w-full h-full object-cover max-sm:object-right opacity-[0.06] mix-blend-luminosity grayscale"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-forge-black via-transparent to-forge-black opacity-90" />
         </div>
 
-        <div className="max-w-7xl mx-auto px-6 relative z-10">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10">
           <SlideIn from="left">
-            <span className="font-mono text-[10px] tracking-[0.5em] text-amber-fire uppercase mb-6 block font-bold">
-              MHA INDUSTRY · FACTORY DIRECT OEM CATALOGUE
-            </span>
-            <h1 className="text-5xl sm:text-7xl md:text-8xl lg:text-9xl font-display leading-[0.9] uppercase tracking-tighter text-white-pure">
-              TACTICAL VESTS &amp; <br />
-              <span className="text-amber-fire drop-shadow-[0_0_25px_rgba(255,106,0,0.3)]">PLATE CARRIERS.</span>
-            </h1>
-            <p className="mt-8 max-w-3xl font-sans text-steel-gray text-base md:text-lg font-light leading-relaxed">
-              Explore our organized product catalogue of high-performance tactical vests, plate carriers, combat carrier systems, and law enforcement utility vests. Built to strict MIL-SPEC guidelines with 100% OEM brand customization.
-            </p>
-          </SlideIn>
+            <div className="flex items-center gap-3 mb-4">
+              <span className="h-[2px] w-6 bg-amber-fire" />
+              <span className="font-mono text-[10px] tracking-[0.4em] text-amber-fire uppercase font-bold">
+                FACTORY-DIRECT B2B MANUFACTURING CATALOG · SIALKOT, PAKISTAN
+              </span>
+            </div>
 
-          <SlideIn from="bottom" delay={0.2}>
-            <div className="mt-10 flex items-center gap-3 border-t border-white/5 pt-8 overflow-x-auto pb-2 max-w-full">
-              {categories.map((cat) => {
-                const isActive = activeCategory === cat;
-                return (
-                  <button
-                    key={cat}
-                    type="button"
-                    onClick={() => setActiveCategory(cat)}
-                    className={`font-mono text-[9px] sm:text-[10px] px-5 py-2.5 border uppercase tracking-widest transition-all whitespace-nowrap cursor-pointer ${
-                      isActive
-                        ? 'border-amber-fire text-amber-fire bg-amber-fire/15 font-bold shadow-[0_0_20px_rgba(255,106,0,0.3)]'
-                        : 'border-white/10 text-white/50 hover:border-amber-fire/40 hover:text-amber-fire bg-steel-dark/20'
-                    }`}
-                  >
-                    {cat}
-                  </button>
-                );
-              })}
+            {/* Requested Exact H1 */}
+            <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-display leading-[0.92] uppercase tracking-tight text-white-pure max-w-5xl">
+              Tactical Gear &amp; <br />
+              <span className="text-amber-fire drop-shadow-[0_0_30px_rgba(255,106,0,0.3)]">
+                Military Equipment
+              </span>{' '}
+              Manufacturer
+            </h1>
+
+            {/* Supporting Text for B2B OEM / Private Label Requirements */}
+            <p className="mt-8 max-w-3xl font-sans text-steel-gray text-base md:text-lg font-light leading-relaxed">
+              MHA Industry is a specialized direct factory manufacturer of tactical, military, law-enforcement, medical/rescue, and related equipment for OEM, private-label, and custom contract manufacturing requirements. We partner directly with defense contractors, procurement agencies, tactical brand owners, and international wholesalers to deliver certified MIL-SPEC combat gear engineered to precise technical specifications.
+            </p>
+
+            {/* Primary & Secondary Hero CTAs */}
+            <div className="mt-8 flex flex-wrap items-center gap-4">
+              <button
+                type="button"
+                onClick={openQuoteDrawer}
+                className="inline-flex items-center justify-center gap-3 font-mono text-xs uppercase tracking-widest text-forge-black bg-amber-fire hover:bg-amber-400 font-bold px-8 py-4 transition-all duration-300 shadow-[0_0_25px_rgba(255,106,0,0.25)] hover:shadow-[0_0_35px_rgba(255,106,0,0.45)] cursor-pointer"
+              >
+                REQUEST A QUOTE <ArrowRight size={15} />
+              </button>
+
+              <button
+                type="button"
+                onClick={scrollToCatalog}
+                className="inline-flex items-center justify-center gap-2 font-mono text-xs uppercase tracking-widest text-white-pure hover:text-amber-fire border border-white/20 hover:border-amber-fire/60 px-7 py-4 transition-colors bg-steel-dark/40 cursor-pointer font-bold"
+              >
+                <Crosshair size={14} className="text-amber-fire" /> EXPLORE PRODUCTS ({PRODUCTS.length})
+              </button>
             </div>
           </SlideIn>
+
+          {/* Quick Capability Metrics */}
+          <div className="mt-12 pt-8 border-t border-white/5 grid grid-cols-2 sm:grid-cols-4 gap-6 font-mono text-xs">
+            <div>
+              <span className="text-white/40 block text-[10px] uppercase tracking-wider mb-1">STANDARD MOQ</span>
+              <span className="text-amber-fire font-bold text-sm">50 - 100 PCS</span>
+            </div>
+            <div>
+              <span className="text-white/40 block text-[10px] uppercase tracking-wider mb-1">PROTOTYPING</span>
+              <span className="text-white-pure font-bold text-sm">5 - 7 BUSINESS DAYS</span>
+            </div>
+            <div>
+              <span className="text-white/40 block text-[10px] uppercase tracking-wider mb-1">RAW MATERIALS</span>
+              <span className="text-white-pure font-bold text-sm">1000D / 500D CORDURA</span>
+            </div>
+            <div>
+              <span className="text-white/40 block text-[10px] uppercase tracking-wider mb-1">EXPORT CAPABILITY</span>
+              <span className="text-white-pure font-bold text-sm">USA, EU &amp; GLOBAL DDP</span>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      {/* 2. B2B Filtering & Search Controls */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 pt-10 pb-8 relative z-10" id="catalog-grid">
+        <div className="p-4 sm:p-5 bg-steel-dark/20 border border-white/10 space-y-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 items-center">
+
+            {/* Search Input */}
+            <div className="relative">
+              <Search size={15} className="absolute left-3.5 top-1/2 -translate-y-1/2 text-white/40" />
+              <input
+                type="text"
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
+                placeholder="Search catalog..."
+                aria-label="Search products"
+                className="w-full bg-forge-black/60 border border-white/10 pl-10 pr-10 py-2.5 font-mono text-xs text-white-pure placeholder-white/40 focus:outline-none focus:border-amber-fire transition-colors"
+              />
+              {searchQuery && (
+                <button
+                  type="button"
+                  onClick={() => setSearchQuery('')}
+                  aria-label="Clear search"
+                  className="absolute right-3 top-1/2 -translate-y-1/2 text-white/40 hover:text-white"
+                >
+                  <X size={14} />
+                </button>
+              )}
+            </div>
+
+            {/* Category Filter */}
+            <div className="relative">
+              <select
+                value={activeCategory}
+                onChange={(e) => handleCategoryChange(e.target.value)}
+                aria-label="Filter by product category"
+                className="w-full bg-forge-black/60 border border-white/10 px-3.5 py-2.5 font-mono text-xs text-white-pure focus:outline-none focus:border-amber-fire transition-colors cursor-pointer appearance-none uppercase"
+              >
+                {CATEGORIES.map((cat) => (
+                  <option key={cat} value={cat} className="bg-steel-dark text-white-pure">
+                    {cat}
+                  </option>
+                ))}
+              </select>
+              <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-white/40">
+                ▼
+              </div>
+            </div>
+
+            {/* Application Domain Filter */}
+            <div>
+              <div className="relative">
+                <select
+                  value={selectedApplication}
+                  onChange={(e) => setSelectedApplication(e.target.value)}
+                  aria-label="Filter by operational application"
+                  className="w-full bg-forge-black/60 border border-white/10 px-3.5 py-2.5 font-mono text-xs text-white-pure focus:outline-none focus:border-amber-fire transition-colors cursor-pointer appearance-none uppercase"
+                >
+                  {APPLICATION_DOMAINS.map((app) => (
+                    <option key={app} value={app} className="bg-steel-dark text-white-pure">
+                      {app}
+                    </option>
+                  ))}
+                </select>
+                <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-white/40">
+                  ▼
+                </div>
+              </div>
+            </div>
+
+            {/* Material Filter */}
+            <div>
+              <div className="relative">
+                <select
+                  value={selectedMaterial}
+                  onChange={(e) => setSelectedMaterial(e.target.value)}
+                  aria-label="Filter by raw material"
+                  className="w-full bg-forge-black/60 border border-white/10 px-3.5 py-2.5 font-mono text-xs text-white-pure focus:outline-none focus:border-amber-fire transition-colors cursor-pointer appearance-none uppercase"
+                >
+                  {MATERIAL_TYPES.map((mat) => (
+                    <option key={mat} value={mat} className="bg-steel-dark text-white-pure">
+                      {mat}
+                    </option>
+                  ))}
+                </select>
+                <div className="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-white/40">
+                  ▼
+                </div>
+              </div>
+            </div>
+
+          </div>
+
+          {/* Results Summary & Reset Filter Trigger */}
+          <div className="flex items-center justify-between flex-wrap gap-2 pt-2 border-t border-white/5 font-mono text-xs text-steel-gray">
+            <div className="flex items-center gap-2 flex-wrap">
+              <span>
+                SHOWING <strong className="text-amber-fire">{filteredProducts.length}</strong> PRODUCTS
+              </span>
+              {activeCategory !== 'ALL PRODUCTS' && (
+                <span className="text-white/40">
+                  · CATEGORY: <strong className="text-white-pure">{activeCategory}</strong>
+                </span>
+              )}
+              {selectedApplication !== 'ALL APPLICATIONS' && (
+                <span className="text-white/40">
+                  · APPLICATION: <strong className="text-white-pure">{selectedApplication}</strong>
+                </span>
+              )}
+              {selectedMaterial !== 'ALL MATERIALS' && (
+                <span className="text-white/40">
+                  · MATERIAL: <strong className="text-white-pure">{selectedMaterial}</strong>
+                </span>
+              )}
+            </div>
+
+            {(activeCategory !== 'ALL PRODUCTS' ||
+              searchQuery.trim() ||
+              selectedApplication !== 'ALL APPLICATIONS' ||
+              selectedMaterial !== 'ALL MATERIALS') && (
+              <button
+                type="button"
+                onClick={handleResetFilters}
+                className="text-amber-fire hover:text-white underline font-bold transition-colors cursor-pointer"
+              >
+                RESET ALL FILTERS
+              </button>
+            )}
+          </div>
         </div>
       </section>
 
-      {/* Product Showcase Section (Alternating Left & Right Alignment) */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 py-20 relative z-10 space-y-24 sm:space-y-32">
-        {filteredProducts.map((product, index) => {
-          const isEven = index % 2 === 0;
-
-          return (
-            <div
-              key={product.id}
-              id={product.id}
-              className="scroll-mt-28"
+      {/* 3. Product Showcase (Alternating Left & Right Layout in Exact Order) */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 py-10 relative z-10 space-y-16 sm:space-y-24">
+        {filteredProducts.length === 0 ? (
+          <div className="py-20 text-center border border-white/10 bg-steel-dark/10">
+            <Package size={40} className="mx-auto text-amber-fire/50 mb-4" />
+            <h2 className="font-display text-2xl text-white-pure uppercase tracking-wide mb-2">
+              NO PRODUCTS FOUND
+            </h2>
+            <p className="font-sans text-steel-gray text-sm max-w-md mx-auto mb-6">
+              No tactical platforms match your current filter parameters. Try broadening your criteria or reset filters to browse the complete manufacturing catalog.
+            </p>
+            <button
+              type="button"
+              onClick={handleResetFilters}
+              className="font-mono text-xs uppercase tracking-widest text-forge-black bg-amber-fire px-6 py-3 font-bold cursor-pointer hover:bg-amber-400 transition-colors"
             >
-              <SlideIn from={isEven ? "left" : "right"}>
-                <div className="group relative p-6 sm:p-10 border border-white/10 bg-steel-dark/20 backdrop-blur-md hover:border-amber-fire/40 transition-all duration-500 overflow-hidden">
-                  
-                  {/* Corner Accent Markers */}
-                  <div className="absolute top-0 left-0 w-4 h-4 border-t-2 border-l-2 border-amber-fire/40 group-hover:border-amber-fire transition-colors" />
-                  <div className="absolute top-0 right-0 w-4 h-4 border-t-2 border-r-2 border-amber-fire/40 group-hover:border-amber-fire transition-colors" />
-                  <div className="absolute bottom-0 left-0 w-4 h-4 border-b-2 border-l-2 border-amber-fire/40 group-hover:border-amber-fire transition-colors" />
-                  <div className="absolute bottom-0 right-0 w-4 h-4 border-b-2 border-r-2 border-amber-fire/40 group-hover:border-amber-fire transition-colors" />
+              RESET ALL FILTERS
+            </button>
+          </div>
+        ) : (
+          filteredProducts.map((product, index) => {
+            const originalIndex = PRODUCTS.findIndex((p) => p.id === product.id);
+            const numIndex = (originalIndex >= 0 ? originalIndex : index) + 1;
+            const displayNum = String(numIndex).padStart(2, '0');
+            const specId = `MHA-PRD-${displayNum}`;
+            const isEven = index % 2 === 0;
 
-                  {/* Index Watermark */}
-                  <div className="absolute top-4 right-6 font-display text-7xl text-white-pure/5 pointer-events-none select-none font-bold">
-                    {index + 1 < 10 ? `0${index + 1}` : index + 1}
-                  </div>
+            return (
+              <div
+                key={product.id}
+                id={product.id}
+                className="scroll-mt-28"
+              >
+                <SlideIn from={isEven ? "left" : "right"}>
+                  <div className="group relative p-6 sm:p-10 border border-white/10 bg-steel-dark/20 backdrop-blur-md hover:border-amber-fire/40 transition-all duration-500 overflow-hidden">
+                    
+                    {/* Corner Accent Markers */}
+                    <div className="absolute top-0 left-0 w-4 h-4 border-t-2 border-l-2 border-amber-fire" />
+                    <div className="absolute top-0 right-0 w-4 h-4 border-t-2 border-r-2 border-amber-fire" />
+                    <div className="absolute bottom-0 left-0 w-4 h-4 border-b-2 border-l-2 border-amber-fire" />
+                    <div className="absolute bottom-0 right-0 w-4 h-4 border-b-2 border-r-2 border-amber-fire" />
 
-                  <div className={`grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-12 items-center ${isEven ? '' : 'lg:flex-row-reverse'}`}>
-
-                    {/* Image Column */}
-                    <div className={`lg:col-span-6 flex justify-center items-center ${isEven ? 'lg:order-1' : 'lg:order-2'}`}>
-                      <div className="relative w-full max-w-lg aspect-square p-6 sm:p-8 bg-forge-black/60 border border-white/5 flex items-center justify-center overflow-hidden group/img">
-                        <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(255,106,0,0.15)_0%,transparent_70%)] opacity-50 group-hover/img:opacity-100 transition-opacity duration-700 pointer-events-none" />
-                        <img
-                          src={product.img}
-                          alt={product.name}
-                          loading="lazy"
-                          decoding="async"
-                          className="w-full h-full object-contain filter drop-shadow-[0_10px_25px_rgba(0,0,0,0.8)] group-hover/img:scale-105 transition-transform duration-700 ease-out"
-                        />
-                        <span className="absolute top-4 left-4 font-mono text-[9px] px-3 py-1 bg-amber-fire/20 border border-amber-fire/40 text-amber-fire uppercase tracking-widest font-bold">
-                          {product.tag}
-                        </span>
-                      </div>
+                    {/* Index Watermark */}
+                    <div className="absolute top-4 right-6 font-display text-7xl sm:text-8xl text-white-pure/5 pointer-events-none select-none font-bold">
+                      {displayNum}
                     </div>
 
-                    {/* Content Column */}
-                    <div className={`lg:col-span-6 flex flex-col justify-center ${isEven ? 'lg:order-2' : 'lg:order-1'}`}>
-                      <div className="flex items-center gap-3 mb-4">
-                        <span className="font-mono text-[10px] text-amber-fire uppercase tracking-[0.3em] font-bold">
-                          {product.category}
-                        </span>
-                        <span className="w-1.5 h-1.5 rounded-full bg-amber-fire" />
-                        <span className="font-mono text-[10px] text-white/40 uppercase tracking-widest">
-                          SPEC ID: MHA-PRD-0{index + 1}
-                        </span>
+                    <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-12 items-center">
+
+                      {/* Image Column */}
+                      <div className={`lg:col-span-6 flex justify-center items-center ${isEven ? 'lg:order-1' : 'lg:order-2'}`}>
+                        <div className="relative w-full max-w-lg aspect-square p-6 sm:p-8 bg-forge-black/60 border border-white/5 flex items-center justify-center overflow-hidden group/img">
+                          <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(255,106,0,0.15)_0%,transparent_70%)] opacity-50 group-hover/img:opacity-100 transition-opacity duration-700 pointer-events-none" />
+                          <Link
+                            to={`/product/${product.id}`}
+                            className="w-full h-full flex items-center justify-center"
+                            aria-label={`View ${product.name} specifications`}
+                          >
+                            <img
+                              src={product.img}
+                              alt={product.altText || product.name}
+                              loading="lazy"
+                              decoding="async"
+                              className="w-full h-full object-contain filter drop-shadow-[0_10px_25px_rgba(0,0,0,0.8)] group-hover/img:scale-105 transition-transform duration-700 ease-out"
+                            />
+                          </Link>
+                          <span className="absolute top-4 left-4 font-mono text-[9px] px-3 py-1 bg-amber-fire/20 border border-amber-fire/40 text-amber-fire uppercase tracking-widest font-bold">
+                            {product.tag || 'OEM PRODUCTION'}
+                          </span>
+                        </div>
                       </div>
 
-                      <h2 className="font-display text-3xl sm:text-4xl text-white-pure uppercase leading-tight mb-6 group-hover:text-amber-fire transition-colors duration-300">
-                        {product.name}
-                      </h2>
+                      {/* Content Column */}
+                      <div className={`lg:col-span-6 flex flex-col justify-center ${isEven ? 'lg:order-2' : 'lg:order-1'}`}>
+                        <div className="flex items-center gap-3 mb-4 flex-wrap">
+                          <span className="font-mono text-[10px] text-amber-fire uppercase tracking-[0.3em] font-bold">
+                            {product.category}
+                          </span>
+                          <span className="w-1.5 h-1.5 rounded-full bg-amber-fire" />
+                          <span className="font-mono text-[10px] text-white/40 uppercase tracking-widest">
+                            SPEC ID: {specId}
+                          </span>
+                        </div>
 
-                      <p className="font-sans text-steel-gray text-sm md:text-base font-light leading-relaxed mb-8">
-                        {product.desc}
-                      </p>
+                        <h2 className="font-display text-3xl sm:text-4xl text-white-pure uppercase leading-tight mb-4 group-hover:text-amber-fire transition-colors duration-300">
+                          <Link to={`/product/${product.id}`} className="hover:text-amber-fire transition-colors">
+                            {product.name}
+                          </Link>
+                        </h2>
 
-                      {/* Key Features */}
-                      <div className="mb-8 space-y-2.5 border-t border-white/10 pt-6">
-                        {product.features.map((feat, fIdx) => (
-                          <div key={fIdx} className="flex items-center gap-3 font-mono text-xs text-white/80">
-                            <CheckCircle2 size={14} className="text-amber-fire shrink-0" />
-                            <span>{feat}</span>
+                        <p className="font-sans text-steel-gray text-sm md:text-base font-light leading-relaxed mb-6">
+                          {product.shortDesc || product.fullDesc}
+                        </p>
+
+                        {/* Key Features */}
+                        <div className="mb-6 space-y-2.5 border-t border-white/10 pt-5">
+                          {(product.features && product.features.length > 0 ? product.features.slice(0, 4) : [
+                            'MIL-SPEC heavy duty tactical construction',
+                            'Precision laser-cut MOLLE attachment matrix',
+                            'High-tensile reinforced stitching at all stress points',
+                            'Full OEM/ODM production with custom spec configurations'
+                          ]).map((feat, fIdx) => (
+                            <div key={fIdx} className="flex items-center gap-3 font-mono text-xs text-white/80">
+                              <div className="w-3.5 h-3.5 rounded-full border border-amber-fire flex items-center justify-center shrink-0">
+                                <div className="w-1.5 h-1.5 rounded-full bg-amber-fire" />
+                              </div>
+                              <span>{feat}</span>
+                            </div>
+                          ))}
+                        </div>
+
+                        {/* Specification Badges */}
+                        <div className="grid grid-cols-3 gap-3 mb-8 p-4 bg-forge-black/40 border border-white/5 font-mono text-[10px]">
+                          <div>
+                            <span className="text-white/40 block mb-1 uppercase tracking-wider">MATERIAL</span>
+                            <span className="text-amber-fire font-bold block truncate">{product.material}</span>
                           </div>
-                        ))}
+                          <div>
+                            <span className="text-white/40 block mb-1 uppercase tracking-wider">MIN ORDER</span>
+                            <span className="text-white-pure font-bold block">{product.moq}</span>
+                          </div>
+                          <div>
+                            <span className="text-white/40 block mb-1 uppercase tracking-wider">LEAD TIME</span>
+                            <span className="text-white-pure font-bold block">{product.leadTime}</span>
+                          </div>
+                        </div>
+
+                        {/* Buttons */}
+                        <div className="flex items-center gap-3 flex-wrap">
+                          <Link
+                            to={`/quote?product=${encodeURIComponent(product.name)}`}
+                            className="inline-flex items-center justify-center gap-3 font-mono text-xs uppercase tracking-widest text-forge-black bg-amber-fire hover:bg-amber-400 font-bold px-6 py-4 transition-all duration-300 shadow-[0_0_20px_rgba(255,106,0,0.2)] hover:shadow-[0_0_30px_rgba(255,106,0,0.4)] cursor-pointer w-full sm:w-fit"
+                          >
+                            ENQUIRE FOR BULK OEM ORDER <ArrowRight size={16} />
+                          </Link>
+                          <Link
+                            to={`/product/${product.id}`}
+                            className="inline-flex items-center justify-center gap-2 font-mono text-xs uppercase tracking-widest text-white-pure hover:text-amber-fire border border-white/20 hover:border-amber-fire/60 px-6 py-4 transition-colors bg-steel-dark/40 font-bold cursor-pointer w-full sm:w-fit"
+                          >
+                            VIEW PRODUCT <ArrowRight size={14} />
+                          </Link>
+                        </div>
                       </div>
 
-                      {/* Specification Badges */}
-                      <div className="grid grid-cols-3 gap-3 mb-8 p-4 bg-forge-black/40 border border-white/5 font-mono text-[10px]">
-                        <div>
-                          <span className="text-white/40 block mb-1 uppercase tracking-wider">MATERIAL</span>
-                          <span className="text-amber-fire font-bold block truncate">{product.material}</span>
-                        </div>
-                        <div>
-                          <span className="text-white/40 block mb-1 uppercase tracking-wider">MIN ORDER</span>
-                          <span className="text-white-pure font-bold block">{product.moq}</span>
-                        </div>
-                        <div>
-                          <span className="text-white/40 block mb-1 uppercase tracking-wider">LEAD TIME</span>
-                          <span className="text-white-pure font-bold block">{product.leadTime}</span>
-                        </div>
-                      </div>
-
-                      {/* Enquire Button */}
-                      <button
-                        type="button"
-                        onClick={() => setSelectedProduct(product)}
-                        className="inline-flex items-center justify-center gap-3 font-mono text-xs uppercase tracking-widest text-forge-black bg-amber-fire hover:bg-amber-400 font-bold px-6 py-4 transition-all duration-300 shadow-[0_0_20px_rgba(255,106,0,0.2)] hover:shadow-[0_0_30px_rgba(255,106,0,0.4)] cursor-pointer w-full sm:w-fit"
-                      >
-                        ENQUIRE FOR BULK OEM ORDER <ArrowRight size={16} />
-                      </button>
                     </div>
-
                   </div>
-                </div>
-              </SlideIn>
-            </div>
-          );
-        })}
+                </SlideIn>
+              </div>
+            );
+          })
+        )}
       </section>
 
-      {/* Enquire Modal Integration */}
+      {/* 6. Semantic B2B Manufacturing SEO Authority Section */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 pt-16 pb-12 relative z-10 border-t border-white/10">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
+
+          {/* Column 1: Tactical Plate Carrier & Vest Manufacturing */}
+          <div className="space-y-4">
+            <h2 className="font-display text-2xl sm:text-3xl text-white-pure uppercase tracking-tight">
+              Tactical Vest &amp; Plate Carrier Manufacturer
+            </h2>
+            <p className="font-sans text-steel-gray text-sm leading-relaxed font-light">
+              As a direct factory <strong className="text-white/80">tactical vest manufacturer</strong> and{' '}
+              <strong className="text-white/80">plate carrier manufacturer</strong> based in Sialkot, Pakistan, MHA Industry delivers certified MIL-SPEC ballistic carriers, combat armor systems, and law enforcement patrol vests to defense agencies, brand partners, and wholesale distributors worldwide. Every platform is precision-stitched using authentic 1000D and 500D Cordura nylon with reinforced bar-tacks on all load-bearing MOLLE channels.
+            </p>
+            <p className="font-sans text-steel-gray text-sm leading-relaxed font-light">
+              We specialize in <strong className="text-white/80">OEM tactical vest manufacturing</strong> and private label brand development. Whether you require custom laser-cut laminate configurations, quick-release emergency egress hardware, or specialized cummerbund side-plate carriers, our engineering workshop translates your technical blueprints into battle-ready production.
+            </p>
+            <div className="pt-2 flex flex-wrap gap-2">
+              <Link to="/products?category=PLATE%20CARRIERS" className="font-mono text-[10px] text-amber-fire uppercase tracking-wider border border-amber-fire/20 px-3 py-1.5 bg-amber-fire/5 hover:bg-amber-fire/15">
+                Explore Plate Carriers →
+              </Link>
+              <Link to="/oem" className="font-mono text-[10px] text-amber-fire uppercase tracking-wider border border-amber-fire/20 px-3 py-1.5 bg-amber-fire/5 hover:bg-amber-fire/15">
+                OEM Defense Capabilities →
+              </Link>
+              <Link to="/tactical-gear-manufacturer-usa" className="font-mono text-[10px] text-amber-fire uppercase tracking-wider border border-amber-fire/20 px-3 py-1.5 bg-amber-fire/5 hover:bg-amber-fire/15">
+                US Defense Supply →
+              </Link>
+            </div>
+          </div>
+
+          {/* Column 2: Tactical Backpack & Military Bag Manufacturing */}
+          <div className="space-y-4">
+            <h2 className="font-display text-2xl sm:text-3xl text-white-pure uppercase tracking-tight">
+              Tactical Backpack &amp; Military Bag Manufacturer
+            </h2>
+            <p className="font-sans text-steel-gray text-sm leading-relaxed font-light">
+              MHA Industry is recognized internationally as an expert{' '}
+              <strong className="text-white/80">tactical backpack manufacturer</strong> and{' '}
+              <strong className="text-white/80">military bag supplier</strong>. Our dedicated luggage manufacturing line produces field-proven trauma medical backpacks, deployment duffel bags, police range bags, patrol duty organizers, and Individual First Aid Kit (IFAK) pouches.
+            </p>
+            <p className="font-sans text-steel-gray text-sm leading-relaxed font-light">
+              Equipped with heavy-duty automated CNC stitching, laser fabric cutters, and strict 7-stage quality control inspections, our factory guarantees zero-defect manufacturing. We accommodate low minimum order quantities starting at 50 to 100 units with fast sample turnaround times and comprehensive export documentation.
+            </p>
+            <div className="pt-2 flex flex-wrap gap-2">
+              <Link to="/products?category=BAGS%20%26%20POUCHES" className="font-mono text-[10px] text-amber-fire uppercase tracking-wider border border-amber-fire/20 px-3 py-1.5 bg-amber-fire/5 hover:bg-amber-fire/15">
+                Explore Bags &amp; Pouches →
+              </Link>
+              <Link to="/materials" className="font-mono text-[10px] text-amber-fire uppercase tracking-wider border border-amber-fire/20 px-3 py-1.5 bg-amber-fire/5 hover:bg-amber-fire/15">
+                Materials &amp; Cordura Tech →
+              </Link>
+              <Link to="/quote" className="font-mono text-[10px] text-amber-fire uppercase tracking-wider border border-amber-fire/20 px-3 py-1.5 bg-amber-fire/5 hover:bg-amber-fire/15">
+                Request Contract Quote →
+              </Link>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      {/* Quick Enquire Modal */}
       {selectedProduct && (
         <CategoryEnquireModal
-          category={selectedProduct.name}
+          category={{
+            title: selectedProduct.name,
+            desc: `Wholesale OEM inquiry for ${selectedProduct.name} (${selectedProduct.material} / MOQ: ${selectedProduct.moq})`,
+            bgImg: selectedProduct.img
+          }}
           onClose={() => setSelectedProduct(null)}
         />
       )}
-
-      {/* ─── SEO Content Section ─────────────────────────────────────────── */}
-      <section className="max-w-7xl mx-auto px-4 sm:px-6 pt-4 pb-20 relative z-10">
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-10 border-t border-white/5 pt-16">
-
-          {/* Backpack / Bags Manufacturing */}
-          <div className="space-y-4">
-            <h2 className="font-display text-2xl sm:text-3xl text-white-pure uppercase tracking-tight">
-              TACTICAL BACKPACK &amp; BAG MANUFACTURER
-            </h2>
-            <p className="font-sans text-steel-gray text-sm leading-relaxed">
-              MHA Industry is a leading <strong className="text-white/70">tactical backpack manufacturer</strong> and{' '}
-              <strong className="text-white/70">military bag manufacturer</strong> producing fully customized OEM gear for
-              defense contractors, law enforcement agencies, and wholesale distributors worldwide. Our factory produces
-              MIL-SPEC military bags including{' '}
-              <strong className="text-white/70">trauma backpacks</strong>,{' '}
-              <strong className="text-white/70">MOLLE backpacks</strong>,{' '}
-              <strong className="text-white/70">tactical assault packs</strong>,{' '}
-              <strong className="text-white/70">police duty bags</strong>,{' '}
-              <strong className="text-white/70">deployment duffel bags</strong>,{' '}
-              <strong className="text-white/70">IFAK pouches</strong>, and{' '}
-              <strong className="text-white/70">medical tactical bags</strong>.
-            </p>
-            <p className="font-sans text-steel-gray text-sm leading-relaxed">
-              As a direct <strong className="text-white/70">OEM tactical bag supplier</strong>, we offer 100% private
-              label branding, laser-cut MOLLE panel options, custom colorways, and low minimum order quantities for
-              wholesale buyers. Whether you need a{' '}
-              <strong className="text-white/70">custom military backpack manufacturer</strong> or a{' '}
-              <strong className="text-white/70">bulk tactical bag supplier</strong>, MHA Industry delivers certified
-              1000D Cordura quality directly from our Pakistan factory to US, EU, and global markets.
-            </p>
-            <div className="grid grid-cols-2 gap-2 pt-2">
-              {[
-                'Tactical Backpack Manufacturing',
-                'Military Bag OEM Supplier',
-                'MOLLE Backpack Manufacturer',
-                'Trauma Bag Manufacturer',
-                'Police Duty Bag Supplier',
-                'Deployment Bag Manufacturer',
-                'IFAK Pouch Manufacturer',
-                'Medical Bag Manufacturing',
-                'Tactical Duffel Bag Supplier',
-                'Custom Bag Branding & Labeling'
-              ].map(kw => (
-                <span key={kw} className="font-mono text-[9px] text-amber-fire/60 uppercase tracking-wider border border-amber-fire/10 px-2 py-1 bg-amber-fire/5">{kw}</span>
-              ))}
-            </div>
-          </div>
-
-          {/* Vest / Plate Carrier Manufacturing */}
-          <div className="space-y-4">
-            <h2 className="font-display text-2xl sm:text-3xl text-white-pure uppercase tracking-tight">
-              TACTICAL VEST &amp; PLATE CARRIER MANUFACTURER
-            </h2>
-            <p className="font-sans text-steel-gray text-sm leading-relaxed">
-              MHA Industry is a certified{' '}
-              <strong className="text-white/70">tactical vest manufacturer</strong> and{' '}
-              <strong className="text-white/70">plate carrier manufacturer</strong> supplying OEM combat vests and
-              ballistic carrier systems to military, police, and private security forces across the USA, Europe, and
-              the Middle East. Our product range includes{' '}
-              <strong className="text-white/70">modular plate carriers</strong>,{' '}
-              <strong className="text-white/70">laser-cut plate carriers</strong>,{' '}
-              <strong className="text-white/70">combat carrier systems</strong>,{' '}
-              <strong className="text-white/70">utility tactical vests</strong>, and{' '}
-              <strong className="text-white/70">law enforcement duty vests</strong>.
-            </p>
-            <p className="font-sans text-steel-gray text-sm leading-relaxed">
-              All vests and plate carriers are built to strict{' '}
-              <strong className="text-white/70">MIL-SPEC standards</strong> using 1000D CORDURA nylon, YKK hardware,
-              and heavy-duty MOLLE webbing. We offer{' '}
-              <strong className="text-white/70">OEM tactical vest manufacturing</strong>,{' '}
-              <strong className="text-white/70">private label plate carriers</strong>, and{' '}
-              <strong className="text-white/70">wholesale armor vest supply</strong> with fast lead times and
-              direct-from-factory pricing for bulk orders starting at 50 pieces.
-            </p>
-            <div className="grid grid-cols-2 gap-2 pt-2">
-              {[
-                'Tactical Vest Manufacturer',
-                'Plate Carrier OEM Supplier',
-                'Combat Vest Manufacturing',
-                'Modular Plate Carrier Supplier',
-                'Armor Vest Manufacturer',
-                'Law Enforcement Vest Supplier',
-                'MIL-SPEC Vest Manufacturing',
-                'Laser-Cut Plate Carrier OEM',
-                'Police Vest Manufacturer',
-                'Private Label Plate Carriers'
-              ].map(kw => (
-                <span key={kw} className="font-mono text-[9px] text-amber-fire/60 uppercase tracking-wider border border-amber-fire/10 px-2 py-1 bg-amber-fire/5">{kw}</span>
-              ))}
-            </div>
-          </div>
-
-        </div>
-      </section>
     </div>
   );
 };
+

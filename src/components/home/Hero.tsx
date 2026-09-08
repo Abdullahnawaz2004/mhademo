@@ -152,19 +152,15 @@ export const Hero = ({ isPakistan = false }: { isPakistan?: boolean }) => {
                   );
                 })()}
               </h1>
-              <div className="flex flex-wrap gap-x-2 mb-12 max-w-3xl">
-                {heroSlides[currentSlide].subtext.split(" ").map((word, i) => (
-                  <motion.span
-                    key={i}
-                    initial={{ y: 20, opacity: 0 }}
-                    animate={{ y: 0, opacity: 1 }}
-                    transition={{ delay: 0.5 + i * 0.05, duration: 0.4 }}
-                    className="font-mono text-white-pure font-bold text-sm md:text-lg tracking-widest uppercase"
-                  >
-                    {word}
-                  </motion.span>
-                ))}
-              </div>
+              <motion.p
+                initial={{ y: 16, opacity: 0 }}
+                animate={{ y: 0, opacity: 1 }}
+                transition={{ delay: 0.4, duration: 0.55, ease: [0.16, 1, 0.3, 1] }}
+                className="font-mono text-white-pure font-bold text-sm md:text-lg tracking-widest uppercase mb-12 max-w-3xl"
+              >
+                {heroSlides[currentSlide].subtext}
+              </motion.p>
+
             </motion.div>
           </AnimatePresence>
         </div>

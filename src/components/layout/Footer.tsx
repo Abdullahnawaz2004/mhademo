@@ -19,6 +19,8 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
       </div>
 
       <div className="max-w-7xl mx-auto px-6 relative z-10">
+
+
         <div className={`grid grid-cols-1 ${isUS ? 'md:grid-cols-4' : 'md:grid-cols-3'} gap-16 mb-16`}>
           <div className="col-span-1 md:col-span-2">
             <Link to="/" className="flex items-center mb-8 group">
@@ -92,22 +94,22 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
           )}
         </div>
 
-        {/* OEM & IP Compliance Disclaimer Banner - Positioned at end of footer menu */}
-        <div className="mb-12 p-6 border border-amber-fire/30 bg-steel-dark/30 backdrop-blur-sm relative overflow-hidden text-center">
-          <div className="flex flex-col items-center gap-3">
-            <div className="flex items-center justify-center gap-2">
-              <Shield size={20} className="text-amber-fire" />
-              <span className="font-mono text-[11px] text-amber-fire uppercase tracking-[0.3em] font-bold block">
+        {/* OEM & IP Disclaimer — static, centered, at bottom */}
+        <div className="border-t border-steel-gray/10 pt-10 mb-8">
+          <div className="max-w-4xl mx-auto text-center px-4 py-6 border border-amber-fire/20 bg-steel-dark/20">
+            <div className="flex items-center justify-center gap-2 mb-4">
+              <Shield size={14} className="text-amber-fire shrink-0" />
+              <span className="font-mono text-[11px] text-amber-fire uppercase tracking-[0.3em] font-bold">
                 OEM &amp; INTELLECTUAL PROPERTY DISCLAIMER
               </span>
             </div>
-            <p className="font-mono text-xs text-steel-gray font-light leading-relaxed uppercase tracking-wider max-w-5xl mx-auto">
+            <p className="font-mono text-[11px] text-steel-gray/80 uppercase tracking-wider leading-relaxed font-light">
               As an Original Equipment Manufacturer (OEM), we produce all goods strictly according to our clients' specifications, designs, and approvals. We do not hold liability for any copyright, trademark, or intellectual property infringements related to custom-manufactured products; all intellectual property compliance remains the sole responsibility of the customer. Clients must verify and secure all necessary rights and permissions before finalizing orders and production.
             </p>
           </div>
         </div>
 
-        <div className="border-t border-steel-gray/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-6">
+        <div className="border-t border-steel-gray/10 pt-6 flex flex-col md:flex-row justify-between items-center gap-6">
           <p className="font-mono text-[10px] text-steel-gray/80 uppercase tracking-widest">
             © MHA INDUSTRY {new Date().getFullYear()} — ALL RIGHTS RESERVED
           </p>
