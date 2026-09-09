@@ -70,11 +70,7 @@
       "destination": "/capabilities",
       "permanent": true
     },
-    {
-      "source": "/product/:path*",
-      "destination": "/capabilities",
-      "permanent": true
-    },
+
     {
       "source": "/hello-world/:path*",
       "destination": "/blog",
