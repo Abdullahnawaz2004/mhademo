@@ -57,10 +57,24 @@ const routeMap = {
 const productsFilePath = path.resolve(srcDir, 'data/products.ts');
 if (fs.existsSync(productsFilePath)) {
   const productsContent = fs.readFileSync(productsFilePath, 'utf-8');
-  const productBlocks = [...productsContent.matchAll(/\{\s*id:\s*"([^"]+)"[\s\S]*?seoTitle:\s*"([^"]+)"[\s\S]*?metaDescription:\s*"([^"]+)"[\s\S]*?primaryKeyword:\s*"([^"]+)"[\s\S]*?img:\s*"([^"]+)"/g)];
+  const rawProductBlocks = productsContent.split(/\{\s*id:\s*"/).slice(1);
 
-  productBlocks.forEach(match => {
-    const [, id, seoTitle, metaDescription, primaryKeyword, img] = match;
+  rawProductBlocks.forEach(block => {
+    const idMatch = block.match(/^([^"]+)"/);
+    if (!idMatch) return;
+    const id = idMatch[1];
+
+    const getProp = (propName) => {
+      const m = block.match(new RegExp(`${propName}:\\s*["'\`]([\\s\\S]*?)["'\`]`, 'i'));
+      return m ? m[1].trim() : '';
+    };
+
+    const name = getProp('name') || id.replace(/-/g, ' ').toUpperCase();
+    const seoTitle = getProp('seoTitle') || `${name} Manufacturer | MHA Industry`;
+    const metaDescription = getProp('metaDescription') || getProp('shortDesc') || `Tactical gear manufacturer MHA Industry produces ${name}.`;
+    const primaryKeyword = getProp('primaryKeyword') || 'tactical gear manufacturer';
+    const img = getProp('img') || '/hero-1.webp';
+
     const route = `/product/${id}`;
     routeMap[route] = {
       isProduct: true,
@@ -74,7 +88,7 @@ if (fs.existsSync(productsFilePath)) {
           {
             "@context": "https://schema.org",
             "@type": "Product",
-            "name": id.replace(/-/g, ' ').toUpperCase(),
+            "name": name,
             "description": metaDescription,
             "image": `https://mhaindustry.com${img}`,
             "url": `https://mhaindustry.com/product/${id}`,
