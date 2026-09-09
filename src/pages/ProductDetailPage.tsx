@@ -92,7 +92,13 @@ export const ProductDetailPage = () => {
     }
   }, [id, product]);
 
-  // Enhanced SEO — rich manufacturing metadata and structured data in <head>
+  const relatedProducts = product
+    ? getRelatedProducts(product.id, product.category, 3)
+    : [];
+
+  const mfgKeywords = product ? getManufacturingKeywords(product) : [];
+
+  // Enhanced SEO — rich manufacturing metadata and structured data in head
   useSEO({
     title: product
       ? `${product.name} Manufacturer | OEM ${product.category} Production | MHA Industry`
