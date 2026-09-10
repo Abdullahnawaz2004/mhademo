@@ -21,8 +21,8 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
       <div className="max-w-7xl mx-auto px-6 relative z-10">
 
 
-        <div className={`grid grid-cols-1 ${isUS ? 'md:grid-cols-4' : 'md:grid-cols-3'} gap-16 mb-16`}>
-          <div className="col-span-1 md:col-span-2">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-16">
+          <div className="col-span-1 sm:col-span-2 lg:col-span-1">
             <Link to="/" className="flex items-center mb-8 group">
               <img
                 src="/logo.webp"
@@ -35,10 +35,10 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
                 style={{ imageRendering: 'auto' }}
               />
             </Link>
-            <p className="font-sans text-steel-gray font-light text-lg md:text-xl tracking-wide max-w-md leading-loose mb-8">
-              Leading Tactical Gear Manufacturer, Military Equipment Manufacturer & Direct Factory Tactical Gear OEM Supplier.
+            <p className="font-sans text-steel-gray font-light text-base tracking-wide max-w-sm leading-relaxed mb-8">
+              Leading Tactical Gear Manufacturer, Military Equipment Manufacturer &amp; Direct Factory Tactical Gear OEM Supplier.
             </p>
-            <div className="flex gap-6">
+            <div className="flex gap-4">
               <a href={"https://www.facebook.com/share/18yAc7sx7x/?mibextid=wwXIfr"} target="_blank" rel="noopener noreferrer" aria-label="Follow MHA Industry on Facebook" className="w-10 h-10 border border-steel-gray/20 flex items-center justify-center text-steel-gray hover:border-amber-fire hover:text-amber-fire transition-all">
                 <Facebook size={18} />
               </a>
@@ -57,41 +57,42 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
           </div>
 
           <div>
-            <span className="font-mono text-base text-amber-fire font-light tracking-widest block mb-8 uppercase">NAVIGATE</span>
-            <ul className="space-y-4 font-mono text-sm text-white-pure font-light tracking-widest">
+            <span className="font-mono text-xs text-amber-fire font-bold tracking-widest block mb-6 uppercase">NAVIGATE</span>
+            <ul className="space-y-3 font-mono text-xs text-white-pure font-light tracking-widest">
               <li><Link to="/" className="hover:text-amber-fire transition-colors uppercase">HOME</Link></li>
-              {isPakistan ? (
-                <li>
-                  <a href="#contact" onClick={(e) => handleGlobalNavClick(e, '#contact')} className="hover:text-amber-fire transition-colors uppercase">CONTACT</a>
-                </li>
-              ) : (
-                <>
-                  <li><Link to="/capabilities" className="hover:text-amber-fire transition-colors uppercase">CAPABILITIES</Link></li>
-                  <li><Link to="/products" className="hover:text-amber-fire transition-colors uppercase">PRODUCTS</Link></li>
-                  <li><Link to="/blog" className="hover:text-amber-fire transition-colors uppercase">BLOGS</Link></li>
-                  <li><Link to="/process" className="hover:text-amber-fire transition-colors uppercase">SERVICES</Link></li>
-                  <li><Link to="/contact" className="hover:text-amber-fire transition-colors uppercase">CONTACT</Link></li>
-                  <li><Link to="/about" className="hover:text-amber-fire transition-colors uppercase">ABOUT US</Link></li>
-                </>
-              )}
+              <li><Link to="/capabilities" className="hover:text-amber-fire transition-colors uppercase">CAPABILITIES</Link></li>
+              <li><Link to="/products" className="hover:text-amber-fire transition-colors uppercase">PRODUCTS</Link></li>
+              <li><Link to="/blog" className="hover:text-amber-fire transition-colors uppercase">BLOGS</Link></li>
+              <li><Link to="/process" className="hover:text-amber-fire transition-colors uppercase">SERVICES</Link></li>
+              <li><Link to="/quote" className="hover:text-amber-fire transition-colors uppercase">REQUEST A QUOTE</Link></li>
+              <li><Link to="/contact" className="hover:text-amber-fire transition-colors uppercase">CONTACT</Link></li>
+              <li><Link to="/about" className="hover:text-amber-fire transition-colors uppercase">ABOUT US</Link></li>
             </ul>
           </div>
 
-          {isUS && (
-            <div>
-              <span className="font-mono text-base text-amber-fire font-light tracking-widest block mb-8 uppercase">CAPABILITIES</span>
-              <ul className="space-y-3 font-mono text-xs text-steel-gray font-light tracking-widest">
-                <li><Link to="/oem" className="hover:text-amber-fire transition-colors uppercase">OEM TACTICAL GEAR MANUFACTURER</Link></li>
-                <li><Link to="/capabilities" className="hover:text-amber-fire transition-colors uppercase">CUSTOM TACTICAL GEAR MANUFACTURER</Link></li>
-                <li><Link to="/tactical-gear-manufacturer-usa" className="hover:text-amber-fire transition-colors uppercase">TACTICAL GEAR MANUFACTURER USA</Link></li>
-                <li><Link to="/military-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase">MILITARY GEAR MANUFACTURER</Link></li>
-                <li><Link to="/police-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase">POLICE GEAR MANUFACTURER</Link></li>
-                <li><Link to="/law-enforcement-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase">LAW ENFORCEMENT GEAR MANUFACTURER</Link></li>
-                <li><Link to="/tactical-gear-wholesale" className="hover:text-amber-fire transition-colors uppercase">TACTICAL GEAR WHOLESALE SUPPLIER</Link></li>
-                <li><Link to="/tactical-gear-exporter" className="hover:text-amber-fire transition-colors uppercase">TACTICAL GEAR EXPORTER</Link></li>
-              </ul>
-            </div>
-          )}
+          <div>
+            <span className="font-mono text-xs text-amber-fire font-bold tracking-widest block mb-6 uppercase">TACTICAL MANUFACTURING</span>
+            <ul className="space-y-3 font-mono text-xs text-steel-gray font-light tracking-widest">
+              <li><Link to="/tactical-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase">TACTICAL GEAR MANUFACTURER</Link></li>
+              <li><Link to="/tactical-vest-manufacturer" className="hover:text-amber-fire transition-colors uppercase">TACTICAL VEST MANUFACTURER</Link></li>
+              <li><Link to="/plate-carrier-manufacturer" className="hover:text-amber-fire transition-colors uppercase">PLATE CARRIER MANUFACTURER</Link></li>
+              <li><Link to="/security-tactical-equipment-manufacturer" className="hover:text-amber-fire transition-colors uppercase">SECURITY &amp; SWAT EQUIPMENT</Link></li>
+              <li><Link to="/bulk-tactical-gear-orders" className="hover:text-amber-fire transition-colors uppercase">BULK TACTICAL GEAR ORDERS</Link></li>
+              <li><Link to="/oem" className="hover:text-amber-fire transition-colors uppercase">OEM TACTICAL GEAR PRODUCTION</Link></li>
+            </ul>
+          </div>
+
+          <div>
+            <span className="font-mono text-xs text-amber-fire font-bold tracking-widest block mb-6 uppercase">GOVERNMENT &amp; WHOLESALE</span>
+            <ul className="space-y-3 font-mono text-xs text-steel-gray font-light tracking-widest">
+              <li><Link to="/tactical-gear-manufacturer-usa" className="hover:text-amber-fire transition-colors uppercase">TACTICAL GEAR MANUFACTURER USA</Link></li>
+              <li><Link to="/military-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase">MILITARY GEAR MANUFACTURER</Link></li>
+              <li><Link to="/police-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase">POLICE GEAR MANUFACTURER</Link></li>
+              <li><Link to="/law-enforcement-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase">LAW ENFORCEMENT GEAR</Link></li>
+              <li><Link to="/tactical-gear-wholesale" className="hover:text-amber-fire transition-colors uppercase">TACTICAL GEAR WHOLESALE</Link></li>
+              <li><Link to="/tactical-gear-exporter" className="hover:text-amber-fire transition-colors uppercase">TACTICAL GEAR EXPORTER</Link></li>
+            </ul>
+          </div>
         </div>
 
         {/* OEM & IP Disclaimer — static, centered, at bottom */}

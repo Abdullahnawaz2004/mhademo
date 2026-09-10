@@ -50,6 +50,68 @@ export const BlogPage = () => {
 
   const blogs = [
     {
+      id: 101,
+      tag: 'TACTICAL GEAR GUIDE',
+      date: 'SEP 2026',
+      title: 'Complete Guide To Choosing Tactical Gear Manufacturers',
+      excerpt: 'Essential criteria and technical benchmarks for selecting direct factory tactical gear manufacturers to produce combat-ready tactical gears.',
+      img: '/hero-1.webp',
+      readTime: '11 MIN READ',
+      link: '/blog/choosing-tactical-gear-manufacturers',
+      featured: true,
+    },
+    {
+      id: 102,
+      tag: 'VEST ERGONOMICS',
+      date: 'SEP 2026',
+      title: 'How To Choose A Tactical Vest For Professional Use',
+      excerpt: 'Comprehensive operational guide evaluating anatomical fit, ballistic plate carriage, cummerbund geometry, and ergonomics when selecting a tactical vest for men.',
+      img: '/police.webp',
+      readTime: '10 MIN READ',
+      link: '/blog/choose-tactical-vest-professional-use',
+      featured: true,
+    },
+    {
+      id: 103,
+      tag: 'MODULAR SYSTEMS',
+      date: 'SEP 2026',
+      title: 'Understanding Modular Tactical Vest Systems',
+      excerpt: 'Comprehensive engineering overview of modular tactical vest systems, examining laser-cut laminate grids, quick-attach placards, and cummerbund load distribution.',
+      img: '/pp-12.webp',
+      readTime: '9 MIN READ',
+      link: '/blog/understanding-modular-tactical-vest-systems',
+    },
+    {
+      id: 104,
+      tag: 'SECURITY & GUARD',
+      date: 'SEP 2026',
+      title: 'Security Vest Manufacturing Guide',
+      excerpt: 'In-depth industrial guide detailing security vest manufacturing standards, reflective certification, body camera integrations, and private label guard apparel.',
+      img: '/c-888.webp',
+      readTime: '10 MIN READ',
+      link: '/blog/security-vest-manufacturing-guide',
+    },
+    {
+      id: 105,
+      tag: 'SWAT EQUIPMENT',
+      date: 'SEP 2026',
+      title: 'Professional SWAT Gear Manufacturing Process',
+      excerpt: 'Technical analysis of the manufacturing processes behind heavy-duty SWAT gear, tactical entry armor, breaching packs, and high-risk law enforcement equipment.',
+      img: '/police.webp',
+      readTime: '11 MIN READ',
+      link: '/blog/professional-swat-gear-manufacturing-process',
+    },
+    {
+      id: 106,
+      tag: 'ARMOR CARRIERS',
+      date: 'SEP 2026',
+      title: 'How To Select The Best Plate Carrier',
+      excerpt: 'Comprehensive educational analysis examining ballistic plate sizing, cut ergonomics, cummerbund stabilization, and textile durability when selecting the best plate carrier.',
+      img: '/pp-12-.webp',
+      readTime: '11 MIN READ',
+      link: '/blog/how-to-select-best-plate-carrier',
+    },
+    {
       id: 28,
       tag: 'FLAGSHIP GUIDE',
       date: 'SEP 2026',
@@ -286,6 +348,7 @@ export const BlogPage = () => {
 
   const categories = [
     'ALL',
+    'TACTICAL GEAR MANUFACTURING GUIDES',
     'MOLLE & TACTICAL GEAR',
     'ARMOR & VESTS',
     'OEM & PRIVATE LABEL',
@@ -299,6 +362,25 @@ export const BlogPage = () => {
       const tag = blog.tag.toUpperCase();
       const title = blog.title.toUpperCase();
       const cat = selectedCategory.toUpperCase();
+
+      if (cat === 'TACTICAL GEAR MANUFACTURING GUIDES') {
+        return (
+          tag.includes('TACTICAL GEAR GUIDE') ||
+          tag.includes('VEST ERGONOMICS') ||
+          tag.includes('MODULAR SYSTEMS') ||
+          tag.includes('SECURITY & GUARD') ||
+          tag.includes('SWAT EQUIPMENT') ||
+          tag.includes('ARMOR CARRIERS') ||
+          tag.includes('FLAGSHIP GUIDE') ||
+          tag.includes('MANUFACTURING') ||
+          title.includes('CHOOSING TACTICAL GEAR') ||
+          title.includes('CHOOSE A TACTICAL VEST') ||
+          title.includes('MODULAR TACTICAL VEST') ||
+          title.includes('SECURITY VEST') ||
+          title.includes('SWAT GEAR') ||
+          title.includes('BEST PLATE CARRIER')
+        );
+      }
 
       if (cat === 'MOLLE & TACTICAL GEAR') {
         return (

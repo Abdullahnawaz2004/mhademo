@@ -14,3 +14,8 @@ export { TacticalWholesalePage } from './TacticalWholesalePage';
 export { TacticalExporterPage } from './TacticalExporterPage';
 export { ProductsPage } from './ProductsPage';
 export { ProductDetailPage } from './ProductDetailPage';
+export { TacticalVestManufacturerPage } from './TacticalVestManufacturerPage';
+export { PlateCarrierManufacturerPage } from './PlateCarrierManufacturerPage';
+export { TacticalGearManufacturerPage } from './TacticalGearManufacturerPage';
+export { SecuritySwatEquipmentPage } from './SecuritySwatEquipmentPage';
+export { BulkTacticalGearOrdersPage } from './BulkTacticalGearOrdersPage';
