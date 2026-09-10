@@ -92,31 +92,26 @@ export const ProductDetailPage = () => {
     }
   }, [id, product]);
 
-  useEffect(() => {
-    if (!product && id) {
-      navigate('/products', { replace: true });
-    }
-  }, [product, id, navigate]);
-
   const relatedProducts = product
     ? getRelatedProducts(product.id, product.category, 3)
     : [];
 
   const mfgKeywords = product ? getManufacturingKeywords(product) : [];
 
-  // Enhanced SEO — rich manufacturing metadata and structured data in <head>
+  // Enhanced SEO — rich manufacturing metadata and structured data in head
   useSEO({
     title: product
       ? `${product.name} Manufacturer | OEM ${product.category} Production | MHA Industry`
-      : 'Tactical Gear & Equipment Manufacturer | MHA Industry',
+      : 'Product Not Found | Tactical Gear Manufacturer | MHA Industry',
     description: product
       ? `Direct factory ${product.name} manufacturer and OEM supplier. Specializing in ${product.primaryKeyword}, custom tactical backpack & plate carrier manufacturing, MIL-SPEC production, and bulk B2B supply from Sialkot, Pakistan. MOQ: ${product.moq}.`
-      : 'Tactical gear and military equipment manufacturer MHA Industry.',
-    keywords: mfgKeywords.length > 0 ? mfgKeywords.join(', ') : 'tactical gear manufacturer, tactical backpack manufacturing, plate carrier manufacturer',
+      : 'Requested product specification could not be found.',
+    keywords: mfgKeywords.length > 0 ? mfgKeywords.join(', ') : 'tactical gear manufacturer',
     canonical: product
       ? `https://mhaindustry.com/product/${product.id}`
       : 'https://mhaindustry.com/products',
     ogImage: product ? product.img : '/hero-1.webp',
+    noIndex: !product,
     jsonLd: product ? [
       {
         "@context": "https://schema.org",
@@ -233,7 +228,24 @@ export const ProductDetailPage = () => {
     ] : undefined
   });
 
-  if (!product) return null;
+  if (!product) {
+    return (
+      <div className="bg-forge-black min-h-screen pt-32 pb-24 text-white flex flex-col items-center justify-center px-4">
+        <h1 className="text-4xl sm:text-5xl font-display text-amber-fire mb-4 tracking-tight uppercase">
+          PRODUCT NOT FOUND
+        </h1>
+        <p className="text-gray-400 text-center max-w-md mb-8 text-sm font-mono">
+          The requested tactical gear product specification does not exist or has been relocated.
+        </p>
+        <Link
+          to="/products"
+          className="px-6 py-3 bg-amber-fire text-black font-bold text-xs font-mono uppercase tracking-widest hover:bg-white transition-colors"
+        >
+          RETURN TO PRODUCT CATALOG
+        </Link>
+      </div>
+    );
+  }
 
   return (
     <div className="bg-forge-black min-h-screen pt-24 pb-24 relative overflow-hidden text-white-pure">

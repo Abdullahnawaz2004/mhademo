@@ -77,7 +77,56 @@ const routeMap = {
   '/blog/7-stage-qc-process-tactical-gear': { file: 'blog/SevenStageQCProcessBlogPost.tsx' },
 };
 
+// Dynamically extract all product detail pages from src/data/products.ts
+const productsFilePath = path.resolve(srcDir, 'data/products.ts');
+if (fs.existsSync(productsFilePath)) {
+  const productsContent = fs.readFileSync(productsFilePath, 'utf-8');
+  const rawProductBlocks = productsContent.split(/\{\s*id:\s*"/).slice(1);
+
+  rawProductBlocks.forEach(block => {
+    const idMatch = block.match(/^([^"]+)"/);
+    if (!idMatch) return;
+    const id = idMatch[1];
+
+    const getProp = (propName) => {
+      const m = block.match(new RegExp(`${propName}:\\s*["'\`]([\\s\\S]*?)["'\`]`, 'i'));
+      return m ? m[1].trim() : '';
+    };
+
+    const name = getProp('name') || id.replace(/-/g, ' ').toUpperCase();
+    const seoTitle = getProp('seoTitle') || `${name} Manufacturer | MHA Industry`;
+    const metaDescription = getProp('metaDescription') || getProp('shortDesc') || `Tactical gear manufacturer MHA Industry produces ${name}.`;
+    const primaryKeyword = getProp('primaryKeyword') || 'tactical gear manufacturer';
+    const img = getProp('img') || '/hero-1.webp';
+
+    const route = `/product/${id}`;
+    routeMap[route] = {
+      isProduct: true,
+      customMeta: {
+        title: seoTitle,
+        description: metaDescription,
+        keywords: `${primaryKeyword}, tactical gear manufacturer, OEM tactical manufacturing`,
+        canonical: `https://mhaindustry.com/product/${id}`,
+        ogImage: img,
+        jsonLd: [
+          {
+            "@context": "https://schema.org",
+            "@type": "Product",
+            "name": name,
+            "description": metaDescription,
+            "image": `https://mhaindustry.com${img}`,
+            "url": `https://mhaindustry.com/product/${id}`,
+            "brand": { "@type": "Brand", "name": "MHA Industry" },
+            "manufacturer": { "@type": "Organization", "name": "MHA Industry" }
+          }
+        ]
+      }
+    };
+  });
+}
+
 function extractMetadata(filePath) {
+
   const fullPath = path.resolve(srcDir, filePath);
   if (!fs.existsSync(fullPath)) return null;
 
@@ -125,7 +174,7 @@ function prerender() {
   let processedCount = 0;
 
   for (const [route, config] of Object.entries(routeMap)) {
-    const meta = extractMetadata(config.file) || {};
+    const meta = config.customMeta || extractMetadata(config.file) || {};
     const fullCanonical = meta.canonical || `https://mhaindustry.com${route === '/' ? '' : route}`;
     const pageTitle = meta.title || config.defaultTitle || 'MHA Industry | Tactical Gear Manufacturer & Military Equipment Supplier';
     const pageDesc = meta.description || 'MHA Industry is a premier tactical gear manufacturer, military gear manufacturer, and tactical equipment supplier.';

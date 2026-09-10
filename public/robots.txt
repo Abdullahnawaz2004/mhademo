@@ -28,8 +28,6 @@ Allow: /
 User-agent: Bingbot
 Allow: /
 
-# Crawl delay — polite to server (optional, Google ignores this but others respect it)
-Crawl-delay: 5
 
 # ─── Sitemap Location ─────────────────────────────────────────────────────────
 Sitemap: https://mhaindustry.com/sitemap.xml
