@@ -151,21 +151,33 @@ export const TacticalGearsAndBagsGuideBlogPost = () => {
           
           <div className="space-y-4">
             <div className="p-5 border-l-2 border-amber-fire bg-white/[0.01]">
-              <h4 className="font-display text-lg text-white-pure uppercase">A. 3-Day Assault Packs (40L - 55L Capacity)</h4>
+              <h4 className="font-display text-lg text-white-pure uppercase">
+                <Link to="/military-backpacks-assault-packs" className="hover:text-amber-fire transition-colors">
+                  A. 3-Day Assault Packs &amp; Military Backpacks (40L - 55L Capacity)
+                </Link>
+              </h4>
               <p className="text-sm mt-1">
-                Engineered for 72-hour field missions, featuring hydration bladder compartments, internal mesh organizers, side compression straps, and heavy-duty YKK® dual zippers.
+                Engineered for 72-hour field missions, featuring hydration bladder compartments, internal mesh organizers, side compression straps, and heavy-duty YKK® dual zippers. Discover our full line of <Link to="/military-backpacks-assault-packs" className="text-amber-fire hover:underline">military backpacks &amp; assault packs</Link> and standard <Link to="/tactical-backpack" className="text-amber-fire hover:underline">tactical backpack</Link> platforms.
               </p>
             </div>
             <div className="p-5 border-l-2 border-amber-fire bg-white/[0.01]">
-              <h4 className="font-display text-lg text-white-pure uppercase">B. EMS & Medical Trauma Bags</h4>
+              <h4 className="font-display text-lg text-white-pure uppercase">
+                <Link to="/tactical-medical-bags" className="hover:text-amber-fire transition-colors">
+                  B. EMS &amp; Tactical Medical Bags
+                </Link>
+              </h4>
               <p className="text-sm mt-1">
-                Color-coded modular compartments, wipe-clean waterproof tarpaulin interiors, and rapid-pull zippers designed for paramedics and combat medics carrying life-saving medical supplies.
+                Color-coded modular compartments, wipe-clean waterproof tarpaulin interiors, and rapid-pull zippers designed for paramedics and combat medics carrying life-saving medical supplies. Explore our certified <Link to="/tactical-medical-bags" className="text-amber-fire hover:underline">tactical medical bags</Link> for field trauma applications.
               </p>
             </div>
             <div className="p-5 border-l-2 border-amber-fire bg-white/[0.01]">
-              <h4 className="font-display text-lg text-white-pure uppercase">C. Tactical Duffle & Range Bags</h4>
+              <h4 className="font-display text-lg text-white-pure uppercase">
+                <Link to="/tactical-duffle-bag" className="hover:text-amber-fire transition-colors">
+                  C. Tactical Duffle &amp; Range Bags
+                </Link>
+              </h4>
               <p className="text-sm mt-1">
-                Heavy-capacity duffles constructed with 1000D Cordura, padded divider walls, reinforced carry handles, and lockable zippers for weapon systems and heavy gear transit.
+                Heavy-capacity luggage constructed with 1000D Cordura, padded divider walls, reinforced carry handles, and lockable zippers for weapon systems and heavy gear transit. See our high-capacity <Link to="/tactical-duffle-bag" className="text-amber-fire hover:underline">tactical duffle bags</Link> and dedicated <Link to="/tactical-range-bag" className="text-amber-fire hover:underline">tactical range bags</Link> or general <Link to="/tactical-bag" className="text-amber-fire hover:underline">tactical bag architecture</Link>.
               </p>
             </div>
           </div>

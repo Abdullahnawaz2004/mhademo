@@ -231,50 +231,69 @@ export const MilitaryBagBackpackManufacturingBlogPost = () => {
             As a comprehensive <strong>OEM military bag supplier</strong>, MHA Industry manufactures across seven distinct tactical bag categories. Understanding which product type fits your procurement requirement is essential for placing an effective bulk order with a <strong>custom military backpack manufacturer</strong>.
           </p>
           <div className="space-y-4">
-            {[
-              {
-                cat: 'Trauma & Medical Backpacks',
-                desc: 'TCCC-compliant backpacks for combat medics, paramedics, and EMS first responders. Features include rapid-access color-coded interior, oxygen tank side pockets, padded shoulder harness, and high-visibility exterior.',
-                kws: ['trauma bag manufacturer', 'EMS backpack manufacturer', 'medical bag OEM', 'TCCC backpack supplier'],
-              },
-              {
-                cat: 'Assault Packs & 3-Day Packs',
-                desc: 'Load-bearing 25L–50L tactical assault backpacks for military operations and law enforcement patrol. 1000D Cordura shell, padded back panel, hydration bladder compatibility, and top-mounted admin zip pocket.',
-                kws: ['assault pack manufacturer', 'tactical assault backpack OEM', 'MOLLE pack supplier', 'military rucksack manufacturer'],
-              },
-              {
-                cat: 'IFAK & Medical Pouches',
-                desc: 'Compact rapid-deploy Individual First Aid Kit pouches for soldiers, police, and first responders. Tear-away MOLLE attachment, bungee tourniquet retention loop, and reflective medical cross ID strip.',
-                kws: ['IFAK pouch manufacturer', 'medical pouch supplier', 'MOLLE pouch manufacturer', 'tactical pouch OEM'],
-              },
-              {
-                cat: 'Police Duty Bags & Range Bags',
-                desc: 'Heavy-duty law enforcement patrol bags, ballistic nylon range bags with dual ammo side pockets, and tactical duty duffels with internal pistol sleeve compartments. Trusted by police departments worldwide.',
-                kws: ['police duty bag manufacturer', 'law enforcement bag supplier', 'range bag manufacturer', 'ballistic nylon bag OEM'],
-              },
-              {
-                cat: 'Deployment Duffel Bags',
-                desc: 'Large-format camo or solid-color deployment gear bags with padded carry handles, shoulder straps, and MOLLE side webbing for field attachment. OEM branding options available.',
-                kws: ['deployment bag manufacturer', 'tactical duffel bag supplier', 'military deployment bag OEM', 'gear bag manufacturer'],
-              },
-              {
-                cat: 'Utility Pouches & Organizers',
-                desc: 'Universal MOLLE-compatible utility pouches in 500D Cordura for tools, accessories, admin organization, and EDC gear. Available in 12+ colorways with private label options.',
-                kws: ['utility pouch manufacturer', 'admin pouch supplier', 'MOLLE pouch OEM', 'tactical organizer manufacturer'],
-              },
-            ].map(item => (
-              <div key={item.cat} className="border border-white/5 p-5 bg-steel-dark/10">
-                <h3 className="font-mono text-[10px] text-amber-fire uppercase tracking-wider mb-2">{item.cat}</h3>
-                <p className="text-sm mb-3">{item.desc}</p>
-                <div className="flex flex-wrap gap-2">
-                  {item.kws.map(kw => (
-                    <span key={kw} className="font-mono text-[8px] text-amber-fire/50 border border-amber-fire/10 px-2 py-0.5 uppercase tracking-wider">
-                      {kw}
-                    </span>
-                  ))}
-                </div>
+            <div className="border border-white/5 p-5 bg-steel-dark/10">
+              <h3 className="font-mono text-[10px] text-amber-fire uppercase tracking-wider mb-2">
+                <Link to="/tactical-medical-bags" className="hover:underline">Trauma &amp; Medical Backpacks</Link>
+              </h3>
+              <p className="text-sm mb-3">
+                TCCC-compliant backpacks for combat medics, paramedics, and EMS first responders. Features include rapid-access color-coded interior, oxygen tank side pockets, padded shoulder harness, and high-visibility exterior. Explore our certified <Link to="/tactical-medical-bags" className="text-amber-fire hover:underline">tactical medical bags</Link> line.
+              </p>
+              <div className="flex flex-wrap gap-2">
+                {['trauma bag manufacturer', 'EMS backpack manufacturer', 'medical bag OEM', 'TCCC backpack supplier'].map(kw => (
+                  <span key={kw} className="font-mono text-[8px] text-amber-fire/50 border border-amber-fire/10 px-2 py-0.5 uppercase tracking-wider">
+                    {kw}
+                  </span>
+                ))}
               </div>
-            ))}
+            </div>
+
+            <div className="border border-white/5 p-5 bg-steel-dark/10">
+              <h3 className="font-mono text-[10px] text-amber-fire uppercase tracking-wider mb-2">
+                <Link to="/military-backpacks-assault-packs" className="hover:underline">Assault Packs &amp; 3-Day Packs</Link>
+              </h3>
+              <p className="text-sm mb-3">
+                Load-bearing 25L–50L tactical assault backpacks for military operations and law enforcement patrol. 1000D Cordura shell, padded back panel, hydration bladder compatibility, and top-mounted admin zip pocket. View our full <Link to="/military-backpacks-assault-packs" className="text-amber-fire hover:underline">military backpacks &amp; assault packs</Link> and standard <Link to="/tactical-backpack" className="text-amber-fire hover:underline">tactical backpack</Link> systems.
+              </p>
+              <div className="flex flex-wrap gap-2">
+                {['assault pack manufacturer', 'tactical assault backpack OEM', 'MOLLE pack supplier', 'military rucksack manufacturer'].map(kw => (
+                  <span key={kw} className="font-mono text-[8px] text-amber-fire/50 border border-amber-fire/10 px-2 py-0.5 uppercase tracking-wider">
+                    {kw}
+                  </span>
+                ))}
+              </div>
+            </div>
+
+            <div className="border border-white/5 p-5 bg-steel-dark/10">
+              <h3 className="font-mono text-[10px] text-amber-fire uppercase tracking-wider mb-2">
+                <Link to="/tactical-range-bag" className="hover:underline">Police Duty Bags &amp; Range Bags</Link>
+              </h3>
+              <p className="text-sm mb-3">
+                Heavy-duty law enforcement patrol bags, ballistic nylon range bags with dual ammo side pockets, and tactical duty duffels with internal pistol sleeve compartments. Discover our purpose-built <Link to="/tactical-range-bag" className="text-amber-fire hover:underline">tactical range bag platforms</Link>.
+              </p>
+              <div className="flex flex-wrap gap-2">
+                {['police duty bag manufacturer', 'law enforcement bag supplier', 'range bag manufacturer', 'ballistic nylon bag OEM'].map(kw => (
+                  <span key={kw} className="font-mono text-[8px] text-amber-fire/50 border border-amber-fire/10 px-2 py-0.5 uppercase tracking-wider">
+                    {kw}
+                  </span>
+                ))}
+              </div>
+            </div>
+
+            <div className="border border-white/5 p-5 bg-steel-dark/10">
+              <h3 className="font-mono text-[10px] text-amber-fire uppercase tracking-wider mb-2">
+                <Link to="/tactical-duffle-bag" className="hover:underline">Deployment Duffel Bags</Link>
+              </h3>
+              <p className="text-sm mb-3">
+                Large-format camo or solid-color deployment gear bags with padded carry handles, shoulder straps, and MOLLE side webbing for field attachment. See our heavy-duty <Link to="/tactical-duffle-bag" className="text-amber-fire hover:underline">tactical duffle bag</Link> and general <Link to="/tactical-bag" className="text-amber-fire hover:underline">tactical bag</Link> solutions.
+              </p>
+              <div className="flex flex-wrap gap-2">
+                {['deployment bag manufacturer', 'tactical duffel bag supplier', 'military deployment bag OEM', 'gear bag manufacturer'].map(kw => (
+                  <span key={kw} className="font-mono text-[8px] text-amber-fire/50 border border-amber-fire/10 px-2 py-0.5 uppercase tracking-wider">
+                    {kw}
+                  </span>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
 

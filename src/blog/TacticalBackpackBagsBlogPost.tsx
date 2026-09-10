@@ -68,17 +68,17 @@ export const TacticalBackpackBagsBlogPost = () => {
       </section>
 
       <section className="max-w-4xl mx-auto px-6 py-16 font-sans text-steel-gray space-y-8 leading-relaxed text-base">
-        <h2 className="font-display text-2xl text-white-pure uppercase">1. Engineering Heavy-Duty Tactical Backpacks & Load Bags</h2>
+        <h2 className="font-display text-2xl text-white-pure uppercase">1. Engineering Heavy-Duty Tactical Backpacks &amp; Load Bags</h2>
         <p>
-          As a specialized <strong>tactical backpack manufacturer</strong> and <strong>tactical bags manufacturer</strong>, engineering high-tensile load-bearing gear requires precise material selection, heavy-duty bar-tack stitching, and ergonomic harness geometry. From 3-day assault packs to specialized EMS trauma bags, every component must withstand extreme field abrasion.
+          As a specialized <strong>tactical backpack manufacturer</strong> and <strong>tactical bags manufacturer</strong>, engineering high-tensile load-bearing gear requires precise material selection, heavy-duty bar-tack stitching, and ergonomic harness geometry. Explore our core <Link to="/tactical-backpack" className="text-amber-fire hover:underline">tactical backpack</Link> systems, dedicated <Link to="/military-backpacks-assault-packs" className="text-amber-fire hover:underline">military backpacks &amp; assault packs</Link>, and general <Link to="/tactical-bag" className="text-amber-fire hover:underline">tactical bags</Link> built to withstand extreme field abrasion.
         </p>
 
-        <h2 className="font-display text-2xl text-white-pure uppercase">2. MOLLE Pouch Attachments & Modular Utility Systems</h2>
+        <h2 className="font-display text-2xl text-white-pure uppercase">2. MOLLE Pouch Attachments &amp; Modular Utility Systems</h2>
         <p>
           Modern operational packs rely on seamless integration with modular attachments. Our <strong>MOLLE pouch manufacturer</strong> division utilizes precision laser-cutting technology and reinforced PALS webbing to produce lightweight <strong>tactical pouch manufacturer</strong> items including magazine pouches, radio holders, and medical trauma kits.
         </p>
 
-        <h2 className="font-display text-2xl text-white-pure uppercase">3. OEM & Private Label Wholesale Customization</h2>
+        <h2 className="font-display text-2xl text-white-pure uppercase">3. OEM &amp; Private Label Wholesale Customization</h2>
         <p>
           For distributors seeking <strong>tactical gear wholesale</strong> or launching <strong>private label tactical gear</strong> brands, MHA Industry offers complete custom branding, custom zipper pulls, rubberized PVC logo patches, and tailor-made compartmental layouts.
         </p>

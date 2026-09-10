@@ -27,3 +27,7 @@ export { UnderstandingModularTacticalVestBlogPost } from './UnderstandingModular
 export { SecurityVestManufacturingGuideBlogPost } from './SecurityVestManufacturingGuideBlogPost';
 export { ProfessionalSwatGearManufacturingBlogPost } from './ProfessionalSwatGearManufacturingBlogPost';
 export { HowToSelectBestPlateCarrierBlogPost } from './HowToSelectBestPlateCarrierBlogPost';
+export { MilitaryTacticalVestSelectionGuideBlogPost } from './MilitaryTacticalVestSelectionGuideBlogPost';
+export { LoadBearingVestGuideBlogPost } from './LoadBearingVestGuideBlogPost';
+export { LowProfilePlateCarrierBuyingGuideBlogPost } from './LowProfilePlateCarrierBuyingGuideBlogPost';
+export { ExternalVestCarrierVsTraditionalBlogPost } from './ExternalVestCarrierVsTraditionalBlogPost';

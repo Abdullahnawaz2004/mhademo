@@ -36,7 +36,7 @@ export const SlideIn = ({
   const yOffset = from === "top" ? -40 : from === "bottom" ? 40 : 0;
   const sharedProps = {
     initial: { opacity: 0, x: xOffset, y: yOffset },
-    transition: { duration: 0.5, delay, ease: [0.16, 1, 0.3, 1] },
+    transition: { duration: 0.35, delay, ease: [0.16, 1, 0.3, 1] },
     className: `${className} transform-gpu`,
   };
 
@@ -52,7 +52,7 @@ export const SlideIn = ({
     <motion.div
       {...sharedProps}
       whileInView={{ opacity: 1, x: 0, y: 0 }}
-      viewport={{ once: true, margin: "-50px" }}
+      viewport={{ once: true, margin: "-100px" }}
     >
       {children}
     </motion.div>

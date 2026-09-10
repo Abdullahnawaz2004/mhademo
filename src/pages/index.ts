@@ -19,3 +19,6 @@ export { PlateCarrierManufacturerPage } from './PlateCarrierManufacturerPage';
 export { TacticalGearManufacturerPage } from './TacticalGearManufacturerPage';
 export { SecuritySwatEquipmentPage } from './SecuritySwatEquipmentPage';
 export { BulkTacticalGearOrdersPage } from './BulkTacticalGearOrdersPage';
+export { MilitaryTacticalVestPage } from './MilitaryTacticalVestPage';
+export { LowProfilePlateCarrierPage } from './LowProfilePlateCarrierPage';
+export { TacticalPlatesGuidePage } from './TacticalPlatesGuidePage';

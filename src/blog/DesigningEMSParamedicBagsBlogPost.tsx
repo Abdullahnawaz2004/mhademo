@@ -68,17 +68,17 @@ export const DesigningEMSParamedicBagsBlogPost = () => {
       </section>
 
       <section className="max-w-4xl mx-auto px-6 py-16 font-sans text-steel-gray space-y-8 leading-relaxed text-base">
-        <h2 className="font-display text-2xl text-white-pure uppercase">1. Rapid Access & Color-Coded Modular Layouts</h2>
+        <h2 className="font-display text-2xl text-white-pure uppercase">1. Rapid Access &amp; Color-Coded Modular Layouts</h2>
         <p>
-          In life-threatening situations, seconds matter. As an experienced <strong>tactical bags manufacturer</strong> and <strong>EMS medical bags manufacturer</strong>, we engineer full-clamshell opening designs with color-coded internal pouch inserts for tourniquets, airway kits, and trauma dressings.
+          In life-threatening situations, seconds matter. As an experienced <strong>tactical bags manufacturer</strong> and <strong>EMS medical bags manufacturer</strong>, we engineer full-clamshell opening designs with color-coded internal pouch inserts for tourniquets, airway kits, and trauma dressings. Discover our complete engineering standards across dedicated <Link to="/tactical-medical-bags" className="text-amber-fire hover:underline">tactical medical bags</Link> and general <Link to="/tactical-bag" className="text-amber-fire hover:underline">tactical bag systems</Link>.
         </p>
 
-        <h2 className="font-display text-2xl text-white-pure uppercase">2. Waterproof Tarpaulin Bases & Decontamination Fabrics</h2>
+        <h2 className="font-display text-2xl text-white-pure uppercase">2. Waterproof Tarpaulin Bases &amp; Decontamination Fabrics</h2>
         <p>
           Paramedic bags are frequently placed on wet pavements or hazardous surfaces. Our <strong>tactical pouch manufacturer</strong> division incorporates reinforced tarpaulin bottom panels and fluid-resistant coatings for rapid field cleaning and decontamination.
         </p>
 
-        <h2 className="font-display text-2xl text-white-pure uppercase">3. Serving Police & Law Enforcement First Responders</h2>
+        <h2 className="font-display text-2xl text-white-pure uppercase">3. Serving Police &amp; Law Enforcement First Responders</h2>
         <p>
           Partnering with <strong>police gear manufacturers</strong> and <strong>law enforcement gear manufacturers</strong>, MHA Industry produces compact IFAK kits and officer trauma packs designed to mount directly onto duty belts and plate carriers.
         </p>

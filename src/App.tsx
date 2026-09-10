@@ -36,6 +36,15 @@ const PlateCarrierManufacturerPage = lazy(() => import('./pages/PlateCarrierManu
 const TacticalGearManufacturerPage = lazy(() => import('./pages/TacticalGearManufacturerPage').then(m => ({ default: m.TacticalGearManufacturerPage })));
 const SecuritySwatEquipmentPage = lazy(() => import('./pages/SecuritySwatEquipmentPage').then(m => ({ default: m.SecuritySwatEquipmentPage })));
 const BulkTacticalGearOrdersPage = lazy(() => import('./pages/BulkTacticalGearOrdersPage').then(m => ({ default: m.BulkTacticalGearOrdersPage })));
+const MilitaryTacticalVestPage = lazy(() => import('./pages/MilitaryTacticalVestPage').then(m => ({ default: m.MilitaryTacticalVestPage })));
+const LowProfilePlateCarrierPage = lazy(() => import('./pages/LowProfilePlateCarrierPage').then(m => ({ default: m.LowProfilePlateCarrierPage })));
+const TacticalPlatesGuidePage = lazy(() => import('./pages/TacticalPlatesGuidePage').then(m => ({ default: m.TacticalPlatesGuidePage })));
+const TacticalBagPage = lazy(() => import('./pages/TacticalBagPage').then(m => ({ default: m.TacticalBagPage })));
+const TacticalBackpackPage = lazy(() => import('./pages/TacticalBackpackPage').then(m => ({ default: m.TacticalBackpackPage })));
+const TacticalDuffleBagPage = lazy(() => import('./pages/TacticalDuffleBagPage').then(m => ({ default: m.TacticalDuffleBagPage })));
+const MilitaryBackpacksAssaultPacksPage = lazy(() => import('./pages/MilitaryBackpacksAssaultPacksPage').then(m => ({ default: m.MilitaryBackpacksAssaultPacksPage })));
+const TacticalMedicalBagsPage = lazy(() => import('./pages/TacticalMedicalBagsPage').then(m => ({ default: m.TacticalMedicalBagsPage })));
+const TacticalRangeBagPage = lazy(() => import('./pages/TacticalRangeBagPage').then(m => ({ default: m.TacticalRangeBagPage })));
 
 // Lazy loaded blog posts
 const BerryAmendmentBlogPost = lazy(() => import('./blog/BerryAmendmentBlogPost').then(m => ({ default: m.BerryAmendmentBlogPost })));
@@ -67,6 +76,10 @@ const UnderstandingModularTacticalVestBlogPost = lazy(() => import('./blog/Under
 const SecurityVestManufacturingGuideBlogPost = lazy(() => import('./blog/SecurityVestManufacturingGuideBlogPost').then(m => ({ default: m.SecurityVestManufacturingGuideBlogPost })));
 const ProfessionalSwatGearManufacturingBlogPost = lazy(() => import('./blog/ProfessionalSwatGearManufacturingBlogPost').then(m => ({ default: m.ProfessionalSwatGearManufacturingBlogPost })));
 const HowToSelectBestPlateCarrierBlogPost = lazy(() => import('./blog/HowToSelectBestPlateCarrierBlogPost').then(m => ({ default: m.HowToSelectBestPlateCarrierBlogPost })));
+const MilitaryTacticalVestSelectionGuideBlogPost = lazy(() => import('./blog/MilitaryTacticalVestSelectionGuideBlogPost').then(m => ({ default: m.MilitaryTacticalVestSelectionGuideBlogPost })));
+const LoadBearingVestGuideBlogPost = lazy(() => import('./blog/LoadBearingVestGuideBlogPost').then(m => ({ default: m.LoadBearingVestGuideBlogPost })));
+const LowProfilePlateCarrierBuyingGuideBlogPost = lazy(() => import('./blog/LowProfilePlateCarrierBuyingGuideBlogPost').then(m => ({ default: m.LowProfilePlateCarrierBuyingGuideBlogPost })));
+const ExternalVestCarrierVsTraditionalBlogPost = lazy(() => import('./blog/ExternalVestCarrierVsTraditionalBlogPost').then(m => ({ default: m.ExternalVestCarrierVsTraditionalBlogPost })));
 
 export default function App() {
   const [isLoading, setIsLoading] = useState<boolean>(() => {
@@ -263,12 +276,26 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
               <Route path="/tactical-gear-manufacturer" element={<TacticalGearManufacturerPage />} />
               <Route path="/security-tactical-equipment-manufacturer" element={<SecuritySwatEquipmentPage />} />
               <Route path="/bulk-tactical-gear-orders" element={<BulkTacticalGearOrdersPage />} />
+              <Route path="/military-tactical-vest" element={<MilitaryTacticalVestPage />} />
+              <Route path="/low-profile-plate-carrier" element={<LowProfilePlateCarrierPage />} />
+              <Route path="/tactical-plates-guide" element={<TacticalPlatesGuidePage />} />
+              <Route path="/tactical-bag" element={<TacticalBagPage />} />
+              <Route path="/tactical-backpack" element={<TacticalBackpackPage />} />
+              <Route path="/tactical-duffle-bag" element={<TacticalDuffleBagPage />} />
+              <Route path="/military-backpacks-assault-packs" element={<MilitaryBackpacksAssaultPacksPage />} />
+              <Route path="/tactical-medical-bags" element={<TacticalMedicalBagsPage />} />
+              <Route path="/tactical-range-bag" element={<TacticalRangeBagPage />} />
               <Route path="/blog/choosing-tactical-gear-manufacturers" element={<ChoosingTacticalGearManufacturersBlogPost />} />
               <Route path="/blog/choose-tactical-vest-professional-use" element={<HowToChooseTacticalVestBlogPost />} />
               <Route path="/blog/understanding-modular-tactical-vest-systems" element={<UnderstandingModularTacticalVestBlogPost />} />
               <Route path="/blog/security-vest-manufacturing-guide" element={<SecurityVestManufacturingGuideBlogPost />} />
               <Route path="/blog/professional-swat-gear-manufacturing-process" element={<ProfessionalSwatGearManufacturingBlogPost />} />
               <Route path="/blog/how-to-select-best-plate-carrier" element={<HowToSelectBestPlateCarrierBlogPost />} />
+              <Route path="/blog/military-tactical-vest-selection-guide" element={<MilitaryTacticalVestSelectionGuideBlogPost />} />
+              <Route path="/blog/load-bearing-vest-guide-tactical-users" element={<LoadBearingVestGuideBlogPost />} />
+              <Route path="/blog/low-profile-plate-carrier-buying-guide" element={<LowProfilePlateCarrierBuyingGuideBlogPost />} />
+              <Route path="/blog/external-vest-carrier-vs-traditional-tactical-vest" element={<ExternalVestCarrierVsTraditionalBlogPost />} />
+              <Route path="/get-quote" element={<Navigate to="/quote" replace />} />
               <Route path="/contact" element={<Contact isPakistan={isPakistan} />} />
               <Route path="/quote" element={<QuotePage />} />
               {/* Legacy WooCommerce 301/Fallback Redirect Routes */}

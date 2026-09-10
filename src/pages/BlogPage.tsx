@@ -22,7 +22,7 @@ export const BlogPage = () => {
     keywords: 'tactical gear blog, military equipment news, OEM manufacturing insights, EMS gear guide, tactical industry blog, law enforcement gear news',
     canonical: 'https://mhaindustry.com/blog',
     ogImage: '/hero-1.webp',
-  
+
     jsonLd: [
       {
         "@context": "https://schema.org",
@@ -50,6 +50,117 @@ export const BlogPage = () => {
 
   const blogs = [
     {
+      id: 201,
+      tag: 'TACTICAL GEAR GUIDES',
+      date: 'MAR 2026',
+      title: 'Complete Guide To Military Tactical Vest Selection',
+      excerpt: 'Comprehensive operational guide analyzing how to select the ideal military tactical vest based on threat profile, load bearing capacity, and armor integration.',
+      img: '/police.webp',
+      readTime: '10 MIN READ',
+      link: '/blog/military-tactical-vest-selection-guide',
+      featured: true,
+    },
+    {
+      id: 202,
+      tag: 'TACTICAL GEAR GUIDES',
+      date: 'MAR 2026',
+      title: 'Load Bearing Vest Guide For Tactical Users',
+      excerpt: 'Mastering load carriage mechanics, equipment hierarchy, and weight redistribution to eliminate musculoskeletal fatigue with a load bearing vest.',
+      img: '/hero-1.webp',
+      readTime: '9 MIN READ',
+      link: '/blog/load-bearing-vest-guide-tactical-users',
+    },
+    {
+      id: 203,
+      tag: 'TACTICAL GEAR GUIDES',
+      date: 'MAR 2026',
+      title: 'Low Profile Plate Carrier Buying Guide',
+      excerpt: 'A comprehensive tactical buyer’s guide breaking down low profile plate carrier features, sizing rules, slick cummerbunds, and modular placards.',
+      img: '/aa-100.webp',
+      readTime: '8 MIN READ',
+      link: '/blog/low-profile-plate-carrier-buying-guide',
+    },
+    {
+      id: 204,
+      tag: 'TACTICAL GEAR GUIDES',
+      date: 'MAR 2026',
+      title: 'External Vest Carrier vs Traditional Tactical Vest',
+      excerpt: 'Comparing modern external vest carrier and outer vest carrier systems with traditional tactical vests for duty ergonomics and armor deployment.',
+      img: '/police.webp',
+      readTime: '9 MIN READ',
+      link: '/blog/external-vest-carrier-vs-traditional-tactical-vest',
+    },
+    {
+      id: 205,
+      tag: 'TACTICAL GEAR GUIDES',
+      date: 'MAR 2026',
+      title: 'Complete Guide To Tactical Plates And Plate Carrier Systems',
+      excerpt: 'Essential technical handbook explaining tactical plates, ltc plates, ceramic ballistic materials, and plate carrier compatibility for defense personnel.',
+      img: '/c-888.webp',
+      readTime: '12 MIN READ',
+      link: '/tactical-plates-guide',
+    },
+    {
+      id: 206,
+      tag: 'TACTICAL GEAR GUIDES',
+      date: 'MAR 2026',
+      title: 'Tactical Medical Bags Guide: Field Trauma Organization & IFAK Systems',
+      excerpt: 'Operational handbook exploring tactical medical bags, rip-away IFAK pouches, clamshell deployment workstations, and trauma supply hierarchy.',
+      img: '/military-med-11.webp',
+      readTime: '14 MIN READ',
+      link: '/tactical-medical-bags',
+    },
+    {
+      id: 207,
+      tag: 'TACTICAL GEAR GUIDES',
+      date: 'MAR 2026',
+      title: 'How to Choose Tactical Bags: Sling, Chest, Crossbody & Messenger Guide',
+      excerpt: 'Evaluating tactical bag formats for everyday carry (EDC), rapid equipment indexing, ambidextrous ergonomics, and field modularity.',
+      img: '/backpack.webp',
+      readTime: '10 MIN READ',
+      link: '/tactical-bag',
+    },
+    {
+      id: 208,
+      tag: 'TACTICAL GEAR GUIDES',
+      date: 'MAR 2026',
+      title: 'Tactical Backpack & MOLLE Pack Organization Guide',
+      excerpt: 'Engineering guide covering heavy-duty backpack materials, PALS/MOLLE grids, ergonomic weight transfer, and choosing backpack capacities from 20L to 70L.',
+      img: '/backpack.webp',
+      readTime: '11 MIN READ',
+      link: '/tactical-backpack',
+    },
+    {
+      id: 209,
+      tag: 'TACTICAL GEAR GUIDES',
+      date: 'MAR 2026',
+      title: 'Tactical Duffle Bag & Heavy Gear Deployment Guide',
+      excerpt: 'Comparing deployment loadout duffels, wrap-around continuous webbing, rolling squad luggage styles, and high-capacity gear transit bags.',
+      img: '/duffel-bag.webp',
+      readTime: '9 MIN READ',
+      link: '/tactical-duffle-bag',
+    },
+    {
+      id: 210,
+      tag: 'TACTICAL GEAR GUIDES',
+      date: 'MAR 2026',
+      title: 'Military Backpacks & Tactical Assault Packs Guide',
+      excerpt: 'A technical analysis of combat assault packs, 3-day patrol rucks, military load carriage principles, and quick-release egress systems.',
+      img: '/Tactical & Military Gear.webp',
+      readTime: '10 MIN READ',
+      link: '/military-backpacks-assault-packs',
+    },
+    {
+      id: 211,
+      tag: 'TACTICAL GEAR GUIDES',
+      date: 'MAR 2026',
+      title: 'Tactical Range Bag Guide: Firearm, Ammunition & Gear Organization',
+      excerpt: 'Structuring shooting range equipment: padded handgun sleeves, magazine retention rows, fold-down cleaning stations, and rigid base panels.',
+      img: '/duffel-bag.webp',
+      readTime: '8 MIN READ',
+      link: '/tactical-range-bag',
+    },
+    {
       id: 101,
       tag: 'TACTICAL GEAR GUIDE',
       date: 'SEP 2026',
@@ -58,7 +169,6 @@ export const BlogPage = () => {
       img: '/hero-1.webp',
       readTime: '11 MIN READ',
       link: '/blog/choosing-tactical-gear-manufacturers',
-      featured: true,
     },
     {
       id: 102,
@@ -348,6 +458,7 @@ export const BlogPage = () => {
 
   const categories = [
     'ALL',
+    'TACTICAL GEAR GUIDES',
     'TACTICAL GEAR MANUFACTURING GUIDES',
     'MOLLE & TACTICAL GEAR',
     'ARMOR & VESTS',
@@ -362,6 +473,18 @@ export const BlogPage = () => {
       const tag = blog.tag.toUpperCase();
       const title = blog.title.toUpperCase();
       const cat = selectedCategory.toUpperCase();
+
+      if (cat === 'TACTICAL GEAR GUIDES') {
+        return (
+          tag === 'TACTICAL GEAR GUIDES' ||
+          tag.includes('TACTICAL GEAR GUIDE') ||
+          title.includes('MILITARY TACTICAL VEST') ||
+          title.includes('LOAD BEARING VEST') ||
+          title.includes('LOW PROFILE PLATE CARRIER') ||
+          title.includes('EXTERNAL VEST CARRIER') ||
+          title.includes('TACTICAL PLATES')
+        );
+      }
 
       if (cat === 'TACTICAL GEAR MANUFACTURING GUIDES') {
         return (
@@ -485,11 +608,10 @@ export const BlogPage = () => {
                     key={cat}
                     type="button"
                     onClick={() => setSelectedCategory(cat)}
-                    className={`font-mono text-[9px] px-4 py-2 border uppercase tracking-widest transition-all whitespace-nowrap cursor-pointer ${
-                      isActive
-                        ? 'border-amber-fire text-amber-fire bg-amber-fire/15 font-bold shadow-[0_0_20px_rgba(255,106,0,0.3)]'
-                        : 'border-white/10 text-white/50 hover:border-amber-fire/40 hover:text-amber-fire bg-steel-dark/20'
-                    }`}
+                    className={`font-mono text-[9px] px-4 py-2 border uppercase tracking-widest transition-all whitespace-nowrap cursor-pointer ${isActive
+                      ? 'border-amber-fire text-amber-fire bg-amber-fire/15 font-bold shadow-[0_0_20px_rgba(255,106,0,0.3)]'
+                      : 'border-white/10 text-white/50 hover:border-amber-fire/40 hover:text-amber-fire bg-steel-dark/20'
+                      }`}
                   >
                     {cat}
                   </button>
@@ -550,7 +672,7 @@ export const BlogPage = () => {
                 );
 
               return (
-                <SlideIn key={post.id} from="bottom" delay={i * 0.08}>
+                <SlideIn key={post.id} from="bottom" delay={i * 0.03}>
                   <CardWrapper>
                     {/* Image */}
                     <div className="relative h-52 overflow-hidden">

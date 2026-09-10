@@ -68,17 +68,17 @@ export const ManufactureMilspecTacticalBagsBlogPost = () => {
       </section>
 
       <section className="max-w-4xl mx-auto px-6 py-16 font-sans text-steel-gray space-y-8 leading-relaxed text-base">
-        <h2 className="font-display text-2xl text-white-pure uppercase">1. Raw Material Sourcing & 1000D Cordura Selection</h2>
+        <h2 className="font-display text-2xl text-white-pure uppercase">1. Raw Material Sourcing &amp; 1000D Cordura Selection</h2>
         <p>
-          Every bag produced at MHA Industry begins with authentic 1000D CORDURA nylon. As a leading <strong>tactical bags manufacturer</strong> and <strong>tactical backpack manufacturer</strong>, we inspect raw fabric rolls for tear strength, abrasion resistance, and PU water-repellent coating before cutting begins.
+          Every bag produced at MHA Industry begins with authentic 1000D CORDURA nylon. As a leading <strong>tactical bags manufacturer</strong> and <strong>tactical backpack manufacturer</strong>, we inspect raw fabric rolls for tear strength, abrasion resistance, and PU water-repellent coating before cutting begins. Discover our full line of <Link to="/tactical-bag" className="text-amber-fire hover:underline">tactical bags</Link> and heavy-capacity <Link to="/tactical-duffle-bag" className="text-amber-fire hover:underline">tactical duffle bags</Link> constructed with these exact materials.
         </p>
 
-        <h2 className="font-display text-2xl text-white-pure uppercase">2. Automated Laser Cutting & MOLLE System Assembly</h2>
+        <h2 className="font-display text-2xl text-white-pure uppercase">2. Automated Laser Cutting &amp; MOLLE System Assembly</h2>
         <p>
           Our automated laser-cutting tables guarantee millimeter precision for PALS webbing grids. Our specialized <strong>MOLLE pouch manufacturer</strong> and <strong>tactical pouch manufacturer</strong> teams bar-tack every stress point with high-tensile bonded nylon thread.
         </p>
 
-        <h2 className="font-display text-2xl text-white-pure uppercase">3. Multi-Stage Inspection & Wholesale Export</h2>
+        <h2 className="font-display text-2xl text-white-pure uppercase">3. Multi-Stage Inspection &amp; Wholesale Export</h2>
         <p>
           Before container loading, every batch undergoes weight testing and zipper cycle inspection to serve <strong>tactical gear wholesale</strong> buyers and defense distributors across North America and Europe.
         </p>
