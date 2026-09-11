@@ -644,7 +644,7 @@ export const ProductsPage = () => {
               We specialize in <strong className="text-white/80">OEM tactical vest manufacturing</strong> and private label brand development. Whether you require custom laser-cut laminate configurations, quick-release emergency egress hardware, or specialized cummerbund side-plate carriers, our engineering workshop translates your technical blueprints into battle-ready production.
             </p>
             <div className="pt-2 flex flex-wrap gap-2">
-              <Link to="/products?category=PLATE%20CARRIERS" className="font-mono text-[10px] text-amber-fire uppercase tracking-wider border border-amber-fire/20 px-3 py-1.5 bg-amber-fire/5 hover:bg-amber-fire/15">
+              <Link to="/plate-carrier-manufacturer" className="font-mono text-[10px] text-amber-fire uppercase tracking-wider border border-amber-fire/20 px-3 py-1.5 bg-amber-fire/5 hover:bg-amber-fire/15">
                 Explore Plate Carriers →
               </Link>
               <Link to="/oem" className="font-mono text-[10px] text-amber-fire uppercase tracking-wider border border-amber-fire/20 px-3 py-1.5 bg-amber-fire/5 hover:bg-amber-fire/15">
@@ -670,10 +670,10 @@ export const ProductsPage = () => {
               Equipped with heavy-duty automated CNC stitching, laser fabric cutters, and strict 7-stage quality control inspections, our factory guarantees zero-defect manufacturing. We accommodate low minimum order quantities starting at 50 to 100 units with fast sample turnaround times and comprehensive export documentation.
             </p>
             <div className="pt-2 flex flex-wrap gap-2">
-              <Link to="/products?category=BAGS%20%26%20POUCHES" className="font-mono text-[10px] text-amber-fire uppercase tracking-wider border border-amber-fire/20 px-3 py-1.5 bg-amber-fire/5 hover:bg-amber-fire/15">
+              <Link to="/tactical-bag" className="font-mono text-[10px] text-amber-fire uppercase tracking-wider border border-amber-fire/20 px-3 py-1.5 bg-amber-fire/5 hover:bg-amber-fire/15">
                 Explore Bags &amp; Pouches →
               </Link>
-              <Link to="/materials" className="font-mono text-[10px] text-amber-fire uppercase tracking-wider border border-amber-fire/20 px-3 py-1.5 bg-amber-fire/5 hover:bg-amber-fire/15">
+              <Link to="/process" className="font-mono text-[10px] text-amber-fire uppercase tracking-wider border border-amber-fire/20 px-3 py-1.5 bg-amber-fire/5 hover:bg-amber-fire/15">
                 Materials &amp; Cordura Tech →
               </Link>
               <Link to="/quote" className="font-mono text-[10px] text-amber-fire uppercase tracking-wider border border-amber-fire/20 px-3 py-1.5 bg-amber-fire/5 hover:bg-amber-fire/15">
