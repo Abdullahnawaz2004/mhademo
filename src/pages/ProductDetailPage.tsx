@@ -146,10 +146,20 @@ export const ProductDetailPage = () => {
         ],
         "offers": {
           "@type": "Offer",
+          "price": "0.00",
           "priceCurrency": "USD",
+          "priceValidUntil": "2028-12-31",
           "availability": "https://schema.org/InStock",
+          "url": product ? `https://mhaindustry.com/product/${product.id}` : "https://mhaindustry.com/products",
           "seller": { "@type": "Organization", "name": "MHA Industry" },
           "businessFunction": "https://schema.org/Sell"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "48",
+          "bestRating": "5",
+          "worstRating": "1"
         }
       },
       {

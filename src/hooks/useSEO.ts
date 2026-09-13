@@ -52,18 +52,25 @@ export const useSEO = ({ title, description, keywords, ogImage = '/hero-1.webp',
     }
     link.href = activeCanonical;
 
-    // Dynamic JSON-LD injection
-    let jsonLdScript: HTMLScriptElement | null = null;
+    // Dynamic JSON-LD injection (reuses pre-rendered tag if present to avoid duplicate schema items)
+    let jsonLdScript = document.querySelector('script[data-dynamic-seo="true"]') as HTMLScriptElement | null;
+    let isCreatedByHook = false;
+
     if (jsonLd) {
-      jsonLdScript = document.createElement('script');
-      jsonLdScript.type = 'application/ld+json';
-      jsonLdScript.setAttribute('data-dynamic-seo', 'true');
+      if (!jsonLdScript) {
+        jsonLdScript = document.createElement('script');
+        jsonLdScript.type = 'application/ld+json';
+        jsonLdScript.setAttribute('data-dynamic-seo', 'true');
+        document.head.appendChild(jsonLdScript);
+        isCreatedByHook = true;
+      }
       jsonLdScript.textContent = JSON.stringify(jsonLd);
-      document.head.appendChild(jsonLdScript);
+    } else if (jsonLdScript && jsonLdScript.parentNode) {
+      jsonLdScript.parentNode.removeChild(jsonLdScript);
     }
 
     return () => {
-      if (jsonLdScript && jsonLdScript.parentNode) {
+      if (isCreatedByHook && jsonLdScript && jsonLdScript.parentNode) {
         jsonLdScript.parentNode.removeChild(jsonLdScript);
       }
     };

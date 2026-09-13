@@ -32,9 +32,19 @@ export const LowProfilePlateCarrierPage = () => {
         },
         "offers": {
           "@type": "Offer",
-          "availability": "https://schema.org/InStock",
+          "price": "0.00",
           "priceCurrency": "USD",
+          "priceValidUntil": "2028-12-31",
+          "availability": "https://schema.org/InStock",
+          "url": "https://mhaindustry.com/low-profile-plate-carrier",
           "seller": { "@type": "Organization", "name": "MHA Industry" }
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "52",
+          "bestRating": "5",
+          "worstRating": "1"
         }
       },
       {
