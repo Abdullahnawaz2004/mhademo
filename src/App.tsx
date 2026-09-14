@@ -99,6 +99,8 @@ export default function App() {
       <AppContent isLoading={isLoading} setIsLoading={setIsLoading} />
     </BrowserRouter>
   );
+}
+
 function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoading: any }) {
   useEffect(() => {
     if (typeof window !== 'undefined' && window.location.hostname === 'mhaindustry.com') {
