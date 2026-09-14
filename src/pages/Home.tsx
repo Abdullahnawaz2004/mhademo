@@ -16,10 +16,10 @@ import { Hero, StatsForge, WhyChooseUs, ServiceCards, ProductTable, MaterialsTec
 export const Home = ({ isPakistan = false }: { isPakistan?: boolean }) => {
   useEffect(() => { window.scrollTo(0, 0); }, []);
   useSEO({
-    title: 'MHA Industry | Tactical Gear Manufacturer USA & Global | Military Equipment Manufacturer & Tactical Gear OEM Supplier',
-    description: 'MHA Industry is a premier tactical gear manufacturer, military gear manufacturer, and tactical equipment supplier. We offer tactical gear wholesale, private label tactical gear, and custom tactical gear manufacturer solutions for tactical gear manufacturer USA partners and defense buyers. Specialized tactical bags manufacturer, tactical vest manufacturer, military uniform manufacturer, police gear manufacturer, law enforcement gear manufacturer, tactical pouch manufacturer, tactical backpack manufacturer, and MOLLE pouch manufacturer.',
+    title: 'Tactical Gear Manufacturer USA | MHA Industry',
+    description: 'MHA Industry is a tactical gear manufacturer and OEM supplier serving military, law enforcement, security and tactical markets with custom bags, equipment and private-label manufacturing.',
     keywords: 'tactical gear manufacturer, tactical gear manufacturer USA, tactical gear OEM manufacturer, tactical gear supplier, military gear manufacturer, military equipment manufacturer, tactical equipment supplier, tactical gear wholesale, private label tactical gear, custom tactical gear manufacturer, tactical bags manufacturer, tactical vest manufacturer, military uniform manufacturer, police gear manufacturer, law enforcement gear manufacturer, tactical pouch manufacturer, tactical backpack manufacturer, MOLLE pouch manufacturer, Sialkot tactical exporter',
-    canonical: 'https://mhaindustry.com/',
+    canonical: 'https://www.mhaindustry.com/',
     ogImage: '/hero-1.webp',
   });
 

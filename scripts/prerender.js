@@ -9,7 +9,7 @@ const srcDir = path.resolve(__dirname, '../src');
 
 // Route mapping to source files
 const routeMap = {
-  '/': { file: 'pages/Home.tsx', defaultTitle: 'MHA Industry | Tactical Gear Manufacturer USA & Global | Military Equipment Manufacturer & Tactical Gear OEM Supplier' },
+  '/': { file: 'pages/Home.tsx', defaultTitle: 'Tactical Gear Manufacturer USA | MHA Industry' },
   '/capabilities': { file: 'pages/CapabilitiesPage.tsx' },
   '/about': { file: 'pages/AboutPage.tsx' },
   '/blog': { file: 'pages/BlogPage.tsx' },
@@ -106,7 +106,7 @@ if (fs.existsSync(productsFilePath)) {
         title: seoTitle,
         description: metaDescription,
         keywords: `${primaryKeyword}, tactical gear manufacturer, OEM tactical manufacturing`,
-        canonical: `https://mhaindustry.com/product/${id}`,
+        canonical: `https://www.mhaindustry.com/product/${id}`,
         ogImage: img,
         jsonLd: [
           {
@@ -114,8 +114,8 @@ if (fs.existsSync(productsFilePath)) {
             "@type": "Product",
             "name": name,
             "description": metaDescription,
-            "image": `https://mhaindustry.com${img}`,
-            "url": `https://mhaindustry.com/product/${id}`,
+            "image": `https://www.mhaindustry.com${img}`,
+            "url": `https://www.mhaindustry.com/product/${id}`,
             "brand": { "@type": "Brand", "name": "MHA Industry" },
             "manufacturer": { "@type": "Organization", "name": "MHA Industry" },
             "offers": {
@@ -124,7 +124,7 @@ if (fs.existsSync(productsFilePath)) {
               "priceCurrency": "USD",
               "priceValidUntil": "2028-12-31",
               "availability": "https://schema.org/InStock",
-              "url": `https://mhaindustry.com/product/${id}`,
+              "url": `https://www.mhaindustry.com/product/${id}`,
               "seller": { "@type": "Organization", "name": "MHA Industry" }
             },
             "aggregateRating": {
@@ -191,9 +191,10 @@ function prerender() {
 
   for (const [route, config] of Object.entries(routeMap)) {
     const meta = config.customMeta || extractMetadata(config.file) || {};
-    const fullCanonical = meta.canonical || `https://mhaindustry.com${route === '/' ? '' : route}`;
-    const pageTitle = meta.title || config.defaultTitle || 'MHA Industry | Tactical Gear Manufacturer & Military Equipment Supplier';
-    const pageDesc = meta.description || 'MHA Industry is a premier tactical gear manufacturer, military gear manufacturer, and tactical equipment supplier.';
+    const rawCanonical = meta.canonical || `https://www.mhaindustry.com${route === '/' ? '/' : route}`;
+    const fullCanonical = rawCanonical.replace('https://mhaindustry.com', 'https://www.mhaindustry.com');
+    const pageTitle = meta.title || config.defaultTitle || 'Tactical Gear Manufacturer USA | MHA Industry';
+    const pageDesc = meta.description || 'MHA Industry is a tactical gear manufacturer and OEM supplier serving military, law enforcement, security and tactical markets with custom bags, equipment and private-label manufacturing.';
     const pageKeywords = meta.keywords || 'tactical gear manufacturer, military gear manufacturer';
     const pageOgImage = meta.ogImage || '/hero-1.webp';
 
@@ -227,7 +228,7 @@ function prerender() {
     html = html.replace(/<meta\s+name="twitter:image"\s+content="[\s\S]*?"\s*\/?>/i, `<meta name="twitter:image" content="${pageOgImage}" />`);
 
     // Replace Hreflang
-    html = html.replace(/<link\s+rel="alternate"\s+hreflang="en-US"\s+href="[\s\S]*?"\s*\/?>/i, `<link rel="alternate" hreflang="en-US" href="${fullCanonical}" />`);
+    html = html.replace(/<link\s+rel="alternate"\s+hreflang="en-us"\s+href="[\s\S]*?"\s*\/?>/i, `<link rel="alternate" hreflang="en-us" href="${fullCanonical}" />`);
     html = html.replace(/<link\s+rel="alternate"\s+hreflang="x-default"\s+href="[\s\S]*?"\s*\/?>/i, `<link rel="alternate" hreflang="x-default" href="${fullCanonical}" />`);
 
     // Inject JSON-LD if route has custom jsonLd

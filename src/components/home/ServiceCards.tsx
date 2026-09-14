@@ -60,65 +60,80 @@ export const ServiceCards = ({ isPakistan = false }: { isPakistan?: boolean }) =
         <div className="flex flex-col mb-12 md:mb-24 gap-8">
           <SlideIn from="left">
             <div className="pt-4 md:pt-0 max-w-2xl">
-              <h2 className="text-4xl md:text-7xl leading-tight mb-6 md:mb-8">FEATURED <span className="text-amber-fire animate-glow">CATEGORIES.</span></h2>
+              <h2 className="text-4xl md:text-7xl leading-tight mb-6 md:mb-8">MILITARY &amp; LAW ENFORCEMENT <span className="text-amber-fire animate-glow">EQUIPMENT.</span></h2>
               <p className="font-sans text-steel-gray text-base md:text-lg font-light leading-relaxed">
-                All manufacturing is performed in-house using heavy-duty industrial machinery, ensuring zero-tolerance precision.
+                All manufacturing is performed in-house using heavy-duty industrial machinery, ensuring zero-tolerance precision for defense, law enforcement, and medical forces.
               </p>
             </div>
           </SlideIn>
         </div>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
-          {services.map((service, i) => (
-            <SlideIn
-              key={i}
-              from={i % 2 === 0 ? "left" : "right"}
-              delay={i * 0.15}
-            >
-              <motion.div
-                whileHover={{ y: -10, scale: 1.02 }}
-                className="bg-forge-black border border-steel-gray/10 p-8 relative overflow-hidden group industrial-border h-full"
+          {services.map((service, i) => {
+            const pageLinks = [
+              { path: '/tactical-vest-manufacturer', label: 'Tactical Vests' },
+              { path: '/tactical-medical-bags', label: 'Medical Bags' },
+              { path: '/police-gear-manufacturer', label: 'Police Gear' },
+              { path: '/tactical-backpack', label: 'Tactical Backpacks' }
+            ];
+            const activeLink = pageLinks[i];
+            return (
+              <SlideIn
+                key={i}
+                from={i % 2 === 0 ? "left" : "right"}
+                delay={i * 0.15}
               >
-                {/* Background Image with dark overlay */}
-                <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
-                  <img
-                    src={service.bgImg}
-                    alt={service.title || "Tactical Category"}
-                    loading="lazy"
-                    decoding="async"
-                    className="w-full h-full object-cover opacity-[0.45] group-hover:opacity-[0.75] group-hover:scale-110 transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)]"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-forge-black via-forge-black/75 to-forge-black/15" />
-                </div>
-
-                <div className="absolute top-0 left-0 w-full h-full pointer-events-none overflow-hidden z-10">
-                  <div className="absolute top-[-50%] left-[-100%] w-[50%] h-[200%] bg-amber-fire/10 rotate-45 transition-transform duration-700 group-hover:translate-x-[500%]" />
-                </div>
-
-                <div className="relative z-20 h-full flex flex-col">
-                  <div className="text-amber-fire mb-6 transform transition-transform group-hover:scale-125 group-hover:rotate-12 duration-500">
-                    {service.icon}
+                <motion.div
+                  whileHover={{ y: -10, scale: 1.02 }}
+                  className="bg-forge-black border border-steel-gray/10 p-8 relative overflow-hidden group industrial-border h-full flex flex-col justify-between"
+                >
+                  {/* Background Image with dark overlay */}
+                  <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
+                    <img
+                      src={service.bgImg}
+                      alt={service.title || "Tactical Category"}
+                      loading="lazy"
+                      decoding="async"
+                      className="w-full h-full object-cover opacity-[0.45] group-hover:opacity-[0.75] group-hover:scale-110 transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)]"
+                    />
+                    <div className="absolute inset-0 bg-gradient-to-t from-forge-black via-forge-black/75 to-forge-black/15" />
                   </div>
-                  <h3 className="text-2xl mb-4 tracking-tight group-hover:text-amber-fire transition-colors">{service.title}</h3>
-                  <p className="font-sans text-steel-gray mb-8 text-sm font-light leading-relaxed">
-                    {service.desc}
-                  </p>
-                  <div className="flex items-center justify-between gap-2 mt-auto pt-6 border-t border-white/5 w-full">
-                    <button
-                      type="button"
-                      onClick={(e) => handleEnquireClick(e, service)}
-                      className="shrink-0 h-8 group/btn flex items-center justify-center gap-1 font-mono text-[9px] uppercase tracking-wider bg-transparent text-amber-fire font-bold hover:text-white transition-all duration-300 rounded-none text-center px-2 cursor-pointer"
-                    >
-                      <span>ENQUIRE</span>
-                      <ChevronRight size={12} className="group-hover/btn:translate-x-0.5 transition-transform flex-shrink-0" />
-                    </button>
-                  </div>
-                </div>
 
-                <div className="absolute bottom-0 left-0 w-0 h-1 bg-amber-fire transition-all duration-500 group-hover:w-full shadow-[0_0_15px_rgba(255,106,0,0.8)] z-20" />
-              </motion.div>
-            </SlideIn>
-          ))}
+                  <div className="absolute top-0 left-0 w-full h-full pointer-events-none overflow-hidden z-10">
+                    <div className="absolute top-[-50%] left-[-100%] w-[50%] h-[200%] bg-amber-fire/10 rotate-45 transition-transform duration-700 group-hover:translate-x-[500%]" />
+                  </div>
+
+                  <div className="relative z-20 h-full flex flex-col">
+                    <div className="text-amber-fire mb-6 transform transition-transform group-hover:scale-125 group-hover:rotate-12 duration-500">
+                      {service.icon}
+                    </div>
+                    <h3 className="text-2xl mb-4 tracking-tight group-hover:text-amber-fire transition-colors">{service.title}</h3>
+                    <p className="font-sans text-steel-gray mb-6 text-sm font-light leading-relaxed">
+                      {service.desc}
+                    </p>
+                    <div className="flex items-center justify-between gap-2 mt-auto pt-6 border-t border-white/5 w-full">
+                      <Link
+                        to={activeLink.path}
+                        className="font-mono text-[10px] uppercase tracking-wider text-amber-fire hover:text-white transition-colors flex items-center gap-1 font-semibold"
+                      >
+                        <span>VIEW {activeLink.label.toUpperCase()} →</span>
+                      </Link>
+                      <button
+                        type="button"
+                        onClick={(e) => handleEnquireClick(e, service)}
+                        className="shrink-0 h-8 group/btn flex items-center justify-center gap-1 font-mono text-[9px] uppercase tracking-wider bg-transparent text-amber-fire font-bold hover:text-white transition-all duration-300 rounded-none text-center px-2 cursor-pointer"
+                      >
+                        <span>ENQUIRE</span>
+                        <ChevronRight size={12} className="group-hover/btn:translate-x-0.5 transition-transform flex-shrink-0" />
+                      </button>
+                    </div>
+                  </div>
+
+                  <div className="absolute bottom-0 left-0 w-0 h-1 bg-amber-fire transition-all duration-500 group-hover:w-full shadow-[0_0_15px_rgba(255,106,0,0.8)] z-20" />
+                </motion.div>
+              </SlideIn>
+            );
+          })}
         </div>
       </div>
 

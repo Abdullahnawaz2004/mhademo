@@ -1,6 +1,17 @@
 {
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "mhaindustry.com"
+        }
+      ],
+      "destination": "https://www.mhaindustry.com/:path*",
+      "permanent": true
+    },
+    {
       "source": "/product-category/tactical-gear/police-law-enforcement-gear/police-belt/:path*",
       "destination": "/police-gear-manufacturer",
       "permanent": true

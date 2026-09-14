@@ -39,7 +39,7 @@ export const ProductTable = () => {
               <div className="flex items-center gap-4">
                 <div className="h-8 w-[2px] bg-amber-fire hidden sm:block" />
                 <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-display text-white-pure tracking-tight whitespace-nowrap uppercase">
-                  FEATURED <span className="text-amber-fire animate-glow">PRODUCTS.</span>
+                  CUSTOM TACTICAL BAGS &amp; <span className="text-amber-fire animate-glow">EQUIPMENT.</span>
                 </h2>
               </div>
             </SlideIn>

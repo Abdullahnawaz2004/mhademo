@@ -42,8 +42,19 @@ export const useSEO = ({ title, description, keywords, ogImage = '/hero-1.webp',
     setMeta('meta[name="twitter:description"]', 'content', description);
     setMeta('meta[name="twitter:image"]', 'content', ogImage);
 
-    // Canonical (default to clean current URL if not explicitly provided)
-    const activeCanonical = canonical || (typeof window !== 'undefined' ? window.location.origin + window.location.pathname : 'https://mhaindustry.com');
+    // Canonical (default to clean current URL if not explicitly provided, strictly ensuring preferred www domain)
+    let rawOrigin = typeof window !== 'undefined' ? window.location.origin : 'https://www.mhaindustry.com';
+    if (rawOrigin.includes('mhaindustry.com') && !rawOrigin.includes('www.mhaindustry.com')) {
+      rawOrigin = rawOrigin.replace('mhaindustry.com', 'www.mhaindustry.com');
+    }
+    let activeCanonical = canonical
+      ? canonical.replace('https://mhaindustry.com', 'https://www.mhaindustry.com')
+      : (rawOrigin + window.location.pathname);
+
+    if (activeCanonical === 'https://www.mhaindustry.com') {
+      activeCanonical = 'https://www.mhaindustry.com/';
+    }
+
     let link = document.querySelector('link[rel="canonical"]') as HTMLLinkElement | null;
     if (!link) { 
       link = document.createElement('link'); 
@@ -51,6 +62,20 @@ export const useSEO = ({ title, description, keywords, ogImage = '/hero-1.webp',
       document.head.appendChild(link); 
     }
     link.href = activeCanonical;
+
+    // Sync hreflang tags to active canonical URL to eliminate conflicts
+    const setHreflang = (lang: string, href: string) => {
+      let hLink = document.querySelector(`link[rel="alternate"][hreflang="${lang}"]`) as HTMLLinkElement | null;
+      if (!hLink) {
+        hLink = document.createElement('link');
+        hLink.rel = 'alternate';
+        hLink.setAttribute('hreflang', lang);
+        document.head.appendChild(hLink);
+      }
+      hLink.href = href;
+    };
+    setHreflang('en-us', activeCanonical);
+    setHreflang('x-default', activeCanonical);
 
     // Dynamic JSON-LD injection (reuses pre-rendered tag if present to avoid duplicate schema items)
     let jsonLdScript = document.querySelector('script[data-dynamic-seo="true"]') as HTMLScriptElement | null;
