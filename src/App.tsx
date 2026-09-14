@@ -99,9 +99,13 @@ export default function App() {
       <AppContent isLoading={isLoading} setIsLoading={setIsLoading} />
     </BrowserRouter>
   );
-}
-
 function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoading: any }) {
+  useEffect(() => {
+    if (typeof window !== 'undefined' && window.location.hostname === 'mhaindustry.com') {
+      window.location.replace('https://www.mhaindustry.com' + window.location.pathname + window.location.search);
+    }
+  }, []);
+
   const location = useLocation();
 
   const [isPakistan, setIsPakistan] = useState<boolean>(() => {
