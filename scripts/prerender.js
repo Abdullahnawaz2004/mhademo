@@ -227,6 +227,10 @@ function prerender() {
     html = html.replace(/<meta\s+name="twitter:description"\s+content="[\s\S]*?"\s*\/?>/i, `<meta name="twitter:description" content="${pageDesc.replace(/"/g, '&quot;')}" />`);
     html = html.replace(/<meta\s+name="twitter:image"\s+content="[\s\S]*?"\s*\/?>/i, `<meta name="twitter:image" content="${pageOgImage}" />`);
 
+    // Replace Hreflang
+    html = html.replace(/<link\s+rel="alternate"\s+hreflang="en-us"\s+href="[\s\S]*?"\s*\/?>/i, `<link rel="alternate" hreflang="en-us" href="${fullCanonical}" />`);
+    html = html.replace(/<link\s+rel="alternate"\s+hreflang="x-default"\s+href="[\s\S]*?"\s*\/?>/i, `<link rel="alternate" hreflang="x-default" href="${fullCanonical}" />`);
+
     // Inject JSON-LD if route has custom jsonLd
     if (meta.jsonLd) {
       const jsonLdScript = `\n  <script type="application/ld+json" data-dynamic-seo="true">\n  ${JSON.stringify(meta.jsonLd, null, 2)}\n  </script>\n`;
