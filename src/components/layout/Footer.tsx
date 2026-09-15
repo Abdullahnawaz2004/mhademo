@@ -85,6 +85,7 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
           <div>
             <span className="font-mono text-xs text-amber-fire font-bold tracking-widest block mb-6 uppercase">TACTICAL GEAR &amp; VESTS</span>
             <ul className="space-y-3 font-mono text-xs text-steel-gray font-light tracking-widest">
+              <li><Link to="/tactical-vests" className="hover:text-amber-fire transition-colors uppercase">TACTICAL VESTS CATALOG</Link></li>
               <li><Link to="/military-tactical-vest" className="hover:text-amber-fire transition-colors uppercase">MILITARY TACTICAL VEST</Link></li>
               <li><Link to="/low-profile-plate-carrier" className="hover:text-amber-fire transition-colors uppercase">LOW PROFILE PLATE CARRIER</Link></li>
               <li><Link to="/tactical-plates-guide" className="hover:text-amber-fire transition-colors uppercase">TACTICAL PLATES GUIDE</Link></li>
@@ -106,6 +107,7 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
               <li><Link to="/tactical-gear-wholesale" className="hover:text-amber-fire transition-colors uppercase">TACTICAL GEAR WHOLESALE</Link></li>
               <li><Link to="/tactical-gear-exporter" className="hover:text-amber-fire transition-colors uppercase">TACTICAL GEAR EXPORTER</Link></li>
               <li><Link to="/oem" className="hover:text-amber-fire transition-colors uppercase">OEM TACTICAL GEAR PRODUCTION</Link></li>
+              <li><Link to="/ems" className="hover:text-amber-fire transition-colors uppercase">EMS &amp; PARAMEDIC GEAR</Link></li>
             </ul>
           </div>
         </div>
