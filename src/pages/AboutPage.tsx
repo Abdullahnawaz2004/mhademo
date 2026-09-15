@@ -18,7 +18,7 @@ export const AboutPage = () => {
     title: 'About MHA Industry | 30+ Years Tactical Gear Manufacturing Legacy',
     description: 'Founded in 1990, MHA Industry is a Sialkot-based tactical gear manufacturer with over 30 years of experience. Trusted by defense forces, law enforcement, and EMS professionals in 30+ countries worldwide.',
     keywords: 'about MHA Industry, tactical gear manufacturer history, Sialkot Pakistan manufacturer, Muhammad Hammad Arif, military gear company, defense equipment manufacturer, 30 years tactical manufacturing, EMS gear company, law enforcement equipment maker',
-    canonical: 'https://mhaindustry.com/about',
+    canonical: 'https://www.mhaindustry.com/about',
     ogImage: '/hero-2.webp',
 
     jsonLd: [
@@ -30,17 +30,17 @@ export const AboutPage = () => {
         "provider": {
           "@type": "Organization",
           "name": "MHA Industry Tactical Gear Manufacturer",
-          "url": "https://mhaindustry.com"
+          "url": "https://www.mhaindustry.com"
         },
         "areaServed": "Worldwide",
-        "url": "https://mhaindustry.com/about"
+        "url": "https://www.mhaindustry.com/about"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "About", "item": "https://mhaindustry.com/about" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "About", "item": "https://www.mhaindustry.com/about" }
         ]
       }
     ],

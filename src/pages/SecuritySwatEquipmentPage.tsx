@@ -16,7 +16,7 @@ export const SecuritySwatEquipmentPage = () => {
     title: 'Security Vest & SWAT Gear Manufacturer | Tactical Equipment Supplier',
     description: 'Direct factory security vest manufacturer and high-risk SWAT gear supplier. Custom law enforcement equipment, tactical entry gear, and bulk OEM supply.',
     keywords: 'security vest, swat gear, security vest manufacturer, swat gear manufacturer, law enforcement equipment, tactical entry vest, police gear supplier, high risk tactical gear',
-    canonical: 'https://mhaindustry.com/security-tactical-equipment-manufacturer',
+    canonical: 'https://www.mhaindustry.com/security-tactical-equipment-manufacturer',
     ogImage: '/c-888.webp',
     jsonLd: [
       {
@@ -27,8 +27,8 @@ export const SecuritySwatEquipmentPage = () => {
         "provider": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "url": "https://mhaindustry.com",
-          "logo": "https://mhaindustry.com/logo.webp",
+          "url": "https://www.mhaindustry.com",
+          "logo": "https://www.mhaindustry.com/logo.webp",
           "address": {
             "@type": "PostalAddress",
             "addressLocality": "Sialkot",
@@ -43,9 +43,9 @@ export const SecuritySwatEquipmentPage = () => {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Gear Manufacturer", "item": "https://mhaindustry.com/tactical-gear-manufacturer" },
-          { "@type": "ListItem", "position": 3, "name": "Security & SWAT Equipment", "item": "https://mhaindustry.com/security-tactical-equipment-manufacturer" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Gear Manufacturer", "item": "https://www.mhaindustry.com/tactical-gear-manufacturer" },
+          { "@type": "ListItem", "position": 3, "name": "Security & SWAT Equipment", "item": "https://www.mhaindustry.com/security-tactical-equipment-manufacturer" }
         ]
       },
       {

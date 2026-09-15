@@ -17,7 +17,7 @@ export const TacticalGearManufacturerPage = () => {
     title: 'Tactical Gear Manufacturer | Custom Military Equipment Supplier',
     description: 'Premier tactical gear manufacturer supplying high-performance tactical gears, military equipment, plate carriers, combat bags, and B2B OEM manufacturing.',
     keywords: 'tactical gears, tactical gear manufacturer, military equipment supplier, tactical gear factory, custom tactical gear, OEM tactical gear manufacturer, tactical equipment manufacturer Sialkot',
-    canonical: 'https://mhaindustry.com/tactical-gear-manufacturer',
+    canonical: 'https://www.mhaindustry.com/tactical-gear-manufacturer',
     ogImage: '/hero-1.webp',
     jsonLd: [
       {
@@ -28,8 +28,8 @@ export const TacticalGearManufacturerPage = () => {
         "provider": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "url": "https://mhaindustry.com",
-          "logo": "https://mhaindustry.com/logo.webp",
+          "url": "https://www.mhaindustry.com",
+          "logo": "https://www.mhaindustry.com/logo.webp",
           "address": {
             "@type": "PostalAddress",
             "addressLocality": "Sialkot",
@@ -44,8 +44,8 @@ export const TacticalGearManufacturerPage = () => {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Gear Manufacturer", "item": "https://mhaindustry.com/tactical-gear-manufacturer" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Gear Manufacturer", "item": "https://www.mhaindustry.com/tactical-gear-manufacturer" }
         ]
       },
       {

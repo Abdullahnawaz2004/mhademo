@@ -16,23 +16,23 @@ export const TacticalRangeBagPage = () => {
     title: 'Tactical Range Bag | Firearm Storage & Shooting Gear Organizer | MHA Industry',
     description: 'Explore tactical range bag platforms engineered for firearm transport, ammunition organization, magazine storage, and field shooting sessions. Built with reinforced 1000D Cordura.',
     keywords: 'tactical range bag, range bag, shooting gear bag, pistol range bag, ammo bag, tactical shooting bag, firearm transport bag',
-    canonical: 'https://mhaindustry.com/tactical-range-bag',
+    canonical: 'https://www.mhaindustry.com/tactical-range-bag',
     ogImage: '/duffel-bag.webp',
     jsonLd: [
       {
         "@context": "https://schema.org",
         "@type": "ItemPage",
         "name": "Tactical Range Bag & Shooting Equipment Carriage System",
-        "url": "https://mhaindustry.com/tactical-range-bag",
-        "image": "https://mhaindustry.com/duffel-bag.webp",
+        "url": "https://www.mhaindustry.com/tactical-range-bag",
+        "image": "https://www.mhaindustry.com/duffel-bag.webp",
         "description": "Heavy-duty tactical range bag designed with padded firearm compartments, dedicated magazine retention slots, fold-down cleaning mat workstations, and reinforced base panels.",
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "url": "https://mhaindustry.com",
+          "url": "https://www.mhaindustry.com",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://mhaindustry.com/logo.webp"
+            "url": "https://www.mhaindustry.com/logo.webp"
           }
         }
       },
@@ -40,10 +40,10 @@ export const TacticalRangeBagPage = () => {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Gear", "item": "https://mhaindustry.com/products" },
-          { "@type": "ListItem", "position": 3, "name": "Tactical Bags", "item": "https://mhaindustry.com/tactical-bag" },
-          { "@type": "ListItem", "position": 4, "name": "Tactical Range Bag", "item": "https://mhaindustry.com/tactical-range-bag" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Gear", "item": "https://www.mhaindustry.com/products" },
+          { "@type": "ListItem", "position": 3, "name": "Tactical Bags", "item": "https://www.mhaindustry.com/tactical-bag" },
+          { "@type": "ListItem", "position": 4, "name": "Tactical Range Bag", "item": "https://www.mhaindustry.com/tactical-range-bag" }
         ]
       },
       {

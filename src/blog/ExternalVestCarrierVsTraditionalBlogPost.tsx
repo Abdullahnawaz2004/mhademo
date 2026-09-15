@@ -10,7 +10,7 @@ export const ExternalVestCarrierVsTraditionalBlogPost = () => {
     title: 'External Vest Carrier vs Traditional Tactical Vest | MHA',
     description: 'Compare external vest carrier and outer vest carrier systems with traditional tactical vests. Learn how duty ergonomics, weight relief, and safety differ.',
     keywords: 'external vest carrier, outer vest carrier, traditional tactical vest, police duty vest, tactical armor carrier, tactical gear guide, load bearing vest',
-    canonical: 'https://mhaindustry.com/blog/external-vest-carrier-vs-traditional-tactical-vest',
+    canonical: 'https://www.mhaindustry.com/blog/external-vest-carrier-vs-traditional-tactical-vest',
     ogImage: '/police.webp',
     jsonLd: [
       {
@@ -18,22 +18,22 @@ export const ExternalVestCarrierVsTraditionalBlogPost = () => {
         "@type": "Article",
         "headline": "External Vest Carrier vs Traditional Tactical Vest",
         "description": "In-depth comparison between modern external vest carrier platforms and traditional tactical vests for law enforcement and defense operators.",
-        "image": "https://mhaindustry.com/police.webp",
+        "image": "https://www.mhaindustry.com/police.webp",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Advisory" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://mhaindustry.com/blog/external-vest-carrier-vs-traditional-tactical-vest"
+        "mainEntityOfPage": "https://www.mhaindustry.com/blog/external-vest-carrier-vs-traditional-tactical-vest"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Gear Guides", "item": "https://mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "External Vest Carrier vs Traditional Tactical Vest", "item": "https://mhaindustry.com/blog/external-vest-carrier-vs-traditional-tactical-vest" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Gear Guides", "item": "https://www.mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "External Vest Carrier vs Traditional Tactical Vest", "item": "https://www.mhaindustry.com/blog/external-vest-carrier-vs-traditional-tactical-vest" }
         ]
       },
       {

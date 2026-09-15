@@ -200,7 +200,7 @@ export const ProductsPage = () => {
       'private label tactical gear manufacturing',
       'tactical gear factory Sialkot'
     ].join(', '),
-    canonical: 'https://mhaindustry.com/products',
+    canonical: 'https://www.mhaindustry.com/products',
     ogImage: '/hero-1.webp',
     noIndex: isFilteringActive, // Prevent indexing thousands of filter combinations
     jsonLd: [
@@ -209,12 +209,12 @@ export const ProductsPage = () => {
         "@type": "CollectionPage",
         "name": "Tactical Gear & Military Equipment Manufacturer Catalog",
         "description": "Comprehensive B2B manufacturing catalog of tactical body armor carriers, modular combat vests, tactical backpacks, trauma IFAKs, and duty accessories manufactured by MHA Industry.",
-        "url": "https://mhaindustry.com/products",
+        "url": "https://www.mhaindustry.com/products",
         "provider": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "url": "https://mhaindustry.com",
-          "logo": "https://mhaindustry.com/logo.png",
+          "url": "https://www.mhaindustry.com",
+          "logo": "https://www.mhaindustry.com/logo.png",
           "address": {
             "@type": "PostalAddress",
             "addressLocality": "Sialkot",
@@ -231,7 +231,7 @@ export const ProductsPage = () => {
         "provider": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "url": "https://mhaindustry.com"
+          "url": "https://www.mhaindustry.com"
         },
         "areaServed": "Worldwide",
         "description": "Contract manufacturing, OEM/ODM development, private labeling, and bulk production of tactical backpacks, ballistic plate carriers, and military gear in Sialkot, Pakistan."
@@ -240,8 +240,8 @@ export const ProductsPage = () => {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://mhaindustry.com/products" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.mhaindustry.com/products" }
         ]
       },
       {
@@ -253,8 +253,8 @@ export const ProductsPage = () => {
           "@type": "ListItem",
           "position": index + 1,
           "name": prod.name,
-          "url": `https://mhaindustry.com/product/${prod.id}`,
-          "image": `https://mhaindustry.com${prod.img}`,
+          "url": `https://www.mhaindustry.com/product/${prod.id}`,
+          "image": `https://www.mhaindustry.com${prod.img}`,
           "description": prod.shortDesc
         }))
       }

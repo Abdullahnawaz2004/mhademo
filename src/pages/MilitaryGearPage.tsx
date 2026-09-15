@@ -18,7 +18,7 @@ export const MilitaryGearPage = () => {
     title: 'Military Gear Manufacturer | Custom Military Equipment Supplier | MHA Industry',
     description: 'MHA Industry is a direct military gear manufacturer based in Sialkot, Pakistan. We produce military uniforms, tactical vests, plate carriers, assault backpacks, MOLLE pouches, and military medical gear for defense contractors, militaries, and global military equipment suppliers.',
     keywords: 'military gear manufacturer, military equipment manufacturer, military gear supplier, military uniform manufacturer, military tactical gear manufacturer, custom military gear, military vest manufacturer, military backpack manufacturer, military pouch manufacturer, military OEM manufacturer, military gear wholesale, military equipment supplier, defense gear manufacturer, ballistic gear manufacturer, military gear exporter',
-    canonical: 'https://mhaindustry.com/military-gear-manufacturer',
+    canonical: 'https://www.mhaindustry.com/military-gear-manufacturer',
     ogImage: '/hero-1.webp',
   
     jsonLd: [
@@ -30,17 +30,17 @@ export const MilitaryGearPage = () => {
         "provider": {
           "@type": "Organization",
           "name": "MHA Industry Tactical Gear Manufacturer",
-          "url": "https://mhaindustry.com"
+          "url": "https://www.mhaindustry.com"
         },
         "areaServed": "Worldwide",
-        "url": "https://mhaindustry.com/military-gear-manufacturer"
+        "url": "https://www.mhaindustry.com/military-gear-manufacturer"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "MilitaryGear", "item": "https://mhaindustry.com/military-gear-manufacturer" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "MilitaryGear", "item": "https://www.mhaindustry.com/military-gear-manufacturer" }
         ]
       }
     ],

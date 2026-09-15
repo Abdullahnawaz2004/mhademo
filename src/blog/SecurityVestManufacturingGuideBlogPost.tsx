@@ -10,7 +10,7 @@ export const SecurityVestManufacturingGuideBlogPost = () => {
     title: 'Security Vest Manufacturing Guide | MHA Industry',
     description: 'Comprehensive manufacturer guide to security vest manufacturing. Learn about high-vis fabrics, stab protection carriers, and private label guard equipment.',
     keywords: 'security vest, security vest manufacturer, security guard vest, high visibility security vest, stab resistant vest carrier, custom security vest, tactical security equipment',
-    canonical: 'https://mhaindustry.com/blog/security-vest-manufacturing-guide',
+    canonical: 'https://www.mhaindustry.com/blog/security-vest-manufacturing-guide',
     ogImage: '/c-888.webp',
     jsonLd: [
       {
@@ -18,22 +18,22 @@ export const SecurityVestManufacturingGuideBlogPost = () => {
         "@type": "Article",
         "headline": "Security Vest Manufacturing Guide: Fabrics, High-Vis Standards & Guard Equipment",
         "description": "In-depth industrial guide detailing security vest manufacturing standards, reflective certification, body camera integrations, and private label guard apparel.",
-        "image": "https://mhaindustry.com/c-888.webp",
+        "image": "https://www.mhaindustry.com/c-888.webp",
         "author": { "@type": "Organization", "name": "MHA Industry" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://mhaindustry.com/blog/security-vest-manufacturing-guide"
+        "mainEntityOfPage": "https://www.mhaindustry.com/blog/security-vest-manufacturing-guide"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Security Vest Manufacturing Guide", "item": "https://mhaindustry.com/blog/security-vest-manufacturing-guide" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Security Vest Manufacturing Guide", "item": "https://www.mhaindustry.com/blog/security-vest-manufacturing-guide" }
         ]
       },
       {

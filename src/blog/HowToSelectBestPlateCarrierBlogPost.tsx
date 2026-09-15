@@ -10,7 +10,7 @@ export const HowToSelectBestPlateCarrierBlogPost = () => {
     title: 'How To Select The Best Plate Carrier | MHA Industry',
     description: 'Educational guide on how to select the best plate carrier. Discover ballistic plate cuts, weight distribution, cummerbund rigidity, and materials.',
     keywords: 'best plate carrier, how to select the best plate carrier, plate carrier guide, tactical plate carrier, armor carrier selection, plate carrier manufacturer',
-    canonical: 'https://mhaindustry.com/blog/how-to-select-best-plate-carrier',
+    canonical: 'https://www.mhaindustry.com/blog/how-to-select-best-plate-carrier',
     ogImage: '/pp-12-.webp',
     jsonLd: [
       {
@@ -18,22 +18,22 @@ export const HowToSelectBestPlateCarrierBlogPost = () => {
         "@type": "Article",
         "headline": "How To Select The Best Plate Carrier: Educational Buyer's Guide to Armor Carriers",
         "description": "Comprehensive educational analysis examining ballistic plate sizing, cut ergonomics, cummerbund stabilization, and textile durability when selecting the best plate carrier.",
-        "image": "https://mhaindustry.com/pp-12-.webp",
+        "image": "https://www.mhaindustry.com/pp-12-.webp",
         "author": { "@type": "Organization", "name": "MHA Industry" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://mhaindustry.com/blog/how-to-select-best-plate-carrier"
+        "mainEntityOfPage": "https://www.mhaindustry.com/blog/how-to-select-best-plate-carrier"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Select Best Plate Carrier", "item": "https://mhaindustry.com/blog/how-to-select-best-plate-carrier" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Select Best Plate Carrier", "item": "https://www.mhaindustry.com/blog/how-to-select-best-plate-carrier" }
         ]
       },
       {

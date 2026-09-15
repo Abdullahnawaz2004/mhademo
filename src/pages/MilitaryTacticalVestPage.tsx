@@ -15,20 +15,20 @@ export const MilitaryTacticalVestPage = () => {
     title: 'Military Tactical Vest | Professional Tactical Gear',
     description: 'Explore military tactical vest platforms, load bearing vest systems, external vest carrier designs, and outer vest carrier options for professional duty.',
     keywords: 'military tactical vest, load bearing vest, external vest carrier, outer vest carrier, tactical vest, tactical gear, military gear, police duty vest',
-    canonical: 'https://mhaindustry.com/military-tactical-vest',
+    canonical: 'https://www.mhaindustry.com/military-tactical-vest',
     ogImage: '/police.webp',
     jsonLd: [
       {
         "@context": "https://schema.org",
         "@type": "Product",
         "name": "Military Tactical Vest For Professional Use",
-        "image": "https://mhaindustry.com/police.webp",
+        "image": "https://www.mhaindustry.com/police.webp",
         "description": "Professional-grade military tactical vest featuring load bearing vest configurations, external vest carrier designs, and outer vest carrier systems for defense and law enforcement.",
         "brand": { "@type": "Brand", "name": "MHA Industry" },
         "manufacturer": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "url": "https://mhaindustry.com"
+          "url": "https://www.mhaindustry.com"
         },
         "offers": {
           "@type": "Offer",
@@ -36,7 +36,7 @@ export const MilitaryTacticalVestPage = () => {
           "priceCurrency": "USD",
           "priceValidUntil": "2028-12-31",
           "availability": "https://schema.org/InStock",
-          "url": "https://mhaindustry.com/military-tactical-vest",
+          "url": "https://www.mhaindustry.com/military-tactical-vest",
           "seller": { "@type": "Organization", "name": "MHA Industry" }
         },
         "aggregateRating": {
@@ -51,9 +51,9 @@ export const MilitaryTacticalVestPage = () => {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Gear", "item": "https://mhaindustry.com/products" },
-          { "@type": "ListItem", "position": 3, "name": "Military Tactical Vest", "item": "https://mhaindustry.com/military-tactical-vest" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Gear", "item": "https://www.mhaindustry.com/products" },
+          { "@type": "ListItem", "position": 3, "name": "Military Tactical Vest", "item": "https://www.mhaindustry.com/military-tactical-vest" }
         ]
       },
       {

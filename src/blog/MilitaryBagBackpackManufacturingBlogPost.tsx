@@ -41,7 +41,7 @@ export const MilitaryBagBackpackManufacturingBlogPost = () => {
       'military equipment bag manufacturer',
       'combat bag manufacturer'
     ].join(', '),
-    canonical: 'https://mhaindustry.com/blog/military-bag-tactical-backpack-manufacturing',
+    canonical: 'https://www.mhaindustry.com/blog/military-bag-tactical-backpack-manufacturing',
     ogImage: '/backpack.webp',
     jsonLd: [
       {
@@ -49,29 +49,29 @@ export const MilitaryBagBackpackManufacturingBlogPost = () => {
         "@type": "Article",
         "headline": "Military Bag & Tactical Backpack Manufacturing: OEM Guide to Materials, MOLLE Systems & Custom Branding",
         "description": "Comprehensive OEM manufacturing guide for military bags and tactical backpacks.",
-        "image": "https://mhaindustry.com/backpack.webp",
+        "image": "https://www.mhaindustry.com/backpack.webp",
         "datePublished": "2026-09-01",
         "dateModified": "2026-09-01",
         "author": {
           "@type": "Organization",
           "name": "MHA Industry Tactical Gear Manufacturer",
-          "url": "https://mhaindustry.com"
+          "url": "https://www.mhaindustry.com"
         },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://mhaindustry.com/blog/military-bag-tactical-backpack-manufacturing",
+        "mainEntityOfPage": "https://www.mhaindustry.com/blog/military-bag-tactical-backpack-manufacturing",
         "keywords": "military bag manufacturer, tactical backpack manufacturer, OEM military bag, MOLLE backpack manufacturer, tactical bag OEM supplier"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Military Bag & Tactical Backpack Manufacturing", "item": "https://mhaindustry.com/blog/military-bag-tactical-backpack-manufacturing" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Military Bag & Tactical Backpack Manufacturing", "item": "https://www.mhaindustry.com/blog/military-bag-tactical-backpack-manufacturing" }
         ]
       },
       {

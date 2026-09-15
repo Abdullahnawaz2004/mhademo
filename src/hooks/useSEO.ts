@@ -43,17 +43,32 @@ export const useSEO = ({ title, description, keywords, ogImage = '/hero-1.webp',
     setMeta('meta[name="twitter:image"]', 'content', ogImage);
 
     // Canonical (default to clean current URL if not explicitly provided, strictly ensuring preferred www domain)
-    let rawOrigin = typeof window !== 'undefined' ? window.location.origin : 'https://www.mhaindustry.com';
-    if (rawOrigin.includes('mhaindustry.com') && !rawOrigin.includes('www.mhaindustry.com')) {
-      rawOrigin = rawOrigin.replace('mhaindustry.com', 'www.mhaindustry.com');
+    const baseDomain = 'https://www.mhaindustry.com';
+    let targetUrl = canonical;
+    if (!targetUrl) {
+      const rawPath = typeof window !== 'undefined' ? window.location.pathname : '/';
+      targetUrl = baseDomain + rawPath;
     }
-    let activeCanonical = canonical
-      ? canonical.replace('https://mhaindustry.com', 'https://www.mhaindustry.com')
-      : (rawOrigin + window.location.pathname);
 
-    if (activeCanonical === 'https://www.mhaindustry.com') {
-      activeCanonical = 'https://www.mhaindustry.com/';
+    if (targetUrl.startsWith('https://www.mhaindustry.com')) {
+      targetUrl = targetUrl.replace('https://www.mhaindustry.com', baseDomain);
+    } else if (targetUrl.startsWith('http://mhaindustry.com')) {
+      targetUrl = targetUrl.replace('http://mhaindustry.com', baseDomain);
+    } else if (targetUrl.startsWith('http://www.mhaindustry.com')) {
+      targetUrl = targetUrl.replace('http://www.mhaindustry.com', baseDomain);
+    } else if (!targetUrl.startsWith('http')) {
+      targetUrl = baseDomain + (targetUrl.startsWith('/') ? targetUrl : '/' + targetUrl);
     }
+
+    // Clean trailing slashes: Homepage stays 'https://www.mhaindustry.com/', subpages must NOT end with a trailing slash
+    let urlPath = targetUrl.replace(baseDomain, '');
+    if (urlPath.length > 1 && urlPath.endsWith('/')) {
+      urlPath = urlPath.replace(/\/+$/, '');
+    }
+    if (urlPath === '' || urlPath === '/') {
+      urlPath = '/';
+    }
+    let activeCanonical = baseDomain + urlPath;
 
     let link = document.querySelector('link[rel="canonical"]') as HTMLLinkElement | null;
     if (!link) { 

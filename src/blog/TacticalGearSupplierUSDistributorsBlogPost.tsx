@@ -18,7 +18,7 @@ export const TacticalGearSupplierUSDistributorsBlogPost = () => {
     title: 'Tactical Gear Supplier for U.S. Distributors | MHA Industry',
     description: 'A complete guide for U.S. tactical gear distributors on finding and qualifying a factory-direct tactical gear supplier — covering product range, wholesale pricing, lead times, compliance, private labeling, and long-term supply partnerships.',
     keywords: 'tactical gear supplier USA distributors, tactical gear wholesale supplier, factory direct tactical gear, tactical gear distributor USA, wholesale tactical gear supplier, tactical gear bulk supplier, military gear supplier USA, law enforcement gear supplier USA',
-    canonical: 'https://mhaindustry.com/blog/tactical-gear-supplier-for-us-distributors',
+    canonical: 'https://www.mhaindustry.com/blog/tactical-gear-supplier-for-us-distributors',
     ogImage: '/backpack.webp',
   
     jsonLd: [
@@ -27,22 +27,22 @@ export const TacticalGearSupplierUSDistributorsBlogPost = () => {
         "@type": "Article",
         "headline": "Tactical Gear Supplier for U.S. Distributors | MHA Industry",
         "description": "A complete guide for U.S. tactical gear distributors on finding and qualifying a factory-direct tactical gear supplier — covering product range, wholesale pricing, lead times, compliance, private labeling, and long-term supply partnerships.",
-        "image": "https://mhaindustry.com/backpack.webp",
+        "image": "https://www.mhaindustry.com/backpack.webp",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Gear Manufacturer" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://mhaindustry.com/blog/tactical-gear-supplier-for-us-distributors"
+        "mainEntityOfPage": "https://www.mhaindustry.com/blog/tactical-gear-supplier-for-us-distributors"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Tactical Gear Supplier for U.S. Distributors | MHA Industry", "item": "https://mhaindustry.com/blog/tactical-gear-supplier-for-us-distributors" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://www.mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Tactical Gear Supplier for U.S. Distributors | MHA Industry", "item": "https://www.mhaindustry.com/blog/tactical-gear-supplier-for-us-distributors" }
         ]
       }
     ],

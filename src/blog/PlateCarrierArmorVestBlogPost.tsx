@@ -10,7 +10,7 @@ export const PlateCarrierArmorVestBlogPost = () => {
     title: 'Plate Carrier & Ballistic Armor Vest Manufacturing Guide | MHA Industry',
     description: 'Comprehensive manufacturing guide for tactical plate carriers and SWAT body armor vests — covering ESAPI plate pocket sizing, 3D ventilation mesh, ROC quick-release hardware, 1000D CORDURA, and OEM sourcing for defense brands.',
     keywords: 'plate carrier manufacturer, tactical vest manufacturer, ballistic carrier supplier, NIJ 0101.06 plate carrier OEM, custom tactical vest manufacturer, body armor carrier factory, law enforcement vest manufacturer, SWAT plate carrier, military vest supplier',
-    canonical: 'https://mhaindustry.com/blog/plate-carrier-manufacturing-armor-vest-guide',
+    canonical: 'https://www.mhaindustry.com/blog/plate-carrier-manufacturing-armor-vest-guide',
     ogImage: '/police.webp',
 
     jsonLd: [
@@ -19,22 +19,22 @@ export const PlateCarrierArmorVestBlogPost = () => {
         "@type": "Article",
         "headline": "Plate Carrier Manufacturing & Ballistic Armor Vest Supplier Guide: Materials, Quick-Release Hardware & OEM Sourcing",
         "description": "Comprehensive manufacturing guide for tactical plate carriers and SWAT body armor vests — covering ESAPI plate pocket sizing, 3D ventilation mesh, ROC quick-release hardware, 1000D CORDURA, and OEM sourcing for defense brands.",
-        "image": "https://mhaindustry.com/police.webp",
+        "image": "https://www.mhaindustry.com/police.webp",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Gear Manufacturer" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://mhaindustry.com/blog/plate-carrier-manufacturing-armor-vest-guide"
+        "mainEntityOfPage": "https://www.mhaindustry.com/blog/plate-carrier-manufacturing-armor-vest-guide"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Plate Carrier & Ballistic Vest Manufacturing Guide", "item": "https://mhaindustry.com/blog/plate-carrier-manufacturing-armor-vest-guide" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://www.mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Plate Carrier & Ballistic Vest Manufacturing Guide", "item": "https://www.mhaindustry.com/blog/plate-carrier-manufacturing-armor-vest-guide" }
         ]
       }
     ],

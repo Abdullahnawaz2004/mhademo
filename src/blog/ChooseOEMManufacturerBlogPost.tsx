@@ -18,7 +18,7 @@ export const ChooseOEMManufacturerBlogPost = () => {
     title: 'How to Choose the Right OEM Manufacturer for Your Tactical Gear Brand | MHA Industry',
     description: 'A comprehensive guide for tactical brands, defense contractors, and distributors on evaluating OEM tactical gear manufacturers — covering 1000D CORDURA sourcing, MOLLE precision, MOQs, quality control, R&D sampling, and export compliance.',
     keywords: 'tactical gear, tactical gears, choose OEM tactical gear manufacturer, tactical gear manufacturer, private label tactical gear, OEM tactical equipment, military gear OEM, tactical backpack manufacturer, plate carrier manufacturer, custom tactical gear, CORDURA tactical manufacturer, law enforcement gear supplier, tactical gear exporter, defense equipment manufacturer, Sialkot tactical gear, OEM gear supplier, tactical gear factory',
-    canonical: 'https://mhaindustry.com/blog/choose-right-oem-tactical-gear-manufacturer',
+    canonical: 'https://www.mhaindustry.com/blog/choose-right-oem-tactical-gear-manufacturer',
     ogImage: '/pp-2.jpeg',
   
     jsonLd: [
@@ -27,22 +27,22 @@ export const ChooseOEMManufacturerBlogPost = () => {
         "@type": "Article",
         "headline": "How to Choose the Right OEM Manufacturer for Your Tactical Gear Brand | MHA Industry",
         "description": "A comprehensive guide for tactical brands, defense contractors, and distributors on evaluating OEM tactical gear manufacturers — covering 1000D CORDURA sourcing, MOLLE precision, MOQs, quality control, R&D sampling, and export compliance.",
-        "image": "https://mhaindustry.com/pp-2.jpeg",
+        "image": "https://www.mhaindustry.com/pp-2.jpeg",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Gear Manufacturer" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://mhaindustry.com/blog/choose-right-oem-tactical-gear-manufacturer"
+        "mainEntityOfPage": "https://www.mhaindustry.com/blog/choose-right-oem-tactical-gear-manufacturer"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "How to Choose the Right OEM Manufacturer for Your Tactical Gear Brand | MHA Industry", "item": "https://mhaindustry.com/blog/choose-right-oem-tactical-gear-manufacturer" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://www.mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "How to Choose the Right OEM Manufacturer for Your Tactical Gear Brand | MHA Industry", "item": "https://www.mhaindustry.com/blog/choose-right-oem-tactical-gear-manufacturer" }
         ]
       }
     ],

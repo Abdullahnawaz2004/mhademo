@@ -10,7 +10,7 @@ export const ChoosingTacticalGearManufacturersBlogPost = () => {
     title: 'Guide To Choosing Tactical Gear Manufacturers | MHA Industry',
     description: 'Expert manufacturer guide on choosing tactical gear manufacturers for commercial brands and defense contractors sourcing professional tactical gears.',
     keywords: 'tactical gears, tactical gear manufacturer, professional tactical gear, custom tactical gear factory, OEM tactical gear supplier, tactical gear sourcing guide',
-    canonical: 'https://mhaindustry.com/blog/choosing-tactical-gear-manufacturers',
+    canonical: 'https://www.mhaindustry.com/blog/choosing-tactical-gear-manufacturers',
     ogImage: '/hero-1.webp',
     jsonLd: [
       {
@@ -18,22 +18,22 @@ export const ChoosingTacticalGearManufacturersBlogPost = () => {
         "@type": "Article",
         "headline": "Complete Guide To Choosing Tactical Gear Manufacturers",
         "description": "Essential criteria and technical benchmarks for selecting direct factory tactical gear manufacturers to produce combat-ready tactical gears.",
-        "image": "https://mhaindustry.com/hero-1.webp",
+        "image": "https://www.mhaindustry.com/hero-1.webp",
         "author": { "@type": "Organization", "name": "MHA Industry" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://mhaindustry.com/blog/choosing-tactical-gear-manufacturers"
+        "mainEntityOfPage": "https://www.mhaindustry.com/blog/choosing-tactical-gear-manufacturers"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Choosing Tactical Gear Manufacturers", "item": "https://mhaindustry.com/blog/choosing-tactical-gear-manufacturers" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Choosing Tactical Gear Manufacturers", "item": "https://www.mhaindustry.com/blog/choosing-tactical-gear-manufacturers" }
         ]
       },
       {
