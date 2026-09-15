@@ -63,19 +63,8 @@ export const useSEO = ({ title, description, keywords, ogImage = '/hero-1.webp',
     }
     link.href = activeCanonical;
 
-    // Sync hreflang tags to active canonical URL to eliminate conflicts
-    const setHreflang = (lang: string, href: string) => {
-      let hLink = document.querySelector(`link[rel="alternate"][hreflang="${lang}"]`) as HTMLLinkElement | null;
-      if (!hLink) {
-        hLink = document.createElement('link');
-        hLink.rel = 'alternate';
-        hLink.setAttribute('hreflang', lang);
-        document.head.appendChild(hLink);
-      }
-      hLink.href = href;
-    };
-    setHreflang('en-us', activeCanonical);
-    setHreflang('x-default', activeCanonical);
+    // Remove any leftover hreflang tags from DOM to prevent conflicts
+    document.querySelectorAll('link[rel="alternate"][hreflang]').forEach(el => el.remove());
 
     // Dynamic JSON-LD injection (reuses pre-rendered tag if present to avoid duplicate schema items)
     let jsonLdScript = document.querySelector('script[data-dynamic-seo="true"]') as HTMLScriptElement | null;
