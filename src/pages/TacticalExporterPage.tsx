@@ -18,7 +18,7 @@ export const TacticalExporterPage = () => {
     title: 'Tactical Gear Exporter | Military & Tactical Equipment Export from Pakistan | MHA Industry',
     description: 'MHA Industry is a leading tactical gear exporter based in Sialkot, Pakistan — exporting tactical vests, military uniforms, police gear, MOLLE systems, and EMS equipment to USA, Europe, Middle East, and global markets. Full export documentation, freight coordination, and customs support.',
     keywords: 'tactical gear exporter, tactical equipment exporter, military gear exporter, tactical gear export Pakistan, Sialkot tactical gear exporter, military equipment exporter, police gear exporter, tactical vest exporter, tactical backpack exporter, MOLLE gear exporter, tactical gear export USA, tactical gear supplier exporter, military gear export, law enforcement gear exporter, tactical equipment export',
-    canonical: 'https://www.mhaindustry.com/tactical-gear-exporter',
+    canonical: 'https://mhaindustry.com/tactical-gear-exporter',
     ogImage: '/hero-1.webp',
   
     jsonLd: [
@@ -30,17 +30,17 @@ export const TacticalExporterPage = () => {
         "provider": {
           "@type": "Organization",
           "name": "MHA Industry Tactical Gear Manufacturer",
-          "url": "https://www.mhaindustry.com"
+          "url": "https://mhaindustry.com"
         },
         "areaServed": "Worldwide",
-        "url": "https://www.mhaindustry.com/tactical-gear-exporter"
+        "url": "https://mhaindustry.com/tactical-gear-exporter"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "TacticalExporter", "item": "https://www.mhaindustry.com/tactical-gear-exporter" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "TacticalExporter", "item": "https://mhaindustry.com/tactical-gear-exporter" }
         ]
       }
     ],

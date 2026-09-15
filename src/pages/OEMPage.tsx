@@ -18,7 +18,7 @@ export const OEMPage = () => {
     title: 'Tactical Gear OEM Manufacturer & Private Label Custom Manufacturing USA | MHA Industry',
     description: 'Premier tactical gear OEM manufacturer, private label tactical gear provider, and custom tactical gear manufacturer for tactical gear manufacturer USA clients, commercial brands, defense contractors, and law enforcement distributors.',
     keywords: 'tactical gear manufacturer, tactical gear OEM manufacturer, private label tactical gear, custom tactical gear manufacturer, tactical gear manufacturer USA, tactical gear supplier USA, tactical equipment supplier, custom tactical backpack manufacturer, tactical vest manufacturer, MOLLE pouch manufacturer, military uniform manufacturer, police gear manufacturer, tactical gear wholesale USA',
-    canonical: 'https://www.mhaindustry.com/oem',
+    canonical: 'https://mhaindustry.com/oem',
     ogImage: '/h-4.webp',
   
     jsonLd: [
@@ -30,17 +30,17 @@ export const OEMPage = () => {
         "provider": {
           "@type": "Organization",
           "name": "MHA Industry Tactical Gear Manufacturer",
-          "url": "https://www.mhaindustry.com"
+          "url": "https://mhaindustry.com"
         },
         "areaServed": "Worldwide",
-        "url": "https://www.mhaindustry.com/oem"
+        "url": "https://mhaindustry.com/oem"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "OEM", "item": "https://www.mhaindustry.com/oem" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "OEM", "item": "https://mhaindustry.com/oem" }
         ]
       }
     ],

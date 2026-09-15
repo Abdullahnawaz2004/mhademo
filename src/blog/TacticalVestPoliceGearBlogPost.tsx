@@ -16,7 +16,7 @@ export const TacticalVestPoliceGearBlogPost = () => {
     title: 'Engineering Ballistic Plate Carriers & SWAT Vests: Standards for Law Enforcement Gear Manufacturers | MHA Industry',
     description: 'Technical analysis from a certified tactical vest manufacturer and police gear manufacturer on designing heavy-duty SWAT duty vests and law enforcement equipment.',
     keywords: 'tactical vest manufacturer, police gear manufacturer, law enforcement gear manufacturer, tactical equipment supplier, custom tactical gear manufacturer',
-    canonical: 'https://www.mhaindustry.com/blog/tactical-vest-police-gear-manufacturing',
+    canonical: 'https://mhaindustry.com/blog/tactical-vest-police-gear-manufacturing',
     ogImage: '/police.webp',
   
     jsonLd: [
@@ -25,22 +25,22 @@ export const TacticalVestPoliceGearBlogPost = () => {
         "@type": "Article",
         "headline": "Engineering Ballistic Plate Carriers & SWAT Vests: Standards for Law Enforcement Gear Manufacturers | MHA Industry",
         "description": "Technical analysis from a certified tactical vest manufacturer and police gear manufacturer on designing heavy-duty SWAT duty vests and law enforcement equipment.",
-        "image": "https://www.mhaindustry.com/police.webp",
+        "image": "https://mhaindustry.com/police.webp",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Gear Manufacturer" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://www.mhaindustry.com/blog/tactical-vest-police-gear-manufacturing"
+        "mainEntityOfPage": "https://mhaindustry.com/blog/tactical-vest-police-gear-manufacturing"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://www.mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Engineering Ballistic Plate Carriers & SWAT Vests: Standards for Law Enforcement Gear Manufacturers | MHA Industry", "item": "https://www.mhaindustry.com/blog/tactical-vest-police-gear-manufacturing" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Engineering Ballistic Plate Carriers & SWAT Vests: Standards for Law Enforcement Gear Manufacturers | MHA Industry", "item": "https://mhaindustry.com/blog/tactical-vest-police-gear-manufacturing" }
         ]
       }
     ],

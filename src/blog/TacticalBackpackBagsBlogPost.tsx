@@ -16,7 +16,7 @@ export const TacticalBackpackBagsBlogPost = () => {
     title: 'Sourcing Tactical Backpacks & Bags: A Manufacturer’s Guide to Fabrics, MOLLE Systems & OEM Customization | MHA Industry',
     description: 'Learn how an established tactical backpack manufacturer and tactical bags manufacturer builds heavy-duty 3-day assault packs, load-bearing bags, and tactical pouches for wholesale clients.',
     keywords: 'tactical backpack manufacturer, tactical bags manufacturer, tactical pouch manufacturer, MOLLE pouch manufacturer, private label tactical gear, tactical gear wholesale',
-    canonical: 'https://www.mhaindustry.com/blog/tactical-backpack-bags-guide',
+    canonical: 'https://mhaindustry.com/blog/tactical-backpack-bags-guide',
     ogImage: '/backpack.webp',
   
     jsonLd: [
@@ -25,22 +25,22 @@ export const TacticalBackpackBagsBlogPost = () => {
         "@type": "Article",
         "headline": "Sourcing Tactical Backpacks & Bags: A Manufacturer’s Guide to Fabrics, MOLLE Systems & OEM Customization | MHA Industry",
         "description": "Learn how an established tactical backpack manufacturer and tactical bags manufacturer builds heavy-duty 3-day assault packs, load-bearing bags, and tactical pouches for wholesale clients.",
-        "image": "https://www.mhaindustry.com/backpack.webp",
+        "image": "https://mhaindustry.com/backpack.webp",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Gear Manufacturer" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://www.mhaindustry.com/blog/tactical-backpack-bags-guide"
+        "mainEntityOfPage": "https://mhaindustry.com/blog/tactical-backpack-bags-guide"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://www.mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Sourcing Tactical Backpacks & Bags: A Manufacturer’s Guide to Fabrics, MOLLE Systems & OEM Customization | MHA Industry", "item": "https://www.mhaindustry.com/blog/tactical-backpack-bags-guide" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Sourcing Tactical Backpacks & Bags: A Manufacturer’s Guide to Fabrics, MOLLE Systems & OEM Customization | MHA Industry", "item": "https://mhaindustry.com/blog/tactical-backpack-bags-guide" }
         ]
       }
     ],

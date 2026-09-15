@@ -16,7 +16,7 @@ export const BulkTacticalGearOrdersPage = () => {
     title: 'Bulk Tactical Gear Orders For Professional Buyers | MHA Industry',
     description: 'Direct factory guide to bulk tactical gear orders for professional buyers. Discover MOQ tiers, custom OEM branding, production timelines, and global shipping.',
     keywords: 'bulk tactical gear orders, frist tactical apply bulk, frist tactical bulk order, tactical gear wholesale, OEM tactical gear bulk, bulk plate carriers, military gear bulk order',
-    canonical: 'https://www.mhaindustry.com/bulk-tactical-gear-orders',
+    canonical: 'https://mhaindustry.com/bulk-tactical-gear-orders',
     ogImage: '/hero-1.webp',
     jsonLd: [
       {
@@ -27,8 +27,8 @@ export const BulkTacticalGearOrdersPage = () => {
         "provider": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "url": "https://www.mhaindustry.com",
-          "logo": "https://www.mhaindustry.com/logo.webp",
+          "url": "https://mhaindustry.com",
+          "logo": "https://mhaindustry.com/logo.webp",
           "address": {
             "@type": "PostalAddress",
             "addressLocality": "Sialkot",
@@ -43,8 +43,8 @@ export const BulkTacticalGearOrdersPage = () => {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Bulk Tactical Gear Orders", "item": "https://www.mhaindustry.com/bulk-tactical-gear-orders" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Bulk Tactical Gear Orders", "item": "https://mhaindustry.com/bulk-tactical-gear-orders" }
         ]
       },
       {

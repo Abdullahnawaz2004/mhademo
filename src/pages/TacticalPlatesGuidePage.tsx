@@ -14,14 +14,14 @@ export const TacticalPlatesGuidePage = () => {
     title: 'Complete Guide To Tactical Plates And Plate Carrier Systems',
     description: 'A comprehensive operational guide on tactical plates, ltc plates, ballistic materials, composite armor, and plate carrier integration for tactical users.',
     keywords: 'ltc plates, tactical plates, plate carrier systems, ceramic armor plates, ballistic plates, body armor plates, tactical protection gear',
-    canonical: 'https://www.mhaindustry.com/tactical-plates-guide',
+    canonical: 'https://mhaindustry.com/tactical-plates-guide',
     ogImage: '/banner-2.webp',
     jsonLd: [
       {
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": "Complete Guide To Tactical Plates And Plate Carrier Systems",
-        "image": "https://www.mhaindustry.com/banner-2.webp",
+        "image": "https://mhaindustry.com/banner-2.webp",
         "description": "Educational guide detailing hard armor plates, ltc plates technology, ceramic composites, plate carrier compatibility, and operational equipment considerations.",
         "author": {
           "@type": "Organization",
@@ -32,7 +32,7 @@ export const TacticalPlatesGuidePage = () => {
           "name": "MHA Industry",
           "logo": {
             "@type": "ImageObject",
-            "url": "https://www.mhaindustry.com/logo.webp"
+            "url": "https://mhaindustry.com/logo.webp"
           }
         },
         "datePublished": "2025-01-15",
@@ -42,9 +42,9 @@ export const TacticalPlatesGuidePage = () => {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Gear Guides", "item": "https://www.mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Tactical Plates Guide", "item": "https://www.mhaindustry.com/tactical-plates-guide" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Gear Guides", "item": "https://mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Tactical Plates Guide", "item": "https://mhaindustry.com/tactical-plates-guide" }
         ]
       },
       {

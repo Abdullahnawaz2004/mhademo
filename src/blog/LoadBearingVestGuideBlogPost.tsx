@@ -10,7 +10,7 @@ export const LoadBearingVestGuideBlogPost = () => {
     title: 'Load Bearing Vest Guide For Tactical Users | MHA Industry',
     description: 'A tactical handbook on load bearing vest design, weight distribution, MOLLE ergonomics, and equipment loadouts for military and law enforcement operators.',
     keywords: 'load bearing vest, tactical load bearing vest, LBV vest, tactical equipment vest, gear distribution, military tactical vest, tactical gear guide',
-    canonical: 'https://www.mhaindustry.com/blog/load-bearing-vest-guide-tactical-users',
+    canonical: 'https://mhaindustry.com/blog/load-bearing-vest-guide-tactical-users',
     ogImage: '/police.webp',
     jsonLd: [
       {
@@ -18,22 +18,22 @@ export const LoadBearingVestGuideBlogPost = () => {
         "@type": "Article",
         "headline": "Load Bearing Vest Guide For Tactical Users",
         "description": "Comprehensive tactical guide on the mechanics, weight distribution, and operational loadout setup of modern load bearing vest systems.",
-        "image": "https://www.mhaindustry.com/police.webp",
+        "image": "https://mhaindustry.com/police.webp",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Advisory" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://www.mhaindustry.com/blog/load-bearing-vest-guide-tactical-users"
+        "mainEntityOfPage": "https://mhaindustry.com/blog/load-bearing-vest-guide-tactical-users"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Gear Guides", "item": "https://www.mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Load Bearing Vest Guide", "item": "https://www.mhaindustry.com/blog/load-bearing-vest-guide-tactical-users" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Gear Guides", "item": "https://mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Load Bearing Vest Guide", "item": "https://mhaindustry.com/blog/load-bearing-vest-guide-tactical-users" }
         ]
       },
       {

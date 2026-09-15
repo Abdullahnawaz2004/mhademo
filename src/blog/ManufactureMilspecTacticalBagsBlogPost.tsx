@@ -16,7 +16,7 @@ export const ManufactureMilspecTacticalBagsBlogPost = () => {
     title: 'How We Manufacture MIL-SPEC Tactical Bags from Raw Material to Finished Product | MHA Industry',
     description: 'Inside look at MIL-SPEC tactical bag production by a specialized tactical backpack manufacturer and tactical bags manufacturer — 1000D Cordura, laser cutting, and MOLLE integration.',
     keywords: 'tactical bags manufacturer, tactical backpack manufacturer, tactical pouch manufacturer, MOLLE pouch manufacturer, tactical gear wholesale, 1000D CORDURA nylon',
-    canonical: 'https://www.mhaindustry.com/blog/manufacture-milspec-tactical-bags',
+    canonical: 'https://mhaindustry.com/blog/manufacture-milspec-tactical-bags',
     ogImage: '/pp-1.jpeg',
   
     jsonLd: [
@@ -25,22 +25,22 @@ export const ManufactureMilspecTacticalBagsBlogPost = () => {
         "@type": "Article",
         "headline": "How We Manufacture MIL-SPEC Tactical Bags from Raw Material to Finished Product | MHA Industry",
         "description": "Inside look at MIL-SPEC tactical bag production by a specialized tactical backpack manufacturer and tactical bags manufacturer — 1000D Cordura, laser cutting, and MOLLE integration.",
-        "image": "https://www.mhaindustry.com/pp-1.jpeg",
+        "image": "https://mhaindustry.com/pp-1.jpeg",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Gear Manufacturer" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://www.mhaindustry.com/blog/manufacture-milspec-tactical-bags"
+        "mainEntityOfPage": "https://mhaindustry.com/blog/manufacture-milspec-tactical-bags"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://www.mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "How We Manufacture MIL-SPEC Tactical Bags from Raw Material to Finished Product | MHA Industry", "item": "https://www.mhaindustry.com/blog/manufacture-milspec-tactical-bags" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "How We Manufacture MIL-SPEC Tactical Bags from Raw Material to Finished Product | MHA Industry", "item": "https://mhaindustry.com/blog/manufacture-milspec-tactical-bags" }
         ]
       }
     ],

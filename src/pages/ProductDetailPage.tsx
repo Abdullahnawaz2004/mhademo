@@ -108,8 +108,8 @@ export const ProductDetailPage = () => {
       : 'Requested product specification could not be found.',
     keywords: mfgKeywords.length > 0 ? mfgKeywords.join(', ') : 'tactical gear manufacturer',
     canonical: product
-      ? `https://www.mhaindustry.com/product/${product.id}`
-      : 'https://www.mhaindustry.com/products',
+      ? `https://mhaindustry.com/product/${product.id}`
+      : 'https://mhaindustry.com/products',
     ogImage: product ? product.img : '/hero-1.webp',
     noIndex: !product,
     jsonLd: product ? [
@@ -117,7 +117,7 @@ export const ProductDetailPage = () => {
         "@context": "https://schema.org",
         "@type": "Product",
         "name": product.name,
-        "image": `https://www.mhaindustry.com${product.img}`,
+        "image": `https://mhaindustry.com${product.img}`,
         "description": product.shortDesc,
         "sku": `MHA-${product.id}`,
         "mpn": `MHA-${product.id}`,
@@ -127,8 +127,8 @@ export const ProductDetailPage = () => {
         "manufacturer": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "url": "https://www.mhaindustry.com",
-          "logo": "https://www.mhaindustry.com/logo.png",
+          "url": "https://mhaindustry.com",
+          "logo": "https://mhaindustry.com/logo.png",
           "address": {
             "@type": "PostalAddress",
             "addressLocality": "Sialkot",
@@ -150,7 +150,7 @@ export const ProductDetailPage = () => {
           "priceCurrency": "USD",
           "priceValidUntil": "2028-12-31",
           "availability": "https://schema.org/InStock",
-          "url": product ? `https://www.mhaindustry.com/product/${product.id}` : "https://www.mhaindustry.com/products",
+          "url": product ? `https://mhaindustry.com/product/${product.id}` : "https://mhaindustry.com/products",
           "seller": { "@type": "Organization", "name": "MHA Industry" },
           "businessFunction": "https://schema.org/Sell"
         },
@@ -170,7 +170,7 @@ export const ProductDetailPage = () => {
         "provider": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "url": "https://www.mhaindustry.com"
+          "url": "https://mhaindustry.com"
         },
         "areaServed": "Worldwide",
         "description": `Direct factory OEM/ODM contract manufacturing, custom pattern stitching, and private label production of ${product.name} for military contractors, law enforcement, and defense brands.`
@@ -217,8 +217,8 @@ export const ProductDetailPage = () => {
         "@context": "https://schema.org",
         "@type": "Organization",
         "name": "MHA Industry",
-        "url": "https://www.mhaindustry.com",
-        "logo": "https://www.mhaindustry.com/logo.png",
+        "url": "https://mhaindustry.com",
+        "logo": "https://mhaindustry.com/logo.png",
         "contactPoint": {
           "@type": "ContactPoint",
           "contactType": "B2B Sales & OEM Manufacturing",
@@ -229,10 +229,10 @@ export const ProductDetailPage = () => {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://www.mhaindustry.com/products" },
-          { "@type": "ListItem", "position": 3, "name": product.category, "item": `https://www.mhaindustry.com/products?category=${encodeURIComponent(product.category)}` },
-          { "@type": "ListItem", "position": 4, "name": product.name, "item": `https://www.mhaindustry.com/product/${product.id}` }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://mhaindustry.com/products" },
+          { "@type": "ListItem", "position": 3, "name": product.category, "item": `https://mhaindustry.com/products?category=${encodeURIComponent(product.category)}` },
+          { "@type": "ListItem", "position": 4, "name": product.name, "item": `https://mhaindustry.com/product/${product.id}` }
         ]
       }
     ] : undefined

@@ -18,7 +18,7 @@ export const TacticalGearManufacturingUSBrandsBlogPost = () => {
     title: 'Tactical Gear Manufacturing for U.S. Brands | MHA Industry',
     description: 'A comprehensive guide for U.S. tactical gear brands on working with overseas OEM manufacturers — covering production workflows, quality control, MOQ, private labeling, and how to build a scalable tactical gear product line with a factory-direct partner.',
     keywords: 'tactical gear manufacturing USA brands, OEM tactical gear manufacturer, custom tactical gear manufacturer, private label tactical gear USA, tactical gear production for US brands, tactical gear factory USA, US tactical gear brand manufacturing, tactical equipment manufacturer for American brands',
-    canonical: 'https://www.mhaindustry.com/blog/tactical-gear-manufacturing-for-us-brands',
+    canonical: 'https://mhaindustry.com/blog/tactical-gear-manufacturing-for-us-brands',
     ogImage: '/hero-1.webp',
   
     jsonLd: [
@@ -27,22 +27,22 @@ export const TacticalGearManufacturingUSBrandsBlogPost = () => {
         "@type": "Article",
         "headline": "Tactical Gear Manufacturing for U.S. Brands | MHA Industry",
         "description": "A comprehensive guide for U.S. tactical gear brands on working with overseas OEM manufacturers — covering production workflows, quality control, MOQ, private labeling, and how to build a scalable tactical gear product line with a factory-direct partner.",
-        "image": "https://www.mhaindustry.com/hero-1.webp",
+        "image": "https://mhaindustry.com/hero-1.webp",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Gear Manufacturer" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://www.mhaindustry.com/blog/tactical-gear-manufacturing-for-us-brands"
+        "mainEntityOfPage": "https://mhaindustry.com/blog/tactical-gear-manufacturing-for-us-brands"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://www.mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Tactical Gear Manufacturing for U.S. Brands | MHA Industry", "item": "https://www.mhaindustry.com/blog/tactical-gear-manufacturing-for-us-brands" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Tactical Gear Manufacturing for U.S. Brands | MHA Industry", "item": "https://mhaindustry.com/blog/tactical-gear-manufacturing-for-us-brands" }
         ]
       }
     ],

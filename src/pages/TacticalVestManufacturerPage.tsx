@@ -16,7 +16,7 @@ export const TacticalVestManufacturerPage = () => {
     title: 'Tactical Vest Manufacturer | Custom Tactical Gear OEM Supplier',
     description: 'Direct factory tactical vest manufacturer producing custom tactical vest for men, modular tactical vest systems, army vest models, and bulk OEM tactical gear.',
     keywords: 'tactical vest, tactical vest for men, tactical tactical vest, modular tactical vest, army vest, tactical vest manufacturer, OEM tactical vest, custom tactical vest supplier, military tactical vest factory',
-    canonical: 'https://www.mhaindustry.com/tactical-vest-manufacturer',
+    canonical: 'https://mhaindustry.com/tactical-vest-manufacturer',
     ogImage: '/police.webp',
     jsonLd: [
       {
@@ -27,8 +27,8 @@ export const TacticalVestManufacturerPage = () => {
         "provider": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "url": "https://www.mhaindustry.com",
-          "logo": "https://www.mhaindustry.com/logo.webp",
+          "url": "https://mhaindustry.com",
+          "logo": "https://mhaindustry.com/logo.webp",
           "address": {
             "@type": "PostalAddress",
             "addressLocality": "Sialkot",
@@ -43,9 +43,9 @@ export const TacticalVestManufacturerPage = () => {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Gear Manufacturer", "item": "https://www.mhaindustry.com/tactical-gear-manufacturer" },
-          { "@type": "ListItem", "position": 3, "name": "Tactical Vest Manufacturer", "item": "https://www.mhaindustry.com/tactical-vest-manufacturer" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Gear Manufacturer", "item": "https://mhaindustry.com/tactical-gear-manufacturer" },
+          { "@type": "ListItem", "position": 3, "name": "Tactical Vest Manufacturer", "item": "https://mhaindustry.com/tactical-vest-manufacturer" }
         ]
       },
       {

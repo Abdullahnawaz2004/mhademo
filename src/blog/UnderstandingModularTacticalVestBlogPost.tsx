@@ -10,7 +10,7 @@ export const UnderstandingModularTacticalVestBlogPost = () => {
     title: 'Understanding Modular Tactical Vest Systems | MHA Industry',
     description: 'Technical guide to understanding modular tactical vest systems. Discover PALS webbing, laser-cut laminates, placard swapping, and OEM manufacturing.',
     keywords: 'modular tactical vest, tactical vest, PALS webbing, laser cut MOLLE, tactical placard system, modular vest manufacturer, OEM modular tactical gear',
-    canonical: 'https://www.mhaindustry.com/blog/understanding-modular-tactical-vest-systems',
+    canonical: 'https://mhaindustry.com/blog/understanding-modular-tactical-vest-systems',
     ogImage: '/pp-12.webp',
     jsonLd: [
       {
@@ -18,22 +18,22 @@ export const UnderstandingModularTacticalVestBlogPost = () => {
         "@type": "Article",
         "headline": "Understanding Modular Tactical Vest Systems: Architecture, Placards & PALS Engineering",
         "description": "Comprehensive engineering overview of modular tactical vest systems, examining laser-cut laminate grids, quick-attach placards, and cummerbund load distribution.",
-        "image": "https://www.mhaindustry.com/pp-12.webp",
+        "image": "https://mhaindustry.com/pp-12.webp",
         "author": { "@type": "Organization", "name": "MHA Industry" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://www.mhaindustry.com/blog/understanding-modular-tactical-vest-systems"
+        "mainEntityOfPage": "https://mhaindustry.com/blog/understanding-modular-tactical-vest-systems"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Modular Tactical Vest Systems", "item": "https://www.mhaindustry.com/blog/understanding-modular-tactical-vest-systems" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Modular Tactical Vest Systems", "item": "https://mhaindustry.com/blog/understanding-modular-tactical-vest-systems" }
         ]
       },
       {

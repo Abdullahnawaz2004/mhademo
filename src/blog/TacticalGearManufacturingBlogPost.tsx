@@ -18,7 +18,7 @@ export const TacticalGearManufacturingBlogPost = () => {
     title: 'The Complete Guide to Tactical Gear Manufacturing | MHA Industry',
     description: 'A comprehensive guide to tactical and military gear manufacturing — covering 1000D CORDURA fabrics, MOLLE system production, ballistic panel integration, OEM processes, quality standards, and how to source from a certified tactical gear manufacturer in 2025.',
     keywords: 'tactical gear manufacturer, military gear manufacturing, OEM tactical equipment, MOLLE system manufacturer, 1000D CORDURA tactical gear, ballistic vest manufacturer, police gear manufacturer, tactical backpack manufacturer, military equipment supplier USA, tactical gear supplier Europe, custom tactical gear OEM, military webbing manufacturer, law enforcement equipment manufacturer, tactical vest production, body armor manufacturer, military bag manufacturer, CORDURA fabric military, modular tactical equipment, defense equipment supplier, tactical gear wholesale, military gear private label, custom plate carrier manufacturer, combat gear manufacturer, field gear manufacturer, tactical pouches manufacturer, military gear standards, NIJ certified gear, NATO standard military equipment, tactical gear export, defense procurement supplier',
-    canonical: 'https://www.mhaindustry.com/blog/tactical-gear-manufacturing-guide',
+    canonical: 'https://mhaindustry.com/blog/tactical-gear-manufacturing-guide',
     ogImage: '/c-55.webp',
   
     jsonLd: [
@@ -27,22 +27,22 @@ export const TacticalGearManufacturingBlogPost = () => {
         "@type": "Article",
         "headline": "The Complete Guide to Tactical Gear Manufacturing | MHA Industry",
         "description": "A comprehensive guide to tactical and military gear manufacturing — covering 1000D CORDURA fabrics, MOLLE system production, ballistic panel integration, OEM processes, quality standards, and how to source from a certified tactical gear manufacturer in 2025.",
-        "image": "https://www.mhaindustry.com/c-55.webp",
+        "image": "https://mhaindustry.com/c-55.webp",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Gear Manufacturer" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://www.mhaindustry.com/blog/tactical-gear-manufacturing-guide"
+        "mainEntityOfPage": "https://mhaindustry.com/blog/tactical-gear-manufacturing-guide"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://www.mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "The Complete Guide to Tactical Gear Manufacturing | MHA Industry", "item": "https://www.mhaindustry.com/blog/tactical-gear-manufacturing-guide" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "The Complete Guide to Tactical Gear Manufacturing | MHA Industry", "item": "https://mhaindustry.com/blog/tactical-gear-manufacturing-guide" }
         ]
       }
     ],

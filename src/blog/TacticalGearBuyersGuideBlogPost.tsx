@@ -18,7 +18,7 @@ export const TacticalGearBuyersGuideBlogPost = () => {
     title: 'Essential Tactical Gear Buyer’s Guide 2026 | MHA Industry',
     description: 'Comprehensive buyer’s guide to tactical gear — exploring essential load-bearing backpacks, plate carriers, MOLLE pouches, combat uniforms, EMS trauma bags, and how 1000D CORDURA fabric defines modern military equipment.',
     keywords: 'tactical gear, tactical gears, tactical gear buyers guide, essential tactical gear, tactical backpack, plate carrier, MOLLE tactical gear, EMS trauma bag, law enforcement gear, military equipment manufacturer, custom tactical gear, CORDURA tactical gear, Sialkot tactical manufacturer, tactical gear supplier, load bearing equipment',
-    canonical: 'https://www.mhaindustry.com/blog/essential-tactical-gear-buyers-guide',
+    canonical: 'https://mhaindustry.com/blog/essential-tactical-gear-buyers-guide',
     ogImage: '/c-888.webp',
   
     jsonLd: [
@@ -27,22 +27,22 @@ export const TacticalGearBuyersGuideBlogPost = () => {
         "@type": "Article",
         "headline": "Essential Tactical Gear Buyer’s Guide 2026 | MHA Industry",
         "description": "Comprehensive buyer’s guide to tactical gear — exploring essential load-bearing backpacks, plate carriers, MOLLE pouches, combat uniforms, EMS trauma bags, and how 1000D CORDURA fabric defines modern military equipment.",
-        "image": "https://www.mhaindustry.com/c-888.webp",
+        "image": "https://mhaindustry.com/c-888.webp",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Gear Manufacturer" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://www.mhaindustry.com/blog/essential-tactical-gear-buyers-guide"
+        "mainEntityOfPage": "https://mhaindustry.com/blog/essential-tactical-gear-buyers-guide"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://www.mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Essential Tactical Gear Buyer’s Guide 2026 | MHA Industry", "item": "https://www.mhaindustry.com/blog/essential-tactical-gear-buyers-guide" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Essential Tactical Gear Buyer’s Guide 2026 | MHA Industry", "item": "https://mhaindustry.com/blog/essential-tactical-gear-buyers-guide" }
         ]
       }
     ],

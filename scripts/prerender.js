@@ -191,27 +191,8 @@ function prerender() {
 
   for (const [route, config] of Object.entries(routeMap)) {
     const meta = config.customMeta || extractMetadata(config.file) || {};
-    const baseDomain = 'https://www.mhaindustry.com';
-    let targetCanonical = meta.canonical || (baseDomain + (route === '/' ? '/' : route));
-    if (targetCanonical.startsWith('https://mhaindustry.com')) {
-      targetCanonical = targetCanonical.replace('https://mhaindustry.com', baseDomain);
-    } else if (targetCanonical.startsWith('http://mhaindustry.com')) {
-      targetCanonical = targetCanonical.replace('http://mhaindustry.com', baseDomain);
-    } else if (targetCanonical.startsWith('http://www.mhaindustry.com')) {
-      targetCanonical = targetCanonical.replace('http://www.mhaindustry.com', baseDomain);
-    } else if (!targetCanonical.startsWith('http')) {
-      targetCanonical = baseDomain + (targetCanonical.startsWith('/') ? targetCanonical : '/' + targetCanonical);
-    }
-
-    let urlPath = targetCanonical.replace(baseDomain, '');
-    if (urlPath.length > 1 && urlPath.endsWith('/')) {
-      urlPath = urlPath.replace(/\/+$/, '');
-    }
-    if (urlPath === '' || urlPath === '/') {
-      urlPath = '/';
-    }
-    const fullCanonical = baseDomain + urlPath;
-
+    const rawCanonical = meta.canonical || `https://www.mhaindustry.com${route === '/' ? '/' : route}`;
+    const fullCanonical = rawCanonical.replace('https://mhaindustry.com', 'https://www.mhaindustry.com');
     const pageTitle = meta.title || config.defaultTitle || 'Tactical Gear Manufacturer USA | MHA Industry';
     const pageDesc = meta.description || 'MHA Industry is a tactical gear manufacturer and OEM supplier serving military, law enforcement, security and tactical markets with custom bags, equipment and private-label manufacturing.';
     const pageKeywords = meta.keywords || 'tactical gear manufacturer, military gear manufacturer';
@@ -246,18 +227,9 @@ function prerender() {
     html = html.replace(/<meta\s+name="twitter:description"\s+content="[\s\S]*?"\s*\/?>/i, `<meta name="twitter:description" content="${pageDesc.replace(/"/g, '&quot;')}" />`);
     html = html.replace(/<meta\s+name="twitter:image"\s+content="[\s\S]*?"\s*\/?>/i, `<meta name="twitter:image" content="${pageOgImage}" />`);
 
-    // Replace or Inject Hreflang Tags (en-us and x-default ONLY)
-    if (html.includes('hreflang="en-us"')) {
-      html = html.replace(/<link\s+rel="alternate"\s+hreflang="en-us"\s+href="[\s\S]*?"\s*\/?>/i, `<link rel="alternate" hreflang="en-us" href="${fullCanonical}" />`);
-    } else {
-      html = html.replace('</head>', `  <link rel="alternate" hreflang="en-us" href="${fullCanonical}" />\n</head>`);
-    }
-
-    if (html.includes('hreflang="x-default"')) {
-      html = html.replace(/<link\s+rel="alternate"\s+hreflang="x-default"\s+href="[\s\S]*?"\s*\/?>/i, `<link rel="alternate" hreflang="x-default" href="${fullCanonical}" />`);
-    } else {
-      html = html.replace('</head>', `  <link rel="alternate" hreflang="x-default" href="${fullCanonical}" />\n</head>`);
-    }
+    // Replace Hreflang
+    html = html.replace(/<link\s+rel="alternate"\s+hreflang="en-us"\s+href="[\s\S]*?"\s*\/?>/i, `<link rel="alternate" hreflang="en-us" href="${fullCanonical}" />`);
+    html = html.replace(/<link\s+rel="alternate"\s+hreflang="x-default"\s+href="[\s\S]*?"\s*\/?>/i, `<link rel="alternate" hreflang="x-default" href="${fullCanonical}" />`);
 
     // Inject JSON-LD if route has custom jsonLd
     if (meta.jsonLd) {

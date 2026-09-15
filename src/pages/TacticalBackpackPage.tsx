@@ -16,30 +16,30 @@ export const TacticalBackpackPage = () => {
     title: 'Tactical Backpack | Heavy Duty MOLLE Backpacks & Packs | MHA Industry',
     description: 'Discover tactical backpack engineering built for demanding missions. Featuring heavy duty backpack construction, molle backpack modularity, small tactical pack setups, and extended expedition packs.',
     keywords: 'tactical backpack, heavy duty backpack, molle backpack, backpack heavy duty, black military backpack, small tactical pack, tactical backpack 70 l camping, tactical gear',
-    canonical: 'https://www.mhaindustry.com/tactical-backpack',
+    canonical: 'https://mhaindustry.com/tactical-backpack',
     ogImage: '/backpack.webp',
     jsonLd: [
       {
         "@context": "https://schema.org",
         "@type": "ItemPage",
         "name": "Tactical Backpack Systems & Heavy-Duty Field Packs | MHA Industry",
-        "url": "https://www.mhaindustry.com/tactical-backpack",
+        "url": "https://mhaindustry.com/tactical-backpack",
         "description": "Tactical backpack systems built with heavy duty backpack construction, molle backpack modularity, black military backpack aesthetics, and expedition capacity.",
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "url": "https://www.mhaindustry.com",
-          "logo": "https://www.mhaindustry.com/logo.webp"
+          "url": "https://mhaindustry.com",
+          "logo": "https://mhaindustry.com/logo.webp"
         }
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Gear", "item": "https://www.mhaindustry.com/products" },
-          { "@type": "ListItem", "position": 3, "name": "Tactical Bags", "item": "https://www.mhaindustry.com/tactical-bag" },
-          { "@type": "ListItem", "position": 4, "name": "Tactical Backpack", "item": "https://www.mhaindustry.com/tactical-backpack" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Gear", "item": "https://mhaindustry.com/products" },
+          { "@type": "ListItem", "position": 3, "name": "Tactical Bags", "item": "https://mhaindustry.com/tactical-bag" },
+          { "@type": "ListItem", "position": 4, "name": "Tactical Backpack", "item": "https://mhaindustry.com/tactical-backpack" }
         ]
       },
       {

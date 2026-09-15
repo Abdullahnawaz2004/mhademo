@@ -10,7 +10,7 @@ export const LowProfilePlateCarrierBuyingGuideBlogPost = () => {
     title: 'Low Profile Plate Carrier Buying Guide | MHA Industry',
     description: 'Expert buying guide for selecting a low profile plate carrier. Compare slick carriers, minimalist modular rigs, plate sizing, and covert concealment factors.',
     keywords: 'low profile plate carrier, plate carrier buying guide, minimalist plate carrier, slick plate carrier, tactical armor carrier, covert body armor, tactical gear',
-    canonical: 'https://www.mhaindustry.com/blog/low-profile-plate-carrier-buying-guide',
+    canonical: 'https://mhaindustry.com/blog/low-profile-plate-carrier-buying-guide',
     ogImage: '/plate-carrier-manufacturing-hero.webp',
     jsonLd: [
       {
@@ -18,22 +18,22 @@ export const LowProfilePlateCarrierBuyingGuideBlogPost = () => {
         "@type": "Article",
         "headline": "Low Profile Plate Carrier Buying Guide",
         "description": "Tactical operator buying guide breaking down low profile plate carrier selection criteria, sizing benchmarks, cummerbund types, and plate compatibility.",
-        "image": "https://www.mhaindustry.com/plate-carrier-manufacturing-hero.webp",
+        "image": "https://mhaindustry.com/plate-carrier-manufacturing-hero.webp",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Team" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://www.mhaindustry.com/blog/low-profile-plate-carrier-buying-guide"
+        "mainEntityOfPage": "https://mhaindustry.com/blog/low-profile-plate-carrier-buying-guide"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Gear Guides", "item": "https://www.mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Low Profile Plate Carrier Buying Guide", "item": "https://www.mhaindustry.com/blog/low-profile-plate-carrier-buying-guide" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Gear Guides", "item": "https://mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Low Profile Plate Carrier Buying Guide", "item": "https://mhaindustry.com/blog/low-profile-plate-carrier-buying-guide" }
         ]
       },
       {

@@ -18,7 +18,7 @@ export const CustomTacticalGearUSCompaniesBlogPost = () => {
     title: 'Custom Tactical Gear for U.S. Companies | MHA Industry',
     description: 'How U.S. companies — brands, procurement teams, distributors, and government contractors — commission custom tactical gear manufactured to exact specifications. Covers design development, material selection, branding, compliance, and sourcing from Pakistan.',
     keywords: 'custom tactical gear USA, custom tactical equipment for US companies, custom military gear manufacturer, custom police gear manufacturer, custom law enforcement gear USA, custom tactical vest manufacturer, custom tactical backpack manufacturer, bespoke tactical gear US companies',
-    canonical: 'https://www.mhaindustry.com/blog/custom-tactical-gear-for-us-companies',
+    canonical: 'https://mhaindustry.com/blog/custom-tactical-gear-for-us-companies',
     ogImage: '/pp-2.jpeg',
   
     jsonLd: [
@@ -27,22 +27,22 @@ export const CustomTacticalGearUSCompaniesBlogPost = () => {
         "@type": "Article",
         "headline": "Custom Tactical Gear for U.S. Companies | MHA Industry",
         "description": "How U.S. companies — brands, procurement teams, distributors, and government contractors — commission custom tactical gear manufactured to exact specifications. Covers design development, material selection, branding, compliance, and sourcing from Pakistan.",
-        "image": "https://www.mhaindustry.com/pp-2.jpeg",
+        "image": "https://mhaindustry.com/pp-2.jpeg",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Gear Manufacturer" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://www.mhaindustry.com/blog/custom-tactical-gear-for-us-companies"
+        "mainEntityOfPage": "https://mhaindustry.com/blog/custom-tactical-gear-for-us-companies"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://www.mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Custom Tactical Gear for U.S. Companies | MHA Industry", "item": "https://www.mhaindustry.com/blog/custom-tactical-gear-for-us-companies" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Custom Tactical Gear for U.S. Companies | MHA Industry", "item": "https://mhaindustry.com/blog/custom-tactical-gear-for-us-companies" }
         ]
       }
     ],

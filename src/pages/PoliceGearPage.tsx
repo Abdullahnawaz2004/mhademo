@@ -18,7 +18,7 @@ export const PoliceGearPage = () => {
     title: 'Police Gear Manufacturer | Custom Police Equipment Supplier | MHA Industry',
     description: 'MHA Industry is a specialized police gear manufacturer producing duty vests, patrol bags, SWAT equipment, police uniforms, and law enforcement accessories for police departments, gear suppliers, and police equipment distributors worldwide.',
     keywords: 'police gear manufacturer, police equipment manufacturer, police gear supplier, police vest manufacturer, police uniform manufacturer, SWAT gear manufacturer, police duty gear manufacturer, police tactical gear, police bag manufacturer, custom police gear, police gear wholesale, police equipment supplier, police gear OEM, patrol gear manufacturer, police accessories manufacturer',
-    canonical: 'https://www.mhaindustry.com/police-gear-manufacturer',
+    canonical: 'https://mhaindustry.com/police-gear-manufacturer',
     ogImage: '/c-888.webp',
   
     jsonLd: [
@@ -30,17 +30,17 @@ export const PoliceGearPage = () => {
         "provider": {
           "@type": "Organization",
           "name": "MHA Industry Tactical Gear Manufacturer",
-          "url": "https://www.mhaindustry.com"
+          "url": "https://mhaindustry.com"
         },
         "areaServed": "Worldwide",
-        "url": "https://www.mhaindustry.com/police-gear-manufacturer"
+        "url": "https://mhaindustry.com/police-gear-manufacturer"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "PoliceGear", "item": "https://www.mhaindustry.com/police-gear-manufacturer" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "PoliceGear", "item": "https://mhaindustry.com/police-gear-manufacturer" }
         ]
       }
     ],

@@ -10,7 +10,7 @@ export const TacticalMollePouchesBlogPost = () => {
     title: 'Tactical MOLLE Pouches Manufacturing Guide | MHA Industry',
     description: 'Detailed OEM manufacturing guide for tactical MOLLE pouches — exploring laser-cut laminate technology, 1000D/500D CORDURA nylon, PALS webbing standards, automated bar-tacking, and custom pouch manufacturing for defense brands.',
     keywords: 'tactical pouch manufacturer, MOLLE pouch supplier, laser cut MOLLE pouch OEM, tactical gear wholesale supplier, CORDURA pouch manufacturing, military pouch factory, custom MOLLE gear, load bearing equipment manufacturer, magazine pouch manufacturer, utility pouch supplier',
-    canonical: 'https://www.mhaindustry.com/blog/tactical-molle-pouches-manufacturing-guide',
+    canonical: 'https://mhaindustry.com/blog/tactical-molle-pouches-manufacturing-guide',
     ogImage: '/h-5.webp',
 
     jsonLd: [
@@ -19,22 +19,22 @@ export const TacticalMollePouchesBlogPost = () => {
         "@type": "Article",
         "headline": "Tactical MOLLE Pouches & Load-Bearing Systems: OEM Manufacturing, Laser-Cut Technology & Cordura Fabric Standards",
         "description": "Detailed OEM manufacturing guide for tactical MOLLE pouches — exploring laser-cut laminate technology, 1000D/500D CORDURA nylon, PALS webbing standards, automated bar-tacking, and custom pouch manufacturing for defense brands.",
-        "image": "https://www.mhaindustry.com/h-5.webp",
+        "image": "https://mhaindustry.com/h-5.webp",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Gear Manufacturer" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://www.mhaindustry.com/blog/tactical-molle-pouches-manufacturing-guide"
+        "mainEntityOfPage": "https://mhaindustry.com/blog/tactical-molle-pouches-manufacturing-guide"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://www.mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Tactical MOLLE Pouches Manufacturing Guide", "item": "https://www.mhaindustry.com/blog/tactical-molle-pouches-manufacturing-guide" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Tactical MOLLE Pouches Manufacturing Guide", "item": "https://mhaindustry.com/blog/tactical-molle-pouches-manufacturing-guide" }
         ]
       }
     ],

@@ -18,7 +18,7 @@ export const USALandingPage = () => {
     title: 'Tactical Gear Manufacturer for U.S. Brands & Distributors | MHA Industry',
     description: 'MHA Industry is a Pakistan-based tactical gear manufacturer supplying U.S. brands, distributors, importers, contractors, and organizations with custom tactical equipment, OEM manufacturing, and private-label production. Factory-direct pricing. Low MOQ from 50 pcs.',
     keywords: 'tactical gear manufacturer USA, tactical gear OEM manufacturer, private label tactical gear USA, custom tactical gear manufacturer, tactical gear supplier USA, tactical equipment supplier USA, tactical gear wholesale USA, military gear manufacturer USA, custom tactical vest manufacturer, tactical backpack manufacturer USA, MOLLE pouch manufacturer USA, law enforcement gear manufacturer, police gear manufacturer USA, tactical gear importer USA, tactical gear distributor USA',
-    canonical: 'https://www.mhaindustry.com/tactical-gear-manufacturer-usa',
+    canonical: 'https://mhaindustry.com/tactical-gear-manufacturer-usa',
     ogImage: '/hero-1.webp',
   
     jsonLd: [
@@ -30,17 +30,17 @@ export const USALandingPage = () => {
         "provider": {
           "@type": "Organization",
           "name": "MHA Industry Tactical Gear Manufacturer",
-          "url": "https://www.mhaindustry.com"
+          "url": "https://mhaindustry.com"
         },
         "areaServed": "Worldwide",
-        "url": "https://www.mhaindustry.com/tactical-gear-manufacturer-usa"
+        "url": "https://mhaindustry.com/tactical-gear-manufacturer-usa"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "USALanding", "item": "https://www.mhaindustry.com/tactical-gear-manufacturer-usa" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "USALanding", "item": "https://mhaindustry.com/tactical-gear-manufacturer-usa" }
         ]
       }
     ],

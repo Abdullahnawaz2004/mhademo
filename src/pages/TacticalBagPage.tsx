@@ -16,28 +16,28 @@ export const TacticalBagPage = () => {
     title: 'Tactical Bag | Sling, Chest, Crossbody & Messenger Bags | MHA Industry',
     description: 'Explore tactical bag designs engineered for everyday carry, field operations, and outdoor readiness. Featuring tactical sling bag, tactical chest bag, tactical crossbody bag, and tactical messenger bag configurations.',
     keywords: 'tactical bag, tactical sling bag, tactical chest bag, tactical crossbody bag, tactical messenger bag, EDC bag, modular tactical pack, MOLLE bag',
-    canonical: 'https://www.mhaindustry.com/tactical-bag',
+    canonical: 'https://mhaindustry.com/tactical-bag',
     ogImage: '/backpack.webp',
     jsonLd: [
       {
         "@context": "https://schema.org",
         "@type": "CollectionPage",
         "name": "Tactical Bag Systems & Modular Carry Solutions | MHA Industry",
-        "url": "https://www.mhaindustry.com/tactical-bag",
+        "url": "https://mhaindustry.com/tactical-bag",
         "description": "Explore tactical bag designs including tactical sling bag, tactical chest bag, tactical crossbody bag, and tactical messenger bag configurations for EDC and field use.",
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "url": "https://www.mhaindustry.com",
-          "logo": "https://www.mhaindustry.com/logo.webp"
+          "url": "https://mhaindustry.com",
+          "logo": "https://mhaindustry.com/logo.webp"
         },
         "mainEntity": {
           "@type": "ItemList",
           "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Tactical Sling Bag", "url": "https://www.mhaindustry.com/tactical-bag#tactical-bag-types" },
-            { "@type": "ListItem", "position": 2, "name": "Tactical Chest Bag", "url": "https://www.mhaindustry.com/tactical-bag#tactical-bag-types" },
-            { "@type": "ListItem", "position": 3, "name": "Tactical Crossbody Bag", "url": "https://www.mhaindustry.com/tactical-bag#tactical-bag-types" },
-            { "@type": "ListItem", "position": 4, "name": "Tactical Messenger Bag", "url": "https://www.mhaindustry.com/tactical-bag#tactical-bag-types" }
+            { "@type": "ListItem", "position": 1, "name": "Tactical Sling Bag", "url": "https://mhaindustry.com/tactical-bag#tactical-bag-types" },
+            { "@type": "ListItem", "position": 2, "name": "Tactical Chest Bag", "url": "https://mhaindustry.com/tactical-bag#tactical-bag-types" },
+            { "@type": "ListItem", "position": 3, "name": "Tactical Crossbody Bag", "url": "https://mhaindustry.com/tactical-bag#tactical-bag-types" },
+            { "@type": "ListItem", "position": 4, "name": "Tactical Messenger Bag", "url": "https://mhaindustry.com/tactical-bag#tactical-bag-types" }
           ]
         }
       },
@@ -45,9 +45,9 @@ export const TacticalBagPage = () => {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Gear", "item": "https://www.mhaindustry.com/products" },
-          { "@type": "ListItem", "position": 3, "name": "Tactical Bag", "item": "https://www.mhaindustry.com/tactical-bag" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Gear", "item": "https://mhaindustry.com/products" },
+          { "@type": "ListItem", "position": 3, "name": "Tactical Bag", "item": "https://mhaindustry.com/tactical-bag" }
         ]
       },
       {

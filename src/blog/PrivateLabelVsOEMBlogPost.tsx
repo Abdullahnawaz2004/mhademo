@@ -16,7 +16,7 @@ export const PrivateLabelVsOEMBlogPost = () => {
     title: 'Private Label vs OEM Tactical Gear: Strategic Guide for Brands | MHA Industry',
     description: 'Comprehensive breakdown comparing Private Label and OEM tactical gear manufacturing for brands, distributors, and tactical gear manufacturer USA buyers.',
     keywords: 'private label tactical gear, tactical gear OEM manufacturer, custom tactical gear manufacturer, tactical gear supplier, tactical gear manufacturer USA',
-    canonical: 'https://www.mhaindustry.com/blog/private-label-vs-oem-tactical-gear',
+    canonical: 'https://mhaindustry.com/blog/private-label-vs-oem-tactical-gear',
     ogImage: '/pp-2.jpeg',
   
     jsonLd: [
@@ -25,22 +25,22 @@ export const PrivateLabelVsOEMBlogPost = () => {
         "@type": "Article",
         "headline": "Private Label vs OEM Tactical Gear: Strategic Guide for Brands | MHA Industry",
         "description": "Comprehensive breakdown comparing Private Label and OEM tactical gear manufacturing for brands, distributors, and tactical gear manufacturer USA buyers.",
-        "image": "https://www.mhaindustry.com/pp-2.jpeg",
+        "image": "https://mhaindustry.com/pp-2.jpeg",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Gear Manufacturer" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://www.mhaindustry.com/blog/private-label-vs-oem-tactical-gear"
+        "mainEntityOfPage": "https://mhaindustry.com/blog/private-label-vs-oem-tactical-gear"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://www.mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Private Label vs OEM Tactical Gear: Strategic Guide for Brands | MHA Industry", "item": "https://www.mhaindustry.com/blog/private-label-vs-oem-tactical-gear" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Private Label vs OEM Tactical Gear: Strategic Guide for Brands | MHA Industry", "item": "https://mhaindustry.com/blog/private-label-vs-oem-tactical-gear" }
         ]
       }
     ],

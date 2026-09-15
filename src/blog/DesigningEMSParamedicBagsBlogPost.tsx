@@ -16,7 +16,7 @@ export const DesigningEMSParamedicBagsBlogPost = () => {
     title: 'Designing EMS Bags That Save Lives: Essential Paramedic Bag Features | MHA Industry',
     description: 'Engineering guide on paramedic holdalls, IFAK trauma pouches, and EMS medical gear by a dedicated tactical bags manufacturer and EMS equipment supplier.',
     keywords: 'tactical bags manufacturer, tactical pouch manufacturer, EMS medical bags manufacturer, police gear manufacturer, law enforcement gear manufacturer',
-    canonical: 'https://www.mhaindustry.com/blog/designing-ems-paramedic-bags',
+    canonical: 'https://mhaindustry.com/blog/designing-ems-paramedic-bags',
     ogImage: '/pp-4.jpeg',
   
     jsonLd: [
@@ -25,22 +25,22 @@ export const DesigningEMSParamedicBagsBlogPost = () => {
         "@type": "Article",
         "headline": "Designing EMS Bags That Save Lives: Essential Paramedic Bag Features | MHA Industry",
         "description": "Engineering guide on paramedic holdalls, IFAK trauma pouches, and EMS medical gear by a dedicated tactical bags manufacturer and EMS equipment supplier.",
-        "image": "https://www.mhaindustry.com/pp-4.jpeg",
+        "image": "https://mhaindustry.com/pp-4.jpeg",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Gear Manufacturer" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://www.mhaindustry.com/blog/designing-ems-paramedic-bags"
+        "mainEntityOfPage": "https://mhaindustry.com/blog/designing-ems-paramedic-bags"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://www.mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Designing EMS Bags That Save Lives: Essential Paramedic Bag Features | MHA Industry", "item": "https://www.mhaindustry.com/blog/designing-ems-paramedic-bags" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Designing EMS Bags That Save Lives: Essential Paramedic Bag Features | MHA Industry", "item": "https://mhaindustry.com/blog/designing-ems-paramedic-bags" }
         ]
       }
     ],

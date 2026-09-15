@@ -16,7 +16,7 @@ export const SevenStageQCProcessBlogPost = () => {
     title: 'Our 7-Stage QC Process: Why Every MHA Product Passes International Standards | MHA Industry',
     description: 'Detailed walkthrough of MHA Industry 7-stage quality control protocol — raw material testing, pattern precision, load stress tests, and pre-shipment audits.',
     keywords: 'tactical gear manufacturer, military equipment manufacturer, tactical vest manufacturer, tactical backpack manufacturer, MOLLE pouch manufacturer',
-    canonical: 'https://www.mhaindustry.com/blog/7-stage-qc-process-tactical-gear',
+    canonical: 'https://mhaindustry.com/blog/7-stage-qc-process-tactical-gear',
     ogImage: '/pp-6.jpeg',
   
     jsonLd: [
@@ -25,22 +25,22 @@ export const SevenStageQCProcessBlogPost = () => {
         "@type": "Article",
         "headline": "Our 7-Stage QC Process: Why Every MHA Product Passes International Standards | MHA Industry",
         "description": "Detailed walkthrough of MHA Industry 7-stage quality control protocol — raw material testing, pattern precision, load stress tests, and pre-shipment audits.",
-        "image": "https://www.mhaindustry.com/pp-6.jpeg",
+        "image": "https://mhaindustry.com/pp-6.jpeg",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Gear Manufacturer" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://www.mhaindustry.com/blog/7-stage-qc-process-tactical-gear"
+        "mainEntityOfPage": "https://mhaindustry.com/blog/7-stage-qc-process-tactical-gear"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://www.mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Our 7-Stage QC Process: Why Every MHA Product Passes International Standards | MHA Industry", "item": "https://www.mhaindustry.com/blog/7-stage-qc-process-tactical-gear" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Our 7-Stage QC Process: Why Every MHA Product Passes International Standards | MHA Industry", "item": "https://mhaindustry.com/blog/7-stage-qc-process-tactical-gear" }
         ]
       }
     ],

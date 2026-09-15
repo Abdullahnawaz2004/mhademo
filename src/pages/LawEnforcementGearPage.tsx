@@ -18,7 +18,7 @@ export const LawEnforcementGearPage = () => {
     title: 'Law Enforcement Gear Manufacturer | Custom LE Equipment Supplier | MHA Industry',
     description: 'MHA Industry manufactures custom law enforcement gear including duty vests, tactical carriers, LE uniforms, patrol bags, holster systems, and MOLLE accessories — supplying law enforcement gear distributors, LE equipment companies, and government procurement agencies worldwide.',
     keywords: 'law enforcement gear manufacturer, law enforcement equipment manufacturer, law enforcement gear supplier, LE gear manufacturer, tactical law enforcement gear, law enforcement uniform manufacturer, law enforcement vest manufacturer, law enforcement bag manufacturer, custom law enforcement gear, law enforcement gear wholesale, law enforcement OEM manufacturer, LE equipment supplier, police equipment manufacturer, corrections gear manufacturer, federal law enforcement gear',
-    canonical: 'https://www.mhaindustry.com/law-enforcement-gear-manufacturer',
+    canonical: 'https://mhaindustry.com/law-enforcement-gear-manufacturer',
     ogImage: '/c-888.webp',
   
     jsonLd: [
@@ -30,17 +30,17 @@ export const LawEnforcementGearPage = () => {
         "provider": {
           "@type": "Organization",
           "name": "MHA Industry Tactical Gear Manufacturer",
-          "url": "https://www.mhaindustry.com"
+          "url": "https://mhaindustry.com"
         },
         "areaServed": "Worldwide",
-        "url": "https://www.mhaindustry.com/law-enforcement-gear-manufacturer"
+        "url": "https://mhaindustry.com/law-enforcement-gear-manufacturer"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "LawEnforcementGear", "item": "https://www.mhaindustry.com/law-enforcement-gear-manufacturer" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "LawEnforcementGear", "item": "https://mhaindustry.com/law-enforcement-gear-manufacturer" }
         ]
       }
     ],
