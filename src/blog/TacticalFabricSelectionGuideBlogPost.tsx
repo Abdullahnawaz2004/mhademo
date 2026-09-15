@@ -16,7 +16,7 @@ export const TacticalFabricSelectionGuideBlogPost = () => {
     title: 'Cordura vs Ripstop vs Oxford: Tactical Fabric Selection Guide | MHA Industry',
     description: 'Detailed comparison of 1000D Cordura, NYCO Ripstop, and Polyester Oxford fabrics by a premier military gear manufacturer and military uniform manufacturer.',
     keywords: 'military gear manufacturer, military equipment manufacturer, tactical vest manufacturer, military uniform manufacturer, 1000D CORDURA, NYCO ripstop',
-    canonical: 'https://mhaindustry.com/blog/tactical-fabric-selection-guide',
+    canonical: 'https://www.mhaindustry.com/blog/tactical-fabric-selection-guide',
     ogImage: '/pp-3.jpeg',
   
     jsonLd: [
@@ -25,22 +25,22 @@ export const TacticalFabricSelectionGuideBlogPost = () => {
         "@type": "Article",
         "headline": "Cordura vs Ripstop vs Oxford: Tactical Fabric Selection Guide | MHA Industry",
         "description": "Detailed comparison of 1000D Cordura, NYCO Ripstop, and Polyester Oxford fabrics by a premier military gear manufacturer and military uniform manufacturer.",
-        "image": "https://mhaindustry.com/pp-3.jpeg",
+        "image": "https://www.mhaindustry.com/pp-3.jpeg",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Gear Manufacturer" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://mhaindustry.com/blog/tactical-fabric-selection-guide"
+        "mainEntityOfPage": "https://www.mhaindustry.com/blog/tactical-fabric-selection-guide"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Cordura vs Ripstop vs Oxford: Tactical Fabric Selection Guide | MHA Industry", "item": "https://mhaindustry.com/blog/tactical-fabric-selection-guide" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://www.mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Cordura vs Ripstop vs Oxford: Tactical Fabric Selection Guide | MHA Industry", "item": "https://www.mhaindustry.com/blog/tactical-fabric-selection-guide" }
         ]
       }
     ],

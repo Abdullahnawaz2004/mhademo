@@ -19,7 +19,7 @@ export const QuotePage = () => {
     title: 'Request a Quote | Tactical Gear Wholesale & OEM Manufacturing | MHA Industry',
     description: 'Request a factory-direct quote from MHA Industry — premier tactical gear OEM manufacturer, private label tactical gear provider, and custom tactical gear manufacturer for global clients.',
     keywords: 'tactical gear manufacturer, tactical gear manufacturer USA, tactical gear OEM manufacturer, tactical gear supplier, military gear manufacturer, military equipment manufacturer, tactical equipment supplier, tactical gear wholesale, private label tactical gear, custom tactical gear manufacturer, tactical bags manufacturer, tactical vest manufacturer, military uniform manufacturer, police gear manufacturer, law enforcement gear manufacturer, tactical pouch manufacturer, tactical backpack manufacturer, MOLLE pouch manufacturer, Sialkot tactical exporter',
-    canonical: 'https://mhaindustry.com/quote',
+    canonical: 'https://www.mhaindustry.com/quote',
     ogImage: '/hero-1.webp',
   
     jsonLd: [
@@ -31,17 +31,17 @@ export const QuotePage = () => {
         "provider": {
           "@type": "Organization",
           "name": "MHA Industry Tactical Gear Manufacturer",
-          "url": "https://mhaindustry.com"
+          "url": "https://www.mhaindustry.com"
         },
         "areaServed": "Worldwide",
-        "url": "https://mhaindustry.com/quote"
+        "url": "https://www.mhaindustry.com/quote"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Quote", "item": "https://mhaindustry.com/quote" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Quote", "item": "https://www.mhaindustry.com/quote" }
         ]
       }
     ],

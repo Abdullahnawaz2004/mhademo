@@ -16,30 +16,30 @@ export const TacticalDuffleBagPage = () => {
     title: 'Tactical Duffle Bag | Heavy-Duty Deployment & Loadout Bags | MHA Industry',
     description: 'Explore heavy-duty tactical duffle bag systems engineered for military deployment, law enforcement transit, and tactical travel. Built with reinforced Cordura nylon and modular compartments.',
     keywords: 'tactical duffle bag, highland tactical squad rolling duffel bag, deployment duffel, military gear bag, heavy duty duffle, tactical luggage',
-    canonical: 'https://mhaindustry.com/tactical-duffle-bag',
+    canonical: 'https://www.mhaindustry.com/tactical-duffle-bag',
     ogImage: '/duffel-bag.webp',
     jsonLd: [
       {
         "@context": "https://schema.org",
         "@type": "ItemPage",
         "name": "Tactical Duffle Bag Systems & Deployment Luggage | MHA Industry",
-        "url": "https://mhaindustry.com/tactical-duffle-bag",
+        "url": "https://www.mhaindustry.com/tactical-duffle-bag",
         "description": "Professional tactical duffle bag systems featuring reinforced Cordura nylon, convertible backpack straps, compartmentalized load storage, and heavy-duty deployment durability.",
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "url": "https://mhaindustry.com",
-          "logo": "https://mhaindustry.com/logo.webp"
+          "url": "https://www.mhaindustry.com",
+          "logo": "https://www.mhaindustry.com/logo.webp"
         }
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Gear", "item": "https://mhaindustry.com/products" },
-          { "@type": "ListItem", "position": 3, "name": "Tactical Bags", "item": "https://mhaindustry.com/tactical-bag" },
-          { "@type": "ListItem", "position": 4, "name": "Tactical Duffle Bag", "item": "https://mhaindustry.com/tactical-duffle-bag" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Gear", "item": "https://www.mhaindustry.com/products" },
+          { "@type": "ListItem", "position": 3, "name": "Tactical Bags", "item": "https://www.mhaindustry.com/tactical-bag" },
+          { "@type": "ListItem", "position": 4, "name": "Tactical Duffle Bag", "item": "https://www.mhaindustry.com/tactical-duffle-bag" }
         ]
       },
       {

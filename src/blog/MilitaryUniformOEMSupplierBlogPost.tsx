@@ -16,7 +16,7 @@ export const MilitaryUniformOEMSupplierBlogPost = () => {
     title: 'Military Uniform Manufacturing & Global Sourcing: How OEM Suppliers Deliver US & NATO Standard Apparel | MHA Industry',
     description: 'Learn how a certified military uniform manufacturer and military gear manufacturer produces NYCO ripstop combat uniforms and tactical gear for OEM clients.',
     keywords: 'military uniform manufacturer, military gear manufacturer, military equipment manufacturer, tactical gear OEM manufacturer, tactical gear supplier, tactical gear manufacturer USA',
-    canonical: 'https://mhaindustry.com/blog/military-uniforms-oem-tactical-gear',
+    canonical: 'https://www.mhaindustry.com/blog/military-uniforms-oem-tactical-gear',
     ogImage: '/military-uniform.webp',
   
     jsonLd: [
@@ -25,22 +25,22 @@ export const MilitaryUniformOEMSupplierBlogPost = () => {
         "@type": "Article",
         "headline": "Military Uniform Manufacturing & Global Sourcing: How OEM Suppliers Deliver US & NATO Standard Apparel | MHA Industry",
         "description": "Learn how a certified military uniform manufacturer and military gear manufacturer produces NYCO ripstop combat uniforms and tactical gear for OEM clients.",
-        "image": "https://mhaindustry.com/military-uniform.webp",
+        "image": "https://www.mhaindustry.com/military-uniform.webp",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Gear Manufacturer" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://mhaindustry.com/blog/military-uniforms-oem-tactical-gear"
+        "mainEntityOfPage": "https://www.mhaindustry.com/blog/military-uniforms-oem-tactical-gear"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Military Uniform Manufacturing & Global Sourcing: How OEM Suppliers Deliver US & NATO Standard Apparel | MHA Industry", "item": "https://mhaindustry.com/blog/military-uniforms-oem-tactical-gear" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://www.mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Military Uniform Manufacturing & Global Sourcing: How OEM Suppliers Deliver US & NATO Standard Apparel | MHA Industry", "item": "https://www.mhaindustry.com/blog/military-uniforms-oem-tactical-gear" }
         ]
       }
     ],

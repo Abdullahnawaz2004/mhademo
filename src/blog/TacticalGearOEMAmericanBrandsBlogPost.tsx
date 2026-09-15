@@ -18,7 +18,7 @@ export const TacticalGearOEMAmericanBrandsBlogPost = () => {
     title: 'Tactical Gear OEM for American Brands | MHA Industry',
     description: 'The definitive guide to OEM tactical gear manufacturing for American brands — covering how OEM contracts work, what to look for in an OEM factory, IP protection, quality standards, and how to launch a tactical gear line with an overseas OEM partner.',
     keywords: 'tactical gear OEM USA, OEM tactical gear manufacturer American brands, tactical gear OEM manufacturing, OEM military gear USA, custom OEM tactical equipment, tactical gear private label OEM, American tactical gear OEM factory, OEM tactical vest manufacturer USA',
-    canonical: 'https://mhaindustry.com/blog/tactical-gear-oem-for-american-brands',
+    canonical: 'https://www.mhaindustry.com/blog/tactical-gear-oem-for-american-brands',
     ogImage: '/c-888.webp',
   
     jsonLd: [
@@ -27,22 +27,22 @@ export const TacticalGearOEMAmericanBrandsBlogPost = () => {
         "@type": "Article",
         "headline": "Tactical Gear OEM for American Brands | MHA Industry",
         "description": "The definitive guide to OEM tactical gear manufacturing for American brands — covering how OEM contracts work, what to look for in an OEM factory, IP protection, quality standards, and how to launch a tactical gear line with an overseas OEM partner.",
-        "image": "https://mhaindustry.com/c-888.webp",
+        "image": "https://www.mhaindustry.com/c-888.webp",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Gear Manufacturer" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://mhaindustry.com/blog/tactical-gear-oem-for-american-brands"
+        "mainEntityOfPage": "https://www.mhaindustry.com/blog/tactical-gear-oem-for-american-brands"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Tactical Gear OEM for American Brands | MHA Industry", "item": "https://mhaindustry.com/blog/tactical-gear-oem-for-american-brands" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://www.mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Tactical Gear OEM for American Brands | MHA Industry", "item": "https://www.mhaindustry.com/blog/tactical-gear-oem-for-american-brands" }
         ]
       }
     ],

@@ -10,7 +10,7 @@ export const TacticalGearsAndBagsGuideBlogPost = () => {
     title: 'The Ultimate Guide to Tactical Gears & Tactical Bags | MHA Industry',
     description: 'Comprehensive manufacturer guide on tactical gears, tactical bags, 3-day assault packs, EMS trauma bags, plate carriers, and modular MOLLE pouches by MHA Industry.',
     keywords: 'tactical gears, tactical bags, tactical gear manufacturer, tactical bags manufacturer, custom tactical bags, tactical backpack manufacturer, 3-day assault pack, EMS trauma bags, MOLLE pouch manufacturer',
-    canonical: 'https://mhaindustry.com/blog/ultimate-guide-tactical-gears-and-bags',
+    canonical: 'https://www.mhaindustry.com/blog/ultimate-guide-tactical-gears-and-bags',
     ogImage: '/pp-2.webp',
     jsonLd: [
       {
@@ -18,14 +18,14 @@ export const TacticalGearsAndBagsGuideBlogPost = () => {
         "@type": "Article",
         "headline": "The Ultimate Guide to Tactical Gears & Tactical Bags: Engineering, Materials & OEM Sourcing",
         "description": "Comprehensive manufacturer guide on tactical gears, tactical bags, 3-day assault packs, EMS trauma bags, plate carriers, and modular MOLLE pouches by MHA Industry.",
-        "image": "https://mhaindustry.com/pp-2.webp",
+        "image": "https://www.mhaindustry.com/pp-2.webp",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Gear Manufacturer" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://mhaindustry.com/blog/ultimate-guide-tactical-gears-and-bags"
+        "mainEntityOfPage": "https://www.mhaindustry.com/blog/ultimate-guide-tactical-gears-and-bags"
       },
       {
         "@context": "https://schema.org",
@@ -61,9 +61,9 @@ export const TacticalGearsAndBagsGuideBlogPost = () => {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "The Ultimate Guide to Tactical Gears & Tactical Bags", "item": "https://mhaindustry.com/blog/ultimate-guide-tactical-gears-and-bags" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://www.mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "The Ultimate Guide to Tactical Gears & Tactical Bags", "item": "https://www.mhaindustry.com/blog/ultimate-guide-tactical-gears-and-bags" }
         ]
       }
     ]

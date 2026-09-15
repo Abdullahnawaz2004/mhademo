@@ -16,7 +16,7 @@ export const EMSWorldExpoUSATakeawaysBlogPost = () => {
     title: 'MHA Industry at EMS World Expo USA 2025: Key Takeaways & Industry Trends | MHA Industry',
     description: 'Insights and takeaways from exhibiting at EMS World Expo USA 2025 — modular medical gear, first responder trends, and custom OEM manufacturing.',
     keywords: 'tactical gear manufacturer USA, tactical equipment supplier, tactical gear supplier, law enforcement gear manufacturer, EMS medical bags',
-    canonical: 'https://mhaindustry.com/blog/ems-world-expo-usa-takeaways',
+    canonical: 'https://www.mhaindustry.com/blog/ems-world-expo-usa-takeaways',
     ogImage: '/pp-5.jpeg',
   
     jsonLd: [
@@ -25,22 +25,22 @@ export const EMSWorldExpoUSATakeawaysBlogPost = () => {
         "@type": "Article",
         "headline": "MHA Industry at EMS World Expo USA 2025: Key Takeaways & Industry Trends | MHA Industry",
         "description": "Insights and takeaways from exhibiting at EMS World Expo USA 2025 — modular medical gear, first responder trends, and custom OEM manufacturing.",
-        "image": "https://mhaindustry.com/pp-5.jpeg",
+        "image": "https://www.mhaindustry.com/pp-5.jpeg",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Gear Manufacturer" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://mhaindustry.com/blog/ems-world-expo-usa-takeaways"
+        "mainEntityOfPage": "https://www.mhaindustry.com/blog/ems-world-expo-usa-takeaways"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "MHA Industry at EMS World Expo USA 2025: Key Takeaways & Industry Trends | MHA Industry", "item": "https://mhaindustry.com/blog/ems-world-expo-usa-takeaways" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://www.mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "MHA Industry at EMS World Expo USA 2025: Key Takeaways & Industry Trends | MHA Industry", "item": "https://www.mhaindustry.com/blog/ems-world-expo-usa-takeaways" }
         ]
       }
     ],

@@ -18,7 +18,7 @@ export const BerryAmendmentBlogPost = () => {
     title: 'Berry Amendment Compliance: What US Government Buyers Need to Know About Overseas Tactical Gear Suppliers | MHA Industry',
     description: 'Comprehensive guide for US government and military buyers on Berry Amendment compliance when sourcing overseas tactical gear. Learn how manufacturers like MHA Industry support compliant procurement.',
     keywords: 'Berry Amendment compliance, overseas tactical gear suppliers, US government tactical gear, DoD procurement compliance, 10 USC 4862, Berry Amendment waiver, DFARS 252.225-7002, tactical gear manufacturer Pakistan, OEM tactical gear US military, compliant overseas supplier',
-    canonical: 'https://mhaindustry.com/blog/berry-amendment-compliance',
+    canonical: 'https://www.mhaindustry.com/blog/berry-amendment-compliance',
     ogImage: '/hero-1.webp',
   
     jsonLd: [
@@ -27,22 +27,22 @@ export const BerryAmendmentBlogPost = () => {
         "@type": "Article",
         "headline": "Berry Amendment Compliance: What US Government Buyers Need to Know About Overseas Tactical Gear Suppliers | MHA Industry",
         "description": "Comprehensive guide for US government and military buyers on Berry Amendment compliance when sourcing overseas tactical gear. Learn how manufacturers like MHA Industry support compliant procurement.",
-        "image": "https://mhaindustry.com/hero-1.webp",
+        "image": "https://www.mhaindustry.com/hero-1.webp",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Gear Manufacturer" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://mhaindustry.com/blog/berry-amendment-compliance"
+        "mainEntityOfPage": "https://www.mhaindustry.com/blog/berry-amendment-compliance"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Berry Amendment Compliance: What US Government Buyers Need to Know About Overseas Tactical Gear Suppliers | MHA Industry", "item": "https://mhaindustry.com/blog/berry-amendment-compliance" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://www.mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Berry Amendment Compliance: What US Government Buyers Need to Know About Overseas Tactical Gear Suppliers | MHA Industry", "item": "https://www.mhaindustry.com/blog/berry-amendment-compliance" }
         ]
       }
     ],

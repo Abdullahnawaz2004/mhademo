@@ -18,7 +18,7 @@ export const TacticalGearExporterUSBlogPost = () => {
     title: 'Tactical Gear Exporter to the United States | MHA Industry',
     description: 'How MHA Industry exports tactical gear from Pakistan to the United States — covering export documentation, shipping methods, U.S. import procedures, duty rates, customs clearance, and how U.S. buyers can import tactical gear factory-direct from Sialkot.',
     keywords: 'tactical gear exporter USA, tactical gear export to United States, Pakistan tactical gear export USA, Sialkot tactical gear exporter USA, tactical gear import USA, military gear exporter USA, tactical gear US import, export tactical equipment United States',
-    canonical: 'https://mhaindustry.com/blog/tactical-gear-exporter-to-the-united-states',
+    canonical: 'https://www.mhaindustry.com/blog/tactical-gear-exporter-to-the-united-states',
     ogImage: '/hero-1.webp',
   
     jsonLd: [
@@ -27,22 +27,22 @@ export const TacticalGearExporterUSBlogPost = () => {
         "@type": "Article",
         "headline": "Tactical Gear Exporter to the United States | MHA Industry",
         "description": "How MHA Industry exports tactical gear from Pakistan to the United States — covering export documentation, shipping methods, U.S. import procedures, duty rates, customs clearance, and how U.S. buyers can import tactical gear factory-direct from Sialkot.",
-        "image": "https://mhaindustry.com/hero-1.webp",
+        "image": "https://www.mhaindustry.com/hero-1.webp",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Gear Manufacturer" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://mhaindustry.com/blog/tactical-gear-exporter-to-the-united-states"
+        "mainEntityOfPage": "https://www.mhaindustry.com/blog/tactical-gear-exporter-to-the-united-states"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Tactical Gear Exporter to the United States | MHA Industry", "item": "https://mhaindustry.com/blog/tactical-gear-exporter-to-the-united-states" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Blog", "item": "https://www.mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Tactical Gear Exporter to the United States | MHA Industry", "item": "https://www.mhaindustry.com/blog/tactical-gear-exporter-to-the-united-states" }
         ]
       }
     ],

@@ -10,7 +10,7 @@ export const MilitaryTacticalVestSelectionGuideBlogPost = () => {
     title: 'Complete Guide To Military Tactical Vest Selection | MHA',
     description: 'Expert guide on choosing a military tactical vest for defense forces, police units, and tactical operators. Master load carriage, sizing, and armor integration.',
     keywords: 'military tactical vest, tactical vest selection, load bearing vest, external vest carrier, tactical gear guide, body armor vest, military gear',
-    canonical: 'https://mhaindustry.com/blog/military-tactical-vest-selection-guide',
+    canonical: 'https://www.mhaindustry.com/blog/military-tactical-vest-selection-guide',
     ogImage: '/police.webp',
     jsonLd: [
       {
@@ -18,22 +18,22 @@ export const MilitaryTacticalVestSelectionGuideBlogPost = () => {
         "@type": "Article",
         "headline": "Complete Guide To Military Tactical Vest Selection",
         "description": "Comprehensive tactical guide analyzing how to select the ideal military tactical vest based on mission profile, load distribution, and ballistic integration.",
-        "image": "https://mhaindustry.com/police.webp",
+        "image": "https://www.mhaindustry.com/police.webp",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Team" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://mhaindustry.com/blog/military-tactical-vest-selection-guide"
+        "mainEntityOfPage": "https://www.mhaindustry.com/blog/military-tactical-vest-selection-guide"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Gear Guides", "item": "https://mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Military Tactical Vest Selection Guide", "item": "https://mhaindustry.com/blog/military-tactical-vest-selection-guide" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Gear Guides", "item": "https://www.mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Military Tactical Vest Selection Guide", "item": "https://www.mhaindustry.com/blog/military-tactical-vest-selection-guide" }
         ]
       },
       {

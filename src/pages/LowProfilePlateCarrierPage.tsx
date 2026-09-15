@@ -15,20 +15,20 @@ export const LowProfilePlateCarrierPage = () => {
     title: 'Low Profile Plate Carrier | Lightweight Tactical Protection Gear',
     description: 'Discover the low profile plate carrier platform engineered for covert operations, lightweight mobility, modular MOLLE integration, and maximum tactical performance.',
     keywords: 'low profile plate carrier, lightweight plate carrier, slick plate carrier, minimalist plate carrier, tactical armor carrier, covert body armor, tactical gear',
-    canonical: 'https://mhaindustry.com/low-profile-plate-carrier',
+    canonical: 'https://www.mhaindustry.com/low-profile-plate-carrier',
     ogImage: '/Tactical & Military Gear.webp',
     jsonLd: [
       {
         "@context": "https://schema.org",
         "@type": "Product",
         "name": "Low Profile Plate Carrier",
-        "image": "https://mhaindustry.com/Tactical & Military Gear.webp",
+        "image": "https://www.mhaindustry.com/Tactical & Military Gear.webp",
         "description": "Premium low profile plate carrier designed for lightweight tactical protection, covert concealment, high mobility, and mission-adaptive modular configurations.",
         "brand": { "@type": "Brand", "name": "MHA Industry" },
         "manufacturer": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "url": "https://mhaindustry.com"
+          "url": "https://www.mhaindustry.com"
         },
         "offers": {
           "@type": "Offer",
@@ -36,7 +36,7 @@ export const LowProfilePlateCarrierPage = () => {
           "priceCurrency": "USD",
           "priceValidUntil": "2028-12-31",
           "availability": "https://schema.org/InStock",
-          "url": "https://mhaindustry.com/low-profile-plate-carrier",
+          "url": "https://www.mhaindustry.com/low-profile-plate-carrier",
           "seller": { "@type": "Organization", "name": "MHA Industry" }
         },
         "aggregateRating": {
@@ -51,9 +51,9 @@ export const LowProfilePlateCarrierPage = () => {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Gear", "item": "https://mhaindustry.com/products" },
-          { "@type": "ListItem", "position": 3, "name": "Low Profile Plate Carrier", "item": "https://mhaindustry.com/low-profile-plate-carrier" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Gear", "item": "https://www.mhaindustry.com/products" },
+          { "@type": "ListItem", "position": 3, "name": "Low Profile Plate Carrier", "item": "https://www.mhaindustry.com/low-profile-plate-carrier" }
         ]
       },
       {

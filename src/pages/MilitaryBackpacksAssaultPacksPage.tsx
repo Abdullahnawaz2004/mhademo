@@ -16,30 +16,30 @@ export const MilitaryBackpacksAssaultPacksPage = () => {
     title: 'Military Backpacks & Assault Packs | Tactical Field Bags | MHA Industry',
     description: 'Explore mil-spec military backpacks, assault packs, and heavy-duty army bag platforms. Engineered for combat patrol endurance, tactical mobility, and high-capacity load carriage.',
     keywords: 'military backpacks, assault packs, army bag, marine corps backpack, tactical assault pack, combat backpack, 3 day assault pack',
-    canonical: 'https://mhaindustry.com/military-backpacks-assault-packs',
+    canonical: 'https://www.mhaindustry.com/military-backpacks-assault-packs',
     ogImage: '/Tactical & Military Gear.webp',
     jsonLd: [
       {
         "@context": "https://schema.org",
         "@type": "ItemPage",
         "name": "Military Backpacks & Tactical Assault Packs | MHA Industry",
-        "url": "https://mhaindustry.com/military-backpacks-assault-packs",
+        "url": "https://www.mhaindustry.com/military-backpacks-assault-packs",
         "description": "Combat-grade assault packs and military backpack designs featuring reinforced PALS webbing, ergonomic load distribution, and rugged field durability.",
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "url": "https://mhaindustry.com",
-          "logo": "https://mhaindustry.com/logo.webp"
+          "url": "https://www.mhaindustry.com",
+          "logo": "https://www.mhaindustry.com/logo.webp"
         }
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Gear", "item": "https://mhaindustry.com/products" },
-          { "@type": "ListItem", "position": 3, "name": "Tactical Bags", "item": "https://mhaindustry.com/tactical-bag" },
-          { "@type": "ListItem", "position": 4, "name": "Military Backpacks & Assault Packs", "item": "https://mhaindustry.com/military-backpacks-assault-packs" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Gear", "item": "https://www.mhaindustry.com/products" },
+          { "@type": "ListItem", "position": 3, "name": "Tactical Bags", "item": "https://www.mhaindustry.com/tactical-bag" },
+          { "@type": "ListItem", "position": 4, "name": "Military Backpacks & Assault Packs", "item": "https://www.mhaindustry.com/military-backpacks-assault-packs" }
         ]
       },
       {

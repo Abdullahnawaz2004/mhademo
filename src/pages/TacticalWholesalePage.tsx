@@ -18,7 +18,7 @@ export const TacticalWholesalePage = () => {
     title: 'Tactical Gear Wholesale Supplier | Factory-Direct Bulk Tactical Equipment | MHA Industry',
     description: 'MHA Industry is a factory-direct tactical gear wholesale supplier offering bulk tactical vests, backpacks, MOLLE pouches, military uniforms, and law enforcement gear at wholesale pricing. Low MOQ from 50 pcs. Global shipping. OEM and private-label available.',
     keywords: 'tactical gear wholesale, tactical gear wholesale supplier, tactical gear bulk supplier, wholesale tactical equipment, tactical gear bulk manufacturer, tactical gear wholesale USA, wholesale military gear, tactical gear distributor, tactical gear bulk pricing, wholesale police gear, wholesale law enforcement gear, tactical backpack wholesale, tactical vest wholesale, MOLLE pouch wholesale, military uniform wholesale',
-    canonical: 'https://mhaindustry.com/tactical-gear-wholesale',
+    canonical: 'https://www.mhaindustry.com/tactical-gear-wholesale',
     ogImage: '/hero-1.webp',
   
     jsonLd: [
@@ -30,17 +30,17 @@ export const TacticalWholesalePage = () => {
         "provider": {
           "@type": "Organization",
           "name": "MHA Industry Tactical Gear Manufacturer",
-          "url": "https://mhaindustry.com"
+          "url": "https://www.mhaindustry.com"
         },
         "areaServed": "Worldwide",
-        "url": "https://mhaindustry.com/tactical-gear-wholesale"
+        "url": "https://www.mhaindustry.com/tactical-gear-wholesale"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "TacticalWholesale", "item": "https://mhaindustry.com/tactical-gear-wholesale" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "TacticalWholesale", "item": "https://www.mhaindustry.com/tactical-gear-wholesale" }
         ]
       }
     ],

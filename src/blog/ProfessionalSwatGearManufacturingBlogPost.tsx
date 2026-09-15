@@ -10,7 +10,7 @@ export const ProfessionalSwatGearManufacturingBlogPost = () => {
     title: 'Professional SWAT Gear Manufacturing Process | MHA Industry',
     description: 'Inside look at the professional SWAT gear manufacturing process. Learn heavy nylon fabrication, ballistic integration, and SWAT equipment engineering.',
     keywords: 'swat gear, swat gear manufacturing, tactical swat equipment, swat vest manufacturer, police tactical gear, entry vest manufacturing, high risk tactical gear',
-    canonical: 'https://mhaindustry.com/blog/professional-swat-gear-manufacturing-process',
+    canonical: 'https://www.mhaindustry.com/blog/professional-swat-gear-manufacturing-process',
     ogImage: '/police.webp',
     jsonLd: [
       {
@@ -18,22 +18,22 @@ export const ProfessionalSwatGearManufacturingBlogPost = () => {
         "@type": "Article",
         "headline": "Professional SWAT Gear Manufacturing Process: Engineering for High-Threat Operations",
         "description": "Technical analysis of the manufacturing processes behind heavy-duty SWAT gear, tactical entry armor, breaching packs, and high-risk law enforcement equipment.",
-        "image": "https://mhaindustry.com/police.webp",
+        "image": "https://www.mhaindustry.com/police.webp",
         "author": { "@type": "Organization", "name": "MHA Industry" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://mhaindustry.com/blog/professional-swat-gear-manufacturing-process"
+        "mainEntityOfPage": "https://www.mhaindustry.com/blog/professional-swat-gear-manufacturing-process"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "SWAT Gear Manufacturing Process", "item": "https://mhaindustry.com/blog/professional-swat-gear-manufacturing-process" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "SWAT Gear Manufacturing Process", "item": "https://www.mhaindustry.com/blog/professional-swat-gear-manufacturing-process" }
         ]
       },
       {

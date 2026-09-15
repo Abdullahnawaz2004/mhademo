@@ -10,7 +10,7 @@ export const HowToChooseTacticalVestBlogPost = () => {
     title: 'How To Choose A Tactical Vest For Professional Use | MHA',
     description: 'Expert guide on choosing a tactical vest for professional use. Learn anatomical fit, plate pocket geometry, and load-distribution in a tactical vest for men.',
     keywords: 'tactical vest for men, tactical vest, how to choose a tactical vest, modular tactical vest, army vest, professional tactical vest guide, tactical vest manufacturer',
-    canonical: 'https://mhaindustry.com/blog/choose-tactical-vest-professional-use',
+    canonical: 'https://www.mhaindustry.com/blog/choose-tactical-vest-professional-use',
     ogImage: '/police.webp',
     jsonLd: [
       {
@@ -18,22 +18,22 @@ export const HowToChooseTacticalVestBlogPost = () => {
         "@type": "Article",
         "headline": "How To Choose A Tactical Vest For Professional Use",
         "description": "Comprehensive operational guide evaluating anatomical fit, ballistic plate carriage, cummerbund geometry, and ergonomics when selecting a tactical vest for men.",
-        "image": "https://mhaindustry.com/police.webp",
+        "image": "https://www.mhaindustry.com/police.webp",
         "author": { "@type": "Organization", "name": "MHA Industry" },
         "publisher": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "logo": { "@type": "ImageObject", "url": "https://mhaindustry.com/logo.webp" }
+          "logo": { "@type": "ImageObject", "url": "https://www.mhaindustry.com/logo.webp" }
         },
-        "mainEntityOfPage": "https://mhaindustry.com/blog/choose-tactical-vest-professional-use"
+        "mainEntityOfPage": "https://www.mhaindustry.com/blog/choose-tactical-vest-professional-use"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mhaindustry.com/blog" },
-          { "@type": "ListItem", "position": 3, "name": "Choose Tactical Vest", "item": "https://mhaindustry.com/blog/choose-tactical-vest-professional-use" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mhaindustry.com/blog" },
+          { "@type": "ListItem", "position": 3, "name": "Choose Tactical Vest", "item": "https://www.mhaindustry.com/blog/choose-tactical-vest-professional-use" }
         ]
       },
       {

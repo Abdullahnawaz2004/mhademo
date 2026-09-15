@@ -16,7 +16,7 @@ export const PlateCarrierManufacturerPage = () => {
     title: 'Plate Carrier Manufacturer | Custom Tactical Protection Equipment',
     description: 'Factory-direct plate carrier manufacturer specializing in custom armor carriers, tactical protection equipment, and educational criteria to select the best plate carrier.',
     keywords: 'best plate carrier, plate carrier manufacturer, tactical plate carrier, custom plate carrier, armor carrier manufacturer, military plate carrier OEM, ballistic plate carrier factory',
-    canonical: 'https://mhaindustry.com/plate-carrier-manufacturer',
+    canonical: 'https://www.mhaindustry.com/plate-carrier-manufacturer',
     ogImage: '/pp-12-.webp',
     jsonLd: [
       {
@@ -27,8 +27,8 @@ export const PlateCarrierManufacturerPage = () => {
         "provider": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "url": "https://mhaindustry.com",
-          "logo": "https://mhaindustry.com/logo.webp",
+          "url": "https://www.mhaindustry.com",
+          "logo": "https://www.mhaindustry.com/logo.webp",
           "address": {
             "@type": "PostalAddress",
             "addressLocality": "Sialkot",
@@ -43,9 +43,9 @@ export const PlateCarrierManufacturerPage = () => {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Tactical Gear Manufacturer", "item": "https://mhaindustry.com/tactical-gear-manufacturer" },
-          { "@type": "ListItem", "position": 3, "name": "Plate Carrier Manufacturer", "item": "https://mhaindustry.com/plate-carrier-manufacturer" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Tactical Gear Manufacturer", "item": "https://www.mhaindustry.com/tactical-gear-manufacturer" },
+          { "@type": "ListItem", "position": 3, "name": "Plate Carrier Manufacturer", "item": "https://www.mhaindustry.com/plate-carrier-manufacturer" }
         ]
       },
       {

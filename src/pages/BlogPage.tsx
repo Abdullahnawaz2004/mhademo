@@ -20,7 +20,7 @@ export const BlogPage = () => {
     title: 'Blogs & Insights | Tactical Gear Industry News | MHA Industry',
     description: 'Read the latest insights, manufacturing guides, and industry news from MHA Industry — your trusted tactical gear and military equipment manufacturer.',
     keywords: 'tactical gear blog, military equipment news, OEM manufacturing insights, EMS gear guide, tactical industry blog, law enforcement gear news',
-    canonical: 'https://mhaindustry.com/blog',
+    canonical: 'https://www.mhaindustry.com/blog',
     ogImage: '/hero-1.webp',
 
     jsonLd: [
@@ -32,17 +32,17 @@ export const BlogPage = () => {
         "provider": {
           "@type": "Organization",
           "name": "MHA Industry Tactical Gear Manufacturer",
-          "url": "https://mhaindustry.com"
+          "url": "https://www.mhaindustry.com"
         },
         "areaServed": "Worldwide",
-        "url": "https://mhaindustry.com/blog"
+        "url": "https://www.mhaindustry.com/blog"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://mhaindustry.com/blog" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://www.mhaindustry.com/blog" }
         ]
       }
     ],

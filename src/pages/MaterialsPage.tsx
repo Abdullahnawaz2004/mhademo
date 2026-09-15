@@ -18,7 +18,7 @@ export const MaterialsPage = () => {
     title: 'Manufacturing Process & Materials | Tactical Gear Manufacturer | MHA Industry',
     description: 'MHA Industry uses 1000D CORDURA ballistic nylon, NYCO ripstop, and heavy-duty MOLLE webbing. Precision manufacturing process as a premier military equipment manufacturer and tactical equipment supplier.',
     keywords: 'tactical gear manufacturer, tactical gear manufacturer USA, tactical gear OEM manufacturer, tactical gear supplier, military gear manufacturer, military equipment manufacturer, tactical equipment supplier, tactical gear wholesale, private label tactical gear, custom tactical gear manufacturer, tactical bags manufacturer, tactical vest manufacturer, military uniform manufacturer, police gear manufacturer, law enforcement gear manufacturer, tactical pouch manufacturer, tactical backpack manufacturer, MOLLE pouch manufacturer, Sialkot tactical exporter',
-    canonical: 'https://mhaindustry.com/process',
+    canonical: 'https://www.mhaindustry.com/process',
     ogImage: '/hero-2.webp',
   
     jsonLd: [
@@ -30,17 +30,17 @@ export const MaterialsPage = () => {
         "provider": {
           "@type": "Organization",
           "name": "MHA Industry Tactical Gear Manufacturer",
-          "url": "https://mhaindustry.com"
+          "url": "https://www.mhaindustry.com"
         },
         "areaServed": "Worldwide",
-        "url": "https://mhaindustry.com/process"
+        "url": "https://www.mhaindustry.com/process"
       },
       {
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
         "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://mhaindustry.com" },
-          { "@type": "ListItem", "position": 2, "name": "Materials", "item": "https://mhaindustry.com/process" }
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
+          { "@type": "ListItem", "position": 2, "name": "Materials", "item": "https://www.mhaindustry.com/process" }
         ]
       }
     ],
