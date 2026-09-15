@@ -10,7 +10,7 @@ import {
 import { useSEO } from '../hooks/useSEO';
 import { handleGlobalNavClick } from '../utils/navigation';
 import { ImportantNotice } from '../components/modals';
-import { Hero, StatsForge, WhyChooseUs, ServiceCards, ProductTable, MaterialsTech, Exhibitions, ExhibitionShowcase, StrategicCapabilities, CoreTechnologies, ViewCatalogue, ContactSection as Contact } from '../components/home';
+import { Hero, StatsForge, WhyChooseUs, ServiceCards, ProductTable, MaterialsTech, Exhibitions, ExhibitionShowcase, StrategicCapabilities, CoreTechnologies, ViewCatalogue, ContactSection as Contact, SeoManufacturingContent } from '../components/home';
 
 
 export const Home = ({ isPakistan = false }: { isPakistan?: boolean }) => {
@@ -36,6 +36,7 @@ export const Home = ({ isPakistan = false }: { isPakistan?: boolean }) => {
       <MaterialsTech />
       <Exhibitions />
       <ExhibitionShowcase />
+      <SeoManufacturingContent />
       <Contact isPakistan={isPakistan} />
       <ImportantNotice />
     </>
