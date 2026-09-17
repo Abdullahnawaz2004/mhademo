@@ -123,9 +123,6 @@ export const Hero = ({ isPakistan = false }: { isPakistan?: boolean }) => {
         <div className="absolute inset-[-100px] bg-[radial-gradient(#ffffff08_1px,transparent_1px)] [background-size:20px_20px] [mask-image:radial-gradient(ellipse_50%_50%_at_20%_50%,#000_70%,transparent_100%)] pointer-events-none" />
 
         <div className="mb-8 sm:mb-12 min-h-[260px] sm:min-h-[340px] md:min-h-[320px] flex flex-col justify-end">
-          <h1 className="text-4xl sm:text-6xl md:text-7xl font-display leading-[1.1] mb-6 uppercase max-w-5xl">
-            CUSTOM TACTICAL GEAR <span className="text-amber-fire drop-shadow-[0_0_20px_rgba(255,106,0,0.7)]">MANUFACTURER</span> &amp; OEM SUPPLIER
-          </h1>
 
           {/* Text slides in from the enter direction, exits to the opposite */}
           <AnimatePresence mode="wait" custom={direction.current}>
@@ -137,7 +134,7 @@ export const Hero = ({ isPakistan = false }: { isPakistan?: boolean }) => {
               exit={{ x: exitX, opacity: 0 }}
               transition={{ duration: 0.65, ease: SLIDE_EASE }}
             >
-              <div className="font-sans text-amber-fire font-bold text-base sm:text-lg tracking-wider uppercase mb-3 max-w-4xl">
+              <h1 className="text-4xl sm:text-6xl md:text-7xl font-display leading-[1.1] mb-3 uppercase max-w-5xl">
                 {(() => {
                   const slide = heroSlides[currentSlide];
                   const hw = slide.highlight;
@@ -148,14 +145,14 @@ export const Hero = ({ isPakistan = false }: { isPakistan?: boolean }) => {
                   return (
                     <>
                       {before && <ScrambleText text={before} />}
-                      <span className="text-white drop-shadow-[0_0_15px_rgba(255,255,255,0.4)]">
+                      <span className="text-amber-fire drop-shadow-[0_0_20px_rgba(255,106,0,0.7)]">
                         <ScrambleText text={hw} />
                       </span>
                       {after && <ScrambleText text={after} />}
                     </>
                   );
                 })()}
-              </div>
+              </h1>
               <motion.p
                 initial={{ y: 16, opacity: 0 }}
                 animate={{ y: 0, opacity: 1 }}

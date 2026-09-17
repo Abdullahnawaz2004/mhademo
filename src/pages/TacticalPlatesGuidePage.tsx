@@ -107,10 +107,6 @@ export const TacticalPlatesGuidePage = () => {
       <section className="relative pt-16 pb-20 overflow-hidden border-b border-white/10 bg-gradient-to-b from-steel-dark/80 via-forge-black to-forge-black">
         <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#ff7300_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none" />
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10 space-y-6">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-amber-fire/30 bg-amber-fire/10 text-amber-fire text-xs font-mono uppercase tracking-wider">
-            <BookOpen className="w-3.5 h-3.5" />
-            <span>Comprehensive Tactical Protection Reference</span>
-          </div>
 
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white-pure tracking-tight uppercase font-mono leading-tight">
             Complete Guide To Tactical Plates And Plate Carrier Systems

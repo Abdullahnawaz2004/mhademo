@@ -95,31 +95,58 @@ export const SecuritySwatEquipmentPage = () => {
       <section className="relative pt-32 pb-20 md:pt-40 md:pb-28 border-b border-white/10 overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(#ff6a0010_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none" />
         <div className="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
-          <SlideIn from="bottom">
-            <div className="flex items-center gap-2 font-mono text-xs text-amber-fire uppercase tracking-[0.3em] mb-4">
-              <Siren size={14} /> High-Risk Tactical &amp; Guard Equipment
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <div className="lg:col-span-7">
+              <SlideIn from="bottom">
+                <div className="flex items-center gap-2 font-mono text-xs text-amber-fire uppercase tracking-[0.3em] mb-4">
+                  <Siren size={14} /> High-Risk Tactical &amp; Guard Equipment
+                </div>
+                <h1 className="font-display text-4xl sm:text-6xl lg:text-7xl uppercase leading-[0.95] tracking-tight mb-8">
+                  Security Vest &amp; SWAT Gear Manufacturer
+                </h1>
+                <p className="font-sans text-steel-gray text-lg sm:text-xl font-light leading-relaxed max-w-3xl mb-10">
+                  MHA Industry is a contract manufacturer specializing in heavy-duty <strong className="text-white-pure">security vest</strong> platforms, mission-critical <strong className="text-white-pure">swat gear</strong>, and specialized law enforcement protective solutions built for metropolitan police departments, high-risk security details, and tactical gear distributors.
+                </p>
+                <div className="flex flex-wrap items-center gap-4">
+                  <Link
+                    to="/quote"
+                    className="font-mono text-xs uppercase tracking-widest text-forge-black bg-amber-fire hover:bg-amber-400 font-bold px-8 py-4 transition-all duration-300 shadow-[0_0_25px_rgba(255,106,0,0.2)] hover:shadow-[0_0_35px_rgba(255,106,0,0.4)] cursor-pointer inline-flex items-center gap-3"
+                  >
+                    REQUEST DEPARTMENT PROCUREMENT QUOTE <ArrowRight size={15} />
+                  </Link>
+                  <Link
+                    to="/plate-carrier-manufacturer"
+                    className="font-mono text-xs uppercase tracking-widest text-white-pure hover:text-amber-fire border border-white/20 hover:border-amber-fire/60 px-6 py-4 transition-colors bg-steel-dark/40 font-bold inline-flex items-center gap-2"
+                  >
+                    BALLISTIC PLATE CARRIERS &rarr;
+                  </Link>
+                </div>
+              </SlideIn>
             </div>
-            <h1 className="font-display text-4xl sm:text-6xl lg:text-7xl uppercase leading-[0.95] tracking-tight mb-8">
-              Security Vest &amp; SWAT Gear Manufacturer
-            </h1>
-            <p className="font-sans text-steel-gray text-lg sm:text-xl font-light leading-relaxed max-w-3xl mb-10">
-              MHA Industry is a contract manufacturer specializing in heavy-duty <strong className="text-white-pure">security vest</strong> platforms, mission-critical <strong className="text-white-pure">swat gear</strong>, and specialized law enforcement protective solutions built for metropolitan police departments, high-risk security details, and tactical gear distributors.
-            </p>
-            <div className="flex flex-wrap items-center gap-4">
-              <Link
-                to="/quote"
-                className="font-mono text-xs uppercase tracking-widest text-forge-black bg-amber-fire hover:bg-amber-400 font-bold px-8 py-4 transition-all duration-300 shadow-[0_0_25px_rgba(255,106,0,0.2)] hover:shadow-[0_0_35px_rgba(255,106,0,0.4)] cursor-pointer inline-flex items-center gap-3"
-              >
-                REQUEST DEPARTMENT PROCUREMENT QUOTE <ArrowRight size={15} />
-              </Link>
-              <Link
-                to="/plate-carrier-manufacturer"
-                className="font-mono text-xs uppercase tracking-widest text-white-pure hover:text-amber-fire border border-white/20 hover:border-amber-fire/60 px-6 py-4 transition-colors bg-steel-dark/40 font-bold inline-flex items-center gap-2"
-              >
-                BALLISTIC PLATE CARRIERS &rarr;
-              </Link>
+
+            <div className="lg:col-span-5 relative">
+              <div className="relative rounded-2xl overflow-hidden border border-white/15 bg-steel-dark shadow-2xl group">
+                <img
+                  src="/security-vest.png"
+                  alt="Security vest and SWAT gear manufacturer"
+                  className="w-full h-auto max-h-[520px] object-cover object-top transform group-hover:scale-105 transition-transform duration-700"
+                  loading="eager"
+                  width="600"
+                  height="450"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-forge-black via-forge-black/20 to-transparent" />
+                <div className="absolute bottom-4 left-4 right-4 p-4 rounded-xl bg-steel-dark/95 border border-white/10 backdrop-blur-md">
+                  <div className="flex items-center justify-between text-xs font-mono text-white-pure">
+                    <span className="text-amber-fire font-bold">CONFIGURATION:</span>
+                    <span>SECURITY & SWAT VEST</span>
+                  </div>
+                  <p className="text-xs text-steel-gray mt-1 font-light">
+                    High-visibility and covert guard carriers with modular radio, handcuff, and body camera retention systems.
+                  </p>
+                </div>
+              </div>
             </div>
-          </SlideIn>
+          </div>
 
           {/* Quick Metrics */}
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mt-16 pt-12 border-t border-white/10">

@@ -155,7 +155,10 @@ export const ProductsPage = () => {
         p.material.toLowerCase().includes(q) ||
         p.tag.toLowerCase().includes(q) ||
         p.primaryKeyword.toLowerCase().includes(q) ||
-        p.category.toLowerCase().includes(q)
+        p.category.toLowerCase().includes(q) ||
+        p.secondaryKeywords?.some((k) => k.toLowerCase().includes(q)) ||
+        p.features?.some((f) => f.toLowerCase().includes(q)) ||
+        p.applications?.some((a) => a.toLowerCase().includes(q))
       );
     }
 
@@ -179,6 +182,7 @@ export const ProductsPage = () => {
       ? `Factory-direct ${activeCategory.toLowerCase()} manufacturer and custom OEM supplier. MIL-SPEC production, wholesale volumes, and custom branding from Sialkot, Pakistan.`
       : 'MHA Industry is a premier tactical gear and military equipment manufacturer. Explore our factory-direct catalog of plate carriers, tactical vests, combat backpacks, trauma IFAK pouches, and police duty equipment for OEM, private label, and custom manufacturing requirements.',
     keywords: [
+      // Manufacturing keywords (retained 100%)
       'tactical gear manufacturer',
       'tactical gear manufacturing',
       'tactical backpack manufacturing',
@@ -198,7 +202,21 @@ export const ProductsPage = () => {
       'contract tactical gear manufacturing',
       'MIL-SPEC tactical gear factory',
       'private label tactical gear manufacturing',
-      'tactical gear factory Sialkot'
+      'tactical gear factory Sialkot',
+
+      // Product, gear & duty search terms
+      'tactical plate carriers',
+      'tactical combat vests',
+      'military tactical backpacks',
+      'modular assault packs',
+      'trauma IFAK pouches',
+      'laser cut MOLLE gear',
+      'law enforcement duty gear',
+      'military combat equipment',
+      'police tactical gear',
+      'ballistic plate carrier vests',
+      'tactical range bags',
+      'tactical duffle bags'
     ].join(', '),
     canonical: 'https://www.mhaindustry.com/products',
     ogImage: '/hero-1.webp',

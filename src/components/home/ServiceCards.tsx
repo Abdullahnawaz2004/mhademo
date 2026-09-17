@@ -57,11 +57,11 @@ export const ServiceCards = ({ isPakistan = false }: { isPakistan?: boolean }) =
       <div className="absolute inset-0 bg-[radial-gradient(#ffffff03_1px,transparent_1px)] [background-size:32px_32px] opacity-60" />
 
       <div className="max-w-7xl mx-auto px-6 relative z-10">
-        <div className="flex flex-col mb-12 md:mb-24 gap-8">
-          <SlideIn from="left">
-            <div className="pt-4 md:pt-0 max-w-2xl">
-              <h2 className="text-4xl md:text-7xl leading-tight mb-6 md:mb-8">MILITARY &amp; LAW ENFORCEMENT <span className="text-amber-fire animate-glow">EQUIPMENT.</span></h2>
-              <p className="font-sans text-steel-gray text-base md:text-lg font-light leading-relaxed">
+        <div className="flex flex-col items-center text-center mb-12 md:mb-24 gap-8">
+          <SlideIn from="bottom">
+            <div className="pt-4 md:pt-0">
+              <h2 className="text-4xl md:text-7xl leading-tight mb-6 md:mb-8">FEATURED <span className="text-amber-fire animate-glow">CATEGORIES.</span></h2>
+              <p className="font-sans text-steel-gray text-base md:text-lg font-light leading-relaxed max-w-2xl mx-auto">
                 All manufacturing is performed in-house using heavy-duty industrial machinery, ensuring zero-tolerance precision for defense, law enforcement, and medical forces.
               </p>
             </div>
@@ -111,13 +111,7 @@ export const ServiceCards = ({ isPakistan = false }: { isPakistan?: boolean }) =
                     <p className="font-sans text-steel-gray mb-6 text-sm font-light leading-relaxed">
                       {service.desc}
                     </p>
-                    <div className="flex items-center justify-between gap-2 mt-auto pt-6 border-t border-white/5 w-full">
-                      <Link
-                        to={activeLink.path}
-                        className="font-mono text-[10px] uppercase tracking-wider text-amber-fire hover:text-white transition-colors flex items-center gap-1 font-semibold"
-                      >
-                        <span>VIEW {activeLink.label.toUpperCase()} →</span>
-                      </Link>
+                    <div className="flex items-center justify-start gap-2 mt-auto pt-6 border-t border-white/5 w-full">
                       <button
                         type="button"
                         onClick={(e) => handleEnquireClick(e, service)}

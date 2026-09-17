@@ -126,10 +126,6 @@ export const MilitaryTacticalVestPage = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7 space-y-6">
-              <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-amber-fire/30 bg-amber-fire/10 text-amber-fire text-xs font-mono uppercase tracking-wider">
-                <Shield className="w-3.5 h-3.5" />
-                <span>Professional Combat &amp; Duty Systems</span>
-              </div>
 
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white-pure tracking-tight uppercase font-mono leading-tight">
                 Military Tactical Vest <span className="text-amber-fire">For Professional Use</span>
@@ -174,7 +170,7 @@ export const MilitaryTacticalVestPage = () => {
             <div className="lg:col-span-5 relative">
               <div className="relative rounded-2xl overflow-hidden border border-white/15 bg-steel-dark shadow-2xl group">
                 <img
-                  src="/police.webp"
+                  src="/military-vest.png"
                   alt="Military tactical vest for professional tactical applications"
                   className="w-full h-auto max-h-[520px] object-cover object-top transform group-hover:scale-105 transition-transform duration-700"
                   loading="eager"

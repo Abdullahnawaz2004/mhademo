@@ -105,7 +105,7 @@ if (fs.existsSync(productsFilePath)) {
       customMeta: {
         title: seoTitle,
         description: metaDescription,
-        keywords: `${primaryKeyword}, tactical gear manufacturer, OEM tactical manufacturing`,
+        keywords: `${name}, ${primaryKeyword}, tactical gear manufacturer, OEM tactical manufacturing, tactical equipment, military gear, law enforcement duty equipment`,
         canonical: `https://www.mhaindustry.com/product/${id}`,
         ogImage: img,
         jsonLd: [

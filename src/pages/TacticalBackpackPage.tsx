@@ -112,10 +112,6 @@ export const TacticalBackpackPage = () => {
       <section className="relative pt-16 pb-20 overflow-hidden border-b border-white/10 bg-gradient-to-b from-steel-dark/70 via-forge-black to-forge-black">
         <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#ff7300_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none" />
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-6">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-amber-fire/30 bg-amber-fire/10 text-amber-fire text-xs font-mono uppercase tracking-wider">
-            <Shield className="w-3.5 h-3.5" />
-            <span>Heavy-Duty Load Carriage &amp; MOLLE Integration</span>
-          </div>
 
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white-pure tracking-tight uppercase font-mono leading-tight">
             Tactical Backpack <span className="text-amber-fire">Engineering &amp; Load Carriage</span>

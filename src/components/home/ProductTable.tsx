@@ -34,14 +34,11 @@ export const ProductTable = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6">
 
           {/* Header */}
-          <div className="mb-16 border-b border-white/5 pb-8 flex items-center justify-between flex-wrap gap-4">
-            <SlideIn from="left">
-              <div className="flex items-center gap-4">
-                <div className="h-8 w-[2px] bg-amber-fire hidden sm:block" />
-                <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-display text-white-pure tracking-tight whitespace-nowrap uppercase">
-                  CUSTOM TACTICAL BAGS &amp; <span className="text-amber-fire animate-glow">EQUIPMENT.</span>
-                </h2>
-              </div>
+          <div className="mb-16 border-b border-white/5 pb-8 flex items-center justify-center">
+            <SlideIn from="bottom">
+              <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-display text-white-pure tracking-tight whitespace-nowrap uppercase text-center">
+                FEATURED <span className="text-amber-fire animate-glow">PRODUCTS.</span>
+              </h2>
             </SlideIn>
           </div>
 

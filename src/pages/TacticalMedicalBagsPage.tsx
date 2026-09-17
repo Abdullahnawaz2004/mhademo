@@ -111,48 +111,70 @@ export const TacticalMedicalBagsPage = () => {
       {/* Hero Section */}
       <section className="relative pt-16 pb-20 overflow-hidden border-b border-white/10 bg-gradient-to-b from-steel-dark/70 via-forge-black to-forge-black">
         <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#ff7300_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none" />
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-6">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-amber-fire/30 bg-amber-fire/10 text-amber-fire text-xs font-mono uppercase tracking-wider">
-            <HeartPulse className="w-3.5 h-3.5" />
-            <span>Life-Support Carriage &amp; Trauma Organization</span>
-          </div>
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div className="lg:col-span-7 space-y-6">
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white-pure tracking-tight uppercase font-mono leading-tight">
+                Tactical Medical Bags <span className="text-amber-fire">&amp; Field Trauma Systems</span>
+              </h1>
 
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white-pure tracking-tight uppercase font-mono leading-tight">
-            Tactical Medical Bags <span className="text-amber-fire">&amp; Field Trauma Systems</span>
-          </h1>
+              <p className="text-base sm:text-lg text-steel-gray leading-relaxed font-light">
+                In high-threat tactical environments and sudden medical emergencies, disorganized equipment costs critical time. Modern <strong>tactical medical bags</strong> are purpose-engineered life-support carriage platforms that transform trauma management supplies into an instantly accessible, systematic layout. From personal rip-away IFAKs to full-scale squad medic rucksacks, MHA Industry manufactures battle-ready tactical medical bags designed for defense operators, tactical law enforcement, EMS, and backcountry rescue personnel.
+              </p>
 
-          <p className="text-base sm:text-lg text-steel-gray leading-relaxed font-light">
-            In high-threat tactical environments and sudden medical emergencies, disorganized equipment costs critical time. Modern <strong>tactical medical bags</strong> are purpose-engineered life-support carriage platforms that transform trauma management supplies into an instantly accessible, systematic layout. From personal rip-away Individual First Aid Kits (IFAKs) configured like a streamlined <Link to="/tactical-bag" className="text-amber-fire hover:underline font-medium">tactical bag</Link> to full-scale squad medic rucksacks built on a reinforced <Link to="/tactical-backpack" className="text-amber-fire hover:underline font-medium">tactical backpack</Link> chassis or large incident triage <Link to="/tactical-duffle-bag" className="text-amber-fire hover:underline font-medium">tactical duffle bag</Link> systems, MHA Industry manufactures battle-ready tactical medical bags designed for defense operators, tactical law enforcement, emergency medical services (EMS), and backcountry rescue personnel.
-          </p>
+              <div className="flex flex-wrap gap-4 pt-2">
+                <Link
+                  to="/quote"
+                  className="inline-flex items-center gap-2 bg-amber-fire hover:bg-amber-dim text-forge-black font-bold px-6 py-3 text-sm tracking-wider uppercase transition-all shadow-[0_0_20px_rgba(255,115,0,0.3)] font-mono"
+                >
+                  Request Medical Bag Quote
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+                <Link
+                  to="/tactical-bag"
+                  className="inline-flex items-center gap-2 border border-white/20 hover:border-amber-fire bg-steel-dark/60 text-white-pure font-semibold px-6 py-3 text-sm transition-all font-mono"
+                >
+                  Explore Tactical Bags
+                </Link>
+              </div>
 
-          <div className="flex flex-wrap gap-4 pt-2">
-            <Link
-              to="/quote"
-              className="inline-flex items-center gap-2 bg-amber-fire hover:bg-amber-dim text-forge-black font-bold px-6 py-3 text-sm tracking-wider uppercase transition-all shadow-[0_0_20px_rgba(255,115,0,0.3)] font-mono"
-            >
-              Request Medical Bag Quote
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-            <Link
-              to="/tactical-bag"
-              className="inline-flex items-center gap-2 border border-white/20 hover:border-amber-fire bg-steel-dark/60 text-white-pure font-semibold px-6 py-3 text-sm transition-all font-mono"
-            >
-              Explore Tactical Bags
-            </Link>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-white/10 text-xs font-mono text-steel-gray">
-            <div>
-              <span className="block text-amber-fire font-bold text-lg">RIP-AWAY</span>
-              Quick-Egress Hook &amp; Loop
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-white/10 text-xs font-mono text-steel-gray">
+                <div>
+                  <span className="block text-amber-fire font-bold text-lg">RIP-AWAY</span>
+                  Quick-Egress Hook &amp; Loop
+                </div>
+                <div>
+                  <span className="block text-amber-fire font-bold text-lg">CLAMSHELL</span>
+                  180° Flat Workstation
+                </div>
+                <div>
+                  <span className="block text-amber-fire font-bold text-lg">CORDURA®</span>
+                  500D / 1000D Ballistic
+                </div>
+              </div>
             </div>
-            <div>
-              <span className="block text-amber-fire font-bold text-lg">CLAMSHELL</span>
-              180° Flat Workstation
-            </div>
-            <div>
-              <span className="block text-amber-fire font-bold text-lg">CORDURA®</span>
-              500D / 1000D Ballistic
+
+            <div className="lg:col-span-5 relative">
+              <div className="relative rounded-2xl overflow-hidden border border-white/15 bg-steel-dark shadow-2xl group">
+                <img
+                  src="/medical-bagpack.png"
+                  alt="Tactical medical bags and field trauma systems"
+                  className="w-full h-auto max-h-[500px] object-cover object-top transform group-hover:scale-105 transition-transform duration-700"
+                  loading="eager"
+                  width="600"
+                  height="450"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-forge-black via-forge-black/20 to-transparent" />
+                <div className="absolute bottom-4 left-4 right-4 p-4 rounded-xl bg-steel-dark/95 border border-white/10 backdrop-blur-md">
+                  <div className="flex items-center justify-between text-xs font-mono text-white-pure">
+                    <span className="text-amber-fire font-bold">CONFIGURATION:</span>
+                    <span>FIELD TRAUMA SYSTEM</span>
+                  </div>
+                  <p className="text-xs text-steel-gray mt-1 font-light">
+                    Clamshell 180° workstation, rip-away IFAK panel, indexed elastic retention grids, and glove-friendly pulls.
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </div>

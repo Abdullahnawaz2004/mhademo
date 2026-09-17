@@ -9,14 +9,18 @@ import { getProductById, getRelatedProducts, Product } from '../data/products';
 import { useSEO } from '../hooks/useSEO';
 import { SlideIn } from '../components/ui';
 
-// Helper to generate comprehensive manufacturing-focused keywords for search ranking
+// Helper to generate comprehensive manufacturing and product-specific keywords for search ranking
 const getManufacturingKeywords = (product: Product): string[] => {
   const baseName = product.name.toLowerCase();
   const categoryLower = product.category.toLowerCase();
 
   const keywords = new Set<string>([
+    // Core product search terms
+    product.name,
     product.primaryKeyword,
     ...product.secondaryKeywords,
+
+    // High-volume manufacturing and B2B keywords
     `${product.name} manufacturer`,
     `${product.name} manufacturing`,
     `${product.name} factory supplier`,
@@ -33,9 +37,16 @@ const getManufacturingKeywords = (product: Product): string[] => {
     'private label tactical gear factory',
     'bulk tactical equipment supplier',
     'defense procurement supplier',
+
+    // Broader tactical gear & equipment terms
+    'tactical equipment',
+    'military combat gear',
+    'law enforcement duty equipment',
+    'professional tactical gear',
   ]);
 
   if (categoryLower.includes('bag') || baseName.includes('pack') || baseName.includes('bag') || baseName.includes('pouch')) {
+    // Manufacturing keywords
     keywords.add('tactical backpack manufacturing');
     keywords.add('tactical backpack manufacturer');
     keywords.add('military backpack factory');
@@ -45,9 +56,21 @@ const getManufacturingKeywords = (product: Product): string[] => {
     keywords.add('tactical nylon bag production');
     keywords.add('tactical pouch manufacturer');
     keywords.add('bulk tactical backpack order');
+
+    // Product & feature search keywords
+    keywords.add('military tactical backpack');
+    keywords.add('modular assault pack');
+    keywords.add('tactical range bag');
+    keywords.add('combat medical backpack');
+    keywords.add('trauma IFAK pouch');
+    keywords.add('tactical duffle bag');
+    keywords.add('heavy duty patrol pack');
+    keywords.add('MOLLE utility pouch');
+    keywords.add('cordura tactical bag');
   }
 
   if (categoryLower.includes('plate') || baseName.includes('carrier') || baseName.includes('plate')) {
+    // Manufacturing keywords
     keywords.add('plate carrier manufacturer');
     keywords.add('plate carrier manufacturing');
     keywords.add('tactical plate carrier factory');
@@ -56,22 +79,51 @@ const getManufacturingKeywords = (product: Product): string[] => {
     keywords.add('body armor carrier manufacturing');
     keywords.add('custom plate carrier OEM');
     keywords.add('laser cut plate carrier factory');
+
+    // Product & feature search keywords
+    keywords.add('tactical plate carrier');
+    keywords.add('laser cut MOLLE plate carrier');
+    keywords.add('quick release plate carrier');
+    keywords.add('low profile plate carrier');
+    keywords.add('ballistic plate carrier vest');
+    keywords.add('body armor carrier');
+    keywords.add('SAPI plate carrier');
+    keywords.add('tactical armor carrier');
+    keywords.add('combat plate carrier vest');
   }
 
   if (categoryLower.includes('vest') || baseName.includes('vest')) {
+    // Manufacturing keywords
     keywords.add('tactical vest manufacturer');
     keywords.add('tactical vest manufacturing');
     keywords.add('combat vest factory');
     keywords.add('law enforcement vest OEM');
     keywords.add('police tactical vest supplier');
     keywords.add('military vest manufacturer');
+
+    // Product & feature search keywords
+    keywords.add('military tactical vest');
+    keywords.add('law enforcement duty vest');
+    keywords.add('police tactical vest');
+    keywords.add('SWAT tactical body armor');
+    keywords.add('modular load bearing vest');
+    keywords.add('combat tactical vest');
+    keywords.add('MOLLE tactical vest');
   }
 
   if (categoryLower.includes('security') || categoryLower.includes('rescue') || baseName.includes('stretcher') || baseName.includes('ifak')) {
+    // Manufacturing keywords
     keywords.add('tactical medical gear manufacturer');
     keywords.add('trauma IFAK pouch manufacturer');
     keywords.add('combat rescue gear factory');
     keywords.add('emergency tactical equipment supplier');
+
+    // Product & feature search keywords
+    keywords.add('tactical emergency rescue equipment');
+    keywords.add('trauma medical kit');
+    keywords.add('combat casualty care gear');
+    keywords.add('tactical folding stretcher');
+    keywords.add('emergency response tactical gear');
   }
 
   return Array.from(keywords);

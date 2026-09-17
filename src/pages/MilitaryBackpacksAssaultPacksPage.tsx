@@ -95,48 +95,70 @@ export const MilitaryBackpacksAssaultPacksPage = () => {
       {/* Hero Section */}
       <section className="relative pt-16 pb-20 overflow-hidden border-b border-white/10 bg-gradient-to-b from-steel-dark/70 via-forge-black to-forge-black">
         <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#ff7300_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none" />
-        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-6">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full border border-amber-fire/30 bg-amber-fire/10 text-amber-fire text-xs font-mono uppercase tracking-wider">
-            <Shield className="w-3.5 h-3.5" />
-            <span>Combat Patrol Systems &amp; Field Rucks</span>
-          </div>
+        <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+            <div className="lg:col-span-7 space-y-6">
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white-pure tracking-tight uppercase font-mono leading-tight">
+                Military Backpacks &amp; <span className="text-amber-fire">Tactical Assault Packs</span>
+              </h1>
 
-          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white-pure tracking-tight uppercase font-mono leading-tight">
-            Military Backpacks &amp; <span className="text-amber-fire">Tactical Assault Packs</span>
-          </h1>
+              <p className="text-base sm:text-lg text-steel-gray leading-relaxed font-light">
+                Engineered for combat patrols, dynamic tactical operations, and demanding outdoor endurance, modern <strong>military backpacks</strong> must withstand extreme mechanical friction, severe weather, and heavy load demands. Whether you need a compact 24-hour rig, a specialized <Link to="/tactical-bag" className="text-amber-fire hover:underline font-medium">tactical bag</Link>, or full 3-day <strong>assault packs</strong>, MHA Industry manufactures field-proven load-bearing platforms inspired by standard military-specification architecture.
+              </p>
 
-          <p className="text-base sm:text-lg text-steel-gray leading-relaxed font-light">
-            Engineered for combat patrols, dynamic tactical operations, and demanding outdoor endurance, modern <strong>military backpacks</strong> must withstand extreme mechanical friction, severe weather, and heavy load demands. Whether you need a compact 24-hour rig, a specialized <Link to="/tactical-bag" className="text-amber-fire hover:underline font-medium">tactical bag</Link>, or full 3-day <strong>assault packs</strong>, MHA Industry manufactures field-proven load-bearing platforms inspired by standard military-specification architecture.
-          </p>
+              <div className="flex flex-wrap gap-4 pt-2">
+                <Link
+                  to="/quote"
+                  className="inline-flex items-center gap-2 bg-amber-fire hover:bg-amber-dim text-forge-black font-bold px-6 py-3 text-sm tracking-wider uppercase transition-all shadow-[0_0_20px_rgba(255,115,0,0.3)] font-mono"
+                >
+                  Request Military Pack Quote
+                  <ArrowRight className="w-4 h-4" />
+                </Link>
+                <Link
+                  to="/tactical-backpack"
+                  className="inline-flex items-center gap-2 border border-white/20 hover:border-amber-fire bg-steel-dark/60 text-white-pure font-semibold px-6 py-3 text-sm transition-all font-mono"
+                >
+                  Explore Tactical Backpacks
+                </Link>
+              </div>
 
-          <div className="flex flex-wrap gap-4 pt-2">
-            <Link
-              to="/quote"
-              className="inline-flex items-center gap-2 bg-amber-fire hover:bg-amber-dim text-forge-black font-bold px-6 py-3 text-sm tracking-wider uppercase transition-all shadow-[0_0_20px_rgba(255,115,0,0.3)] font-mono"
-            >
-              Request Military Pack Quote
-              <ArrowRight className="w-4 h-4" />
-            </Link>
-            <Link
-              to="/tactical-backpack"
-              className="inline-flex items-center gap-2 border border-white/20 hover:border-amber-fire bg-steel-dark/60 text-white-pure font-semibold px-6 py-3 text-sm transition-all font-mono"
-            >
-              Explore Tactical Backpacks
-            </Link>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-white/10 text-xs font-mono text-steel-gray">
-            <div>
-              <span className="block text-amber-fire font-bold text-lg">MIL-SPEC</span>
-              500D/1000D Cordura®
+              <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-white/10 text-xs font-mono text-steel-gray">
+                <div>
+                  <span className="block text-amber-fire font-bold text-lg">MIL-SPEC</span>
+                  500D/1000D Cordura®
+                </div>
+                <div>
+                  <span className="block text-amber-fire font-bold text-lg">RAPID EGRESS</span>
+                  Quick-Release Buckles
+                </div>
+                <div>
+                  <span className="block text-amber-fire font-bold text-lg">MODULAR</span>
+                  PALS/MOLLE Webbing
+                </div>
+              </div>
             </div>
-            <div>
-              <span className="block text-amber-fire font-bold text-lg">RAPID EGRESS</span>
-              Quick-Release Buckles
-            </div>
-            <div>
-              <span className="block text-amber-fire font-bold text-lg">MODULAR</span>
-              PALS/MOLLE Webbing
+
+            <div className="lg:col-span-5 relative">
+              <div className="relative rounded-2xl overflow-hidden border border-white/15 bg-steel-dark shadow-2xl group">
+                <img
+                  src="/military-medical-bagpack.png"
+                  alt="Military backpacks and tactical assault packs"
+                  className="w-full h-auto max-h-[500px] object-cover object-top transform group-hover:scale-105 transition-transform duration-700"
+                  loading="eager"
+                  width="600"
+                  height="450"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-forge-black via-forge-black/20 to-transparent" />
+                <div className="absolute bottom-4 left-4 right-4 p-4 rounded-xl bg-steel-dark/95 border border-white/10 backdrop-blur-md">
+                  <div className="flex items-center justify-between text-xs font-mono text-white-pure">
+                    <span className="text-amber-fire font-bold">CONFIGURATION:</span>
+                    <span>MILITARY ASSAULT PACK</span>
+                  </div>
+                  <p className="text-xs text-steel-gray mt-1 font-light">
+                    24–72hr combat ruck with MOLLE webbing, hydration bladder sleeve, and quick-release shoulder system.
+                  </p>
+                </div>
+              </div>
             </div>
           </div>
         </div>

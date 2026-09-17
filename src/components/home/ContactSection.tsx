@@ -67,7 +67,7 @@ export const Contact = ({ isPakistan = false }: { isPakistan?: boolean }) => {
       <div className="max-w-7xl mx-auto px-6 relative z-10 py-10 md:py-16 grid grid-cols-1 lg:grid-cols-2 gap-24">
         <SlideIn from="left">
           <div className="pt-4 md:pt-0">
-            <h2 className="text-5xl md:text-7xl mb-8 leading-tight">REQUEST A <br /><span className="text-amber-fire">QUOTE.</span></h2>
+            <h2 className="text-5xl md:text-7xl mb-8 leading-tight">CONTACT <span className="text-amber-fire">US.</span></h2>
             <p className="font-mono text-white-pure font-bold text-sm md:text-lg tracking-widest uppercase mb-16 leading-relaxed">
               ESTABLISH A SECURE LINE FOR MANUFACTURING INQUIRIES AND BLUEPRINT SUBMISSIONS.
             </p>
