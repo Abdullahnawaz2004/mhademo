@@ -96,7 +96,7 @@ export const StrategicCapabilities = () => {
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         <div className="text-center mb-24">
           <SlideIn from="bottom">
-            <h2 className="text-4xl md:text-7xl mb-8 uppercase font-display tracking-tight">OEM &amp; PRIVATE LABEL <span className="text-amber-fire">MANUFACTURING.</span></h2>
+            <h2 className="text-4xl md:text-7xl mb-8 uppercase font-display tracking-tight">SPECIALIZED <span className="text-amber-fire">PRODUCTIONS.</span></h2>
             <p className="font-sans text-steel-gray text-lg md:text-xl font-light uppercase tracking-[0.2em] max-w-3xl mx-auto opacity-70">
               Built with precision. Tested in the field. Trusted globally.
             </p>
