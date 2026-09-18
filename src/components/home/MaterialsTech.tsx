@@ -49,7 +49,7 @@ export const MaterialsTech = () => {
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         <div className="text-center mb-16">
           <SlideIn from="bottom">
-            <h2 className="text-4xl md:text-7xl uppercase tracking-tighter">CUSTOM MANUFACTURING <span className="text-amber-fire animate-glow">PROCESS.</span></h2>
+            <h2 className="text-4xl md:text-7xl uppercase tracking-tighter">MATERIALS &amp; <span className="text-amber-fire animate-glow">TECHNOLOGIES.</span></h2>
           </SlideIn>
         </div>
 
