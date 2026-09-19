@@ -23,31 +23,31 @@ export const Hero = ({ isPakistan = false }: { isPakistan?: boolean }) => {
       heading: "WITH MORE THAN TWENTY YEARS OF EXPERTISE",
       highlight: "EXPERTISE",
       subtext: "OEM & private label tactical gear supplier serving USA, Europe, and NATO partners with military-grade equipment from our direct factory.",
-      img: "/h-1.webp"
+      img: "/oem-private-label.webp"
     },
     {
       heading: "PROFESSIONAL DESIGN SERVICES",
       highlight: "DESIGN",
       subtext: "From assault packs to EMS trauma kits — engineered for durability, built for professionals worldwide.",
-      img: "/h-2.webp"
+      img: "/ems-trauma-kits.webp"
     },
     {
       heading: "TAILORED DESIGNS AND SPECIFICATIONS FOR PROFESSIONALS",
       highlight: "TAILORED",
       subtext: "Share your concepts & artwork our skilled desgin team is ready to assist you.",
-      img: "/h-3.webp"
+      img: "/professional-tailored-designs.webp"
     },
     {
       heading: "CAMOUFLAGE PATTERNS AND COLOR OPTIONS",
       highlight: "CAMOUFLAGE",
       subtext: "We provide an extensive selection to meet your requirments. Our expert design team is available to suppor your needs.",
-      img: "/h-4.webp"
+      img: "/camouflage-options.webp"
     },
     {
       heading: "PRIVATE LABEL OEM & ODM MANUFACTURING FOR TACTICAL PROFESSIONALS",
       highlight: "PRIVATE LABEL",
       subtext: "Transform your brand with OEM & ODM manufacturing. From design to delivery, we build your tactical gear to elite standards.",
-      img: "/h-5.webp"
+      img: "/private-label.webp"
     }
   ];
 
@@ -173,7 +173,7 @@ export const Hero = ({ isPakistan = false }: { isPakistan?: boolean }) => {
                 <MagneticButton>
                   <a href="#contact" onClick={(e) => handleGlobalNavClick(e, '#contact')} className="btn-industrial px-12 py-4 group">
                     <span className="flex items-center gap-3">
-                      CONTACT US <ChevronRight size={20} className="group-hover:translate-x-2 transition-transform" />
+                      CONNECT DIRECTLY <ChevronRight size={20} className="group-hover:translate-x-2 transition-transform" />
                     </span>
                   </a>
                 </MagneticButton>
