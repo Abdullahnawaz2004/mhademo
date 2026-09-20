@@ -34,7 +34,7 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
       <div className="max-w-7xl mx-auto px-6 relative z-10">
 
 
-        <div className={`grid grid-cols-1 sm:grid-cols-2 ${isPakistan ? 'lg:grid-cols-3' : 'lg:grid-cols-5'} gap-8 mb-16`}>
+        <div className={`grid grid-cols-1 sm:grid-cols-2 ${isPakistan ? 'lg:grid-cols-5' : 'lg:grid-cols-5'} gap-8 mb-16`}>
           <div className="col-span-1 sm:col-span-2 lg:col-span-1">
             <Link to="/" className="flex items-center mb-8 group">
               <img
@@ -69,7 +69,7 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
             </div>
           </div>
 
-          <div>
+          <div className={isPakistan ? 'lg:col-start-5' : ''}>
             <span className="font-mono text-xs text-amber-fire font-bold tracking-widest block mb-6 uppercase">NAVIGATE</span>
             <ul className="space-y-3 font-mono text-xs text-white-pure font-light tracking-widest">
               <li><Link to="/" className="hover:text-amber-fire transition-colors uppercase">HOME</Link></li>
