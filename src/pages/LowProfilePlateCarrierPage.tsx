@@ -2,7 +2,8 @@ import React, { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import {
   Shield, CheckCircle2, ChevronRight, ArrowRight, Target,
-  Layers, Settings, HelpCircle, Feather, Compass
+  Layers, Settings, HelpCircle, Feather, Compass, Cpu, FileText,
+  Sliders, Box, Truck, ShieldCheck, Wrench
 } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
 
@@ -12,9 +13,9 @@ export const LowProfilePlateCarrierPage = () => {
   }, []);
 
   useSEO({
-    title: 'Low Profile Plate Carrier | Lightweight Tactical Protection Gear',
-    description: 'Discover the low profile plate carrier platform engineered for covert operations, lightweight mobility, modular MOLLE integration, and maximum tactical performance.',
-    keywords: 'low profile plate carrier, lightweight plate carrier, slick plate carrier, minimalist plate carrier, tactical armor carrier, covert body armor, tactical gear',
+    title: 'Low Profile Plate Carrier | MHA Industry',
+    description: 'Discover the low profile plate carrier engineered for streamlined load carriage, modular MOLLE integration, elastic cummerbund fit, and B2B OEM manufacturing.',
+    keywords: 'low profile plate carrier, profile plate carrier, tactical plate carrier, ballistic plates, ballistic protection, elastic cummerbund, shoulder straps, shoulder pads, load bearing, load carriage, MOLLE webbing, laser cut, quick release, tactical equipment, tactical gear, law enforcement, mil spec',
     canonical: 'https://www.mhaindustry.com/low-profile-plate-carrier',
     ogImage: '/Tactical & Military Gear.webp',
     jsonLd: [
@@ -23,7 +24,7 @@ export const LowProfilePlateCarrierPage = () => {
         "@type": "Product",
         "name": "Low Profile Plate Carrier",
         "image": "https://www.mhaindustry.com/Tactical & Military Gear.webp",
-        "description": "Premium low profile plate carrier designed for lightweight tactical protection, covert concealment, high mobility, and mission-adaptive modular configurations.",
+        "description": "Streamlined low profile plate carrier designed for efficient load carriage, modular MOLLE attachment, and customizable B2B OEM production by MHA Industry.",
         "brand": { "@type": "Brand", "name": "MHA Industry" },
         "manufacturer": {
           "@type": "Organization",
@@ -32,19 +33,10 @@ export const LowProfilePlateCarrierPage = () => {
         },
         "offers": {
           "@type": "Offer",
-          "price": "0.00",
-          "priceCurrency": "USD",
-          "priceValidUntil": "2028-12-31",
-          "availability": "https://schema.org/InStock",
           "url": "https://www.mhaindustry.com/low-profile-plate-carrier",
+          "priceCurrency": "USD",
+          "availability": "https://schema.org/InStock",
           "seller": { "@type": "Organization", "name": "MHA Industry" }
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.9",
-          "reviewCount": "52",
-          "bestRating": "5",
-          "worstRating": "1"
         }
       },
       {
@@ -53,7 +45,8 @@ export const LowProfilePlateCarrierPage = () => {
         "itemListElement": [
           { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.mhaindustry.com" },
           { "@type": "ListItem", "position": 2, "name": "Tactical Gear", "item": "https://www.mhaindustry.com/products" },
-          { "@type": "ListItem", "position": 3, "name": "Low Profile Plate Carrier", "item": "https://www.mhaindustry.com/low-profile-plate-carrier" }
+          { "@type": "ListItem", "position": 3, "name": "Plate Carriers", "item": "https://www.mhaindustry.com/plate-carrier-manufacturer" },
+          { "@type": "ListItem", "position": 4, "name": "Low Profile Plate Carrier", "item": "https://www.mhaindustry.com/low-profile-plate-carrier" }
         ]
       },
       {
@@ -65,39 +58,55 @@ export const LowProfilePlateCarrierPage = () => {
             "name": "What is a low profile plate carrier?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A low profile plate carrier is a streamlined, minimalist tactical armor carrier engineered to hold ballistic plates snugly against the torso with minimal bulk, making it ideal for concealment under outer garments, vehicle operations, or high-speed direct action."
+              "text": "A low profile plate carrier is a streamlined tactical vest chassis designed to hold front and back armor plates securely with minimal outer fabric and bulk, prioritizing mobility and discretion."
             }
           },
           {
             "@type": "Question",
-            "name": "How does a low profile plate carrier differ from a full tactical armor vest?",
+            "name": "What makes a plate carrier low profile?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "While traditional tactical vests offer extensive soft armor coverage, shoulder pauldrons, and high-capacity load carriage, a low profile plate carrier prioritizes speed, torso mobility, and sleek dimensions by focusing on vital organ protection and low-snag geometry."
+              "text": "A plate carrier achieves a low profile by using slim plate pockets, low-visibility elastic cummerbunds, laser-cut mounting slots, and flat shoulder straps that fit cleanly under outer jackets or light layers."
             }
           },
           {
             "@type": "Question",
-            "name": "Can a low profile plate carrier accommodate standard SAPI and ESAPI plates?",
+            "name": "What plates can be used with a low profile plate carrier?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, our low profile plate carrier models feature internal multi-directional retention straps and stretch-gusseted pockets that securely house standard 10x12 shooter cut, SAPI, and ESAPI multi-curve ballistic plates."
+              "text": "Low profile plate carriers accommodate standard armor plate sizes, including 10x12 shooter cut plates and standard military SAPI or ESAPI hard armor plates."
             }
           },
           {
             "@type": "Question",
-            "name": "Is a low profile plate carrier MOLLE compatible?",
+            "name": "Is a low profile plate carrier suitable for law enforcement?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Yes, modern low profile plate carriers employ laser-cut laminate MOLLE or micro-PALS arrays on chest panels and cummerbunds, allowing operators to attach essential magazine pouches, tourniquets, or placards without adding bulk."
+              "text": "Yes, law enforcement officers and security personnel frequently use low profile plate carriers for vehicle patrol, undercover details, or rapid response assignments where mobility and low bulk are required."
             }
           },
           {
             "@type": "Question",
-            "name": "How do you maintain and clean a low profile plate carrier?",
+            "name": "Can the plate carrier be customized?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Remove all ballistic plates, placards, and inserts. Hand clean using mild detergent, lukewarm water, and a soft nylon brush. Allow the carrier to air-dry thoroughly away from direct heat or harsh UV radiation to preserve fabric coatings."
+              "text": "Yes, options include modular MOLLE placards, adjustable cummerbund styles, custom colorways, Velcro ID loop panels, and quick-release hardware configurations."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can MHA Industry manufacture low profile plate carriers for OEM or private-label brands?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, MHA Industry provides comprehensive B2B OEM and private-label manufacturing services, tailored specs, custom branding, and bulk production for tactical equipment suppliers."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What should buyers consider when selecting a plate carrier?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Buyers should evaluate plate size matching, cummerbund adjustability, shoulder strap ergonomics, modular attachment requirements, and overall build durability."
             }
           }
         ]
@@ -115,6 +124,8 @@ export const LowProfilePlateCarrierPage = () => {
             <ChevronRight className="w-3.5 h-3.5 text-steel-gray/40" />
             <Link to="/products" className="hover:text-amber-fire transition-colors">TACTICAL GEAR</Link>
             <ChevronRight className="w-3.5 h-3.5 text-steel-gray/40" />
+            <Link to="/plate-carrier-manufacturer" className="hover:text-amber-fire transition-colors">PLATE CARRIERS</Link>
+            <ChevronRight className="w-3.5 h-3.5 text-steel-gray/40" />
             <span className="text-amber-fire">LOW PROFILE PLATE CARRIER</span>
           </nav>
         </div>
@@ -127,43 +138,42 @@ export const LowProfilePlateCarrierPage = () => {
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
             <div className="lg:col-span-7 space-y-6">
 
-
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white-pure tracking-tight uppercase font-mono leading-tight">
-                Low Profile <span className="text-amber-fire">Plate Carrier</span>
+                Low Profile Plate Carrier for <span className="text-amber-fire">Streamlined Load Carriage</span>
               </h1>
 
               <p className="text-base sm:text-lg text-steel-gray leading-relaxed font-light">
-                When rapid maneuverability, discreet concealment, and vital organ protection dictate operational success, the <strong>low profile plate carrier</strong> serves as the premier equipment benchmark. Built from ultralight 500D Cordura® and hydrophobic laser-cut composites, MHA Industry delivers battle-ready tactical protection engineered for elite law enforcement, security detachments, and military reconnaissance specialists worldwide.
+                Selecting a <strong>low profile plate carrier</strong> enables professional operators to carry essential armor protection without restricting torso movement or adding unnecessary bulk. MHA Industry manufactures high-performance tactical gear engineered for streamlined load carriage, low-visibility surveillance, and rapid modular configuration across law enforcement and defense operations.
               </p>
 
               <div className="flex flex-wrap gap-4 pt-2">
                 <Link
-                  to="/get-quote"
+                  to="/quote"
                   className="inline-flex items-center gap-2 bg-amber-fire hover:bg-amber-dim text-forge-black font-bold px-6 py-3 text-sm tracking-wider uppercase transition-all shadow-[0_0_20px_rgba(255,115,0,0.3)] font-mono"
                 >
                   Request Carrier Quote
                   <ArrowRight className="w-4 h-4" />
                 </Link>
                 <Link
-                  to="/military-tactical-vest"
+                  to="/plate-carrier-manufacturer"
                   className="inline-flex items-center gap-2 border border-white/20 hover:border-amber-fire bg-steel-dark/60 text-white-pure font-semibold px-6 py-3 text-sm transition-all font-mono"
                 >
-                  View Military Tactical Vest Systems
+                  Explore Plate Carrier Manufacturing
                 </Link>
               </div>
 
               <div className="grid grid-cols-3 gap-4 pt-6 border-t border-white/10 text-xs font-mono text-steel-gray">
                 <div>
-                  <span className="block text-amber-fire font-bold text-lg">500D / Laminate</span>
-                  Abrasion Resistance
+                  <span className="block text-amber-fire font-bold text-lg">500D Nylon</span>
+                  High-Tenacity Fabric
                 </div>
                 <div>
-                  <span className="block text-amber-fire font-bold text-lg">&lt; 1.4 lbs</span>
-                  Ultralight Chassis
+                  <span className="block text-amber-fire font-bold text-lg">Slick Profile</span>
+                  Concealable Geometry
                 </div>
                 <div>
-                  <span className="block text-amber-fire font-bold text-lg">Multi-Curve</span>
-                  10x12 &amp; SAPI Ready
+                  <span className="block text-amber-fire font-bold text-lg">Modular</span>
+                  10x12 &amp; SAPI Compatible
                 </div>
               </div>
             </div>
@@ -172,7 +182,7 @@ export const LowProfilePlateCarrierPage = () => {
               <div className="relative rounded-2xl overflow-hidden border border-white/15 bg-steel-dark shadow-2xl group">
                 <img
                   src="/Tactical & Military Gear.webp"
-                  alt="Low profile plate carrier for lightweight tactical protection"
+                  alt="low profile plate carrier with MOLLE webbing for streamlined load carriage"
                   className="w-full h-auto max-h-[520px] object-cover object-top transform group-hover:scale-105 transition-transform duration-700"
                   loading="eager"
                   width="600"
@@ -182,10 +192,10 @@ export const LowProfilePlateCarrierPage = () => {
                 <div className="absolute bottom-4 left-4 right-4 p-4 rounded-xl bg-steel-dark/95 border border-white/10 backdrop-blur-md">
                   <div className="flex items-center justify-between text-xs font-mono text-white-pure">
                     <span className="text-amber-fire font-bold">PLATFORM SPECS:</span>
-                    <span>LOW-VIS SLICK</span>
+                    <span>STREAMLINED CHASSIS</span>
                   </div>
                   <p className="text-xs text-steel-gray mt-1 font-light">
-                    Streamlined low-profile geometry engineered for chest rigs, concealment under outer layers, or rapid standalone deployment.
+                    Compact low profile armor carrier chassis optimized for vehicle interdiction, low-visibility details, and modular chest placards.
                   </p>
                 </div>
               </div>
@@ -195,296 +205,414 @@ export const LowProfilePlateCarrierPage = () => {
       </section>
 
       {/* Main Content Sections */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-20">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-16">
 
-        {/* SECTION 1: What Is A Low Profile Plate Carrier? */}
-        <section id="overview" className="scroll-mt-24 space-y-8">
-          <div className="border-l-4 border-amber-fire pl-4">
-            <span className="text-xs font-mono text-amber-fire uppercase tracking-widest">Section 1</span>
-            <h2 className="text-2xl sm:text-3xl font-bold text-white-pure tracking-tight font-mono mt-1">
-              What Is A Low Profile Plate Carrier?
-            </h2>
-          </div>
-
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-            <div className="lg:col-span-8 space-y-5 text-steel-gray leading-relaxed font-light">
-              <p>
-                A <strong>low profile plate carrier</strong> is a specialized tactical armor carrier configured with a minimal footprint, engineered specifically to cradle front and rear ballistic armor plates securely against the torso while stripping away extraneous bulk, unnecessary hardware, and oversized padding. Unlike conventional full-coverage armor chassis that encompass wide cummerbunds, neck protectors, and groin flaps, a low profile plate carrier is intentionally stripped down to its essential tactical core.
-              </p>
-              <p>
-                In high-threat contemporary environments, mission success often hinges on an operator&apos;s agility, speed, and discretion. Whether deployed in VIP close protection, vehicle surveillance details, undercover narcotics task forces, or fast-action tactical entry teams, personnel require ballistic shielding that does not betray their presence or impede their freedom of motion. The <strong>low profile plate carrier</strong> achieves this balance by maintaining sleek dimensions that can be worn seamlessly beneath casual outerwear, rain shells, or loose garments.
-              </p>
-              <p>
-                Key advantages of the low profile plate carrier platform include:
-              </p>
-              <ul className="space-y-3 pt-2">
-                <li className="flex items-start gap-3">
-                  <CheckCircle2 className="w-5 h-5 text-amber-fire shrink-0 mt-0.5" />
-                  <span><strong className="text-white-pure">Lightweight tactical protection:</strong> By eliminating non-essential textile layers and replacing bulky webbing with precision composite laminates, the bare carrier chassis weighs as little as 1 to 1.5 pounds, drastically reducing user fatigue during long shifts.</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <CheckCircle2 className="w-5 h-5 text-amber-fire shrink-0 mt-0.5" />
-                  <span><strong className="text-white-pure">Uninhibited mobility and agility:</strong> A contoured shooter&apos;s cut front bag allows natural shoulder pocketing for primary weapon stocks, unrestricted cheek weld, and complete torso flexion when mounting vehicles, climbing barricades, or sprinting.</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <CheckCircle2 className="w-5 h-5 text-amber-fire shrink-0 mt-0.5" />
-                  <span><strong className="text-white-pure">Discreet low-visibility profile:</strong> Smooth exterior surfaces prevent snagging on vehicle seatbelts or tactical harnesses and prevent awkward printing beneath everyday civilian or duty attire.</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <CheckCircle2 className="w-5 h-5 text-amber-fire shrink-0 mt-0.5" />
-                  <span><strong className="text-white-pure">Modular placard integration:</strong> When mission parameters evolve from low-visibility surveillance to direct active enforcement, the carrier can be converted instantly via swift-clip buckles and hook-and-loop placards into a fully capable front-line tactical rig.</span>
-                </li>
-              </ul>
-              <p>
-                When paired with advanced ceramic hard armor such as <Link to="/tactical-plates-guide" className="text-amber-fire hover:underline font-semibold">ltc plates</Link> and lightweight multi-curve composites, the low profile plate carrier turns into a high-performance protective shield that guarantees maximum survivability without sacrificing athletic operational agility.
-              </p>
-            </div>
-
-            <div className="lg:col-span-4 space-y-4">
-              <div className="bg-steel-dark border border-white/10 rounded-xl p-6 space-y-4">
-                <h3 className="text-sm font-mono uppercase text-amber-fire tracking-wider flex items-center gap-2">
-                  <Compass className="w-4 h-4" />
-                  Operational Roles
-                </h3>
-                <div className="space-y-3 text-xs text-steel-gray">
-                  <div className="border-b border-white/10 pb-2">
-                    <span className="font-semibold text-white-pure block">Executive Protection &amp; PSD:</span>
-                    Concealable beneath suits or sports coats during dignitary movements.
-                  </div>
-                  <div className="border-b border-white/10 pb-2">
-                    <span className="font-semibold text-white-pure block">Vehicle Interdiction Units:</span>
-                    Eliminates seatbelt tangles and side-bolster restriction in tight cockpits.
-                  </div>
-                  <div className="border-b border-white/10 pb-2">
-                    <span className="font-semibold text-white-pure block">Undercover / Low-Vis Patrol:</span>
-                    Fast deployment over civilian attire during spontaneous critical incidents.
-                  </div>
-                  <div>
-                    <span className="font-semibold text-white-pure block">SWAT Assaulter Primary:</span>
-                    Operates seamlessly paired with chest placards and micro hydration packs.
-                  </div>
-                </div>
-              </div>
-
-              <div className="bg-gradient-to-br from-amber-fire/10 to-transparent border border-amber-fire/30 rounded-xl p-5 text-xs text-steel-gray">
-                <p className="font-semibold text-amber-fire mb-1 font-mono">Looking for a full equipment platform?</p>
-                <p className="text-steel-gray mb-3 font-light">
-                  If your agency demands extensive Molle load carriage and side armor inserts, explore our complete tactical overview.
-                </p>
-                <Link to="/military-tactical-vest" className="text-amber-fire hover:text-white-pure font-bold inline-flex items-center gap-1 font-mono">
-                  Explore Military Tactical Vest Systems <ArrowRight className="w-3.5 h-3.5" />
-                </Link>
-              </div>
-            </div>
-          </div>
+        {/* Introduction Overview */}
+        <section className="space-y-4">
+          <p className="text-steel-gray leading-relaxed font-light text-base">
+            Modern tactical scenarios often demand physical agility and minimal gear snagging rather than heavy armor platforms. A <strong>low profile plate carrier</strong> addresses this challenge by wrapping front and rear armor plates snugly against the torso while eliminating wide collar pads, heavy groin guards, and excess material.
+          </p>
+          <p className="text-steel-gray leading-relaxed font-light text-base">
+            By focusing on essential torso protection and clean exterior surfaces, this platform allows officers, security details, and tactical team members to maintain full mobility during foot pursuits, vehicle maneuvers, and rapid building entry. The resulting profile plate carrier chassis seamlessly transitions between low-visibility covert wear and active front-line equipment configurations.
+          </p>
         </section>
 
-        {/* SECTION 2: Low Profile Plate Carrier Features */}
-        <section id="features" className="scroll-mt-24 space-y-8">
+        {/* H2: Low Profile Plate Carrier Design */}
+        <section id="design" className="scroll-mt-24 space-y-4">
           <div className="border-l-4 border-amber-fire pl-4">
-            <span className="text-xs font-mono text-amber-fire uppercase tracking-widest">Section 2</span>
-            <h2 className="text-2xl sm:text-3xl font-bold text-white-pure tracking-tight font-mono mt-1">
-              Low Profile Plate Carrier Features
+            <h2 className="text-2xl sm:text-3xl font-bold text-white-pure tracking-tight font-mono">
+              Low Profile Plate Carrier Design
             </h2>
           </div>
 
           <p className="text-steel-gray leading-relaxed font-light">
-            Every component of our <strong>low profile plate carrier</strong> line is engineered to fulfill severe tactical benchmarks. We evaluate textile tensile strengths, stitching shear resistance, and thermal dispersion properties under grueling simulated conditions. Below are the defining architecture features that set our platforms apart:
+            The architecture of a low profile plate carrier centers on reducing physical bulk while maintaining structural stability under load. Unlike traditional tactical armor vests that use wide side wraps and thick padding, a low profile platform utilizes streamlined plate pockets and body-conforming adjustment points.
           </p>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 pt-2">
-            <div className="bg-steel-dark/80 border border-white/10 rounded-xl p-5 space-y-3 hover:border-amber-fire/50 transition-all">
-              <div className="w-10 h-10 rounded-lg bg-amber-fire/10 border border-amber-fire/30 flex items-center justify-center text-amber-fire">
-                <Feather className="w-5 h-5" />
-              </div>
-              <h3 className="text-base font-bold text-white-pure font-mono">1. Lightweight Construction</h3>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 py-2">
+            <div className="bg-steel-dark/80 border border-white/10 rounded-xl p-5 space-y-2">
+              <h3 className="text-base font-bold text-white-pure font-mono text-amber-fire">Streamlined Profile &amp; Reduced Bulk</h3>
               <p className="text-xs text-steel-gray leading-relaxed font-light">
-                Fabricated with genuine Mil-Spec 500D Cordura® nylon, Squadron™ multi-layer composite laminates, and bonded nylon thread. The chassis eliminates double-folded bindings and heavy metal grommets, delivering maximum abrasion resistance at a fraction of traditional armor carrier weight.
+                By stripping away non-essential textile layers, the carrier lies flat against the operator&apos;s torso. This minimalist geometry prevents interference with weapon slinging, rifle buttstocks, and seatbelts during vehicle-based assignments.
               </p>
             </div>
 
-            <div className="bg-steel-dark/80 border border-white/10 rounded-xl p-5 space-y-3 hover:border-amber-fire/50 transition-all">
-              <div className="w-10 h-10 rounded-lg bg-amber-fire/10 border border-amber-fire/30 flex items-center justify-center text-amber-fire">
-                <Layers className="w-5 h-5" />
-              </div>
-              <h3 className="text-base font-bold text-white-pure font-mono">2. MOLLE Compatibility</h3>
+            <div className="bg-steel-dark/80 border border-white/10 rounded-xl p-5 space-y-2">
+              <h3 className="text-base font-bold text-white-pure font-mono text-amber-fire">Efficient Load Carriage</h3>
               <p className="text-xs text-steel-gray leading-relaxed font-light">
-                Equipped with laser-cut PALS slots cut directly into structural laminates. This enables micro-pouch mounting, push-to-talk (PTT) cable routing, and tourniquet brackets without the weight and bulk of traditional 1-inch webbing loops.
-              </p>
-            </div>
-
-            <div className="bg-steel-dark/80 border border-white/10 rounded-xl p-5 space-y-3 hover:border-amber-fire/50 transition-all">
-              <div className="w-10 h-10 rounded-lg bg-amber-fire/10 border border-amber-fire/30 flex items-center justify-center text-amber-fire">
-                <Settings className="w-5 h-5" />
-              </div>
-              <h3 className="text-base font-bold text-white-pure font-mono">3. Adjustable Fit &amp; Cummerbunds</h3>
-              <p className="text-xs text-steel-gray leading-relaxed font-light">
-                Featuring interchangeable cummerbund setups—from 4-inch elastic cells with integrated magazine sleeves to lightweight skeletonized webbing. Micro-adjustable shoulder straps ensure the plate pocket positions correctly over thoracic vitals across all body sizes.
-              </p>
-            </div>
-
-            <div className="bg-steel-dark/80 border border-white/10 rounded-xl p-5 space-y-3 hover:border-amber-fire/50 transition-all">
-              <div className="w-10 h-10 rounded-lg bg-amber-fire/10 border border-amber-fire/30 flex items-center justify-center text-amber-fire">
-                <Target className="w-5 h-5" />
-              </div>
-              <h3 className="text-base font-bold text-white-pure font-mono">4. Tactical Applications</h3>
-              <p className="text-xs text-steel-gray leading-relaxed font-light">
-                Optimized for maritime interdiction, counter-terrorist dynamic breaching, executive security details, and rapid vehicle dismounts. Designed to interface directly with chest rigs, tactical belt kits, and ballistic helmets.
+                The streamlined chassis distributes equipment weight close to the body&apos;s center of gravity. This balance mitigates lower back strain and allows smooth physical movement during dynamic field maneuvers.
               </p>
             </div>
           </div>
 
-          {/* Detailed Feature Breakdown */}
-          <div className="bg-steel-dark border border-white/10 rounded-2xl p-6 sm:p-8 space-y-6">
-            <h3 className="text-lg font-bold text-white-pure font-mono uppercase tracking-wide">
-              Engineering Breakdown of the Low Profile Plate Carrier
-            </h3>
-
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-8 text-steel-gray text-sm leading-relaxed font-light">
-              <div className="space-y-4">
-                <h4 className="text-amber-fire font-mono font-semibold text-base">Torso Plate Pocket Geometry</h4>
-                <p>
-                  The front and rear plate bags utilize internal high-tensile retaining flaps with commercial-grade Velcro hook-and-loop fasteners. Multi-directional bottom closures ensure that both 0.7-inch standalone ceramic plates and 1.2-inch ceramic plates backed with soft trauma pads seat firmly at the apex of the pocket, preventing vertical bouncing or shifting during foot pursuits.
-                </p>
-                <p>
-                  The 4-way stretch Tweave back panels contour around multi-curve plate architecture, eliminating air voids and maximizing thermal contact with antimicrobial spacer mesh lining that encourages moisture vapor evaporation.
-                </p>
-              </div>
-
-              <div className="space-y-4">
-                <h4 className="text-amber-fire font-mono font-semibold text-base">Shoulder Ergonomics &amp; Quick Egress</h4>
-                <p>
-                  Unlike standard tactical vests with bulky pads that lift weapon stocks away from the shoulder pocket, our low profile plate carrier utilizes low-profile Hypalon and Cordura® shoulder sleeves. These lie flat against the clavicle, dispersing vertical load without impeding rifle cheek weld.
-                </p>
-                <p>
-                  For emergency egress situations, optional low-profile quick-detach buckles (magnetic slide or single-pull tubes) allow rapid carrier jettison in under two seconds—critical for maritime ops or field casualty treatment.
-                </p>
-              </div>
-            </div>
-          </div>
+          <p className="text-steel-gray leading-relaxed font-light">
+            When compared to bulkier armor carrier setups, a low profile carrier emphasizes speed and comfort. Operators can easily layer light jackets or uniform shirts over the chassis without obvious gear printing or thermal overheating.
+          </p>
         </section>
 
-        {/* SECTION 3: Choosing The Right Plate Carrier */}
-        <section id="choosing" className="scroll-mt-24 space-y-8">
+        {/* H2: Plate Compatibility and Ballistic Protection */}
+        <section id="ballistic-protection" className="scroll-mt-24 space-y-4">
           <div className="border-l-4 border-amber-fire pl-4">
-            <span className="text-xs font-mono text-amber-fire uppercase tracking-widest">Section 3</span>
-            <h2 className="text-2xl sm:text-3xl font-bold text-white-pure tracking-tight font-mono mt-1">
-              Choosing The Right Plate Carrier
+            <h2 className="text-2xl sm:text-3xl font-bold text-white-pure tracking-tight font-mono">
+              Plate Compatibility and Ballistic Protection
             </h2>
           </div>
 
           <p className="text-steel-gray leading-relaxed font-light">
-            Selecting the ideal armor platform requires balancing protection level, ergonomic comfort, chassis size, and expected operational conditions. While a <Link to="/military-tactical-vest" className="text-amber-fire hover:underline">load bearing vest</Link> or full external armor carrier is preferred for extended defensive engagements with heavy ordinance, a <strong>low profile plate carrier</strong> is the premier choice for agile, high-mobility scenarios. Use the following guide to determine your ideal configuration:
+            A plate carrier functions as a supportive fabric chassis designed to position hard armor plates over vital organs. The protective capability of the setup depends upon the specific ballistic plates inserted into the front and rear plate pockets.
           </p>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 pt-2">
-            <div className="border border-white/10 bg-steel-dark/60 rounded-xl p-5 space-y-3">
-              <span className="text-amber-fire font-mono font-bold text-xs uppercase block">FACTOR 1</span>
-              <h3 className="text-white-pure font-bold font-mono text-base">Comfort &amp; Thermal Management</h3>
-              <p className="text-xs text-steel-gray leading-relaxed font-light">
-                Examine inner facing materials. Continuous body armor wear leads to rapid heat accumulation. Look for breathable 3D spacer mesh, airflow channels, and padded shoulder wraps that absorb downward pressure without retaining perspiration.
-              </p>
-            </div>
-
-            <div className="border border-white/10 bg-steel-dark/60 rounded-xl p-5 space-y-3">
-              <span className="text-amber-fire font-mono font-bold text-xs uppercase block">FACTOR 2</span>
-              <h3 className="text-white-pure font-bold font-mono text-base">Sizing &amp; Plate Matching</h3>
-              <p className="text-xs text-steel-gray leading-relaxed font-light">
-                Plate carriers are sized according to the ballistic plate dimensions, NOT the user&apos;s shirt size. A medium carrier is built for 9.5x12.5-inch SAPI plates, while a large fits 10.25x13.25-inch plates. Ensure proper chest width coverage from nipple line to nipple line.
-              </p>
-            </div>
-
-            <div className="border border-white/10 bg-steel-dark/60 rounded-xl p-5 space-y-3">
-              <span className="text-amber-fire font-mono font-bold text-xs uppercase block">FACTOR 3</span>
-              <h3 className="text-white-pure font-bold font-mono text-base">Cummerbund Configuration</h3>
-              <p className="text-xs text-steel-gray leading-relaxed font-light">
-                Determine your carriage requirement. If you run a minimalist setup with magazines on the belt, an elastic slick cummerbund provides maximum concealment. If you need side plates and radio pouches, select a rigid skeletal cummerbund.
-              </p>
-            </div>
-
-            <div className="border border-white/10 bg-steel-dark/60 rounded-xl p-5 space-y-3">
-              <span className="text-amber-fire font-mono font-bold text-xs uppercase block">FACTOR 4</span>
-              <h3 className="text-white-pure font-bold font-mono text-base">Usage &amp; Threat Profiles</h3>
-              <p className="text-xs text-steel-gray leading-relaxed font-light">
-                Match your carrier with appropriate armor plates. Pair your platform with <Link to="/tactical-plates-guide" className="text-amber-fire hover:underline">ltc plates</Link> or Level III/IV standalone composites when rifle threats are anticipated, or lightweight semi-rigid trauma inserts for pistol calibers.
-              </p>
-            </div>
-          </div>
-
-        </section>
-
-        {/* Section 4: Maintenance & Care */}
-        <section className="space-y-6">
-          <div className="border-l-4 border-steel-gray/50 pl-4">
-            <h3 className="text-xl font-bold text-white-pure font-mono">
-              Care &amp; Longevity: Maximizing Carrier Service Life
+          <div className="bg-steel-dark/50 border border-white/10 rounded-xl p-5 space-y-3">
+            <h3 className="text-sm font-bold text-white-pure font-mono uppercase tracking-wider text-amber-fire">
+              Plate Pocket Configuration &amp; Sizing
             </h3>
+            <ul className="space-y-2 text-xs text-steel-gray font-light">
+              <li className="flex items-start gap-2">
+                <CheckCircle2 className="w-4 h-4 text-amber-fire shrink-0 mt-0.5" />
+                <span><strong className="text-white-pure">Standard 10x12 Plates:</strong> Fits commercial 10x12-inch shooter-cut and swimmer-cut hard armor plates securely.</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 className="w-4 h-4 text-amber-fire shrink-0 mt-0.5" />
+                <span><strong className="text-white-pure">Military SAPI &amp; ESAPI Sizing:</strong> Internal retention flaps accommodate Medium and Large SAPI cut multi-curve plates.</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 className="w-4 h-4 text-amber-fire shrink-0 mt-0.5" />
+                <span><strong className="text-white-pure">Secure Bottom Closures:</strong> Heavy-duty hook-and-loop flap closures keep plates seated tightly at the correct thoracic height.</span>
+              </li>
+            </ul>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-steel-gray text-xs leading-relaxed font-light">
-            <div className="bg-steel-dark/50 border border-white/10 rounded-xl p-5 space-y-2">
-              <span className="font-bold text-amber-fire font-mono block">1. Inspection Protocols</span>
-              <p>
-                Regularly inspect cummerbund stitching, shoulder strap hook-and-loop surfaces, and plate retaining flaps for thread fraying or fabric fatigue, particularly after intensive training exercises.
+
+          <p className="text-steel-gray leading-relaxed font-light">
+            Operators pairing this carrier with ceramic armor or specialized <Link to="/tactical-plates-guide" className="text-amber-fire hover:underline font-semibold">ballistic plates</Link> obtain vital torso defense while maintaining an agile posture. For broader tactical coverage options, buyers can also review our dedicated <Link to="/military-tactical-vest" className="text-amber-fire hover:underline font-semibold">military tactical vest</Link> platforms.
+          </p>
+        </section>
+
+        {/* H2: Elastic Cummerbund and Adjustable Fit */}
+        <section id="cummerbund" className="scroll-mt-24 space-y-4">
+          <div className="border-l-4 border-amber-fire pl-4">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white-pure tracking-tight font-mono">
+              Elastic Cummerbund and Adjustable Fit
+            </h2>
+          </div>
+
+          <p className="text-steel-gray leading-relaxed font-light">
+            A key element of a streamlined carrier is its side attachment system. Using an elastic cummerbund allows the carrier to expand and contract naturally as the user breathes, runs, or bends, maintaining a snug fit without restricting chest expansion.
+          </p>
+
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 py-2">
+            <div className="bg-steel-dark border border-white/10 rounded-xl p-4 space-y-1">
+              <h3 className="font-mono text-amber-fire font-bold text-xs">Flexible Expansion</h3>
+              <p className="text-xs text-steel-gray font-light leading-relaxed">
+                Heavy-duty elastic webbing stretches dynamically during physical exertion, keeping armor flush against the body.
               </p>
             </div>
-            <div className="bg-steel-dark/50 border border-white/10 rounded-xl p-5 space-y-2">
-              <span className="font-bold text-amber-fire font-mono block">2. Decontamination</span>
-              <p>
-                Remove all armor inserts before washing. Sponge clean with pH-neutral detergent and cold water. Never machine dry, dry clean, or use chlorine bleach, which degrades polymer coatings and IRR treatments.
+
+            <div className="bg-steel-dark border border-white/10 rounded-xl p-4 space-y-1">
+              <h3 className="font-mono text-amber-fire font-bold text-xs">Integrated Storage Cells</h3>
+              <p className="text-xs text-steel-gray font-light leading-relaxed">
+                Built-in elastic pockets offer low-profile storage for rifle magazines, radios, or tourniquets.
               </p>
             </div>
-            <div className="bg-steel-dark/50 border border-white/10 rounded-xl p-5 space-y-2">
-              <span className="font-bold text-amber-fire font-mono block">3. Storage Best Practices</span>
-              <p>
-                Store your carrier horizontally or hung on heavy-duty tactical hangers in a cool, well-ventilated dry space away from prolonged direct sunlight to prevent UV deterioration of nylon fibers.
+
+            <div className="bg-steel-dark border border-white/10 rounded-xl p-4 space-y-1">
+              <h3 className="font-mono text-amber-fire font-bold text-xs">Rear Flap Adjustment</h3>
+              <p className="text-xs text-steel-gray font-light leading-relaxed">
+                Rear adjustment channels allow quick tension tuning across different torso sizes and uniform layering.
               </p>
             </div>
           </div>
         </section>
 
-        {/* FAQ Section */}
-        <section className="border-t border-white/10 pt-16 space-y-8">
+        {/* H2: Shoulder Straps and Shoulder Pads */}
+        <section id="shoulder-straps" className="scroll-mt-24 space-y-4">
+          <div className="border-l-4 border-amber-fire pl-4">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white-pure tracking-tight font-mono">
+              Shoulder Straps and Shoulder Pads
+            </h2>
+          </div>
+
+          <p className="text-steel-gray leading-relaxed font-light">
+            Proper load distribution over the shoulders prevents premature fatigue during extended operational shifts. The shoulder straps on a low profile plate carrier are engineered to remain thin and flat, allowing smooth rifle mounting while supporting plate weight.
+          </p>
+
+          <div className="bg-steel-dark/60 border border-white/10 rounded-xl p-5">
+            <ul className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs text-steel-gray font-light">
+              <li className="flex items-start gap-2">
+                <CheckCircle2 className="w-4 h-4 text-amber-fire shrink-0 mt-0.5" />
+                <span><strong className="text-white-pure">Low-Profile Padding:</strong> Detachable shoulder pads provide cushioning without adding excess height over the clavicle.</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 className="w-4 h-4 text-amber-fire shrink-0 mt-0.5" />
+                <span><strong className="text-white-pure">Height Adjustability:</strong> Micro-adjustable hook-and-loop shoulder straps allow precise vertical plate positioning.</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 className="w-4 h-4 text-amber-fire shrink-0 mt-0.5" />
+                <span><strong className="text-white-pure">Cable Routing:</strong> Integrated elastic loops secure communication wires and hydration tubes neatly against the strap.</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 className="w-4 h-4 text-amber-fire shrink-0 mt-0.5" />
+                <span><strong className="text-white-pure">Stock Weld Clearance:</strong> Flat shoulder strap geometry ensures an uninhibited cheek weld and weapon pocketing.</span>
+              </li>
+            </ul>
+          </div>
+        </section>
+
+        {/* H2: MOLLE Webbing and Laser-Cut Configuration */}
+        <section id="molle" className="scroll-mt-24 space-y-4">
+          <div className="border-l-4 border-amber-fire pl-4">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white-pure tracking-tight font-mono">
+              MOLLE Webbing and Laser-Cut Configuration
+            </h2>
+          </div>
+
+          <p className="text-steel-gray leading-relaxed font-light">
+            Modular attachment options give operators the freedom to tailor their loadout for specific mission objectives. Modern plate carriers utilize precision laser-cut laminate slots or traditional MOLLE webbing to attach pouches, identification patches, and utility gear.
+          </p>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 py-2">
+            <div className="bg-steel-dark/80 border border-white/10 rounded-xl p-5 space-y-2">
+              <h3 className="text-base font-bold text-white-pure font-mono text-amber-fire">Laser-Cut Laminate Slots</h3>
+              <p className="text-xs text-steel-gray font-light leading-relaxed">
+                Slot-cut laminate surfaces eliminate heavy stitched webbing rows, reducing carrier weight while providing high tear resistance for mounting magazine pouches and accessories.
+              </p>
+            </div>
+
+            <div className="bg-steel-dark/80 border border-white/10 rounded-xl p-5 space-y-2">
+              <h3 className="text-base font-bold text-white-pure font-mono text-amber-fire">Modular Pouch Integration</h3>
+              <p className="text-xs text-steel-gray font-light leading-relaxed">
+                Operators can mount specialized medical kits or trauma pouches onto the rear or cummerbund panels. Explore our specialized <Link to="/tactical-medical-bags" className="text-amber-fire hover:underline font-semibold">tactical medical bags</Link> for trauma supply organization.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* H2: Quick-Release and Modular Features */}
+        <section id="quick-release" className="scroll-mt-24 space-y-4">
+          <div className="border-l-4 border-amber-fire pl-4">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white-pure tracking-tight font-mono">
+              Quick-Release and Modular Features
+            </h2>
+          </div>
+
+          <p className="text-steel-gray leading-relaxed font-light">
+            Modular versatility allows a carrier to convert rapidly between different operational modes. Swift-clip chest buckles and hook-and-loop front panels enable operators to attach or swap pre-configured magazine placards in seconds.
+          </p>
+
+          <p className="text-steel-gray leading-relaxed font-light">
+            In emergency situations—such as maritime submersion or medical trauma treatment—optional quick-release hardware at the shoulders and cummerbund allows the user or teammate to remove the carrier instantly without cutting fabric straps.
+          </p>
+        </section>
+
+        {/* H2: Load Carriage for Different Operations */}
+        <section id="operations" className="scroll-mt-24 space-y-4">
+          <div className="border-l-4 border-amber-fire pl-4">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white-pure tracking-tight font-mono">
+              Load Carriage for Different Operations
+            </h2>
+          </div>
+
+          <p className="text-steel-gray leading-relaxed font-light">
+            The streamlined configuration can be useful for operations requiring reduced bulk and efficient load carriage. Depending on the mission environment, operators configure their equipment for maximum speed or essential load-bearing capacity.
+          </p>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-4 py-2">
+            <div className="bg-steel-dark/50 border border-white/10 rounded-xl p-4 space-y-1">
+              <span className="text-amber-fire font-mono font-bold text-xs uppercase block">Operational Role 1</span>
+              <h3 className="text-white-pure font-bold font-mono text-sm">Low-Visibility Details</h3>
+              <p className="text-xs text-steel-gray font-light leading-relaxed">
+                Worn slick under casual jackets with internal elastic magazine storage for covert urban assignments.
+              </p>
+            </div>
+
+            <div className="bg-steel-dark/50 border border-white/10 rounded-xl p-4 space-y-1">
+              <span className="text-amber-fire font-mono font-bold text-xs uppercase block">Operational Role 2</span>
+              <h3 className="text-white-pure font-bold font-mono text-sm">Vehicle Interdiction</h3>
+              <p className="text-xs text-steel-gray font-light leading-relaxed">
+                Compact dimensions prevent seat bolster crowding and allow rapid dismounting in tight cockpits.
+              </p>
+            </div>
+
+            <div className="bg-steel-dark/50 border border-white/10 rounded-xl p-4 space-y-1">
+              <span className="text-amber-fire font-mono font-bold text-xs uppercase block">Operational Role 3</span>
+              <h3 className="text-white-pure font-bold font-mono text-sm">Direct Action Entry</h3>
+              <p className="text-xs text-steel-gray font-light leading-relaxed">
+                Paired with front magazine placards, hydration packs, and communication gear for high-speed tactical responses.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* H2: Low Profile Plate Carrier for Law Enforcement and Tactical Teams */}
+        <section id="law-enforcement" className="scroll-mt-24 space-y-4">
+          <div className="border-l-4 border-amber-fire pl-4">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white-pure tracking-tight font-mono">
+              Low Profile Plate Carrier for Law Enforcement and Tactical Teams
+            </h2>
+          </div>
+
+          <p className="text-steel-gray leading-relaxed font-light">
+            Law enforcement agencies, security detachments, and specialized tactical units increasingly choose low profile plate carriers for active shooter response and high-mobility details. Their lightweight construction allows officers to keep rifle-rated armor ready in patrol vehicles and don it rapidly over standard duty uniforms.
+          </p>
+
+          <p className="text-steel-gray leading-relaxed font-light">
+            Department procurement managers interested in equipping entire units can consult our specialized <Link to="/tactical-vest-manufacturer" className="text-amber-fire hover:underline font-semibold">tactical vest manufacturer</Link> solutions and explore <Link to="/tactical-gear-wholesale" className="text-amber-fire hover:underline font-semibold">tactical gear wholesale</Link> supply channels.
+          </p>
+        </section>
+
+        {/* H2: Materials and Construction */}
+        <section id="materials" className="scroll-mt-24 space-y-4">
+          <div className="border-l-4 border-amber-fire pl-4">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white-pure tracking-tight font-mono">
+              Materials and Construction
+            </h2>
+          </div>
+
+          <p className="text-steel-gray leading-relaxed font-light">
+            Durable construction is essential for tactical gear exposed to harsh field environments. MHA Industry builds plate carriers using verified industrial materials engineered for long-term wear resistance.
+          </p>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 py-2">
+            <div className="bg-steel-dark border border-white/10 rounded-xl p-4 space-y-1">
+              <span className="text-amber-fire font-bold text-base font-mono block">500D Nylon</span>
+              <p className="text-xs text-steel-gray font-light leading-relaxed">
+                High-tenacity Cordura® nylon fabric offering high abrasion resistance and water-repellent coating.
+              </p>
+            </div>
+
+            <div className="bg-steel-dark border border-white/10 rounded-xl p-4 space-y-1">
+              <span className="text-amber-fire font-bold text-base font-mono block">Reinforced Stitching</span>
+              <p className="text-xs text-steel-gray font-light leading-relaxed">
+                Heavy-duty bonded nylon thread with reinforced bar-tack stitching at critical stress points.
+              </p>
+            </div>
+
+            <div className="bg-steel-dark border border-white/10 rounded-xl p-4 space-y-1">
+              <span className="text-amber-fire font-bold text-base font-mono block">3D Mesh Lining</span>
+              <p className="text-xs text-steel-gray font-light leading-relaxed">
+                Antimicrobial interior spacer mesh promoting airflow and moisture evaporation during wear.
+              </p>
+            </div>
+
+            <div className="bg-steel-dark border border-white/10 rounded-xl p-4 space-y-1">
+              <span className="text-amber-fire font-bold text-base font-mono block">Mil-Spec Webbing</span>
+              <p className="text-xs text-steel-gray font-light leading-relaxed">
+                Heavy-duty webbing and hook-and-loop fasteners rated for thousands of closure cycles.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        {/* H2: Custom Manufacturing and OEM Options */}
+        <section id="oem" className="scroll-mt-24 space-y-4">
+          <div className="border-l-4 border-amber-fire pl-4">
+            <h2 className="text-2xl sm:text-3xl font-bold text-white-pure tracking-tight font-mono">
+              Custom Manufacturing and OEM Options
+            </h2>
+          </div>
+
+          <p className="text-steel-gray leading-relaxed font-light">
+            As an established B2B manufacturer, MHA Industry provides complete contract manufacturing services for commercial brands, defense distributors, and government agency suppliers. Businesses looking for specialized production can leverage our comprehensive <Link to="/oem" className="text-amber-fire hover:underline font-semibold">tactical gear OEM manufacturer</Link> and <Link to="/tactical-gear-manufacturer" className="text-amber-fire hover:underline font-semibold">tactical gear manufacturer</Link> capabilities.
+          </p>
+
+          <div className="bg-steel-dark/60 border border-white/10 rounded-xl p-5 space-y-3">
+            <h3 className="text-sm font-bold text-white-pure font-mono text-amber-fire uppercase tracking-wide">
+              B2B Customization Capabilities
+            </h3>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs text-steel-gray font-light">
+              <div className="space-y-1">
+                <span className="text-white-pure font-semibold block">• Private Label &amp; Branding:</span>
+                Custom woven logo tags, embroidered agency patches, and private-label packaging.
+              </div>
+              <div className="space-y-1">
+                <span className="text-white-pure font-semibold block">• Color &amp; Camouflage Options:</span>
+                Production runs available in MultiCam®, Ranger Green, Coyote Brown, Black, and Wolf Grey.
+              </div>
+              <div className="space-y-1">
+                <span className="text-white-pure font-semibold block">• Custom MOLLE &amp; Pocket Specs:</span>
+                Tailored plate pocket dimensions, laser-cut slot arrays, and custom cummerbund configurations.
+              </div>
+              <div className="space-y-1">
+                <span className="text-white-pure font-semibold block">• Bulk Production &amp; Quality Control:</span>
+                Rigorous in-line quality inspections for high-volume wholesale and contractor orders.
+              </div>
+            </div>
+          </div>
+
+          <p className="text-steel-gray leading-relaxed font-light">
+            To discuss custom manufacturing specs or request production samples, visit our <Link to="/plate-carrier-manufacturer" className="text-amber-fire hover:underline font-semibold">plate carrier manufacturer</Link> hub or request a direct quotation.
+          </p>
+        </section>
+
+        {/* H2: Frequently Asked Questions */}
+        <section id="faq" className="border-t border-white/10 pt-16 space-y-6">
           <div className="flex items-center gap-3">
             <HelpCircle className="w-6 h-6 text-amber-fire" />
             <h2 className="text-2xl font-bold text-white-pure font-mono uppercase">
-              Frequently Asked Questions: Low Profile Plate Carrier
+              Frequently Asked Questions
             </h2>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            <div className="bg-steel-dark/60 border border-white/10 rounded-xl p-6 space-y-3">
+            <div className="bg-steel-dark/60 border border-white/10 rounded-xl p-5 space-y-2">
               <h3 className="text-sm font-bold text-white-pure font-mono">
-                Can a low profile plate carrier be worn under a standard civilian jacket?
+                1. What is a low profile plate carrier?
               </h3>
               <p className="text-xs text-steel-gray leading-relaxed font-light">
-                Yes. That is a primary design goal. When loaded with lightweight multi-curve plates and fitted with an elastic slick cummerbund, the carrier contours closely to the body, making it virtually undetectable under casual windbreakers, winter coats, or loose duty shirts.
+                A low profile plate carrier is a streamlined tactical vest chassis designed to hold front and back armor plates securely with minimal outer fabric and bulk, prioritizing mobility and discretion.
               </p>
             </div>
 
-            <div className="bg-steel-dark/60 border border-white/10 rounded-xl p-6 space-y-3">
+            <div className="bg-steel-dark/60 border border-white/10 rounded-xl p-5 space-y-2">
               <h3 className="text-sm font-bold text-white-pure font-mono">
-                What plate sizes are compatible with these carriers?
+                2. What makes a plate carrier low profile?
               </h3>
               <p className="text-xs text-steel-gray leading-relaxed font-light">
-                Our platforms accommodate standard commercial 10x12-inch shooter cut plates, as well as military SAPI and ESAPI plates across sizes Small, Medium, Large, and Extra Large with dedicated pocket sizing.
+                A plate carrier achieves a low profile by using slim plate pockets, low-visibility elastic cummerbunds, laser-cut mounting slots, and flat shoulder straps that fit cleanly under outer jackets or light layers.
               </p>
             </div>
 
-            <div className="bg-steel-dark/60 border border-white/10 rounded-xl p-6 space-y-3">
+            <div className="bg-steel-dark/60 border border-white/10 rounded-xl p-5 space-y-2">
               <h3 className="text-sm font-bold text-white-pure font-mono">
-                Are side armor plates compatible with a low profile setup?
+                3. What plates can be used with a low profile plate carrier?
               </h3>
               <p className="text-xs text-steel-gray leading-relaxed font-light">
-                Yes. While side armor adds thickness, operators can attach modular 6x6 or 6x8 side plate pockets to skeletal or Molle-compatible cummerbunds whenever mission threat levels necessitate lateral flank protection.
+                Low profile plate carriers accommodate standard armor plate sizes, including 10x12 shooter cut plates and standard military SAPI or ESAPI hard armor plates.
               </p>
             </div>
 
-            <div className="bg-steel-dark/60 border border-white/10 rounded-xl p-6 space-y-3">
+            <div className="bg-steel-dark/60 border border-white/10 rounded-xl p-5 space-y-2">
               <h3 className="text-sm font-bold text-white-pure font-mono">
-                How does MHA Industry assist agency procurement?
+                4. Is a low profile plate carrier suitable for law enforcement?
               </h3>
               <p className="text-xs text-steel-gray leading-relaxed font-light">
-                MHA Industry offers custom department branding, specialized camouflage patterns (Multicam, Ranger Green, Coyote Brown, Black, Wolf Grey), bulk agency discounts, and test samples for tactical team evaluations.
+                Yes, law enforcement officers and security personnel frequently use low profile plate carriers for vehicle patrol, undercover details, or rapid response assignments where mobility and low bulk are required.
+              </p>
+            </div>
+
+            <div className="bg-steel-dark/60 border border-white/10 rounded-xl p-5 space-y-2">
+              <h3 className="text-sm font-bold text-white-pure font-mono">
+                5. Can the plate carrier be customized?
+              </h3>
+              <p className="text-xs text-steel-gray leading-relaxed font-light">
+                Yes, options include modular MOLLE placards, adjustable cummerbund styles, custom colorways, Velcro ID loop panels, and quick-release hardware configurations.
+              </p>
+            </div>
+
+            <div className="bg-steel-dark/60 border border-white/10 rounded-xl p-5 space-y-2">
+              <h3 className="text-sm font-bold text-white-pure font-mono">
+                6. Can MHA Industry manufacture low profile plate carriers for OEM or private-label brands?
+              </h3>
+              <p className="text-xs text-steel-gray leading-relaxed font-light">
+                Yes, MHA Industry provides comprehensive B2B OEM and private-label manufacturing services, tailored specs, custom branding, and bulk production for tactical equipment suppliers.
+              </p>
+            </div>
+
+            <div className="bg-steel-dark/60 border border-white/10 rounded-xl p-5 space-y-2 md:col-span-2">
+              <h3 className="text-sm font-bold text-white-pure font-mono">
+                7. What should buyers consider when selecting a plate carrier?
+              </h3>
+              <p className="text-xs text-steel-gray leading-relaxed font-light">
+                Buyers should evaluate plate size matching, cummerbund adjustability, shoulder strap ergonomics, modular attachment requirements, and overall build durability.
               </p>
             </div>
           </div>
@@ -492,63 +620,71 @@ export const LowProfilePlateCarrierPage = () => {
 
         {/* Tactical Ecosystem Internal Links */}
         <section className="border-t border-white/10 pt-16">
-          <div className="bg-steel-dark/40 border border-white/10 rounded-2xl p-8 space-y-6">
-            <h3 className="text-lg font-bold text-white-pure font-mono uppercase tracking-wide">
-              Complete Tactical Gear Ecosystem
+          <div className="bg-steel-dark/40 border border-white/10 rounded-2xl p-6 sm:p-8 space-y-5">
+            <h3 className="text-base sm:text-lg font-bold text-white-pure font-mono uppercase tracking-wide">
+              Explore MHA Industry Tactical Manufacturing Solutions
             </h3>
-            <p className="text-sm text-steel-gray font-light">
-              Explore interconnected gear guides, armor analysis, and carrier configurations designed for professional defense and law enforcement operators:
+            <p className="text-xs sm:text-sm text-steel-gray font-light">
+              Discover related tactical equipment, armor carrier manufacturing, and B2B wholesale options:
             </p>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 text-xs font-mono">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-xs font-mono">
               <Link
-                to="/military-tactical-vest"
+                to="/tactical-gear-manufacturer"
                 className="p-4 rounded-xl border border-white/10 bg-steel-dark hover:border-amber-fire hover:text-amber-fire transition-all block space-y-1"
               >
-                <span className="font-bold block text-white-pure">Military Tactical Vest</span>
-                <span className="text-steel-gray text-[11px] block font-light">Full-coverage load bearing vest systems and external carrier architectures.</span>
+                <span className="font-bold block text-white-pure">Tactical Gear Manufacturer</span>
+                <span className="text-steel-gray text-[11px] block font-light">Overview of custom equipment production and factory capabilities.</span>
               </Link>
 
               <Link
-                to="/tactical-plates-guide"
+                to="/plate-carrier-manufacturer"
                 className="p-4 rounded-xl border border-white/10 bg-steel-dark hover:border-amber-fire hover:text-amber-fire transition-all block space-y-1"
               >
-                <span className="font-bold block text-white-pure">Tactical Plates Guide</span>
-                <span className="text-steel-gray text-[11px] block font-light">In-depth breakdown of ltc plates, ceramic ballistic materials, and carrier synergy.</span>
+                <span className="font-bold block text-white-pure">Plate Carrier Manufacturer</span>
+                <span className="text-steel-gray text-[11px] block font-light">Custom body armor carrier designs and production for defense brands.</span>
               </Link>
 
               <Link
-                to="/blog"
+                to="/tactical-vest-manufacturer"
                 className="p-4 rounded-xl border border-white/10 bg-steel-dark hover:border-amber-fire hover:text-amber-fire transition-all block space-y-1"
               >
-                <span className="font-bold block text-white-pure">Tactical Gear Guides</span>
-                <span className="text-steel-gray text-[11px] block font-light">Field evaluations, plate carrier selection advice, and gear maintenance manuals.</span>
+                <span className="font-bold block text-white-pure">Tactical Vest Manufacturer</span>
+                <span className="text-steel-gray text-[11px] block font-light">Full-coverage load bearing vest systems and law enforcement armor.</span>
+              </Link>
+
+              <Link
+                to="/oem"
+                className="p-4 rounded-xl border border-white/10 bg-steel-dark hover:border-amber-fire hover:text-amber-fire transition-all block space-y-1"
+              >
+                <span className="font-bold block text-white-pure">OEM Tactical Production</span>
+                <span className="text-steel-gray text-[11px] block font-light">Private label manufacturing, custom specs, and bulk supply.</span>
               </Link>
             </div>
           </div>
         </section>
 
         {/* Bottom CTA */}
-        <section className="bg-gradient-to-r from-steel-dark via-steel-dark to-amber-fire/15 border border-amber-fire/30 rounded-2xl p-8 sm:p-12 text-center space-y-6">
-          <div className="max-w-3xl mx-auto space-y-4">
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-white-pure font-mono uppercase">
-              Equip Your Unit With Professional Low Profile Plate Carriers
+        <section className="bg-gradient-to-r from-steel-dark via-steel-dark to-amber-fire/15 border border-amber-fire/30 rounded-2xl p-8 sm:p-10 text-center space-y-5">
+          <div className="max-w-3xl mx-auto space-y-3">
+            <h2 className="text-xl sm:text-2xl font-extrabold text-white-pure font-mono uppercase">
+              Request a B2B Manufacturing Quotation
             </h2>
-            <p className="text-sm sm:text-base text-steel-gray font-light">
-              MHA Industry manufactures premium protective gear tailored for government contracts, private military contractors, and municipal law enforcement agencies across the USA.
+            <p className="text-xs sm:text-sm text-steel-gray font-light">
+              MHA Industry manufactures premium protective equipment for tactical brands, defense distributors, and law enforcement agencies worldwide.
             </p>
-            <div className="flex flex-wrap justify-center gap-4 pt-4">
+            <div className="flex flex-wrap justify-center gap-4 pt-3">
               <Link
-                to="/get-quote"
-                className="bg-amber-fire hover:bg-amber-dim text-forge-black font-bold px-8 py-3.5 text-sm uppercase tracking-wider transition-all shadow-[0_0_20px_rgba(255,115,0,0.3)] font-mono"
+                to="/quote"
+                className="bg-amber-fire hover:bg-amber-dim text-forge-black font-bold px-7 py-3 text-sm uppercase tracking-wider transition-all shadow-[0_0_20px_rgba(255,115,0,0.3)] font-mono"
               >
                 Request Custom Quotation
               </Link>
               <Link
-                to="/contact"
-                className="border border-white/20 hover:border-amber-fire bg-steel-dark text-white-pure font-semibold px-8 py-3.5 text-sm transition-all font-mono"
+                to="/tactical-gear-wholesale"
+                className="border border-white/20 hover:border-amber-fire bg-steel-dark text-white-pure font-semibold px-7 py-3 text-sm transition-all font-mono"
               >
-                Contact Tactical Specialists
+                Explore Wholesale Pricing
               </Link>
             </div>
           </div>
