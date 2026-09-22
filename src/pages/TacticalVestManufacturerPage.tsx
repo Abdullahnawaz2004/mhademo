@@ -235,7 +235,7 @@ export const TacticalVestManufacturerPage = () => {
                 </div>
                 <h3 className="font-display text-xl uppercase text-white-pure mb-3">Military &amp; Army Vest Lines</h3>
                 <p className="font-sans text-sm text-steel-gray font-light leading-relaxed mb-6">
-                  Built to rigorous defense standards, our specialized <strong className="text-white-pure">army vest</strong> designs accommodate standard SAPI and ESAPI Level III/IV ballistic hard plates alongside wrap-around soft armor inserts. Built with reinforced drag handles rated to 150kg tensile load and reinforced shoulder epaulets for field combat operations.
+                  Built to rigorous defense standards, our specialized <Link to="/military-tactical-vest" className="text-amber-fire hover:underline font-bold">military tactical vest</Link> and army vest designs accommodate standard SAPI and ESAPI Level III/IV ballistic hard plates alongside wrap-around soft armor inserts. Built with reinforced drag handles rated to 150kg tensile load and reinforced shoulder epaulets for field combat operations.
                 </p>
               </div>
               <div className="pt-4 border-t border-white/10 font-mono text-xs text-amber-fire uppercase tracking-wider font-bold">

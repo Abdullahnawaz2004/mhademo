@@ -89,7 +89,7 @@ export const LowProfilePlateCarrierBuyingGuideBlogPost = () => {
             When tactical tasks demand maximum athletic mobility, discreet concealment beneath light outerwear, or rapid maneuverability in and out of tactical vehicles, a <strong>low profile plate carrier</strong> is the platform of choice. Stripped of bulky external padding, massive side armor envelopes, and extraneous webbing, these minimalist rigs cradle front and rear hard armor plates snug against your core.
           </p>
           <p>
-            However, not all minimalist armor carriers are built to identical standards. Selecting the right <Link to="/low-profile-plate-carrier" className="text-amber-fire hover:underline font-semibold">low profile plate carrier</Link> requires evaluating chassis construction, cummerbund modularity, plate pocket compatibility, and scalable expansion capabilities.
+            However, not all minimalist armor carriers are built to identical standards by every <Link to="/plate-carrier-manufacturer" className="text-amber-fire hover:underline font-semibold">plate carrier manufacturer</Link>. Selecting the right <Link to="/low-profile-plate-carrier" className="text-amber-fire hover:underline font-semibold">low profile plate carrier</Link> requires evaluating chassis construction, cummerbund modularity, plate pocket compatibility, and scalable expansion capabilities.
           </p>
 
           <h2 className="font-display text-2xl sm:text-3xl text-white-pure uppercase tracking-tight pt-6 border-t border-white/10">

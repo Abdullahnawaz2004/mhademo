@@ -230,7 +230,7 @@ export const PlateCarrierManufacturerPage = () => {
               How To Select The Best Plate Carrier for Professional &amp; Agency Use
             </h2>
             <p className="font-sans text-steel-gray text-base sm:text-lg font-light leading-relaxed max-w-3xl mb-12">
-              Defense procurement officers and tactical equipment buyers frequently evaluate what attributes characterize the <strong className="text-white-pure">best plate carrier</strong> for specific mission profiles. The ideal selection depends entirely on operational doctrine, anticipated threat environment, and mobility requirements.
+              Defense procurement officers and tactical equipment buyers frequently evaluate what attributes characterize the <strong className="text-white-pure">best plate carrier</strong> for specific mission profiles. The ideal selection depends entirely on operational doctrine, anticipated threat environment, and mobility requirements. For an in-depth look at armor compatibility, read our <Link to="/tactical-plates-guide" className="text-amber-fire hover:underline font-medium">Tactical Plates Guide</Link>.
             </p>
           </SlideIn>
 
@@ -420,7 +420,7 @@ export const PlateCarrierManufacturerPage = () => {
               Partner with a Direct Factory Plate Carrier Manufacturer
             </h2>
             <p className="font-sans text-steel-gray text-base sm:text-lg font-light leading-relaxed mb-10 max-w-2xl mx-auto">
-              Whether you are developing a flagship low-profile armor carrier for commercial distribution or fulfilling an agency contract tender, MHA Industry provides the engineering capacity, competitive FOB pricing, and certified quality controls required to succeed.
+              Whether you are developing a flagship <Link to="/low-profile-plate-carrier" className="text-amber-fire hover:underline font-medium">low-profile plate carrier</Link> for commercial distribution or fulfilling an agency contract tender, MHA Industry provides the engineering capacity, competitive FOB pricing, and certified quality controls required to succeed.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Link

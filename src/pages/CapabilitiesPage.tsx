@@ -69,7 +69,7 @@ export const CapabilitiesPage = () => {
     {
       icon: Globe,
       title: "USA & GLOBAL DEFENSE LOGISTICS",
-      desc: "Direct export capabilities delivering compliant bulk orders to tactical gear manufacturer USA partners, European distributors, and law enforcement agencies.",
+      desc: "Direct export capabilities delivering compliant bulk orders to <Link to=\"/tactical-gear-manufacturer-usa\" className=\"text-amber-fire hover:underline font-medium\">tactical gear manufacturer USA</Link> partners, European distributors, and law enforcement agencies.",
       stats: "30+ COUNTRIES EXPORTED"
     }
   ];
@@ -77,7 +77,7 @@ export const CapabilitiesPage = () => {
   const deepDives = [
     {
       title: "Tactical Vests & Armor Carriers",
-      desc: "Precision engineering by a specialized tactical vest manufacturer — plate carriers, chest rigs, and ballistic vest covers built for defense contractors.",
+      desc: "Precision engineering by a specialized <Link to=\"/tactical-vest-manufacturer\" className=\"text-amber-fire hover:underline font-medium\">tactical vest manufacturer</Link> — plate carriers, chest rigs, and ballistic vest covers built for defense contractors.",
       img: "/hero-1.webp"
     },
     {
@@ -87,7 +87,7 @@ export const CapabilitiesPage = () => {
     },
     {
       title: "Police & Law Enforcement Gear",
-      desc: "SWAT duty vests, tactical belts, and holsters engineered by a certified police gear manufacturer and law enforcement gear manufacturer.",
+      desc: "SWAT duty vests, tactical belts, and holsters engineered by a certified <Link to=\"/police-gear-manufacturer\" className=\"text-amber-fire hover:underline font-medium\">police gear manufacturer</Link> and <Link to=\"/law-enforcement-gear-manufacturer\" className=\"text-amber-fire hover:underline font-medium\">law enforcement gear manufacturer</Link>.",
       img: "/c-888.webp"
     },
     {

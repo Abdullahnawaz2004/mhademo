@@ -103,7 +103,7 @@ export const TacticalGearManufacturerPage = () => {
               Tactical Gear Manufacturer &amp; Custom Military Equipment Supplier
             </h1>
             <p className="font-sans text-steel-gray text-lg sm:text-xl font-light leading-relaxed max-w-3xl mb-10">
-              MHA Industry is an established <strong className="text-white-pure">tactical gear manufacturer</strong> delivering combat-grade <strong className="text-white-pure">tactical gears</strong>, military load-bearing equipment, and OEM protective solutions. We supply defense contractors, tactical apparel brands, and government procurement agencies across the USA, Europe, and global defense markets.
+              MHA Industry is an established <strong className="text-white-pure">tactical gear manufacturer</strong> delivering combat-grade <strong className="text-white-pure">tactical gears</strong>, military load-bearing equipment (as a leading <Link to="/military-gear-manufacturer" className="text-amber-fire hover:underline font-medium">military gear manufacturer</Link>), and OEM protective solutions. We supply defense contractors, tactical apparel brands, and government procurement agencies across the USA (serving as a trusted <Link to="/tactical-gear-manufacturer-usa" className="text-amber-fire hover:underline font-medium">tactical gear manufacturer USA</Link> supplier network), Europe, and global defense markets.
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <Link
@@ -152,7 +152,7 @@ export const TacticalGearManufacturerPage = () => {
               The End-to-End Tactical Gear Manufacturing Process
             </h2>
             <p className="font-sans text-steel-gray text-base sm:text-lg font-light leading-relaxed max-w-3xl mb-12">
-              Producing mission-critical <strong className="text-white-pure">tactical gears</strong> requires strict engineering discipline. At MHA Industry, our structured manufacturing workflow translates design concepts into rugged, repeatable field products.
+              Producing mission-critical <strong className="text-white-pure">tactical gears</strong> requires strict engineering discipline. At MHA Industry, our structured manufacturing workflow translates design concepts into rugged, repeatable field products for military contracts and as a specialized <Link to="/security-tactical-equipment-manufacturer" className="text-amber-fire hover:underline font-medium">security tactical equipment manufacturer</Link>.
             </p>
           </SlideIn>
 
@@ -279,7 +279,7 @@ export const TacticalGearManufacturerPage = () => {
               Bulk Production &amp; International Export Logistics
             </h2>
             <p className="font-sans text-steel-gray text-base sm:text-lg font-light leading-relaxed max-w-3xl mb-12">
-              As a full-scale <strong className="text-white-pure">tactical gear manufacturer</strong> based in Sialkot, Pakistan, MHA Industry delivers reliable container-load ocean freight and expedited air courier logistics to distributors worldwide.
+              As a full-scale <strong className="text-white-pure">tactical gear manufacturer</strong> based in Sialkot, Pakistan, MHA Industry operates as a leading <Link to="/tactical-gear-exporter" className="text-amber-fire hover:underline font-medium">tactical gear exporter</Link> and provider of <Link to="/tactical-gear-wholesale" className="text-amber-fire hover:underline font-medium">tactical gear wholesale</Link> volumes, delivering reliable container-load ocean freight and expedited air courier logistics to distributors worldwide.
             </p>
           </SlideIn>
 

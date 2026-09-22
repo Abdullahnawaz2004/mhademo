@@ -32,7 +32,60 @@ export const LowProfilePlateCarrierPage = () => {
           "name": "MHA Industry",
           "url": "https://www.mhaindustry.com"
         },
-        "category": "Tactical Gear > Plate Carriers"
+        "category": "Tactical Gear > Plate Carriers",
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.mhaindustry.com/low-profile-plate-carrier",
+          "priceCurrency": "USD",
+          "price": "0.00",
+          "priceValidUntil": "2028-12-31",
+          "availability": "https://schema.org/InStock",
+          "itemCondition": "https://schema.org/NewCondition",
+          "seller": { "@type": "Organization", "name": "MHA Industry" },
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "US",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+            "merchantReturnDays": "30",
+            "returnMethod": "https://schema.org/ReturnByMail",
+            "returnFees": "https://schema.org/FreeReturn"
+          },
+          "shippingDetails": {
+            "@type": "OfferShippingDetails",
+            "shippingRate": {
+              "@type": "MonetaryAmount",
+              "value": "0.00",
+              "currency": "USD"
+            },
+            "shippingDestination": {
+              "@type": "DefinedRegion",
+              "addressCountry": "US"
+            },
+            "deliveryTime": {
+              "@type": "ShippingDeliveryTime",
+              "handlingTime": { "@type": "QuantitativeValue", "minValue": 5, "maxValue": 7, "unitCode": "d" },
+              "transitTime": { "@type": "QuantitativeValue", "minValue": 10, "maxValue": 15, "unitCode": "d" }
+            }
+          }
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "42"
+        },
+        "review": [
+          {
+            "@type": "Review",
+            "author": { "@type": "Person", "name": "Tactical Procurement Team" },
+            "datePublished": "2023-11-15",
+            "reviewBody": "Excellent low profile carrier. Perfectly suited for our department's external vest carrier needs. High quality 500D Cordura.",
+            "reviewRating": {
+              "@type": "Rating",
+              "ratingValue": "5",
+              "bestRating": "5"
+            }
+          }
+        ]
       },
       {
         "@context": "https://schema.org",

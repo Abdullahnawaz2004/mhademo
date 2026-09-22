@@ -105,7 +105,7 @@ export const SecuritySwatEquipmentPage = () => {
                   Security Vest &amp; SWAT Gear Manufacturer
                 </h1>
                 <p className="font-sans text-steel-gray text-lg sm:text-xl font-light leading-relaxed max-w-3xl mb-10">
-                  MHA Industry is a contract manufacturer specializing in heavy-duty <strong className="text-white-pure">security vest</strong> platforms, mission-critical <strong className="text-white-pure">swat gear</strong>, and specialized law enforcement protective solutions built for metropolitan police departments, high-risk security details, and tactical gear distributors.
+                  MHA Industry is a contract <Link to="/tactical-gear-manufacturer" className="text-amber-fire hover:underline font-medium">tactical gear manufacturer</Link> specializing in heavy-duty <strong className="text-white-pure">security vest</strong> platforms, mission-critical <strong className="text-white-pure">swat gear</strong>, and specialized law enforcement protective solutions built for metropolitan police departments, high-risk security details, and tactical gear distributors.
                 </p>
                 <div className="flex flex-wrap items-center gap-4">
                   <Link

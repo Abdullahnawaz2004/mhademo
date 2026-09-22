@@ -102,7 +102,7 @@ export const BulkTacticalGearOrdersPage = () => {
               Bulk Tactical Gear Orders For Professional Buyers
             </h1>
             <p className="font-sans text-steel-gray text-lg sm:text-xl font-light leading-relaxed max-w-3xl mb-10">
-              A comprehensive procurement guide for commercial brands, government contractors, law enforcement distributors, and tactical gear retailers. Learn how to navigate factory MOQs, custom private-label branding, streamlined production scheduling, and worldwide export logistics.
+              A comprehensive procurement guide for commercial brands, government contractors, law enforcement distributors, and <Link to="/tactical-gear-wholesale" className="text-amber-fire hover:underline font-medium">tactical gear wholesale</Link> buyers. Learn how to navigate factory MOQs, custom private-label branding, streamlined production scheduling, and worldwide export logistics.
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <Link

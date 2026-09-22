@@ -65,13 +65,13 @@ export const OEMPage = () => {
               DIRECT-FACTORY TACTICAL GEAR OEM MANUFACTURER &amp; PRIVATE LABEL CUSTOM MANUFACTURING PARTNER SERVING USA DEFENSE CONTRACTORS, COMMERCIAL BRANDS &amp; LAW ENFORCEMENT DISTRIBUTORS.
             </p>
             <div className="flex flex-wrap justify-center gap-4 md:gap-6 mb-12 font-mono text-xs md:text-sm text-amber-fire/90 tracking-widest uppercase">
-              <span>TACTICAL GEAR MANUFACTURER</span>
+              <Link to="/tactical-gear-manufacturer" className="hover:text-amber-400 transition-colors">TACTICAL GEAR MANUFACTURER</Link>
               <span className="text-white/20">|</span>
               <span>OEM MANUFACTURING</span>
               <span className="text-white/20">|</span>
               <span>PRIVATE LABEL GEAR</span>
               <span className="text-white/20">|</span>
-              <span>CUSTOM MANUFACTURING USA</span>
+              <Link to="/tactical-gear-manufacturer-usa" className="hover:text-amber-400 transition-colors">CUSTOM MANUFACTURING USA</Link>
             </div>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
               <Link to="/quote" className="btn-industrial px-10 py-4 w-full sm:w-auto">

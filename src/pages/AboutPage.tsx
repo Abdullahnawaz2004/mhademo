@@ -162,7 +162,7 @@ export const AboutPage = () => {
                     <Shield size={120} className="text-amber-fire" />
                   </div>
                   <p className="text-white-pure text-lg font-light leading-relaxed uppercase tracking-widest text-center relative z-10">
-                    "Since our inception, we have concentrated on developing and producing superior quality tactical gear for military, police, law enforcement, airsoft, paintball, hunting, and the outdoor industry."
+                    "Since our inception, we have concentrated on developing and producing superior quality tactical gear for <Link to="/military-gear-manufacturer" className="text-amber-fire hover:underline font-medium">military</Link>, <Link to="/police-gear-manufacturer" className="text-amber-fire hover:underline font-medium">police</Link>, law enforcement, airsoft, paintball, hunting, and the outdoor industry."
                   </p>
                 </div>
 
