@@ -249,7 +249,7 @@ export const BlogPage = () => {
       date: 'SEP 2026',
       title: 'Tactical MOLLE Pouches & Load-Bearing Systems: OEM Manufacturing, Laser-Cut Technology & Cordura Fabric Standards',
       excerpt: 'Detailed OEM manufacturing guide for tactical MOLLE pouches — exploring laser-cut laminate technology, 1000D/500D CORDURA nylon, PALS webbing standards, automated bar-tacking, and custom pouch manufacturing for defense brands.',
-      img: '/h-5.webp',
+      img: '/hero-3.webp',
       readTime: '12 MIN READ',
       link: '/blog/tactical-molle-pouches-manufacturing-guide',
       featured: true,

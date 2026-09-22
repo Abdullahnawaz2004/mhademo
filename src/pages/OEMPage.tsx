@@ -19,7 +19,7 @@ export const OEMPage = () => {
     description: 'Premier tactical gear OEM manufacturer, private label tactical gear provider, and custom tactical gear manufacturer for tactical gear manufacturer USA clients, commercial brands, defense contractors, and law enforcement distributors.',
     keywords: 'tactical gear manufacturer, tactical gear OEM manufacturer, private label tactical gear, custom tactical gear manufacturer, tactical gear manufacturer USA, tactical gear supplier USA, tactical equipment supplier, custom tactical backpack manufacturer, tactical vest manufacturer, MOLLE pouch manufacturer, military uniform manufacturer, police gear manufacturer, tactical gear wholesale USA',
     canonical: 'https://www.mhaindustry.com/oem',
-    ogImage: '/h-4.webp',
+    ogImage: '/oem-private-label.webp',
   
     jsonLd: [
       {
@@ -52,7 +52,7 @@ export const OEMPage = () => {
       {/* 1. HERO SECTION */}
       <section className="relative min-h-[80vh] flex items-center justify-center overflow-hidden border-b border-white/5">
         <div className="absolute inset-0 z-0">
-          <img src="/h-4.webp" className="w-full h-full object-cover opacity-20 grayscale scale-110 animate-pulse-slow" alt="OEM Hero" />
+          <img src="/hero-4.webp" className="w-full h-full object-cover opacity-20 grayscale scale-110 animate-pulse-slow" alt="Tactical Gear OEM Manufacturer" />
           <div className="absolute inset-0 bg-gradient-to-b from-forge-black via-transparent to-forge-black" />
         </div>
 
@@ -211,7 +211,7 @@ export const OEMPage = () => {
             </SlideIn>
             <SlideIn from="right" delay={0.2}>
               <div className="relative aspect-square border border-white/10 overflow-hidden">
-                <img src="/h-1.webp" className="w-full h-full object-cover grayscale opacity-40" alt="Tactical Gear" />
+                <img src="/oem-private-label.webp" className="w-full h-full object-cover opacity-60 hover:opacity-80 transition-opacity" alt="Tactical Gear OEM & Private Label Custom Manufacturing" />
                 <div className="absolute inset-0 bg-gradient-to-t from-forge-black via-transparent to-transparent" />
                 <div className="absolute inset-0 flex items-center justify-center">
                   <div className="w-64 h-64 border border-amber-fire/10 rounded-full animate-ping" />

@@ -23,21 +23,16 @@ export const LowProfilePlateCarrierPage = () => {
         "@context": "https://schema.org",
         "@type": "Product",
         "name": "Low Profile Plate Carrier",
-        "image": "https://www.mhaindustry.com/Tactical & Military Gear.webp",
+        "image": "https://www.mhaindustry.com/Tactical%20%26%20Military%20Gear.webp",
         "description": "Streamlined low profile plate carrier designed for efficient load carriage, modular MOLLE attachment, and customizable B2B OEM production by MHA Industry.",
+        "url": "https://www.mhaindustry.com/low-profile-plate-carrier",
         "brand": { "@type": "Brand", "name": "MHA Industry" },
         "manufacturer": {
           "@type": "Organization",
           "name": "MHA Industry",
           "url": "https://www.mhaindustry.com"
         },
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.mhaindustry.com/low-profile-plate-carrier",
-          "priceCurrency": "USD",
-          "availability": "https://schema.org/InStock",
-          "seller": { "@type": "Organization", "name": "MHA Industry" }
-        }
+        "category": "Tactical Gear > Plate Carriers"
       },
       {
         "@context": "https://schema.org",
