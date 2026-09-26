@@ -45,6 +45,7 @@ const TacticalDuffleBagPage = lazy(() => import('./pages/TacticalDuffleBagPage')
 const MilitaryBackpacksAssaultPacksPage = lazy(() => import('./pages/MilitaryBackpacksAssaultPacksPage').then(m => ({ default: m.MilitaryBackpacksAssaultPacksPage })));
 const TacticalMedicalBagsPage = lazy(() => import('./pages/TacticalMedicalBagsPage').then(m => ({ default: m.TacticalMedicalBagsPage })));
 const TacticalRangeBagPage = lazy(() => import('./pages/TacticalRangeBagPage').then(m => ({ default: m.TacticalRangeBagPage })));
+const EmsParamedicPage = lazy(() => import('./pages/EmsParamedicPage').then(m => ({ default: m.EmsParamedicPage })));
 
 // Lazy loaded blog posts
 const BerryAmendmentBlogPost = lazy(() => import('./blog/BerryAmendmentBlogPost').then(m => ({ default: m.BerryAmendmentBlogPost })));
@@ -269,9 +270,13 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
               <Route path="/blog/ems-world-expo-usa-takeaways" element={<EMSWorldExpoUSATakeawaysBlogPost />} />
               <Route path="/blog/7-stage-qc-process-tactical-gear" element={<SevenStageQCProcessBlogPost />} />
               <Route path="/oem" element={<OEMPage />} />
-              <Route path="/ems" element={<OEMPage />} />
+              <Route path="/ems-paramedic-gear" element={<EmsParamedicPage />} />
+              <Route path="/ems" element={<Navigate to="/ems-paramedic-gear" replace />} />
+              <Route path="/paramedic-bags" element={<Navigate to="/ems-paramedic-gear" replace />} />
+              <Route path="/medical-pouches" element={<Navigate to="/ems-paramedic-gear" replace />} />
               <Route path="/tactical-gear-manufacturer-usa" element={<USALandingPage />} />
               <Route path="/military-gear-manufacturer" element={<MilitaryGearPage />} />
+              <Route path="/military-gear" element={<MilitaryGearPage />} />
               <Route path="/police-gear-manufacturer" element={<PoliceGearPage />} />
               <Route path="/law-enforcement-gear-manufacturer" element={<LawEnforcementGearPage />} />
               <Route path="/tactical-gear-wholesale" element={<TacticalWholesalePage />} />

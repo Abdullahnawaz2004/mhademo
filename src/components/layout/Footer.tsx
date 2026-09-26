@@ -192,7 +192,7 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
                       <li><Link to="/tactical-gear-wholesale" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GEAR WHOLESALE</Link></li>
                       <li><Link to="/tactical-gear-exporter" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GEAR EXPORTER</Link></li>
                       <li><Link to="/oem" className="hover:text-amber-fire transition-colors uppercase block">OEM TACTICAL GEAR PRODUCTION</Link></li>
-                      <li><Link to="/ems" className="hover:text-amber-fire transition-colors uppercase block">EMS &amp; PARAMEDIC GEAR</Link></li>
+                      <li><Link to="/ems-paramedic-gear" className="hover:text-amber-fire transition-colors uppercase block">EMS &amp; PARAMEDIC GEAR</Link></li>
                     </motion.ul>
                   )}
                 </AnimatePresence>
