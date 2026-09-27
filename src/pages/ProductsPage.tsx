@@ -516,7 +516,6 @@ export const ProductsPage = () => {
             const originalIndex = PRODUCTS.findIndex((p) => p.id === product.id);
             const numIndex = (originalIndex >= 0 ? originalIndex : index) + 1;
             const displayNum = String(numIndex).padStart(2, '0');
-            const specId = `MHA-PRD-${displayNum}`;
             const isEven = index % 2 === 0;
 
             return (
@@ -569,10 +568,6 @@ export const ProductsPage = () => {
                         <div className="flex items-center gap-3 mb-4 flex-wrap">
                           <span className="font-mono text-[10px] text-amber-fire uppercase tracking-[0.3em] font-bold">
                             {product.category}
-                          </span>
-                          <span className="w-1.5 h-1.5 rounded-full bg-amber-fire" />
-                          <span className="font-mono text-[10px] text-white/40 uppercase tracking-widest">
-                            SPEC ID: {specId}
                           </span>
                         </div>
 

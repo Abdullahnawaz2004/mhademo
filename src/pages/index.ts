@@ -22,3 +22,4 @@ export { BulkTacticalGearOrdersPage } from './BulkTacticalGearOrdersPage';
 export { MilitaryTacticalVestPage } from './MilitaryTacticalVestPage';
 export { LowProfilePlateCarrierPage } from './LowProfilePlateCarrierPage';
 export { TacticalPlatesGuidePage } from './TacticalPlatesGuidePage';
+export { EmsParamedicPage } from './EmsParamedicPage';
