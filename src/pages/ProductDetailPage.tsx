@@ -368,9 +368,9 @@ export const ProductDetailPage = () => {
             </div>
 
             {/* Thumbnail strip */}
-            {product.gallery && product.gallery.length > 1 && (
+            {product.gallery && product.gallery.length > 0 && (
               <div className="flex gap-3 pt-4 overflow-x-auto pb-1">
-                {product.gallery.map((imgSrc, idx) => {
+                {product.gallery.slice(0, 1).map((imgSrc, idx) => {
                   const isSelected = (activeImage || product.img) === imgSrc;
                   return (
                     <button
@@ -404,11 +404,7 @@ export const ProductDetailPage = () => {
                 >
                   {product.category}
                 </Link>
-                <span className="w-1 h-1 rounded-full bg-white/20" />
-                <span className="font-mono text-[11px] text-emerald-400 font-bold uppercase tracking-wider flex items-center gap-1.5">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                  OEM ACTIVE
-                </span>
+
               </div>
 
               {/* H1 */}
@@ -439,10 +435,7 @@ export const ProductDetailPage = () => {
                   <span className="font-mono text-[9px] text-white/40 uppercase tracking-wider">Production</span>
                   <span className="font-mono text-xs text-amber-fire font-bold">OEM / B2B</span>
                 </div>
-                <div className="flex flex-col gap-0.5 px-4 py-3 border border-white/10 bg-steel-dark/20 min-w-[100px]">
-                  <span className="font-mono text-[9px] text-white/40 uppercase tracking-wider">Origin</span>
-                  <span className="font-mono text-xs text-white-pure font-bold">Sialkot Factory</span>
-                </div>
+
               </div>
 
               {/* Features */}
@@ -483,29 +476,7 @@ export const ProductDetailPage = () => {
         </div>
       </main>
 
-      {/* ── Applications ── */}
-      {product.applications && product.applications.length > 0 && (
-        <section className="max-w-6xl mx-auto px-4 sm:px-6 py-12 relative z-10 border-t border-white/10">
-          <SlideIn from="left">
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-10 items-start">
-              <div>
-                <span className="font-mono text-[10px] text-amber-fire uppercase tracking-[0.35em] font-bold block mb-3">Applications</span>
-                <h2 className="font-display text-2xl sm:text-3xl text-white-pure uppercase leading-tight">
-                  WHERE THIS PRODUCT IS DEPLOYED
-                </h2>
-              </div>
-              <ul className="space-y-3">
-                {product.applications.map((app, i) => (
-                  <li key={i} className="flex items-start gap-3 font-sans text-sm text-steel-gray leading-relaxed">
-                    <span className="text-amber-fire font-bold shrink-0 mt-0.5">›</span>
-                    {app}
-                  </li>
-                ))}
-              </ul>
-            </div>
-          </SlideIn>
-        </section>
-      )}
+
 
       {/* ── OEM / Custom Options strip ── */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6 py-10 relative z-10 border-t border-white/10">
@@ -530,140 +501,9 @@ export const ProductDetailPage = () => {
         </SlideIn>
       </section>
 
-      {/* ── OEM Manufacturing Capabilities & Factory Specifications ── */}
-      <section className="max-w-6xl mx-auto px-4 sm:px-6 py-12 relative z-10 border-t border-white/10">
-        <SlideIn from="left">
-          <div className="mb-8">
-            <span className="font-mono text-[10px] text-amber-fire uppercase tracking-[0.35em] font-bold block mb-2">
-              Factory Specifications & OEM Production
-            </span>
-            <h2 className="font-display text-2xl sm:text-3xl text-white-pure uppercase">
-              TACTICAL GEAR MANUFACTURING CAPABILITIES
-            </h2>
-          </div>
 
-          {/* 4 Manufacturing spec badges */}
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
-            <div className="p-5 bg-steel-dark/20 border border-white/10 hover:border-amber-fire/40 transition-colors">
-              <Factory size={20} className="text-amber-fire mb-3" />
-              <h4 className="font-mono text-xs uppercase tracking-wider text-white-pure font-bold mb-1.5">
-                Direct Factory Production
-              </h4>
-              <p className="font-sans text-steel-gray text-xs leading-relaxed">
-                Manufactured at MHA Industry's specialized tactical facility in Sialkot, Pakistan under strict MIL-SPEC tolerances.
-              </p>
-            </div>
 
-            <div className="p-5 bg-steel-dark/20 border border-white/10 hover:border-amber-fire/40 transition-colors">
-              <Layers size={20} className="text-amber-fire mb-3" />
-              <h4 className="font-mono text-xs uppercase tracking-wider text-white-pure font-bold mb-1.5">
-                Custom OEM & Prototyping
-              </h4>
-              <p className="font-sans text-steel-gray text-xs leading-relaxed">
-                Full ODM/OEM support with rapid sample creation in 5-7 business days, custom camouflage patterns, and laser-cut webbing.
-              </p>
-            </div>
 
-            <div className="p-5 bg-steel-dark/20 border border-white/10 hover:border-amber-fire/40 transition-colors">
-              <ShieldCheck size={20} className="text-amber-fire mb-3" />
-              <h4 className="font-mono text-xs uppercase tracking-wider text-white-pure font-bold mb-1.5">
-                MIL-SPEC Certified Materials
-              </h4>
-              <p className="font-sans text-steel-gray text-xs leading-relaxed">
-                Constructed using genuine Cordura nylon, bonded nylon thread, and military-grade hardware for extreme field reliability.
-              </p>
-            </div>
-
-            <div className="p-5 bg-steel-dark/20 border border-white/10 hover:border-amber-fire/40 transition-colors">
-              <Package size={20} className="text-amber-fire mb-3" />
-              <h4 className="font-mono text-xs uppercase tracking-wider text-white-pure font-bold mb-1.5">
-                Bulk Wholesale & Export
-              </h4>
-              <p className="font-sans text-steel-gray text-xs leading-relaxed">
-                Volume contract manufacturing with private label tags, custom packaging, and complete international export compliance.
-              </p>
-            </div>
-          </div>
-
-          {/* OEM Manufacturing FAQ Accordion */}
-          <div className="border border-white/10 bg-steel-dark/10 p-6 sm:p-8">
-            <div className="mb-6">
-              <span className="font-mono text-[10px] text-amber-fire uppercase tracking-[0.35em] font-bold block mb-1">
-                B2B Procurement & Contract FAQ
-              </span>
-              <h3 className="font-display text-xl sm:text-2xl text-white-pure uppercase">
-                OEM MANUFACTURING FREQUENTLY ASKED QUESTIONS
-              </h3>
-            </div>
-
-            <div className="space-y-3">
-              {[
-                {
-                  q: `What OEM customization options are available for ${product.name}?`,
-                  a: `As a direct tactical gear manufacturer, MHA Industry provides complete OEM/ODM customization for ${product.name}. We offer custom camouflage patterns (MultiCam, Ranger Green, Coyote Brown, Black, Wolf Grey), laser-cut vs. traditional sewn webbing, private label rubber or woven patches, and customized hardware configurations.`
-                },
-                {
-                  q: `What is the minimum order quantity (MOQ) and production lead time?`,
-                  a: `The standard minimum order quantity for ${product.name} is ${product.moq} with a typical manufacturing lead time of ${product.leadTime}. We offer fast-turnaround sample prototyping within 5-7 business days for verified defense contractors and tactical brands.`
-                },
-                {
-                  q: `Does MHA Industry specialize in tactical backpack manufacturing and plate carriers?`,
-                  a: `Yes. MHA Industry is an established tactical gear factory specializing in tactical backpack manufacturing, ballistic plate carrier production, combat vests, medical trauma IFAK pouches, and law enforcement duty gear. We supply defense forces, police departments, and commercial brands worldwide.`
-                },
-                {
-                  q: `How do we request a bulk manufacturing quote or physical samples?`,
-                  a: `You can submit your order specifications, target quantities, and custom branding requirements through our Request a Quote page. Our technical manufacturing team will evaluate your tech pack and reply with factory-direct pricing within 24 hours.`
-                }
-              ].map((item, idx) => {
-                const isOpen = openFaq === idx;
-                return (
-                  <div
-                    key={idx}
-                    className="border border-white/5 bg-steel-dark/20 transition-colors"
-                  >
-                    <button
-                      type="button"
-                      onClick={() => setOpenFaq(isOpen ? null : idx)}
-                      className="w-full text-left px-5 py-4 flex items-center justify-between gap-4 font-mono text-xs uppercase tracking-wider text-white-pure font-bold hover:text-amber-fire transition-colors cursor-pointer"
-                    >
-                      <span>{item.q}</span>
-                      <ChevronDown
-                        size={16}
-                        className={`text-amber-fire shrink-0 transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`}
-                      />
-                    </button>
-                    {isOpen && (
-                      <div className="px-5 pb-5 pt-1 font-sans text-steel-gray text-xs sm:text-sm leading-relaxed border-t border-white/5">
-                        {item.a}
-                      </div>
-                    )}
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-        </SlideIn>
-      </section>
-
-      {/* ── Discreet Semantic Manufacturing Statement for SEO ── */}
-      <section aria-label="Tactical Gear Manufacturing Overview" className="max-w-6xl mx-auto px-4 sm:px-6 py-8 relative z-10 border-t border-white/10">
-        <div className="p-6 bg-forge-black/80 border border-white/5 flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
-          <div className="space-y-1.5 max-w-3xl">
-            <span className="font-mono text-[9px] text-amber-fire uppercase tracking-widest font-bold block">
-              FACTORY DIRECT TACTICAL GEAR & EQUIPMENT MANUFACTURER
-            </span>
-            <p className="font-sans text-white/50 text-xs leading-relaxed">
-              MHA Industry is a premier tactical gear manufacturer and OEM supplier based in Sialkot, Pakistan. Operating dedicated cutting, bar-tacking, and assembly lines, we manufacture tactical backpacks, ballistic plate carriers, combat vests, and tactical accessories for defense agencies, security contractors, and tactical gear brands worldwide. Contact us for private label manufacturing, contract bidding, and bulk export inquiries.
-            </p>
-          </div>
-          <Link
-            to={`/quote?product=${encodeURIComponent(product.name)}`}
-            className="shrink-0 font-mono text-[11px] uppercase tracking-wider text-amber-fire hover:text-white-pure border border-amber-fire/40 hover:border-amber-fire px-5 py-3 transition-colors whitespace-nowrap"
-          >
-            OEM INQUIRY →
-          </Link>
-        </div>
-      </section>
 
       {/* ── Related Products ── */}
       {relatedProducts.length > 0 && (

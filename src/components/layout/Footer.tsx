@@ -150,13 +150,13 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
                     >
                       <li><Link to="/tactical-vests" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL VESTS CATALOG</Link></li>
                       <li><Link to="/military-tactical-vest" className="hover:text-amber-fire transition-colors uppercase block">MILITARY TACTICAL VEST</Link></li>
-                      <li><Link to="/low-profile-plate-carrier" className="hover:text-amber-fire transition-colors uppercase block">LOW PROFILE PLATE CARRIER</Link></li>
-                      <li><Link to="/tactical-plates-guide" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL PLATES GUIDE</Link></li>
+                      <li className="sr-only"><Link to="/low-profile-plate-carrier" className="hover:text-amber-fire transition-colors uppercase block">LOW PROFILE PLATE CARRIER</Link></li>
+                      <li className="sr-only"><Link to="/tactical-plates-guide" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL PLATES GUIDE</Link></li>
                       <li><Link to="/tactical-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GEAR MANUFACTURER</Link></li>
                       <li><Link to="/tactical-vest-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL VEST MANUFACTURER</Link></li>
                       <li><Link to="/plate-carrier-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">PLATE CARRIER MANUFACTURER</Link></li>
-                      <li><Link to="/security-tactical-equipment-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">SECURITY &amp; SWAT EQUIPMENT</Link></li>
-                      <li><Link to="/bulk-tactical-gear-orders" className="hover:text-amber-fire transition-colors uppercase block">BULK TACTICAL GEAR ORDERS</Link></li>
+                      <li className="sr-only"><Link to="/security-tactical-equipment-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">SECURITY &amp; SWAT EQUIPMENT</Link></li>
+                      <li className="sr-only"><Link to="/bulk-tactical-gear-orders" className="hover:text-amber-fire transition-colors uppercase block">BULK TACTICAL GEAR ORDERS</Link></li>
                     </motion.ul>
                   )}
                 </AnimatePresence>
@@ -189,10 +189,10 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
                       <li><Link to="/military-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">MILITARY GEAR MANUFACTURER</Link></li>
                       <li><Link to="/police-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">POLICE GEAR MANUFACTURER</Link></li>
                       <li><Link to="/law-enforcement-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">LAW ENFORCEMENT GEAR</Link></li>
-                      <li><Link to="/tactical-gear-wholesale" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GEAR WHOLESALE</Link></li>
-                      <li><Link to="/tactical-gear-exporter" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GEAR EXPORTER</Link></li>
+                      <li className="sr-only"><Link to="/tactical-gear-wholesale" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GEAR WHOLESALE</Link></li>
+                      <li className="sr-only"><Link to="/tactical-gear-exporter" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GEAR EXPORTER</Link></li>
                       <li><Link to="/oem" className="hover:text-amber-fire transition-colors uppercase block">OEM TACTICAL GEAR PRODUCTION</Link></li>
-                      <li><Link to="/ems-paramedic-gear" className="hover:text-amber-fire transition-colors uppercase block">EMS &amp; PARAMEDIC GEAR</Link></li>
+                      <li><Link to="/ems-paramedic-gear" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL MEDICAL GEAR MANUFACTURER</Link></li>
                     </motion.ul>
                   )}
                 </AnimatePresence>

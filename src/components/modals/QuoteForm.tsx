@@ -14,6 +14,13 @@ export const QuoteForm = ({ isDrawer = false, productName = "" }: { isDrawer?: b
     const formData = new FormData(form);
     const data = Object.fromEntries(formData.entries());
 
+    // Honeypot check
+    if (data.botcheck) {
+      console.log('Bot detected!');
+      setIsSubmitting(false);
+      return;
+    }
+
     try {
       const response = await fetch('/api/send-email', {
         method: 'POST',
@@ -68,6 +75,7 @@ export const QuoteForm = ({ isDrawer = false, productName = "" }: { isDrawer?: b
       )}
 
       <form className="space-y-8" onSubmit={handleQuoteSubmit}>
+        <input type="text" name="botcheck" className="sr-only" style={{ display: 'none' }} tabIndex={-1} autoComplete="off" />
         <div className={`grid grid-cols-1 ${isDrawer ? 'gap-6' : 'md:grid-cols-2 gap-10'}`}>
           <div className="space-y-3">
             <label className="spec-label block text-[10px]">CLIENT NAME</label>

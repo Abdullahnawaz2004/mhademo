@@ -69,7 +69,7 @@ export const EmsParamedicPage = () => {
       specs: '1000D TPU-Coated Cordura® · Waterproof Base · Oversized Lockable YKK® Sliders',
       link: '/tactical-medical-bags',
       linkText: 'Explore Trauma Bags',
-      img: '/ems-trauma-kits.webp'
+      img: '/pp-12.webp'
     },
     {
       title: 'Modular MOLLE IFAKs & Bleeding Control Kits',
@@ -78,7 +78,7 @@ export const EmsParamedicPage = () => {
       specs: '500D CORDURA® · Hypalon Shear Slots · Mil-Spec Elastic Webbing',
       link: '/military-gear',
       linkText: 'View Tactical IFAKs',
-      img: '/c-55.webp'
+      img: '/pp-3.webp'
     },
     {
       title: 'EMS Flight & Tactical Rescue Backpacks',
@@ -87,7 +87,7 @@ export const EmsParamedicPage = () => {
       specs: 'Waterproof 840D Ballistic · Ergonomic S-Curve Straps · High-Vis Reflective Piping',
       link: '/military-backpacks-assault-packs',
       linkText: 'Flight Pack Lineup',
-      img: '/medical-bagpack.png'
+      img: '/pp-2.webp'
     },
     {
       title: 'Oxygen Cylinder Carriers & Mass Casualty Kits',
@@ -96,7 +96,7 @@ export const EmsParamedicPage = () => {
       specs: 'Impact-Resistant Closed-Cell Foam · Heavy-Duty Hardware · Molle Attachment Grid',
       link: '/bulk-tactical-gear-orders',
       linkText: 'MCI System Specs',
-      img: '/military-med-11.webp'
+      img: '/pp-4.webp'
     }
   ];
 
@@ -202,7 +202,7 @@ export const EmsParamedicPage = () => {
         <div className="max-w-7xl mx-auto px-6 relative z-10 text-center pt-8 pb-16">
           <SlideIn from="bottom">
             <h1 className="text-4xl sm:text-6xl md:text-8xl font-display leading-[0.92] mb-8 uppercase tracking-tighter max-w-6xl mx-auto">
-              EMS MEDICAL BAG MANUFACTURER &amp; <span className="text-amber-fire drop-shadow-[0_0_40px_rgba(255,106,0,0.4)]">PARAMEDIC GEAR OEM SUPPLIER.</span>
+              TACTICAL MEDICAL BAG MANUFACTURER &amp; <span className="text-amber-fire drop-shadow-[0_0_40px_rgba(255,106,0,0.4)]">PARAMEDIC GEAR OEM SUPPLIER.</span>
             </h1>
 
             <p className="font-mono text-white-pure font-bold text-sm md:text-lg tracking-widest uppercase max-w-4xl mx-auto leading-relaxed mb-10">
@@ -309,21 +309,13 @@ export const EmsParamedicPage = () => {
             {emsCategories.map((prod, i) => (
               <SlideIn key={i} from="bottom" delay={i * 0.08}>
                 <div className="border border-white/5 bg-forge-black hover:border-amber-fire/30 transition-all duration-500 overflow-hidden flex flex-col h-full group">
-                  <div className="relative aspect-[16/10] overflow-hidden bg-steel-dark/30">
-                    <img
-                      src={prod.img}
-                      alt={prod.title}
-                      className="w-full h-full object-cover grayscale opacity-45 group-hover:opacity-75 group-hover:scale-105 transition-all duration-700"
-                    />
-                    <div className="absolute top-4 left-4">
-                      <span className="font-mono text-[9px] uppercase tracking-widest px-2.5 py-1 bg-forge-black/90 border border-amber-fire/40 text-amber-fire font-bold">
-                        {prod.badge}
-                      </span>
-                    </div>
-                  </div>
-
                   <div className="p-6 flex-1 flex flex-col justify-between">
                     <div>
+                      <div className="mb-4">
+                        <span className="font-mono text-[9px] uppercase tracking-widest px-2.5 py-1 bg-amber-fire/10 border border-amber-fire/40 text-amber-fire font-bold inline-block">
+                          {prod.badge}
+                        </span>
+                      </div>
                       <h3 className="font-display text-xl uppercase tracking-tight text-white-pure mb-3 group-hover:text-amber-fire transition-colors">
                         {prod.title}
                       </h3>
@@ -351,53 +343,7 @@ export const EmsParamedicPage = () => {
         </div>
       </section>
 
-      {/* 4. MEDICAL TEXTILE STANDARDS & TECHNICAL SPECS TABLE */}
-      <section className="py-28 bg-steel-dark/10 border-b border-white/5">
-        <div className="max-w-7xl mx-auto px-6">
-          <SlideIn from="bottom">
-            <div className="text-center mb-16">
-              <span className="font-mono text-xs uppercase tracking-[0.3em] text-amber-fire mb-3 block">
-                RIGID FLEET CRITERIA
-              </span>
-              <h2 className="text-4xl md:text-6xl font-display uppercase tracking-tight text-white-pure mb-6">
-                MEDICAL TEXTILE STANDARDS &amp; <span className="text-amber-fire">TECHNICAL SPECIFICATIONS.</span>
-              </h2>
-              <p className="font-sans text-steel-gray text-base max-w-2xl mx-auto leading-relaxed">
-                Full technical disclosure of high-tenacity fabrics, fluid-barrier treatments, and factory testing metrics for emergency procurement directors.
-              </p>
-            </div>
-          </SlideIn>
 
-          <div className="border border-white/10 overflow-hidden bg-forge-black">
-            <div className="overflow-x-auto">
-              <table className="w-full text-left border-collapse">
-                <thead>
-                  <tr className="bg-steel-dark/50 border-b border-white/10">
-                    <th className="p-5 font-mono text-xs uppercase tracking-widest text-amber-fire font-bold w-1/3">
-                      SPECIFICATION PARAMETER
-                    </th>
-                    <th className="p-5 font-mono text-xs uppercase tracking-widest text-white-pure font-bold">
-                      MHA INDUSTRY MEDICAL MANUFACTURING CAPABILITY
-                    </th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-white/5 font-mono text-xs">
-                  {emsSpecsTable.map((row, i) => (
-                    <tr key={i} className="hover:bg-white/[0.02] transition-colors">
-                      <td className="p-5 text-white/70 uppercase tracking-wider font-semibold border-r border-white/5">
-                        {row.feature}
-                      </td>
-                      <td className="p-5 text-white-pure uppercase tracking-wider">
-                        {row.spec}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* 5. 5-STEP OEM & PRIVATE LABEL PRODUCTION PROCESS */}
       <section className="py-28 bg-steel-dark/20 border-b border-white/5 relative">

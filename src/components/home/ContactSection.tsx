@@ -15,6 +15,13 @@ export const Contact = ({ isPakistan = false }: { isPakistan?: boolean }) => {
     const formData = new FormData(form);
     const data = Object.fromEntries(formData.entries());
 
+    // Honeypot check
+    if (data.botcheck) {
+      console.log('Bot detected!');
+      setIsSubmitting(false);
+      return;
+    }
+
     try {
       const response = await fetch('/api/send-email', {
         method: 'POST',
@@ -140,6 +147,7 @@ export const Contact = ({ isPakistan = false }: { isPakistan?: boolean }) => {
             )}
 
             <form onSubmit={handleConnectSubmit} className="space-y-10">
+              <input type="text" name="botcheck" className="sr-only" style={{ display: 'none' }} tabIndex={-1} autoComplete="off" />
               <input type="text" name="name" className="blueprint-input" placeholder="CLIENT NAME" required />
               <input type="email" name="email" className="blueprint-input" placeholder="CONTACT EMAIL" required />
               <input type="tel" name="phone" className="blueprint-input" placeholder="CONTACT NUMBER / PHONE" required />

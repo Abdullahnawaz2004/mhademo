@@ -31,6 +31,14 @@ export const CategoryEnquireModal = ({ category, onClose }: { category: { title:
     setIsSubmitting(true);
 
     const formData = new FormData(e.currentTarget);
+    
+    // Honeypot check
+    if (formData.get('botcheck')) {
+      console.log('Bot detected!');
+      setIsSubmitting(false);
+      return;
+    }
+
     const data = {
       subject: formData.get('subject') || `Category Enquiry: ${category.title}`,
       name: formData.get('name'),
@@ -164,6 +172,7 @@ export const CategoryEnquireModal = ({ category, onClose }: { category: { title:
                 </div>
               ) : (
                 <form onSubmit={handleSubmit} className="space-y-4">
+                  <input type="text" name="botcheck" className="sr-only" style={{ display: 'none' }} tabIndex={-1} autoComplete="off" />
                   {/* Subject */}
                   <div className="space-y-1.5">
                     <label className="spec-label block text-[9px] text-amber-fire font-mono tracking-widest uppercase font-semibold">
