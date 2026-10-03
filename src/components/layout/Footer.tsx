@@ -69,7 +69,7 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
             </div>
           </div>
 
-          <div className={isPakistan ? 'lg:col-start-5' : ''}>
+          <div className="lg:col-start-5">
             <span className="font-mono text-xs text-amber-fire font-bold tracking-widest block mb-6 uppercase">NAVIGATE</span>
             <ul className="space-y-3 font-mono text-xs text-white-pure font-light tracking-widest">
               <li><Link to="/" className="hover:text-amber-fire transition-colors uppercase">HOME</Link></li>
@@ -90,7 +90,7 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
           </div>
 
           {!isPakistan && (
-            <>
+            <div className="sr-only">
               <div>
                 <button
                   onClick={() => toggleSection('bags')}
@@ -197,7 +197,7 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
                   )}
                 </AnimatePresence>
               </div>
-            </>
+            </div>
           )}
         </div>
 
