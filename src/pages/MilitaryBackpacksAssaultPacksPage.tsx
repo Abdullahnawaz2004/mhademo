@@ -103,7 +103,7 @@ export const MilitaryBackpacksAssaultPacksPage = () => {
               </h1>
 
               <p className="text-base sm:text-lg text-steel-gray leading-relaxed font-light">
-                Engineered for combat patrols, dynamic tactical operations, and demanding outdoor endurance, modern <strong>military backpacks</strong> must withstand extreme mechanical friction, severe weather, and heavy load demands. Whether you need a compact 24-hour rig, a specialized <Link to="/tactical-bag" className="text-amber-fire hover:underline font-medium">tactical bag</Link>, or full 3-day <strong>assault packs</strong>, MHA Industry manufactures field-proven load-bearing platforms inspired by standard military-specification architecture.
+                Engineered for combat patrols, dynamic tactical operations, and demanding outdoor endurance, modern <strong>military backpacks</strong> must withstand extreme mechanical friction, severe weather, and heavy load demands. Whether you need a compact 24-hour rig, a specialized <Link to="/tactical-bag" className="text-amber-fire hover:underline font-medium">tactical bag</Link>, or full 3-day <strong>assault packs</strong>, MHA Industry manufactures field-proven load-bearing platforms inspired by standard military-specification architecture. Discover how these systems are built in our <Link to="/blog/military-bag-tactical-backpack-manufacturing" className="text-amber-fire hover:underline font-medium">military bag &amp; tactical backpack manufacturing</Link> overview.
               </p>
 
               <div className="flex flex-wrap gap-4 pt-2">

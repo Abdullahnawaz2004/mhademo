@@ -82,7 +82,7 @@ export const TacticalExporterPage = () => {
               TACTICAL GEAR<br /><span className="text-amber-fire drop-shadow-[0_0_50px_rgba(255,106,0,0.5)]">EXPORTER.</span>
             </h1>
             <p className="font-sans text-steel-gray text-lg md:text-xl font-light max-w-3xl mx-auto leading-relaxed mb-4">
-              MHA Industry is a <strong className="text-white-pure">leading tactical gear exporter</strong> from Sialkot, Pakistan — exporting tactical vests, military uniforms, police gear, assault backpacks, MOLLE systems, and EMS equipment to USA, Europe, Middle East, and global markets with full export documentation and freight support.
+              MHA Industry is a <strong className="text-white-pure">leading tactical gear exporter</strong> from Sialkot, Pakistan — exporting tactical vests, military uniforms, police gear, assault backpacks, MOLLE systems, and EMS equipment to USA, Europe, Middle East, and global markets with full export documentation and freight support. For more details on US-specific logistics, read about our role as a <Link to="/blog/tactical-gear-exporter-to-the-united-states" className="text-amber-fire hover:underline font-medium">tactical gear exporter to the United States</Link> and <Link to="/blog/how-us-businesses-source-tactical-gear-internationally" className="text-amber-fire hover:underline font-medium">how US businesses source tactical gear internationally</Link>.
             </p>
             <p className="font-mono text-white/40 text-xs uppercase tracking-widest max-w-2xl mx-auto mb-14">
               USA · Europe · Middle East · Asia-Pacific · Global Export Ready

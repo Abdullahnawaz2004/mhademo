@@ -103,7 +103,7 @@ export const TacticalGearManufacturerPage = () => {
               Tactical Gear Manufacturer &amp; Custom Military Equipment Supplier
             </h1>
             <p className="font-sans text-steel-gray text-lg sm:text-xl font-light leading-relaxed max-w-3xl mb-10">
-              MHA Industry is an established <strong className="text-white-pure">tactical gear manufacturer</strong> delivering combat-grade <strong className="text-white-pure">tactical gears</strong>, military load-bearing equipment (as a leading <Link to="/military-gear-manufacturer" className="text-amber-fire hover:underline font-medium">military gear manufacturer</Link>), and OEM protective solutions. We supply defense contractors, tactical apparel brands, and government procurement agencies across the USA (serving as a trusted <Link to="/tactical-gear-manufacturer-usa" className="text-amber-fire hover:underline font-medium">tactical gear manufacturer USA</Link> supplier network), Europe, and global defense markets.
+              <Link to="/">MHA Industry</Link> is an established <strong className="text-white-pure">tactical gear manufacturer</strong> delivering combat-grade <strong className="text-white-pure">tactical gears</strong>, military load-bearing equipment (as a leading <Link to="/military-gear-manufacturer" className="text-amber-fire hover:underline font-medium">military gear manufacturer</Link>), and OEM protective solutions. We supply defense contractors, tactical apparel brands, and government procurement agencies across the USA (serving as a trusted <Link to="/tactical-gear-manufacturer-usa" className="text-amber-fire hover:underline font-medium">tactical gear manufacturer USA</Link> supplier network), Europe, and global defense markets. Read our guide on <Link to="/blog/choosing-tactical-gear-manufacturers" className="text-amber-fire hover:underline font-medium">choosing tactical gear manufacturers</Link> for your next supply contract.
             </p>
             <div className="flex flex-wrap items-center gap-4">
               <Link
@@ -152,7 +152,7 @@ export const TacticalGearManufacturerPage = () => {
               The End-to-End Tactical Gear Manufacturing Process
             </h2>
             <p className="font-sans text-steel-gray text-base sm:text-lg font-light leading-relaxed max-w-3xl mb-12">
-              Producing mission-critical <strong className="text-white-pure">tactical gears</strong> requires strict engineering discipline. At MHA Industry, our structured manufacturing workflow translates design concepts into rugged, repeatable field products for military contracts and as a specialized <Link to="/security-tactical-equipment-manufacturer" className="text-amber-fire hover:underline font-medium">security tactical equipment manufacturer</Link>.
+              Producing mission-critical <strong className="text-white-pure">tactical gears</strong> requires strict engineering discipline. At MHA Industry, our structured manufacturing workflow translates design concepts into rugged, repeatable field products for military contracts and as a specialized <Link to="/security-tactical-equipment-manufacturer" className="text-amber-fire hover:underline font-medium">security tactical equipment manufacturer</Link>. For an in-depth look at our methods, see our <Link to="/blog/tactical-gear-manufacturing-guide" className="text-amber-fire hover:underline font-medium">tactical gear manufacturing guide</Link>.
             </p>
           </SlideIn>
 
@@ -177,7 +177,7 @@ export const TacticalGearManufacturerPage = () => {
               <span className="font-mono text-xs text-amber-fire font-bold block mb-3">STAGE 03 // AUTOMATED ASSEMBLY</span>
               <h3 className="font-display text-xl uppercase text-white-pure mb-3">Heavy-Duty Sewing &amp; Bar-Tack</h3>
               <p className="font-sans text-sm text-steel-gray font-light leading-relaxed">
-                Skilled machinists utilize computerized Juki and Brother programmable sewing machines. Bonded nylon thread and automated 42-stitch bar-tacking secure all high-load anchor points, cummerbund interfaces, and shoulder harness anchor joints.
+                Skilled machinists utilize computerized Juki and Brother programmable sewing machines. Bonded nylon thread and automated 42-stitch bar-tacking secure all high-load anchor points, cummerbund interfaces, and shoulder harness anchor joints. This heavy-duty assembly is showcased in our <Link to="/product/mha-predator-combat-carrier-system" className="text-amber-fire hover:underline font-medium">MHA Predator Combat Carrier System</Link>.
               </p>
             </div>
           </div>

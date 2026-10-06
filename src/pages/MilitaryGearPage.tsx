@@ -205,8 +205,8 @@ export const MilitaryGearPage = () => {
               CONTRACT MILITARY GEAR MANUFACTURER &amp; <span className="text-amber-fire drop-shadow-[0_0_40px_rgba(255,106,0,0.4)]">DEFENSE EQUIPMENT SUPPLIER.</span>
             </h1>
 
-            <p className="font-mono text-white-pure font-bold text-sm md:text-lg tracking-widest uppercase max-w-4xl mx-auto leading-relaxed mb-10">
-              DIRECT-FACTORY MILITARY GEAR MANUFACTURER DELIVERING MIL-SPEC COMBAT UNIFORMS, BALLISTIC PLATE CARRIERS, ASSAULT PACKS &amp; TACTICAL LOAD-BEARING SYSTEMS FOR DEFENSE CONTRACTORS, GOVERNMENTS &amp; USA DISTRIBUTORS.
+            <p className="font-sans text-white-pure text-sm md:text-lg tracking-wide max-w-4xl mx-auto leading-relaxed mb-10">
+              Direct-factory military gear manufacturer delivering MIL-SPEC combat uniforms, ballistic plate carriers, assault packs, and tactical load-bearing systems for defense contractors, governments, and USA distributors. Learn more about our <Link to="/blog/military-uniforms-oem-tactical-gear" className="text-amber-fire hover:underline font-medium">military uniforms OEM capabilities</Link> and our <Link to="/blog/tactical-molle-pouches-manufacturing-guide" className="text-amber-fire hover:underline font-medium">tactical MOLLE pouches manufacturing guide</Link>.
             </p>
 
             <div className="flex flex-wrap justify-center gap-3 md:gap-6 mb-12 font-mono text-xs md:text-sm text-amber-fire/90 tracking-widest uppercase">
@@ -257,7 +257,7 @@ export const MilitaryGearPage = () => {
                 MIL-SPEC MANUFACTURING STANDARDS &amp; <span className="text-amber-fire">CAPABILITIES.</span>
               </h2>
               <p className="font-sans text-steel-gray text-base md:text-lg max-w-3xl mx-auto leading-relaxed">
-                Modern defense forces and law enforcement special units operate in uncompromising theaters. We engineer tactical equipment with precise structural geometry, NIR camouflage suppression, and certified ballistic-carrier endurance.
+                Modern defense forces and law enforcement special units operate in uncompromising theaters. We engineer tactical equipment with precise structural geometry, NIR camouflage suppression, and certified ballistic-carrier endurance. For more details on selecting the right equipment, consult our <Link to="/blog/essential-tactical-gear-buyers-guide" className="text-amber-fire hover:underline font-medium">essential tactical gear buyer's guide</Link>.
               </p>
             </div>
           </SlideIn>
@@ -378,7 +378,7 @@ export const MilitaryGearPage = () => {
                 DEFENSE PRODUCT CATEGORIES &amp; <span className="text-amber-fire">TACTICAL SYSTEMS.</span>
               </h2>
               <p className="font-sans text-steel-gray text-base md:text-lg max-w-3xl mx-auto leading-relaxed">
-                From ballistic plate carriers and laser-cut loadout rigs to NYCO combat uniforms and heavy assault rucksacks, our factory covers every mission-critical soldier category.
+                From ballistic plate carriers and laser-cut loadout rigs to NYCO combat uniforms and heavy assault rucksacks, our factory covers every mission-critical soldier category. We also produce specialized systems such as the <Link to="/product/mha-fusion-woodland-digital-combat-carrier" className="text-amber-fire hover:underline font-medium">MHA Fusion Woodland Digital Combat Carrier</Link>.
               </p>
             </div>
           </SlideIn>

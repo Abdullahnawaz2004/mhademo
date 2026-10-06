@@ -105,7 +105,7 @@ export const SecuritySwatEquipmentPage = () => {
                   Security Vest &amp; SWAT Gear Manufacturer
                 </h1>
                 <p className="font-sans text-steel-gray text-lg sm:text-xl font-light leading-relaxed max-w-3xl mb-10">
-                  MHA Industry is a contract <Link to="/tactical-gear-manufacturer" className="text-amber-fire hover:underline font-medium">tactical gear manufacturer</Link> specializing in heavy-duty <strong className="text-white-pure">security vest</strong> platforms, mission-critical <strong className="text-white-pure">swat gear</strong>, and specialized law enforcement protective solutions built for metropolitan police departments, high-risk security details, and tactical gear distributors.
+                  MHA Industry is a contract <Link to="/tactical-gear-manufacturer" className="text-amber-fire hover:underline font-medium">tactical gear manufacturer</Link> specializing in heavy-duty <strong className="text-white-pure">security vest</strong> platforms, mission-critical <strong className="text-white-pure">swat gear</strong>, and specialized law enforcement protective solutions built for metropolitan police departments, high-risk security details, and tactical gear distributors. For more on the production process, see our <Link to="/blog/security-vest-manufacturing-guide" className="text-amber-fire hover:underline font-medium">security vest manufacturing guide</Link> and <Link to="/blog/professional-swat-gear-manufacturing-process" className="text-amber-fire hover:underline font-medium">professional swat gear manufacturing process</Link>.
                 </p>
                 <div className="flex flex-wrap items-center gap-4">
                   <Link
@@ -298,7 +298,7 @@ export const SecuritySwatEquipmentPage = () => {
             <div className="p-6 bg-steel-dark/20 border border-white/10">
               <h4 className="font-display text-lg uppercase text-white-pure mb-2">Corrections Officer Gear</h4>
               <p className="font-sans text-xs text-steel-gray leading-relaxed font-light">
-                Puncture-resistant tactical nylon vests, soft-sided key pouches, radio cases, and riot protection utility gear tailored for detention and correctional facility wardens.
+                Puncture-resistant tactical nylon vests, soft-sided key pouches, radio cases, and <Link to="/product/mha-full-body-riot-control-suit" className="text-amber-fire hover:underline">riot protection</Link> utility gear tailored for detention and correctional facility wardens.
               </p>
             </div>
           </div>

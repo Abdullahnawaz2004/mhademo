@@ -205,8 +205,8 @@ export const EmsParamedicPage = () => {
               TACTICAL MEDICAL BAG MANUFACTURER &amp; <span className="text-amber-fire drop-shadow-[0_0_40px_rgba(255,106,0,0.4)]">PARAMEDIC GEAR OEM SUPPLIER.</span>
             </h1>
 
-            <p className="font-mono text-white-pure font-bold text-sm md:text-lg tracking-widest uppercase max-w-4xl mx-auto leading-relaxed mb-10">
-              DIRECT FACTORY MANUFACTURER OF EMS MEDICAL BAGS, PARAMEDIC TRAUMA BACKPACKS, MODULAR IFAK POUCHES &amp; TACTICAL FIRST AID GEAR FOR AMBULANCE FLEETS, EMERGENCY SERVICES &amp; DEFENSE CONTRACTORS WORLDWIDE.
+            <p className="font-sans text-white-pure text-sm md:text-lg tracking-wide max-w-4xl mx-auto leading-relaxed mb-10">
+              Direct factory manufacturer of EMS medical bags, paramedic trauma backpacks, modular IFAK pouches, and tactical first aid gear for ambulance fleets, emergency services, and defense contractors worldwide. Explore our expertise in <Link to="/blog/designing-ems-paramedic-bags" className="text-amber-fire hover:underline font-medium">designing EMS paramedic bags</Link> and our <Link to="/blog/ems-world-expo-usa-takeaways" className="text-amber-fire hover:underline font-medium">EMS World Expo USA takeaways</Link>.
             </p>
 
             <div className="flex flex-wrap justify-center gap-3 md:gap-6 mb-12 font-mono text-xs md:text-sm text-amber-fire/90 tracking-widest uppercase">
@@ -257,7 +257,7 @@ export const EmsParamedicPage = () => {
                 FACTORY-DIRECT EMS MEDICAL BAGS &amp; <span className="text-amber-fire">PARAMEDIC EQUIPMENT.</span>
               </h2>
               <p className="font-sans text-steel-gray text-base md:text-lg max-w-3xl mx-auto leading-relaxed">
-                Emergency medical professionals face extreme operational conditions where gear failure is not an option. We build paramedic bags with intuitive rapid-access layouts, reinforced load bearing, and impervious materials that keep critical supplies organized and clean.
+                Emergency medical professionals face extreme operational conditions where gear failure is not an option. We build paramedic bags with intuitive rapid-access layouts, reinforced load bearing, and impervious materials that keep critical supplies organized and clean. For comprehensive evaluations, read our <Link to="/blog/essential-ems-trauma-bags-guide" className="text-amber-fire hover:underline font-medium">essential EMS trauma bags guide</Link>. Products like the <Link to="/product/mha-critical-care-trauma-kit-bag" className="text-amber-fire hover:underline font-medium">MHA Critical Care Trauma Kit Bag</Link> and the <Link to="/product/mha-medic-x-gen2-trauma-bag" className="text-amber-fire hover:underline font-medium">MHA Medic X Gen2 Trauma Bag</Link> are built to this exacting standard.
               </p>
             </div>
           </SlideIn>
@@ -400,7 +400,7 @@ export const EmsParamedicPage = () => {
                   BUILT FOR HIGH-STRESS EMERGENCY &amp; <span className="text-amber-fire">FIRST RESPONDER OPERATIONS.</span>
                 </h2>
                 <p className="font-sans text-steel-gray text-base leading-relaxed mb-6">
-                  When seconds separate life and death, medics require instant tactile feedback and intuitive tool presentation. We reinforce high-stress seams with 8-10 stitches per inch and engineer color-contrasting pull tags for low-light rescue environments.
+                  When seconds separate life and death, medics require instant tactile feedback and intuitive tool presentation. We reinforce high-stress seams with 8-10 stitches per inch and engineer color-contrasting pull tags for low-light rescue environments. For casualty evacuation, systems like the <Link to="/product/mha-combat-rescue-stretcher" className="text-amber-fire hover:underline font-medium">MHA Combat Rescue Stretcher</Link> provide critical extraction capabilities.
                 </p>
                 <div className="space-y-4 mb-8">
                   {[

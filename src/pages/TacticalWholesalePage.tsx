@@ -82,7 +82,7 @@ export const TacticalWholesalePage = () => {
               TACTICAL GEAR<br /><span className="text-amber-fire drop-shadow-[0_0_50px_rgba(255,106,0,0.5)]">WHOLESALE SUPPLIER.</span>
             </h1>
             <p className="font-sans text-steel-gray text-lg md:text-xl font-light max-w-3xl mx-auto leading-relaxed mb-4">
-              MHA Industry is a <strong className="text-white-pure">factory-direct tactical gear wholesale supplier</strong> — providing bulk tactical vests, backpacks, MOLLE pouches, military uniforms, police gear, and EMS equipment at manufacturer pricing. Low MOQ. Global shipping. Full private-label available.
+              <Link to="/">MHA Industry</Link> is a <strong className="text-white-pure">factory-direct tactical gear wholesale supplier</strong> — providing bulk tactical vests, backpacks, MOLLE pouches, military uniforms, police gear, and EMS equipment at manufacturer pricing. Low MOQ. Global shipping. Full private-label available. For more insights on sourcing, read our guides on being a <Link to="/blog/tactical-gear-supplier-for-us-distributors" className="text-amber-fire hover:underline font-medium">tactical gear supplier for US distributors</Link> and providing <Link to="/blog/custom-tactical-gear-for-us-companies" className="text-amber-fire hover:underline font-medium">custom tactical gear for US companies</Link>.
             </p>
             <p className="font-mono text-white/40 text-xs uppercase tracking-widest max-w-2xl mx-auto mb-14">
               Factory-Direct · Bulk Pricing · Low MOQ · Global Shipping · Private Label

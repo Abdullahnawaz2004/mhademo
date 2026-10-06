@@ -501,9 +501,64 @@ export const ProductDetailPage = () => {
         </SlideIn>
       </section>
 
-
-
-
+      {/* ── Related Commercial Categories ── */}
+      <section className="max-w-6xl mx-auto px-4 sm:px-6 py-10 relative z-10 border-t border-white/10">
+        <SlideIn from="left">
+          <div className="mb-6">
+            <span className="font-mono text-[10px] text-amber-fire uppercase tracking-[0.35em] font-bold block mb-2">
+              DISCOVER MORE
+            </span>
+            <h2 className="font-display text-2xl sm:text-3xl text-white-pure uppercase tracking-tight">
+              RELEVANT CATEGORIES
+            </h2>
+          </div>
+          <div className="flex flex-wrap gap-4">
+            {product.category === 'PLATE CARRIERS' && (
+              <>
+                <Link to="/plate-carrier-manufacturer" className="px-5 py-3 border border-white/10 bg-steel-dark/40 hover:border-amber-fire hover:text-amber-fire font-mono text-xs uppercase tracking-widest transition-colors">Plate Carrier Manufacturer</Link>
+                <Link to="/low-profile-plate-carriers" className="px-5 py-3 border border-white/10 bg-steel-dark/40 hover:border-amber-fire hover:text-amber-fire font-mono text-xs uppercase tracking-widest transition-colors">Low Profile Plate Carriers</Link>
+                <Link to="/tactical-gear-manufacturer" className="px-5 py-3 border border-white/10 bg-steel-dark/40 hover:border-amber-fire hover:text-amber-fire font-mono text-xs uppercase tracking-widest transition-colors">Tactical Gear Manufacturer</Link>
+              </>
+            )}
+            {product.category === 'TACTICAL VESTS' && (
+              <>
+                <Link to="/tactical-vest-manufacturer" className="px-5 py-3 border border-white/10 bg-steel-dark/40 hover:border-amber-fire hover:text-amber-fire font-mono text-xs uppercase tracking-widest transition-colors">Tactical Vest Manufacturer</Link>
+                <Link to="/military-tactical-vests" className="px-5 py-3 border border-white/10 bg-steel-dark/40 hover:border-amber-fire hover:text-amber-fire font-mono text-xs uppercase tracking-widest transition-colors">Military Tactical Vests</Link>
+                <Link to="/police-gear-manufacturer" className="px-5 py-3 border border-white/10 bg-steel-dark/40 hover:border-amber-fire hover:text-amber-fire font-mono text-xs uppercase tracking-widest transition-colors">Police Gear Manufacturer</Link>
+              </>
+            )}
+            {product.category === 'COMBAT CARRIERS' && (
+              <>
+                <Link to="/military-gear-manufacturer" className="px-5 py-3 border border-white/10 bg-steel-dark/40 hover:border-amber-fire hover:text-amber-fire font-mono text-xs uppercase tracking-widest transition-colors">Military Gear Manufacturer</Link>
+                <Link to="/tactical-gear-manufacturer" className="px-5 py-3 border border-white/10 bg-steel-dark/40 hover:border-amber-fire hover:text-amber-fire font-mono text-xs uppercase tracking-widest transition-colors">Tactical Gear Manufacturer</Link>
+                <Link to="/law-enforcement-gear-manufacturer" className="px-5 py-3 border border-white/10 bg-steel-dark/40 hover:border-amber-fire hover:text-amber-fire font-mono text-xs uppercase tracking-widest transition-colors">Law Enforcement Gear</Link>
+              </>
+            )}
+            {product.category === 'BAGS & POUCHES' && (
+              <>
+                <Link to="/tactical-backpack" className="px-5 py-3 border border-white/10 bg-steel-dark/40 hover:border-amber-fire hover:text-amber-fire font-mono text-xs uppercase tracking-widest transition-colors">Tactical Backpacks</Link>
+                <Link to="/military-backpacks-assault-packs" className="px-5 py-3 border border-white/10 bg-steel-dark/40 hover:border-amber-fire hover:text-amber-fire font-mono text-xs uppercase tracking-widest transition-colors">Military Assault Packs</Link>
+                <Link to="/tactical-range-bags" className="px-5 py-3 border border-white/10 bg-steel-dark/40 hover:border-amber-fire hover:text-amber-fire font-mono text-xs uppercase tracking-widest transition-colors">Tactical Range Bags</Link>
+                <Link to="/tactical-medical-bags" className="px-5 py-3 border border-white/10 bg-steel-dark/40 hover:border-amber-fire hover:text-amber-fire font-mono text-xs uppercase tracking-widest transition-colors">Tactical Medical Bags</Link>
+              </>
+            )}
+            {product.category === 'ACCESSORIES & EQUIPMENT' && (
+              <>
+                <Link to="/tactical-gear-manufacturer" className="px-5 py-3 border border-white/10 bg-steel-dark/40 hover:border-amber-fire hover:text-amber-fire font-mono text-xs uppercase tracking-widest transition-colors">Tactical Gear Manufacturer</Link>
+                <Link to="/law-enforcement-gear-manufacturer" className="px-5 py-3 border border-white/10 bg-steel-dark/40 hover:border-amber-fire hover:text-amber-fire font-mono text-xs uppercase tracking-widest transition-colors">Law Enforcement Gear</Link>
+                <Link to="/police-gear-manufacturer" className="px-5 py-3 border border-white/10 bg-steel-dark/40 hover:border-amber-fire hover:text-amber-fire font-mono text-xs uppercase tracking-widest transition-colors">Police Gear Manufacturer</Link>
+              </>
+            )}
+            {product.category === 'SECURITY & RESCUE' && (
+              <>
+                <Link to="/security-tactical-equipment-manufacturer" className="px-5 py-3 border border-white/10 bg-steel-dark/40 hover:border-amber-fire hover:text-amber-fire font-mono text-xs uppercase tracking-widest transition-colors">Security & SWAT Equipment</Link>
+                <Link to="/ems" className="px-5 py-3 border border-white/10 bg-steel-dark/40 hover:border-amber-fire hover:text-amber-fire font-mono text-xs uppercase tracking-widest transition-colors">EMS & Paramedic Bags</Link>
+                <Link to="/tactical-medical-bags" className="px-5 py-3 border border-white/10 bg-steel-dark/40 hover:border-amber-fire hover:text-amber-fire font-mono text-xs uppercase tracking-widest transition-colors">Tactical Medical Bags</Link>
+              </>
+            )}
+          </div>
+        </SlideIn>
+      </section>
 
       {/* ── Related Products ── */}
       {relatedProducts.length > 0 && (

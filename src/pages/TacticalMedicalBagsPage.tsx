@@ -119,7 +119,7 @@ export const TacticalMedicalBagsPage = () => {
               </h1>
 
               <p className="text-base sm:text-lg text-steel-gray leading-relaxed font-light">
-                In high-threat tactical environments and sudden medical emergencies, disorganized equipment costs critical time. Modern <strong>tactical medical bags</strong> are purpose-engineered life-support carriage platforms that transform trauma management supplies into an instantly accessible, systematic layout. From personal rip-away IFAKs to full-scale squad medic rucksacks, MHA Industry manufactures battle-ready tactical medical bags designed for defense operators, tactical law enforcement, EMS, and backcountry rescue personnel.
+                In high-threat tactical environments and sudden medical emergencies, disorganized equipment costs critical time. Modern <strong>tactical medical bags</strong> are purpose-engineered life-support carriage platforms that transform trauma management supplies into an instantly accessible, systematic layout. From personal rip-away IFAKs to full-scale squad medic rucksacks, MHA Industry manufactures battle-ready tactical medical bags designed for defense operators, tactical law enforcement, EMS, and backcountry rescue personnel. If you are unsure where to start, read <Link to="/blog/how-to-choose-tactical-medical-bag-first-responder" className="text-amber-fire hover:underline font-medium">how to choose a tactical medical bag</Link>.
               </p>
 
               <div className="flex flex-wrap gap-4 pt-2">
@@ -387,7 +387,7 @@ export const TacticalMedicalBagsPage = () => {
               </div>
               <h3 className="text-xl font-bold text-white-pure font-mono">Micro IFAK &amp; Belt-Mounted Trauma Pouches</h3>
               <p className="text-xs text-steel-gray font-light leading-relaxed">
-                Engineered for individual self-aid and buddy-aid. Worn horizontally on the rear of a duty belt or vertically on a plate carrier cummerbund. Accommodates a single tourniquet, compact pressure dressing, chest seal pair, hemostatic gauze, and nitrile gloves. Designed to preserve low-profile vehicle seating comfort.
+                Engineered for individual self-aid and buddy-aid. Worn horizontally on the rear of a duty belt or vertically on a plate carrier cummerbund. Accommodates a single tourniquet, compact pressure dressing, chest seal pair, hemostatic gauze, and nitrile gloves. Designed to preserve low-profile vehicle seating comfort. Leading choices include the <Link to="/product/mha-medic-pro-pouch" className="text-amber-fire hover:underline font-medium">MHA Medic Pro Pouch</Link>, the <Link to="/product/mha-tactical-ifak-pouch" className="text-amber-fire hover:underline font-medium">MHA Tactical IFAK Pouch</Link>, and the upgraded <Link to="/product/mha-tactical-ifak-pouch-gen2" className="text-amber-fire hover:underline font-medium">Gen2 IFAK Pouch</Link>. To understand exactly what goes into these kits, see our guide on <Link to="/blog/ifak-contents-what-you-need" className="text-amber-fire hover:underline font-medium">IFAK contents</Link>.
               </p>
             </div>
 
@@ -399,7 +399,7 @@ export const TacticalMedicalBagsPage = () => {
               </div>
               <h3 className="text-xl font-bold text-white-pure font-mono">Vehicle Headrest &amp; Seatback Trauma Panels</h3>
               <p className="text-xs text-steel-gray font-light leading-relaxed">
-                Mounted to the rear headrests or sun visors of patrol cruisers, SWAT response trucks, or backcountry expedition rigs. Features high-visibility pull handles that allow driver or passenger to rip the kit free from outside the vehicle during traffic collision or active-threat response.
+                Mounted to the rear headrests or sun visors of patrol cruisers, SWAT response trucks, or backcountry expedition rigs. Features high-visibility pull handles that allow driver or passenger to rip the kit free from outside the vehicle during traffic collision or active-threat response. The <Link to="/product/mha-tactical-first-responder-bag" className="text-amber-fire hover:underline font-medium">MHA Tactical First Responder Bag</Link> excels in these scenarios.
               </p>
             </div>
 
@@ -411,7 +411,7 @@ export const TacticalMedicalBagsPage = () => {
               </div>
               <h3 className="text-xl font-bold text-white-pure font-mono">Squad Combat Medic Backpacks</h3>
               <p className="text-xs text-steel-gray font-light leading-relaxed">
-                The primary workhorse for combat medical personnel and tactical paramedics. Features multi-panel accordion foldouts, color-coded removable hook-and-loop pouches, external hydration sleeves, and dedicated pockets for blood pressure cuffs, diagnostic stethoscopes, and splint boards.
+                The primary workhorse for combat medical personnel and tactical paramedics. Features multi-panel accordion foldouts, color-coded removable hook-and-loop pouches, external hydration sleeves, and dedicated pockets for blood pressure cuffs, diagnostic stethoscopes, and splint boards. Trusted options include the <Link to="/product/mha-medic-x-first-aid-backpack" className="text-amber-fire hover:underline font-medium">MHA Medic X First Aid Backpack</Link> and the <Link to="/product/mha-medic-x-trauma-backpack" className="text-amber-fire hover:underline font-medium">MHA Medic X Trauma Backpack</Link>.
               </p>
             </div>
 

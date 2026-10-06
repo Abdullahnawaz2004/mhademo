@@ -125,7 +125,7 @@ export const TacticalBagPage = () => {
               </h1>
 
               <p className="text-base sm:text-lg text-steel-gray leading-relaxed font-light">
-                Whether configured as a rapid-draw <strong>tactical sling bag</strong>, a torso-mounted <strong>tactical chest bag</strong>, a low-profile <strong>tactical crossbody bag</strong>, or an administrative <strong>tactical messenger bag</strong>, a true <strong>tactical bag</strong> provides mission-grade durability, intelligent compartment division, and rapid equipment deployment. MHA Industry engineers rugged load carriage gear designed for defense personnel, law enforcement officers, outdoor adventurers, and everyday carry (EDC) specialists across the United States.
+                Whether configured as a rapid-draw <strong>tactical sling bag</strong>, a torso-mounted <strong>tactical chest bag</strong>, a low-profile <strong>tactical crossbody bag</strong>, or an administrative <strong>tactical messenger bag</strong>, a true <strong>tactical bag</strong> provides mission-grade durability, intelligent compartment division, and rapid equipment deployment. MHA Industry engineers rugged load carriage gear designed for defense personnel, law enforcement officers, outdoor adventurers, and everyday carry (EDC) specialists across the United States. Explore our <Link to="/blog/ultimate-guide-tactical-gears-and-bags" className="text-amber-fire hover:underline font-medium">ultimate guide to tactical gears and bags</Link> or learn how we <Link to="/blog/manufacture-milspec-tactical-bags" className="text-amber-fire hover:underline font-medium">manufacture mil-spec tactical bags</Link>.
               </p>
 
               <div className="flex flex-wrap gap-4 pt-2">

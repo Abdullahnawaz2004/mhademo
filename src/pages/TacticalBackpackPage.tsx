@@ -118,7 +118,7 @@ export const TacticalBackpackPage = () => {
           </h1>
 
           <p className="text-base sm:text-lg text-steel-gray leading-relaxed font-light">
-            A dependable <strong>heavy duty backpack</strong> is the foundation of field readiness. From compact patrol setups utilizing a streamlined <strong>small tactical pack</strong> or an agile <Link to="/tactical-bag" className="text-amber-fire hover:underline font-medium">tactical sling bag</Link> to a multi-tiered <strong>molle backpack</strong> or an expedition-grade <strong>tactical backpack 70 l camping</strong> platform, MHA Industry builds rugged tactical packs engineered to distribute sustained weight, resist abrasive punishment, and provide rapid access to mission-essential gear.
+            A dependable <strong>heavy duty backpack</strong> is the foundation of field readiness. From compact patrol setups utilizing a streamlined <strong>small tactical pack</strong> or an agile <Link to="/tactical-bag" className="text-amber-fire hover:underline font-medium">tactical sling bag</Link> to a multi-tiered <strong>molle backpack</strong> or an expedition-grade <strong>tactical backpack 70 l camping</strong> platform, MHA Industry builds rugged tactical packs engineered to distribute sustained weight, resist abrasive punishment, and provide rapid access to mission-essential gear. For an in-depth selection breakdown, read our <Link to="/blog/tactical-backpack-bags-guide" className="text-amber-fire hover:underline font-medium">tactical backpack &amp; bags guide</Link>.
           </p>
 
           <div className="flex flex-wrap gap-4 pt-2">

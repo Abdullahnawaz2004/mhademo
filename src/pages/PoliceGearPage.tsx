@@ -76,7 +76,7 @@ export const PoliceGearPage = () => {
               POLICE GEAR<br /><span className="text-amber-fire drop-shadow-[0_0_50px_rgba(255,106,0,0.5)]">MANUFACTURER.</span>
             </h1>
             <p className="font-sans text-steel-gray text-lg md:text-xl font-light max-w-3xl mx-auto leading-relaxed mb-4">
-              MHA Industry is a <strong className="text-white-pure">specialized police gear manufacturer</strong> producing duty vests, SWAT equipment, police uniforms, patrol bags, and law enforcement accessories — direct factory supply for police departments, gear distributors, and equipment suppliers worldwide.
+              MHA Industry is a <strong className="text-white-pure">specialized police gear manufacturer</strong> producing duty vests, SWAT equipment, police uniforms, patrol bags, <Link to="/product/mha-full-body-riot-control-suit" className="text-amber-fire hover:underline">police riot gear</Link>, and law enforcement accessories — direct factory supply for police departments, gear distributors, and equipment suppliers worldwide.
             </p>
             <p className="font-mono text-white/40 text-xs uppercase tracking-widest max-w-2xl mx-auto mb-14">
               Duty Vests · SWAT Equipment · Police Uniforms · Patrol Bags · Custom Insignia
@@ -122,7 +122,7 @@ export const PoliceGearPage = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
             <SlideIn from="left">
               <h2 className="text-4xl md:text-5xl font-display uppercase tracking-tight mb-6">TRUSTED POLICE GEAR <span className="text-amber-fire">MANUFACTURER & SUPPLIER.</span></h2>
-              <p className="font-sans text-steel-gray leading-relaxed mb-6">Police departments, law enforcement gear distributors, and equipment wholesalers across the USA, Europe, and the Middle East rely on MHA Industry for consistent, high-quality police gear manufactured at factory-direct pricing with complete brand customization.</p>
+              <p className="font-sans text-steel-gray leading-relaxed mb-6">Police departments, law enforcement gear distributors, and equipment wholesalers across the USA, Europe, and the Middle East rely on MHA Industry for consistent, high-quality police gear manufactured at factory-direct pricing with complete brand customization. Learn more about our capabilities in our <Link to="/blog/tactical-vest-police-gear-manufacturing" className="text-amber-fire hover:underline font-medium">tactical vest &amp; police gear manufacturing</Link> overview.</p>
               <Link to="/oem" className="btn-outline px-8 py-3 inline-block">PRIVATE LABEL OPTIONS</Link>
             </SlideIn>
             <SlideIn from="right" delay={0.15}>

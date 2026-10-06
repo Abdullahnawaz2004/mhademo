@@ -60,8 +60,8 @@ export const MaterialsPage = () => {
             </h1>
           </SlideIn>
           <SlideIn from="right" delay={0.2}>
-            <p className="mt-8 max-w-2xl font-mono text-white-pure font-bold text-sm md:text-lg tracking-widest uppercase leading-relaxed">
-              Every product we manufacture undergoes a rigorous multi-stage process — from raw material selection to final deployment-ready packaging.
+            <p className="mt-8 max-w-2xl font-sans text-white-pure text-sm md:text-lg tracking-wide leading-relaxed">
+              Every product we manufacture undergoes a rigorous multi-stage process — from raw material selection to final deployment-ready packaging. Learn more by reading our <Link to="/blog/tactical-fabric-selection-guide" className="text-amber-fire hover:underline font-medium">tactical fabric selection guide</Link> and our detailed <Link to="/blog/7-stage-qc-process-tactical-gear" className="text-amber-fire hover:underline font-medium">7-stage QC process for tactical gear</Link>.
             </p>
           </SlideIn>
         </div>

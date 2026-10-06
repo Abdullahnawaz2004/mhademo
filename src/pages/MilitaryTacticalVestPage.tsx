@@ -132,7 +132,7 @@ export const MilitaryTacticalVestPage = () => {
               </h1>
 
               <p className="text-base sm:text-lg text-steel-gray leading-relaxed font-light">
-                Engineered for elite armed forces, specialized law enforcement units, and defense contractors worldwide, the <strong>military tactical vest</strong> serves as the central hub of operational loadout and vital ballistic protection. MHA Industry engineers, tests, and delivers battle-ready tactical vests integrating advanced <strong>load bearing vest</strong> architecture, overt <strong>external vest carrier</strong> configurations, and uniform-matched <strong>outer vest carrier</strong> solutions.
+                Engineered for elite armed forces, specialized law enforcement units, and defense contractors worldwide, the <strong>military tactical vest</strong> serves as the central hub of operational loadout and vital ballistic protection. MHA Industry engineers, tests, and delivers battle-ready tactical vests integrating advanced <strong>load bearing vest</strong> architecture, overt <strong>external vest carrier</strong> configurations, and uniform-matched <strong>outer vest carrier</strong> solutions. Explore our <Link to="/blog/military-tactical-vest-selection-guide" className="text-amber-fire hover:underline font-medium">military tactical vest selection guide</Link> and <Link to="/blog/load-bearing-vest-guide-tactical-users" className="text-amber-fire hover:underline font-medium">load bearing vest guide</Link> for procurement insights.
               </p>
 
               <div className="flex flex-wrap gap-4 pt-2">
@@ -318,7 +318,7 @@ export const MilitaryTacticalVestPage = () => {
               </div>
               <h3 className="text-base font-bold text-white-pure font-mono">3. Adjustable Configuration</h3>
               <p className="text-xs text-steel-gray leading-relaxed font-light">
-                Multi-directional cummerbund adjustability and micro-sliding shoulder hook-and-loop mechanisms allow customized sizing for individual operator body contours, whether worn over light summer combat shirts or bulky winter parkas.
+                Multi-directional cummerbund adjustability and micro-sliding shoulder hook-and-loop mechanisms allow customized sizing for individual operator body contours, whether worn over light summer combat shirts or bulky winter parkas. Systems like the <Link to="/product/mha-sentinel-modular-plate-carrier" className="text-amber-fire hover:underline font-medium">MHA Sentinel Modular Plate Carrier</Link> showcase this adjustability.
               </p>
             </div>
 

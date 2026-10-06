@@ -76,7 +76,7 @@ export const LawEnforcementGearPage = () => {
               LAW ENFORCEMENT<br /><span className="text-amber-fire drop-shadow-[0_0_50px_rgba(255,106,0,0.5)]">GEAR MANUFACTURER.</span>
             </h1>
             <p className="font-sans text-steel-gray text-lg md:text-xl font-light max-w-3xl mx-auto leading-relaxed mb-4">
-              MHA Industry is a <strong className="text-white-pure">dedicated law enforcement gear manufacturer</strong> producing custom LE equipment — duty vests, tactical uniforms, patrol bags, MOLLE systems, and corrections gear — for LE distributors, government contractors, and law enforcement agencies worldwide.
+              MHA Industry is a <strong className="text-white-pure">dedicated law enforcement gear manufacturer</strong> producing custom LE equipment — duty vests, tactical uniforms, patrol bags, MOLLE systems, and <Link to="/product/mha-full-body-riot-control-suit" className="text-amber-fire hover:underline">riot control equipment</Link> — for LE distributors, government contractors, and law enforcement agencies worldwide.
             </p>
             <p className="font-mono text-white/40 text-xs uppercase tracking-widest max-w-2xl mx-auto mb-14">
               Duty Gear · Tactical Carriers · LE Uniforms · Corrections Gear · Agency-Spec Production

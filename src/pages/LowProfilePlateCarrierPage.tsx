@@ -146,7 +146,7 @@ export const LowProfilePlateCarrierPage = () => {
               </h1>
 
               <p className="text-base sm:text-lg text-steel-gray leading-relaxed font-light">
-                Selecting a <strong>low profile plate carrier</strong> enables professional operators to carry essential armor protection without restricting torso movement or adding unnecessary bulk. MHA Industry manufactures high-performance tactical gear engineered for streamlined load carriage, low-visibility surveillance, and rapid modular configuration across law enforcement and defense operations.
+                Selecting a <strong>low profile plate carrier</strong> enables professional operators to carry essential armor protection without restricting torso movement or adding unnecessary bulk. MHA Industry manufactures high-performance tactical gear engineered for streamlined load carriage, low-visibility surveillance, and rapid modular configuration across law enforcement and defense operations. For detailed procurement guidance, see our <Link to="/blog/low-profile-plate-carrier-buying-guide" className="text-amber-fire hover:underline font-medium">low profile plate carrier buying guide</Link> and our comparison of <Link to="/blog/external-vest-carrier-vs-traditional-tactical-vest" className="text-amber-fire hover:underline font-medium">external vest carriers vs traditional tactical vests</Link>.
               </p>
 
               <div className="flex flex-wrap gap-4 pt-2">
@@ -454,7 +454,7 @@ export const LowProfilePlateCarrierPage = () => {
           </div>
 
           <p className="text-steel-gray leading-relaxed font-light">
-            Law enforcement agencies, security detachments, and specialized tactical units increasingly choose low profile plate carriers for active shooter response and high-mobility details. Their lightweight construction allows officers to keep rifle-rated armor ready in patrol vehicles and don it rapidly over standard duty uniforms.
+            Law enforcement agencies, security detachments, and specialized tactical units increasingly choose low profile plate carriers for active shooter response and high-mobility details. Their lightweight construction allows officers to keep rifle-rated armor ready in patrol vehicles and don it rapidly over standard duty uniforms. Excellent options include the <Link to="/product/mha-phantom-plate-carrier" className="text-amber-fire hover:underline font-medium">MHA Phantom Plate Carrier</Link> and the <Link to="/product/mha-phantom-elite-plate-carrier" className="text-amber-fire hover:underline font-medium">MHA Phantom Elite Plate Carrier</Link>.
           </p>
 
           <p className="text-steel-gray leading-relaxed font-light">

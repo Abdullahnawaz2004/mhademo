@@ -69,7 +69,7 @@ export const CapabilitiesPage = () => {
     {
       icon: Globe,
       title: "USA & GLOBAL DEFENSE LOGISTICS",
-      desc: "Direct export capabilities delivering compliant bulk orders to <Link to=\"/tactical-gear-manufacturer-usa\" className=\"text-amber-fire hover:underline font-medium\">tactical gear manufacturer USA</Link> partners, European distributors, and law enforcement agencies.",
+      desc: <>Direct export capabilities delivering compliant bulk orders to <Link to="/tactical-gear-manufacturer-usa" className="font-medium hover:opacity-80">tactical gear manufacturer USA</Link> partners, European distributors, and law enforcement agencies.</>,
       stats: "30+ COUNTRIES EXPORTED"
     }
   ];
@@ -77,22 +77,22 @@ export const CapabilitiesPage = () => {
   const deepDives = [
     {
       title: "Tactical Vests & Armor Carriers",
-      desc: "Precision engineering by a specialized <Link to=\"/tactical-vest-manufacturer\" className=\"text-amber-fire hover:underline font-medium\">tactical vest manufacturer</Link> — plate carriers, chest rigs, and ballistic vest covers built for defense contractors.",
+      desc: <>Precision engineering by a specialized <Link to="/tactical-vest-manufacturer" className="font-medium hover:opacity-80">tactical vest manufacturer</Link> — plate carriers, chest rigs, and ballistic vest covers built for defense contractors.</>,
       img: "/hero-1.webp"
     },
     {
       title: "Tactical Backpacks & Bags",
-      desc: "Heavy-duty 3-day assault packs, load-bearing bags, and paramedic holdalls produced by an experienced tactical bags manufacturer.",
+      desc: <>Heavy-duty 3-day assault packs, load-bearing bags, and paramedic holdalls produced by an experienced <Link to="/tactical-bag" className="font-medium hover:opacity-80">tactical bags manufacturer</Link>.</>,
       img: "/c-55.webp"
     },
     {
       title: "Police & Law Enforcement Gear",
-      desc: "SWAT duty vests, tactical belts, and holsters engineered by a certified <Link to=\"/police-gear-manufacturer\" className=\"text-amber-fire hover:underline font-medium\">police gear manufacturer</Link> and <Link to=\"/law-enforcement-gear-manufacturer\" className=\"text-amber-fire hover:underline font-medium\">law enforcement gear manufacturer</Link>.",
+      desc: <>SWAT duty vests, tactical belts, and holsters engineered by a certified <Link to="/police-gear-manufacturer" className="font-medium hover:opacity-80">police gear manufacturer</Link> and <Link to="/law-enforcement-gear-manufacturer" className="font-medium hover:opacity-80">law enforcement gear manufacturer</Link>.</>,
       img: "/c-888.webp"
     },
     {
       title: "MOLLE Pouches & Custom Accessories",
-      desc: "Laser-cut utility pouches, IFAKs, and magazine pouches from a dedicated MOLLE pouch manufacturer and custom tactical gear manufacturer.",
+      desc: <>Laser-cut utility pouches, IFAKs, and magazine pouches from a dedicated <Link to="/blog/tactical-molle-pouches-manufacturing-guide" className="font-medium hover:opacity-80">MOLLE pouch manufacturer</Link> and <Link to="/tactical-gear-manufacturer" className="font-medium hover:opacity-80">custom tactical gear manufacturer</Link>.</>,
       img: "/headwear.webp"
     }
   ];
