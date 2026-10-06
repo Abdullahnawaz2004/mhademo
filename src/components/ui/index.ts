@@ -13,3 +13,4 @@ export { ScrambleText } from './ScrambleText';
 export { Marquee } from './Marquee';
 export { Counter } from './Counter';
 export { RevolvingStrip } from './RevolvingStrip';
+export { CookieConsent } from './CookieConsent';

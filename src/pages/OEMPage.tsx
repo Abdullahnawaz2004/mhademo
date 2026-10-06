@@ -62,14 +62,14 @@ export const OEMPage = () => {
               PREMIER TACTICAL GEAR <span className="text-amber-fire drop-shadow-[0_0_40px_rgba(255,106,0,0.4)]">OEM &amp; PRIVATE LABEL.</span>
             </h1>
             <p className="font-sans text-white-pure text-sm md:text-lg tracking-wide max-w-3xl mx-auto leading-relaxed mb-12">
-              Direct-factory tactical gear OEM manufacturer and private label custom manufacturing partner serving USA defense contractors, commercial brands, and law enforcement distributors. Discover how to <Link to="/blog/choose-right-oem-tactical-gear-manufacturer" className="text-amber-fire hover:underline font-medium">choose the right OEM tactical gear manufacturer</Link> and understand the difference in <Link to="/blog/private-label-vs-oem-tactical-gear" className="text-amber-fire hover:underline font-medium">private label vs OEM tactical gear</Link>.
+              Direct-factory tactical gear OEM manufacturer and private label custom manufacturing partner serving USA defense contractors, commercial brands, and law enforcement distributors.
             </p>
             <div className="flex flex-wrap justify-center gap-4 md:gap-6 mb-12 font-mono text-xs md:text-sm text-amber-fire/90 tracking-widest uppercase">
               <Link to="/tactical-gear-manufacturer" className="hover:text-amber-400 transition-colors">TACTICAL GEAR MANUFACTURER</Link>
               <span className="text-white/20">|</span>
-              <span>OEM MANUFACTURING</span>
+              <Link to="/blog/choose-right-oem-tactical-gear-manufacturer" className="hover:text-amber-400 transition-colors">OEM MANUFACTURING</Link>
               <span className="text-white/20">|</span>
-              <span>PRIVATE LABEL GEAR</span>
+              <Link to="/blog/private-label-vs-oem-tactical-gear" className="hover:text-amber-400 transition-colors">PRIVATE LABEL GEAR</Link>
               <span className="text-white/20">|</span>
               <Link to="/tactical-gear-manufacturer-usa" className="hover:text-amber-400 transition-colors">CUSTOM MANUFACTURING USA</Link>
             </div>

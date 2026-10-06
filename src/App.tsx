@@ -9,7 +9,7 @@ import { AnimatePresence } from 'motion/react';
 
 // Layout & UI Components
 import { Navbar, Footer } from './components/layout';
-import { ScrollProgress, RouteScrollReset, BackToTop, GearLoader } from './components/ui';
+import { ScrollProgress, RouteScrollReset, BackToTop, GearLoader, CookieConsent } from './components/ui';
 import { QuoteDrawer } from './components/modals';
 
 // Home (static import for fast LCP)
@@ -327,6 +327,7 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
         </main>
         <Footer isPakistan={isPakistan} isUS={isUS} />
       </div>
+      <CookieConsent />
       <AnimatePresence>
         {isLoading && <GearLoader key="loader" setIsLoading={setIsLoading} />}
       </AnimatePresence>
