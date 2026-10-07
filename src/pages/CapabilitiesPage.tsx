@@ -231,7 +231,10 @@ export const CapabilitiesPage = () => {
           <SlideIn from="left">
             <div className="text-forge-black">
               <h2 className="text-4xl md:text-5xl font-display uppercase tracking-tighter mb-4">LET'S BUILD YOUR BRAND TOGETHER</h2>
-              <p className="font-mono text-sm uppercase tracking-[0.2em] font-bold opacity-70">LET'S START YOUR MANUFACTURING PROJECT TODAY.</p>
+              <p className="font-mono text-sm uppercase tracking-[0.2em] font-bold opacity-70 mb-4">LET'S START YOUR MANUFACTURING PROJECT TODAY.</p>
+              <p className="font-sans text-sm text-steel-gray">
+                <a href="https://www.mhaindustry.com/products" className="text-forge-black font-medium hover:underline">Explore our products catalog</a> to see our full range.
+              </p>
             </div>
           </SlideIn>
           <SlideIn from="right">

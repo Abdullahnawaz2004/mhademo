@@ -49,9 +49,9 @@ export const Navbar = ({ isPakistan = false }: { isPakistan?: boolean }) => {
       ];
     }
     return [
-      { name: 'Home', path: '/' },
+      { name: 'Home', path: 'https://www.mhaindustry.com/' },
       { name: 'Capabilities', path: '/capabilities' },
-      { name: 'Products', path: '/products' },
+      { name: 'Products', path: 'https://www.mhaindustry.com/products' },
       { name: 'Services', path: '/process' },
       { name: 'Blogs', path: '/blog' },
       { name: 'OEM', path: '/oem' },
@@ -79,7 +79,7 @@ export const Navbar = ({ isPakistan = false }: { isPakistan?: boolean }) => {
       </motion.div>
 
       <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-        <Link to="/" className="flex items-center gap-4 group">
+        <a href="https://www.mhaindustry.com/" className="flex items-center gap-4 group">
           <img
             src="/logo.webp"
             alt="MHA Industry Tactical Gear Manufacturer"
@@ -91,15 +91,44 @@ export const Navbar = ({ isPakistan = false }: { isPakistan?: boolean }) => {
             className="h-12 w-auto object-contain group-hover:opacity-80 transition-opacity"
             style={{ imageRendering: 'auto' }}
           />
-        </Link>
+        </a>
 
         {/* Desktop Menu */}
         <div className="hidden lg:flex items-center gap-10">
           {navItems.map((item) => {
             const isHashLink = item.path.includes('#');
+            const isAbsolute = item.path.startsWith('http');
+            const pathToCheck = isAbsolute ? (item.name === 'Home' ? '/' : '/products') : item.path;
             const isActive = isHashLink
               ? (location.pathname === '/' && location.hash === item.path.substring(item.path.indexOf('#')))
-              : (location.pathname === item.path || (location.pathname === '/' && item.path === '/'));
+              : (location.pathname === pathToCheck || (location.pathname === '/' && pathToCheck === '/'));
+
+            if (isAbsolute) {
+              return (
+                <a
+                  key={item.name}
+                  href={item.path}
+                  className={`font-sans text-[10px] font-bold uppercase tracking-[0.2em] transition-all duration-500 relative py-2 group ${isActive
+                    ? 'text-amber-fire'
+                    : 'text-steel-gray hover:text-white-pure'
+                    }`}
+                >
+                  {item.name}
+                  <motion.div
+                    className="absolute bottom-0 left-0 h-[1.5px] bg-amber-fire"
+                    initial={false}
+                    animate={{
+                      width: isActive ? '100%' : '0%',
+                      opacity: isActive ? 1 : 0
+                    }}
+                    transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
+                  />
+                  {!isActive && (
+                    <div className="absolute bottom-0 left-0 h-[1.5px] w-0 bg-white/20 group-hover:w-full transition-all duration-500" />
+                  )}
+                </a>
+              );
+            }
 
             return (
               <Link
@@ -163,9 +192,24 @@ export const Navbar = ({ isPakistan = false }: { isPakistan?: boolean }) => {
             <div className="flex flex-col p-8 gap-6">
               {navItems.map((item) => {
                 const isHashLink = item.path.includes('#');
+                const isAbsolute = item.path.startsWith('http');
+                const pathToCheck = isAbsolute ? (item.name === 'Home' ? '/' : '/products') : item.path;
                 const isActive = isHashLink
                   ? (location.pathname === '/' && location.hash === item.path.substring(item.path.indexOf('#')))
-                  : (location.pathname === item.path || (location.pathname === '/' && item.path === '/'));
+                  : (location.pathname === pathToCheck || (location.pathname === '/' && pathToCheck === '/'));
+
+                if (isAbsolute) {
+                  return (
+                    <a
+                      key={item.name}
+                      href={item.path}
+                      className={`font-display text-4xl transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] ${isActive ? 'text-amber-fire pl-4 border-l-2 border-amber-fire' : 'text-white-pure hover:text-amber-fire'
+                        }`}
+                    >
+                      {item.name}
+                    </a>
+                  );
+                }
 
                 return (
                   <Link

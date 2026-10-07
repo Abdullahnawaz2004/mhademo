@@ -60,8 +60,13 @@ export const WhyChooseUs = () => {
               WHY CHOOSE <span className="text-amber-fire animate-glow">MHA INDUSTRY?</span>
             </h2>
             <div className="h-[2px] w-24 bg-amber-fire mx-auto mb-8" />
-            <p className="font-sans text-steel-gray text-lg max-w-2xl font-light leading-relaxed">
+            <p className="font-sans text-steel-gray text-lg max-w-2xl font-light leading-relaxed mb-6">
               Combining decades of industrial expertise with cutting-edge manufacturing to deliver uncompromising tactical equipment tailored to your mission.
+            </p>
+            <p className="font-sans text-steel-gray text-lg max-w-2xl font-light leading-relaxed">
+              <a href="https://www.mhaindustry.com/products" className="text-amber-fire hover:underline transition-all">
+                Explore our complete range of tactical gear and custom manufacturing solutions.
+              </a>
             </p>
           </SlideIn>
         </div>

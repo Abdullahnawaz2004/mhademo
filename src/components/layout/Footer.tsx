@@ -36,7 +36,7 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
 
         <div className={`grid grid-cols-1 sm:grid-cols-2 ${isPakistan ? 'lg:grid-cols-5' : 'lg:grid-cols-5'} gap-8 mb-16`}>
           <div className="col-span-1 sm:col-span-2 lg:col-span-1">
-            <Link to="/" className="flex items-center mb-8 group">
+            <a href="https://www.mhaindustry.com/" className="flex items-center mb-8 group">
               <img
                 src="/logo.webp"
                 alt="MHA Industry Tactical Gear Manufacturer Sialkot Pakistan"
@@ -47,7 +47,7 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
                 className="h-20 w-auto object-contain opacity-90 group-hover:opacity-100 transition-opacity"
                 style={{ imageRendering: 'auto' }}
               />
-            </Link>
+            </a>
             <p className="font-sans text-steel-gray font-light text-base tracking-wide max-w-sm leading-relaxed mb-8">
               Customer satisfaction is our priority. We deliver quality with Economy.
             </p>
@@ -72,11 +72,11 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
           <div className="lg:col-start-5">
             <span className="font-mono text-xs text-amber-fire font-bold tracking-widest block mb-6 uppercase">NAVIGATE</span>
             <ul className="space-y-3 font-mono text-xs text-white-pure font-light tracking-widest">
-              <li><Link to="/" className="hover:text-amber-fire transition-colors uppercase">HOME</Link></li>
+              <li><a href="https://www.mhaindustry.com/" className="hover:text-amber-fire transition-colors uppercase">HOME</a></li>
               {!isPakistan && (
                 <>
                   <li><Link to="/capabilities" className="hover:text-amber-fire transition-colors uppercase">CAPABILITIES</Link></li>
-                  <li><Link to="/products" className="hover:text-amber-fire transition-colors uppercase">PRODUCTS</Link></li>
+                  <li><a href="https://www.mhaindustry.com/products" className="hover:text-amber-fire transition-colors uppercase">PRODUCTS</a></li>
                   <li><Link to="/blog" className="hover:text-amber-fire transition-colors uppercase">BLOGS</Link></li>
                   <li><Link to="/process" className="hover:text-amber-fire transition-colors uppercase">SERVICES</Link></li>
                   <li><Link to="/quote" className="hover:text-amber-fire transition-colors uppercase">REQUEST A QUOTE</Link></li>
