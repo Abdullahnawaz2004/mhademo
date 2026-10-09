@@ -265,6 +265,11 @@ function prerender() {
       html = html.replace('</head>', `${jsonLdScript}</head>`);
     }
 
+    // Inject SEO internal links to fix orphan page issues for non-JS crawlers (Ahrefs)
+    const seoLinks = Object.keys(routeMap).map(r => `<a href="${baseDomain}${r === '/' ? '' : r}">${r}</a>`).join('\\n      ');
+    const seoBlock = `\\n  <nav id="seo-internal-links" style="display:none;" aria-hidden="true">\\n      ${seoLinks}\\n  </nav>\\n`;
+    html = html.replace('</body>', `${seoBlock}</body>`);
+
     // Determine target file path
     if (route === '/') {
       fs.writeFileSync(indexHtmlPath, html, 'utf-8');
