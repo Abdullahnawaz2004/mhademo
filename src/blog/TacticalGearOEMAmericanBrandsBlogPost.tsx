@@ -16,7 +16,7 @@ export const TacticalGearOEMAmericanBrandsBlogPost = () => {
   useEffect(() => { window.scrollTo(0, 0); }, []);
   useSEO({
     title: 'Tactical Gear OEM for American Brands | MHA Industry',
-    description: 'The definitive guide to OEM tactical gear manufacturing for American brands — covering how OEM contracts work, what to look for in an OEM factory, IP protection, quality standards, and how to launch a tactical gear line with an overseas OEM partner.',
+    description: 'The definitive guide to OEM tactical gear manufacturing for American brands — covering how OEM contracts work, what to look for in an OEM factory, IP...',
     keywords: 'tactical gear OEM USA, OEM tactical gear manufacturer American brands, tactical gear OEM manufacturing, OEM military gear USA, custom OEM tactical equipment, tactical gear private label OEM, American tactical gear OEM factory, OEM tactical vest manufacturer USA',
     canonical: 'https://www.mhaindustry.com/blog/tactical-gear-oem-for-american-brands',
     ogImage: '/c-888.webp',

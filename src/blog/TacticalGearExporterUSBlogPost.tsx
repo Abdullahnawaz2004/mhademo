@@ -16,7 +16,7 @@ export const TacticalGearExporterUSBlogPost = () => {
   useEffect(() => { window.scrollTo(0, 0); }, []);
   useSEO({
     title: 'Tactical Gear Exporter to the United States | MHA Industry',
-    description: 'How MHA Industry exports tactical gear from Pakistan to the United States — covering export documentation, shipping methods, U.S. import procedures, duty rates, customs clearance, and how U.S. buyers can import tactical gear factory-direct from Sialkot.',
+    description: 'How MHA Industry exports tactical gear from Pakistan to the United States — covering export documentation, shipping methods, U.S. import procedures, duty...',
     keywords: 'tactical gear exporter USA, tactical gear export to United States, Pakistan tactical gear export USA, Sialkot tactical gear exporter USA, tactical gear import USA, military gear exporter USA, tactical gear US import, export tactical equipment United States',
     canonical: 'https://www.mhaindustry.com/blog/tactical-gear-exporter-to-the-united-states',
     ogImage: '/hero-1.webp',

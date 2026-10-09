@@ -16,7 +16,7 @@ export const ChooseOEMManufacturerBlogPost = () => {
   useEffect(() => { window.scrollTo(0, 0); }, []);
   useSEO({
     title: 'How to Choose the Right OEM Manufacturer for Your Tactical Gear Brand | MHA Industry',
-    description: 'A comprehensive guide for tactical brands, defense contractors, and distributors on evaluating OEM tactical gear manufacturers — covering 1000D CORDURA sourcing, MOLLE precision, MOQs, quality control, R&D sampling, and export compliance.',
+    description: 'A comprehensive guide for tactical brands, defense contractors, and distributors on evaluating OEM tactical gear manufacturers — covering 1000D CORDURA...',
     keywords: 'tactical gear, tactical gears, choose OEM tactical gear manufacturer, tactical gear manufacturer, private label tactical gear, OEM tactical equipment, military gear OEM, tactical backpack manufacturer, plate carrier manufacturer, custom tactical gear, CORDURA tactical manufacturer, law enforcement gear supplier, tactical gear exporter, defense equipment manufacturer, Sialkot tactical gear, OEM gear supplier, tactical gear factory',
     canonical: 'https://www.mhaindustry.com/blog/choose-right-oem-tactical-gear-manufacturer',
     ogImage: '/pp-2.jpeg',

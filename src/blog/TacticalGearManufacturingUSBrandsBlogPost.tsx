@@ -16,7 +16,7 @@ export const TacticalGearManufacturingUSBrandsBlogPost = () => {
   useEffect(() => { window.scrollTo(0, 0); }, []);
   useSEO({
     title: 'Tactical Gear Manufacturing for U.S. Brands | MHA Industry',
-    description: 'A comprehensive guide for U.S. tactical gear brands on working with overseas OEM manufacturers — covering production workflows, quality control, MOQ, private labeling, and how to build a scalable tactical gear product line with a factory-direct partner.',
+    description: 'A comprehensive guide for U.S. tactical gear brands on working with overseas OEM manufacturers — covering production workflows, quality control, MOQ...',
     keywords: 'tactical gear manufacturing USA brands, OEM tactical gear manufacturer, custom tactical gear manufacturer, private label tactical gear USA, tactical gear production for US brands, tactical gear factory USA, US tactical gear brand manufacturing, tactical equipment manufacturer for American brands',
     canonical: 'https://www.mhaindustry.com/blog/tactical-gear-manufacturing-for-us-brands',
     ogImage: '/hero-1.webp',

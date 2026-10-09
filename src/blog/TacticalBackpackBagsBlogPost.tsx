@@ -14,7 +14,7 @@ export const TacticalBackpackBagsBlogPost = () => {
   useEffect(() => { window.scrollTo(0, 0); }, []);
   useSEO({
     title: 'Sourcing Tactical Backpacks & Bags: A Manufacturer’s Guide to Fabrics, MOLLE Systems & OEM Customization | MHA Industry',
-    description: 'Learn how an established tactical backpack manufacturer and tactical bags manufacturer builds heavy-duty 3-day assault packs, load-bearing bags, and tactical pouches for wholesale clients.',
+    description: 'Learn how an established tactical backpack manufacturer and tactical bags manufacturer builds heavy-duty 3-day assault packs, load-bearing bags, and...',
     keywords: 'tactical backpack manufacturer, tactical bags manufacturer, tactical pouch manufacturer, MOLLE pouch manufacturer, private label tactical gear, tactical gear wholesale',
     canonical: 'https://www.mhaindustry.com/blog/tactical-backpack-bags-guide',
     ogImage: '/backpack.webp',

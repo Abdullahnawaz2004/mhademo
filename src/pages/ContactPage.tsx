@@ -7,7 +7,7 @@ export const ContactPage = ({ isPakistan = false }: { isPakistan?: boolean }) =>
 
   useSEO({
     title: 'Contact MHA Industry | Tactical Gear Manufacturer Sialkot Pakistan',
-    description: 'Get in touch with MHA Industry — a leading tactical gear and military equipment manufacturer based in Sialkot, Pakistan. Contact us for OEM quotes, private label projects, and bulk production inquiries.',
+    description: 'Get in touch with MHA Industry — a leading tactical gear and military equipment manufacturer based in Sialkot, Pakistan. Contact us for OEM quotes...',
     keywords: 'contact tactical gear manufacturer, MHA Industry contact, Sialkot tactical manufacturer, OEM inquiry Pakistan, military equipment supplier contact, tactical gear quote, bulk order tactical gear, mhatactical@gmail.com',
     canonical: 'https://www.mhaindustry.com/contact',
     ogImage: '/hero-3.webp',

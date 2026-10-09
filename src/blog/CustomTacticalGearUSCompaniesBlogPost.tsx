@@ -16,7 +16,7 @@ export const CustomTacticalGearUSCompaniesBlogPost = () => {
   useEffect(() => { window.scrollTo(0, 0); }, []);
   useSEO({
     title: 'Custom Tactical Gear for U.S. Companies | MHA Industry',
-    description: 'How U.S. companies — brands, procurement teams, distributors, and government contractors — commission custom tactical gear manufactured to exact specifications. Covers design development, material selection, branding, compliance, and sourcing from Pakistan.',
+    description: 'How U.S. companies — brands, procurement teams, distributors, and government contractors — commission custom tactical gear manufactured to exact...',
     keywords: 'custom tactical gear USA, custom tactical equipment for US companies, custom military gear manufacturer, custom police gear manufacturer, custom law enforcement gear USA, custom tactical vest manufacturer, custom tactical backpack manufacturer, bespoke tactical gear US companies',
     canonical: 'https://www.mhaindustry.com/blog/custom-tactical-gear-for-us-companies',
     ogImage: '/pp-2.jpeg',

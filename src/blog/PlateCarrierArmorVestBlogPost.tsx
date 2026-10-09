@@ -8,7 +8,7 @@ export const PlateCarrierArmorVestBlogPost = () => {
   useEffect(() => { window.scrollTo(0, 0); }, []);
   useSEO({
     title: 'Plate Carrier & Ballistic Armor Vest Manufacturing Guide | MHA Industry',
-    description: 'Comprehensive manufacturing guide for tactical plate carriers and SWAT body armor vests — covering ESAPI plate pocket sizing, 3D ventilation mesh, ROC quick-release hardware, 1000D CORDURA, and OEM sourcing for defense brands.',
+    description: 'Comprehensive manufacturing guide for tactical plate carriers and SWAT body armor vests — covering ESAPI plate pocket sizing, 3D ventilation mesh, ROC...',
     keywords: 'plate carrier manufacturer, tactical vest manufacturer, ballistic carrier supplier, NIJ 0101.06 plate carrier OEM, custom tactical vest manufacturer, body armor carrier factory, law enforcement vest manufacturer, SWAT plate carrier, military vest supplier',
     canonical: 'https://www.mhaindustry.com/blog/plate-carrier-manufacturing-armor-vest-guide',
     ogImage: '/police.webp',

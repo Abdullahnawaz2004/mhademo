@@ -16,7 +16,7 @@ export const TacticalGearManufacturingBlogPost = () => {
   useEffect(() => { window.scrollTo(0, 0); }, []);
   useSEO({
     title: 'The Complete Guide to Tactical Gear Manufacturing | MHA Industry',
-    description: 'A comprehensive guide to tactical and military gear manufacturing — covering 1000D CORDURA fabrics, MOLLE system production, ballistic panel integration, OEM processes, quality standards, and how to source from a certified tactical gear manufacturer in 2025.',
+    description: 'A comprehensive guide to tactical and military gear manufacturing — covering 1000D CORDURA fabrics, MOLLE system production, ballistic panel integration...',
     keywords: 'tactical gear manufacturer, military gear manufacturing, OEM tactical equipment, MOLLE system manufacturer, 1000D CORDURA tactical gear, ballistic vest manufacturer, police gear manufacturer, tactical backpack manufacturer, military equipment supplier USA, tactical gear supplier Europe, custom tactical gear OEM, military webbing manufacturer, law enforcement equipment manufacturer, tactical vest production, body armor manufacturer, military bag manufacturer, CORDURA fabric military, modular tactical equipment, defense equipment supplier, tactical gear wholesale, military gear private label, custom plate carrier manufacturer, combat gear manufacturer, field gear manufacturer, tactical pouches manufacturer, military gear standards, NIJ certified gear, NATO standard military equipment, tactical gear export, defense procurement supplier',
     canonical: 'https://www.mhaindustry.com/blog/tactical-gear-manufacturing-guide',
     ogImage: '/c-55.webp',

@@ -16,7 +16,7 @@ export const TacticalGearSupplierUSDistributorsBlogPost = () => {
   useEffect(() => { window.scrollTo(0, 0); }, []);
   useSEO({
     title: 'Tactical Gear Supplier for U.S. Distributors | MHA Industry',
-    description: 'A complete guide for U.S. tactical gear distributors on finding and qualifying a factory-direct tactical gear supplier — covering product range, wholesale pricing, lead times, compliance, private labeling, and long-term supply partnerships.',
+    description: 'A complete guide for U.S. tactical gear distributors on finding and qualifying a factory-direct tactical gear supplier — covering product range, wholesale...',
     keywords: 'tactical gear supplier USA distributors, tactical gear wholesale supplier, factory direct tactical gear, tactical gear distributor USA, wholesale tactical gear supplier, tactical gear bulk supplier, military gear supplier USA, law enforcement gear supplier USA',
     canonical: 'https://www.mhaindustry.com/blog/tactical-gear-supplier-for-us-distributors',
     ogImage: '/backpack.webp',

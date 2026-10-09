@@ -8,7 +8,7 @@ export const MilitaryBagBackpackManufacturingBlogPost = () => {
 
   useSEO({
     title: 'Military Bag & Tactical Backpack Manufacturing: OEM Guide to Materials, MOLLE Systems & Custom Branding | MHA Industry',
-    description: 'Comprehensive OEM manufacturing guide for military bags and tactical backpacks — covering 1000D Cordura nylon, laser-cut MOLLE panels, trauma bag construction, police duty bags, deployment duffels, IFAK pouches, and custom private-label branding for wholesale buyers.',
+    description: 'Comprehensive OEM manufacturing guide for military bags and tactical backpacks — covering 1000D Cordura nylon, laser-cut MOLLE panels, trauma bag...',
     keywords: [
       'military bag manufacturer',
       'tactical backpack manufacturer',

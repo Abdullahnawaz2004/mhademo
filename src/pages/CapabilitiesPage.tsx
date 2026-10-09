@@ -17,7 +17,7 @@ export const CapabilitiesPage = () => {
   useEffect(() => { window.scrollTo(0, 0); }, []);
   useSEO({
     title: 'Tactical Gear Manufacturer, OEM & Private Label Custom Manufacturing | MHA Industry',
-    description: 'Premier tactical gear manufacturer offering full OEM, private label tactical gear, and custom manufacturing. Specialized in tactical vests, assault backpacks, MOLLE pouches, and uniform production for tactical gear manufacturer USA partners.',
+    description: 'Premier tactical gear manufacturer offering full OEM, private label tactical gear, and custom manufacturing. Specialized in tactical vests, assault...',
     keywords: 'tactical gear manufacturer, tactical gear manufacturer USA, tactical gear OEM manufacturer, private label tactical gear, custom tactical gear manufacturer, tactical gear supplier USA, military gear manufacturer, tactical equipment supplier, custom tactical backpack manufacturer, tactical vest manufacturer, MOLLE pouch manufacturer, private label military gear',
     canonical: 'https://www.mhaindustry.com/capabilities',
     ogImage: '/hero-1.webp',

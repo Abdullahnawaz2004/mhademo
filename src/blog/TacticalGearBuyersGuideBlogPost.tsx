@@ -16,7 +16,7 @@ export const TacticalGearBuyersGuideBlogPost = () => {
   useEffect(() => { window.scrollTo(0, 0); }, []);
   useSEO({
     title: 'Essential Tactical Gear Buyer’s Guide 2026 | MHA Industry',
-    description: 'Comprehensive buyer’s guide to tactical gear — exploring essential load-bearing backpacks, plate carriers, MOLLE pouches, combat uniforms, EMS trauma bags, and how 1000D CORDURA fabric defines modern military equipment.',
+    description: 'Comprehensive buyer’s guide to tactical gear — exploring essential load-bearing backpacks, plate carriers, MOLLE pouches, combat uniforms, EMS trauma...',
     keywords: 'tactical gear, tactical gears, tactical gear buyers guide, essential tactical gear, tactical backpack, plate carrier, MOLLE tactical gear, EMS trauma bag, law enforcement gear, military equipment manufacturer, custom tactical gear, CORDURA tactical gear, Sialkot tactical manufacturer, tactical gear supplier, load bearing equipment',
     canonical: 'https://www.mhaindustry.com/blog/essential-tactical-gear-buyers-guide',
     ogImage: '/c-888.webp',

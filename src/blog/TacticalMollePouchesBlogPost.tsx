@@ -8,7 +8,7 @@ export const TacticalMollePouchesBlogPost = () => {
   useEffect(() => { window.scrollTo(0, 0); }, []);
   useSEO({
     title: 'Tactical MOLLE Pouches Manufacturing Guide | MHA Industry',
-    description: 'Detailed OEM manufacturing guide for tactical MOLLE pouches — exploring laser-cut laminate technology, 1000D/500D CORDURA nylon, PALS webbing standards, automated bar-tacking, and custom pouch manufacturing for defense brands.',
+    description: 'Detailed OEM manufacturing guide for tactical MOLLE pouches — exploring laser-cut laminate technology, 1000D/500D CORDURA nylon, PALS webbing standards...',
     keywords: 'tactical pouch manufacturer, MOLLE pouch supplier, laser cut MOLLE pouch OEM, tactical gear wholesale supplier, CORDURA pouch manufacturing, military pouch factory, custom MOLLE gear, load bearing equipment manufacturer, magazine pouch manufacturer, utility pouch supplier',
     canonical: 'https://www.mhaindustry.com/blog/tactical-molle-pouches-manufacturing-guide',
     ogImage: '/hero-3.webp',

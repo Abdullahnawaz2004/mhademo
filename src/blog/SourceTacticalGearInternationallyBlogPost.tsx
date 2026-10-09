@@ -16,7 +16,7 @@ export const SourceTacticalGearInternationallyBlogPost = () => {
   useEffect(() => { window.scrollTo(0, 0); }, []);
   useSEO({
     title: 'How U.S. Businesses Can Source Tactical Gear Internationally | MHA Industry',
-    description: 'A practical guide for U.S. companies on sourcing tactical gear from overseas manufacturers — covering how to find qualified factories, evaluate quality, manage the import process, and build long-term international supply relationships that reduce costs and improve product quality.',
+    description: 'A practical guide for U.S. companies on sourcing tactical gear from overseas manufacturers — covering how to find qualified factories, evaluate quality...',
     keywords: 'source tactical gear internationally USA, US companies sourcing tactical gear overseas, international tactical gear sourcing, import tactical gear USA, tactical gear international supplier, overseas tactical gear manufacturer USA, how to source tactical gear from Pakistan, tactical gear global sourcing guide',
     canonical: 'https://www.mhaindustry.com/blog/how-us-businesses-source-tactical-gear-internationally',
     ogImage: '/c-55.webp',
