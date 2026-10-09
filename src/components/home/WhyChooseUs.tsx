@@ -63,11 +63,6 @@ export const WhyChooseUs = () => {
             <p className="font-sans text-steel-gray text-lg max-w-2xl font-light leading-relaxed mb-6">
               Combining decades of industrial expertise with cutting-edge manufacturing to deliver uncompromising tactical equipment tailored to your mission.
             </p>
-            <p className="font-sans text-steel-gray text-lg max-w-2xl font-light leading-relaxed">
-              <a href="https://www.mhaindustry.com/products" className="text-amber-fire hover:underline transition-all">
-                Explore our complete range of tactical gear and custom manufacturing solutions.
-              </a>
-            </p>
           </SlideIn>
         </div>
 
