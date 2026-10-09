@@ -46,6 +46,9 @@ const MilitaryBackpacksAssaultPacksPage = lazy(() => import('./pages/MilitaryBac
 const TacticalMedicalBagsPage = lazy(() => import('./pages/TacticalMedicalBagsPage').then(m => ({ default: m.TacticalMedicalBagsPage })));
 const TacticalRangeBagPage = lazy(() => import('./pages/TacticalRangeBagPage').then(m => ({ default: m.TacticalRangeBagPage })));
 const EmsParamedicPage = lazy(() => import('./pages/EmsParamedicPage').then(m => ({ default: m.EmsParamedicPage })));
+const TacticalPouchManufacturerPage = lazy(() => import('./pages/TacticalPouchManufacturerPage').then(m => ({ default: m.TacticalPouchManufacturerPage })));
+const IfakMedicalPouchesPage = lazy(() => import('./pages/IfakMedicalPouchesPage').then(m => ({ default: m.IfakMedicalPouchesPage })));
+const MilitaryApparelPage = lazy(() => import('./pages/MilitaryApparelPage').then(m => ({ default: m.MilitaryApparelPage })));
 
 // Lazy loaded blog posts
 const BerryAmendmentBlogPost = lazy(() => import('./blog/BerryAmendmentBlogPost').then(m => ({ default: m.BerryAmendmentBlogPost })));
@@ -297,6 +300,9 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
               <Route path="/military-backpacks-assault-packs" element={<MilitaryBackpacksAssaultPacksPage />} />
               <Route path="/tactical-medical-bags" element={<TacticalMedicalBagsPage />} />
               <Route path="/tactical-range-bag" element={<TacticalRangeBagPage />} />
+              <Route path="/tactical-pouch-manufacturer" element={<TacticalPouchManufacturerPage />} />
+              <Route path="/ifak-medical-pouches" element={<IfakMedicalPouchesPage />} />
+              <Route path="/military-apparel" element={<MilitaryApparelPage />} />
               <Route path="/blog/choosing-tactical-gear-manufacturers" element={<ChoosingTacticalGearManufacturersBlogPost />} />
               <Route path="/blog/choose-tactical-vest-professional-use" element={<HowToChooseTacticalVestBlogPost />} />
               <Route path="/blog/understanding-modular-tactical-vest-systems" element={<UnderstandingModularTacticalVestBlogPost />} />
