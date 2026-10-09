@@ -1,6 +1,41 @@
 {
   "redirects": [
     {
+      "source": "/law-enforcement-gear",
+      "destination": "/law-enforcement-gear-manufacturer",
+      "permanent": true
+    },
+    {
+      "source": "/military-gear",
+      "destination": "/military-gear-manufacturer",
+      "permanent": true
+    },
+    {
+      "source": "/police-gear",
+      "destination": "/police-gear-manufacturer",
+      "permanent": true
+    },
+    {
+      "source": "/usa-landing",
+      "destination": "/tactical-gear-manufacturer-usa",
+      "permanent": true
+    },
+    {
+      "source": "/security-swat-equipment",
+      "destination": "/security-tactical-equipment-manufacturer",
+      "permanent": true
+    },
+    {
+      "source": "/tactical-exporter",
+      "destination": "/tactical-gear-exporter",
+      "permanent": true
+    },
+    {
+      "source": "/tactical-wholesale",
+      "destination": "/tactical-gear-wholesale",
+      "permanent": true
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -92,7 +127,6 @@
       "destination": "/capabilities",
       "permanent": true
     },
-
     {
       "source": "/hello-world/:path*",
       "destination": "/blog",

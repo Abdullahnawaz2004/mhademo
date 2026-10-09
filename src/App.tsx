@@ -279,17 +279,23 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
               <Route path="/paramedic-bags" element={<Navigate to="/ems-paramedic-gear" replace />} />
               <Route path="/medical-pouches" element={<Navigate to="/ems-paramedic-gear" replace />} />
               <Route path="/tactical-gear-manufacturer-usa" element={<USALandingPage />} />
+              <Route path="/usa-landing" element={<Navigate to="/tactical-gear-manufacturer-usa" replace />} />
               <Route path="/military-gear-manufacturer" element={<MilitaryGearPage />} />
-              <Route path="/military-gear" element={<MilitaryGearPage />} />
+              <Route path="/military-gear" element={<Navigate to="/military-gear-manufacturer" replace />} />
               <Route path="/police-gear-manufacturer" element={<PoliceGearPage />} />
+              <Route path="/police-gear" element={<Navigate to="/police-gear-manufacturer" replace />} />
               <Route path="/law-enforcement-gear-manufacturer" element={<LawEnforcementGearPage />} />
+              <Route path="/law-enforcement-gear" element={<Navigate to="/law-enforcement-gear-manufacturer" replace />} />
               <Route path="/tactical-gear-wholesale" element={<TacticalWholesalePage />} />
+              <Route path="/tactical-wholesale" element={<Navigate to="/tactical-gear-wholesale" replace />} />
               <Route path="/tactical-gear-exporter" element={<TacticalExporterPage />} />
+              <Route path="/tactical-exporter" element={<Navigate to="/tactical-gear-exporter" replace />} />
               <Route path="/process" element={<MaterialsPage />} />
               <Route path="/tactical-vest-manufacturer" element={<TacticalVestManufacturerPage />} />
               <Route path="/plate-carrier-manufacturer" element={<PlateCarrierManufacturerPage />} />
               <Route path="/tactical-gear-manufacturer" element={<TacticalGearManufacturerPage />} />
               <Route path="/security-tactical-equipment-manufacturer" element={<SecuritySwatEquipmentPage />} />
+              <Route path="/security-swat-equipment" element={<Navigate to="/security-tactical-equipment-manufacturer" replace />} />
               <Route path="/bulk-tactical-gear-orders" element={<BulkTacticalGearOrdersPage />} />
               <Route path="/military-tactical-vest" element={<MilitaryTacticalVestPage />} />
               <Route path="/low-profile-plate-carrier" element={<LowProfilePlateCarrierPage />} />
