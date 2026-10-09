@@ -18,7 +18,7 @@ export const LawEnforcementGearPage = () => {
     title: 'Law Enforcement Gear Manufacturer | MHA Industry',
     description: 'Dedicated law enforcement gear manufacturer. We supply custom law enforcement equipment designed to meet the rigorous demands of active duty personnel.',
     keywords: 'law enforcement gear manufacturer, law enforcement equipment manufacturer',
-    canonical: 'https://www.mhaindustry.com/law-enforcement-gear',
+    canonical: 'https://www.mhaindustry.com/law-enforcement-gear-manufacturer',
     ogImage: '/c-888.webp',
   
     jsonLd: [

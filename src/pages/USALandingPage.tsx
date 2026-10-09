@@ -18,7 +18,7 @@ export const USALandingPage = () => {
     title: 'Tactical Gear Exporter USA | MHA Industry',
     description: 'MHA Industry is a premier tactical gear exporter to the United States. We support US distributors with custom manufacturing and seamless USA export services.',
     keywords: 'USA export landing page, tactical gear exporter USA, tactical gear exporter to the United States',
-    canonical: 'https://www.mhaindustry.com/usa-landing',
+    canonical: 'https://www.mhaindustry.com/tactical-gear-manufacturer-usa',
     ogImage: '/hero-1.webp',
   
     jsonLd: [

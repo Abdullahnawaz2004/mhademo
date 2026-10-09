@@ -18,7 +18,7 @@ export const PoliceGearPage = () => {
     title: 'Police Duty Gear Manufacturer | Duty Belts | MHA Industry',
     description: 'Reliable police duty gear manufacturer and equipment supplier. We offer bulk production of duty belts, pouches, and comprehensive police equipment.',
     keywords: 'police duty gear manufacturer, police duty belt manufacturer, police equipment supplier',
-    canonical: 'https://www.mhaindustry.com/police-gear',
+    canonical: 'https://www.mhaindustry.com/police-gear-manufacturer',
     ogImage: '/c-888.webp',
   
     jsonLd: [

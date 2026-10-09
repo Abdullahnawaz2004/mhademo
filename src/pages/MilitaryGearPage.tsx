@@ -17,7 +17,7 @@ export const MilitaryGearPage = () => {
     title: 'Military Gear Manufacturer | Defense Textiles | MHA Industry',
     description: 'Expert military gear manufacturer. Our defense equipment textile manufacturing services deliver mil-spec reliability for large-scale military contracts.',
     keywords: 'military gear manufacturer, military equipment manufacturer, defense equipment textile manufacturing',
-    canonical: 'https://www.mhaindustry.com/military-gear',
+    canonical: 'https://www.mhaindustry.com/military-gear-manufacturer',
     ogImage: '/military-vest.png',
 
     jsonLd: [

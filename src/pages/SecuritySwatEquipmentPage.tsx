@@ -16,7 +16,7 @@ export const SecuritySwatEquipmentPage = () => {
     title: 'SWAT Tactical Gear Manufacturer | Patrol Equipment | MHA Industry',
     description: 'Specialized SWAT tactical gear manufacturer. We build robust patrol equipment, modular gear, and specialized tactical vests for high-risk security teams.',
     keywords: 'SWAT tactical gear manufacturer, tactical vests, patrol equipment, modular gear',
-    canonical: 'https://www.mhaindustry.com/security-swat-equipment',
+    canonical: 'https://www.mhaindustry.com/security-tactical-equipment-manufacturer',
     ogImage: '/c-888.webp',
     jsonLd: [
       {
