@@ -18,6 +18,7 @@ export const StrategicCapabilities = () => {
       title: "Advanced Material Engineering",
       subtitle: "High-performance technical fabrics for extreme operational environments.",
       icon: <Shield size={32} />,
+      link: "/process",
       highlights: [
         "Ballistic-grade nylon & ripstop fabrics",
         "Waterproof & weather-resistant coatings",
@@ -30,6 +31,7 @@ export const StrategicCapabilities = () => {
       title: "Precision Manufacturing Systems",
       subtitle: "Modern in-house production ensuring strict quality and dimensional accuracy.",
       icon: <Factory size={32} />,
+      link: "/capabilities",
       highlights: [
         "laser cutting technology",
         "Reinforced tactical stitching systems",
@@ -42,6 +44,7 @@ export const StrategicCapabilities = () => {
       title: "Tactical Design Innovation",
       subtitle: "Designing with real operational feedback for field-ready reliability.",
       icon: <Target size={32} />,
+      link: "/tactical-gear-manufacturer",
       highlights: [
         "Ergonomic load distribution",
         "Modular tactical systems",
@@ -54,6 +57,7 @@ export const StrategicCapabilities = () => {
       title: "Quality Control & Field Testing",
       subtitle: "Every product tested under strict conditions for critical mission reliability.",
       icon: <Search size={32} />,
+      link: "/about",
       highlights: [
         "Load & stress testing",
         "Environmental simulation",
@@ -66,6 +70,7 @@ export const StrategicCapabilities = () => {
       title: "Private Label Solutions",
       subtitle: "Complete customization solutions for global brands and distributors.",
       icon: <Tag size={32} />,
+      link: "/oem",
       highlights: [
         "Custom logo & branding",
         "Fabric & color customization",
@@ -78,6 +83,7 @@ export const StrategicCapabilities = () => {
       title: "Research & Development (R&D)",
       subtitle: "Continuous innovation ensuring we stay ahead in tactical development.",
       icon: <FlaskConical size={32} />,
+      link: "/tactical-gear-manufacturer-usa",
       highlights: [
         "Field research collaboration",
         "Prototype development",
@@ -137,6 +143,16 @@ export const StrategicCapabilities = () => {
                       </div>
                     ))}
                   </div>
+                  {cap.link && (
+                    <div className="mt-6 pt-6 border-t border-white/5">
+                      <Link 
+                        to={cap.link}
+                        className="inline-flex items-center gap-2 font-mono text-[9px] text-amber-fire uppercase tracking-widest hover:text-white transition-colors group/link"
+                      >
+                        EXPLORE CAPABILITY <ArrowRight size={12} className="group-hover/link:translate-x-1 transition-transform" />
+                      </Link>
+                    </div>
+                  )}
                 </div>
               </div>
             </SlideIn>

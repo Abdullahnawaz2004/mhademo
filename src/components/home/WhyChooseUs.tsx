@@ -17,12 +17,16 @@ export const WhyChooseUs = () => {
     {
       title: "Professional Design Services",
       desc: "Our expert design team is available to support your needs with precision and creativity.",
-      icon: <PenTool size={24} />
+      icon: <PenTool size={24} />,
+      link: "/oem",
+      linkText: "Explore OEM Design"
     },
     {
       title: "In-House Production",
       desc: "MHA Tactical in-house production ensures top-tier tactical and military gear, crafted with precision and advanced technology. Our commitment to quality guarantees gear that meets the toughest industry standards.",
-      icon: <Cpu size={24} />
+      icon: <Cpu size={24} />,
+      link: "/capabilities",
+      linkText: "View Capabilities"
     },
     {
       title: "Metal Hardware",
@@ -32,17 +36,23 @@ export const WhyChooseUs = () => {
     {
       title: "Submit Your Draft",
       desc: "We provide optimal solutions tailored to your requirements. Share your vision and we'll build it.",
-      icon: <FileText size={24} />
+      icon: <FileText size={24} />,
+      link: "/quote",
+      linkText: "Submit Tech Pack"
     },
     {
       title: "Premium Materials",
       desc: "High-quality, durable materials for top-tier tactical and OEM products, ensuring long-lasting performance.",
-      icon: <Layers size={24} />
+      icon: <Layers size={24} />,
+      link: "/process",
+      linkText: "Material Specs"
     },
     {
       title: "Global Logistics",
       desc: "Efficient shipping and delivery systems to ensure your gear reaches you wherever the mission is.",
-      icon: <Globe size={24} />
+      icon: <Globe size={24} />,
+      link: "/tactical-exporter",
+      linkText: "Export Info"
     }
   ];
 
@@ -82,9 +92,20 @@ export const WhyChooseUs = () => {
                     {point.title}
                   </h3>
 
-                  <p className="font-sans text-steel-gray text-sm md:text-base leading-relaxed font-light opacity-80 group-hover:opacity-100 transition-opacity duration-300">
+                  <p className="font-sans text-steel-gray text-sm md:text-base leading-relaxed font-light opacity-80 group-hover:opacity-100 transition-opacity duration-300 mb-6">
                     {point.desc}
                   </p>
+
+                  {point.link && (
+                    <div className="mt-auto pt-4 border-t border-white/5 relative z-10">
+                      <Link 
+                        to={point.link}
+                        className="inline-flex items-center gap-2 font-mono text-[9px] text-amber-fire uppercase tracking-widest hover:text-white transition-colors group/link"
+                      >
+                        {point.linkText} <ArrowRight size={12} className="group-hover/link:translate-x-1 transition-transform" />
+                      </Link>
+                    </div>
+                  )}
 
                   {/* Decorative corner marker */}
                   <div className="absolute top-0 right-0 w-8 h-8 border-t border-r border-white/5 group-hover:border-amber-fire/20 transition-colors" />

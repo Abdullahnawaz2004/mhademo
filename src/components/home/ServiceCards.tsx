@@ -111,15 +111,23 @@ export const ServiceCards = ({ isPakistan = false }: { isPakistan?: boolean }) =
                     <p className="font-sans text-steel-gray mb-6 text-sm font-light leading-relaxed">
                       {service.desc}
                     </p>
-                    <div className="flex items-center justify-start gap-2 mt-auto pt-6 border-t border-white/5 w-full">
+                    <div className="flex items-center justify-start gap-4 mt-auto pt-6 border-t border-white/5 w-full">
                       <button
                         type="button"
                         onClick={(e) => handleEnquireClick(e, service)}
-                        className="shrink-0 h-8 group/btn flex items-center justify-center gap-1 font-mono text-[9px] uppercase tracking-wider bg-transparent text-amber-fire font-bold hover:text-white transition-all duration-300 rounded-none text-center px-2 cursor-pointer"
+                        className="shrink-0 h-8 group/btn flex items-center justify-center gap-1 font-mono text-[9px] uppercase tracking-wider bg-transparent text-amber-fire font-bold hover:text-white transition-all duration-300 rounded-none text-center cursor-pointer"
                       >
                         <span>ENQUIRE</span>
                         <ChevronRight size={12} className="group-hover/btn:translate-x-0.5 transition-transform flex-shrink-0" />
                       </button>
+                      <span className="text-white/20">|</span>
+                      <Link 
+                        to={activeLink.path}
+                        className="shrink-0 h-8 group/btn flex items-center justify-center gap-1 font-mono text-[9px] uppercase tracking-wider bg-transparent text-steel-gray font-bold hover:text-amber-fire transition-all duration-300 rounded-none text-center cursor-pointer"
+                      >
+                        <span>VIEW {activeLink.label}</span>
+                        <ArrowRight size={12} className="group-hover/btn:translate-x-0.5 transition-transform flex-shrink-0" />
+                      </Link>
                     </div>
                   </div>
 
