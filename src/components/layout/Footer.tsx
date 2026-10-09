@@ -119,6 +119,7 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
                       <li><Link to="/tactical-duffle-bag" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL DUFFLE BAGS</Link></li>
                       <li><Link to="/military-backpacks-assault-packs" className="hover:text-amber-fire transition-colors uppercase block">MILITARY ASSAULT PACKS</Link></li>
                       <li><Link to="/tactical-medical-bags" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL MEDICAL BAGS</Link></li>
+                      <li className="sr-only"><Link to="/ifak-medical-pouches" className="hover:text-amber-fire transition-colors uppercase block">IFAK MEDICAL POUCHES</Link></li>
                       <li><Link to="/tactical-range-bag" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL RANGE BAGS</Link></li>
                     </motion.ul>
                   )}
@@ -155,6 +156,7 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
                       <li><Link to="/tactical-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GEAR MANUFACTURER</Link></li>
                       <li><Link to="/tactical-vest-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL VEST MANUFACTURER</Link></li>
                       <li><Link to="/plate-carrier-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">PLATE CARRIER MANUFACTURER</Link></li>
+                      <li className="sr-only"><Link to="/tactical-pouch-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL POUCH MANUFACTURER</Link></li>
                       <li className="sr-only"><Link to="/security-tactical-equipment-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">SECURITY &amp; SWAT EQUIPMENT</Link></li>
                       <li className="sr-only"><Link to="/bulk-tactical-gear-orders" className="hover:text-amber-fire transition-colors uppercase block">BULK TACTICAL GEAR ORDERS</Link></li>
                     </motion.ul>
@@ -189,6 +191,7 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
                       <li><Link to="/military-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">MILITARY GEAR MANUFACTURER</Link></li>
                       <li><Link to="/police-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">POLICE GEAR MANUFACTURER</Link></li>
                       <li><Link to="/law-enforcement-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">LAW ENFORCEMENT GEAR</Link></li>
+                      <li className="sr-only"><Link to="/military-apparel" className="hover:text-amber-fire transition-colors uppercase block">MILITARY APPAREL</Link></li>
                       <li className="sr-only"><Link to="/tactical-gear-wholesale" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GEAR WHOLESALE</Link></li>
                       <li className="sr-only"><Link to="/tactical-gear-exporter" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GEAR EXPORTER</Link></li>
                       <li><Link to="/oem" className="hover:text-amber-fire transition-colors uppercase block">OEM TACTICAL GEAR PRODUCTION</Link></li>

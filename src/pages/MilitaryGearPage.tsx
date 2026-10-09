@@ -76,7 +76,7 @@ export const MilitaryGearPage = () => {
       badge: 'Berry / DEF-STAN Ready',
       desc: 'Flame-resistant (FR) combat shirts, ACU/BDU tactical field trousers, reinforced articulation knee pads, and NIR signature reduction camouflage uniforms.',
       specs: 'NYCO 50/50 Ripstop · Teflon™ DWR · MultiCam® Patterns',
-      link: '/oem',
+      link: '/military-apparel',
       linkText: 'Uniform OEM Specs',
       img: '/military-uniform.webp'
     },
@@ -94,7 +94,7 @@ export const MilitaryGearPage = () => {
       badge: 'NATO Stock Grade',
       desc: 'Rapid-deployment IFAK medical pouches, multi-caliber magazine shingles, radio battery carriers, and ordnance pouches built with reinforced drainage grommets.',
       specs: 'Laser-Cut Hypalon · Mil-Spec VT-295E Stitching · Snap Plaquettes',
-      link: '/tactical-medical-bags',
+      link: '/ifak-medical-pouches',
       linkText: 'Trauma & MOLLE Pouches',
       img: '/c-55.webp'
     }

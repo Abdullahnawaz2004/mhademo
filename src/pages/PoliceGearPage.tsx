@@ -47,12 +47,12 @@ export const PoliceGearPage = () => {
   });
 
   const products = [
-    { name: 'Police Duty Vests', desc: 'Molle-compatible police patrol vests, external carrier systems, and modular duty rigs engineered for comfort during extended patrol shifts.', img: '/c-888.webp' },
-    { name: 'SWAT Tactical Vests', desc: 'Heavy-duty SWAT plate carriers, entry vests, and team kit carriers built for high-risk operations and dynamic entry scenarios.', img: '/hero-1.webp' },
-    { name: 'Police Uniform Sets', desc: 'Class A, Class B, and tactical BDU uniform sets manufactured in polyester-cotton ripstop, available in navy, black, tan, and custom colors.', img: '/military-uniform.webp' },
-    { name: 'Patrol & Duty Bags', desc: 'Police patrol bags, gear bags, evidence carry bags, and equipment duffels with reinforced handles and secure compartment systems.', img: '/backpack.webp' },
-    { name: 'Police Pouches & Holsters', desc: 'Magazine pouches, radio pouches, handcuff pouches, and modular police belt systems compatible with standard duty belts.', img: '/headwear.webp' },
-    { name: 'Police Medical Gear', desc: 'Patrol first-aid pouches, tourniquet carriers, and police trauma kits for field medical response during law enforcement operations.', img: '/c-55.webp' },
+    { name: 'Police Duty Vests', desc: 'Molle-compatible police patrol vests, external carrier systems, and modular duty rigs engineered for comfort during extended patrol shifts.', img: '/c-888.webp', link: '/plate-carrier-manufacturer' },
+    { name: 'SWAT Tactical Vests', desc: 'Heavy-duty SWAT plate carriers, entry vests, and team kit carriers built for high-risk operations and dynamic entry scenarios.', img: '/hero-1.webp', link: '/security-swat-equipment' },
+    { name: 'Police Uniform Sets', desc: 'Class A, Class B, and tactical BDU uniform sets manufactured in polyester-cotton ripstop, available in navy, black, tan, and custom colors.', img: '/military-uniform.webp', link: '/military-apparel' },
+    { name: 'Patrol & Duty Bags', desc: 'Police patrol bags, gear bags, evidence carry bags, and equipment duffels with reinforced handles and secure compartment systems.', img: '/backpack.webp', link: '/tactical-bag' },
+    { name: 'Police Pouches & Holsters', desc: 'Magazine pouches, radio pouches, handcuff pouches, and modular police belt systems compatible with standard duty belts.', img: '/headwear.webp', link: '/tactical-pouch-manufacturer' },
+    { name: 'Police Medical Gear', desc: 'Patrol first-aid pouches, tourniquet carriers, and police trauma kits for field medical response during law enforcement operations.', img: '/c-55.webp', link: '/ifak-medical-pouches' },
   ];
 
   const faqs = [
@@ -103,14 +103,25 @@ export const PoliceGearPage = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
             {products.map((p, i) => (
               <SlideIn key={i} from="bottom" delay={i * 0.07}>
-                <div className="relative aspect-[4/3] overflow-hidden border border-white/5 group hover:border-amber-fire/30 transition-all duration-500">
-                  <img src={p.img} alt={p.name} className="w-full h-full object-cover grayscale opacity-35 group-hover:opacity-55 group-hover:scale-105 transition-all duration-700" />
-                  <div className="absolute inset-0 bg-gradient-to-t from-forge-black via-forge-black/50 to-transparent" />
-                  <div className="absolute bottom-0 left-0 right-0 p-6">
-                    <h3 className="font-display text-lg text-white-pure uppercase tracking-tight mb-1">{p.name}</h3>
-                    <p className="font-sans text-steel-gray text-xs leading-relaxed">{p.desc}</p>
+                {p.link ? (
+                  <Link to={p.link} className="block relative aspect-[4/3] overflow-hidden border border-white/5 group hover:border-amber-fire/50 transition-all duration-500">
+                    <img src={p.img} alt={p.name} className="w-full h-full object-cover grayscale opacity-35 group-hover:opacity-60 group-hover:scale-105 transition-all duration-700" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-forge-black via-forge-black/50 to-transparent" />
+                    <div className="absolute bottom-0 left-0 right-0 p-6">
+                      <h3 className="font-display text-lg text-amber-fire uppercase tracking-tight mb-1 group-hover:text-white transition-colors">{p.name} <ArrowRight size={14} className="inline-block ml-1 opacity-0 group-hover:opacity-100 group-hover:translate-x-1 transition-all" /></h3>
+                      <p className="font-sans text-steel-gray text-xs leading-relaxed">{p.desc}</p>
+                    </div>
+                  </Link>
+                ) : (
+                  <div className="relative aspect-[4/3] overflow-hidden border border-white/5 group hover:border-amber-fire/30 transition-all duration-500">
+                    <img src={p.img} alt={p.name} className="w-full h-full object-cover grayscale opacity-35 group-hover:opacity-55 group-hover:scale-105 transition-all duration-700" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-forge-black via-forge-black/50 to-transparent" />
+                    <div className="absolute bottom-0 left-0 right-0 p-6">
+                      <h3 className="font-display text-lg text-white-pure uppercase tracking-tight mb-1">{p.name}</h3>
+                      <p className="font-sans text-steel-gray text-xs leading-relaxed">{p.desc}</p>
+                    </div>
                   </div>
-                </div>
+                )}
               </SlideIn>
             ))}
           </div>
