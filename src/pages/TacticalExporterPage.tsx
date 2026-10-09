@@ -15,10 +15,10 @@ import { SlideIn } from '../components/ui';
 export const TacticalExporterPage = () => {
   useEffect(() => { window.scrollTo(0, 0); }, []);
   useSEO({
-    title: 'Tactical Gear Exporter | Military & Tactical Equipment Export from Pakistan | MHA Industry',
-    description: 'MHA Industry is a leading tactical gear exporter based in Sialkot, Pakistan — exporting tactical vests, military uniforms, police gear, MOLLE systems, and EMS equipment to USA, Europe, Middle East, and global markets. Full export documentation, freight coordination, and customs support.',
-    keywords: 'tactical gear exporter, tactical equipment exporter, military gear exporter, tactical gear export Pakistan, Sialkot tactical gear exporter, military equipment exporter, police gear exporter, tactical vest exporter, tactical backpack exporter, MOLLE gear exporter, tactical gear export USA, tactical gear supplier exporter, military gear export, law enforcement gear exporter, tactical equipment export',
-    canonical: 'https://www.mhaindustry.com/tactical-gear-exporter',
+    title: 'Overseas Tactical Gear Factory | Custom Equipment Manufacturing | MHA Industry',
+    description: 'Your trusted overseas tactical gear factory. We provide custom tactical equipment manufacturing and export logistics for global defense and tactical brands.',
+    keywords: 'overseas tactical gear factory, custom tactical equipment manufacturing, tactical exporter',
+    canonical: 'https://www.mhaindustry.com/tactical-exporter',
     ogImage: '/hero-1.webp',
   
     jsonLd: [

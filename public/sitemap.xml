@@ -621,4 +621,23 @@
     <priority>0.85</priority>
   </url>
 
+  <url>
+    <loc>https://www.mhaindustry.com/tactical-pouch-manufacturer</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.mhaindustry.com/ifak-medical-pouches</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://www.mhaindustry.com/military-apparel</loc>
+    <lastmod>2026-10-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+
 </urlset>

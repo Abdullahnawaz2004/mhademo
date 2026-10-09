@@ -13,9 +13,9 @@ export const TacticalRangeBagPage = () => {
   }, []);
 
   useSEO({
-    title: 'Tactical Range Bag | Firearm Storage & Shooting Gear Organizer | MHA Industry',
-    description: 'Explore tactical range bag platforms engineered for firearm transport, ammunition organization, magazine storage, and field shooting sessions. Built with reinforced 1000D Cordura.',
-    keywords: 'tactical range bag, range bag, shooting gear bag, pistol range bag, ammo bag, tactical shooting bag, firearm transport bag',
+    title: 'Tactical Range Bag | Pistol & Equipment Bags | MHA Industry',
+    description: 'OEM manufacturing for tactical range bags. Our pistol range bags and range equipment bags provide secure, organized transport for firearms and ammunition.',
+    keywords: 'tactical range bag, pistol range bag, range equipment bag',
     canonical: 'https://www.mhaindustry.com/tactical-range-bag',
     ogImage: '/duffel-bag.webp',
     jsonLd: [

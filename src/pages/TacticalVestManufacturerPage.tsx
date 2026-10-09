@@ -13,9 +13,9 @@ export const TacticalVestManufacturerPage = () => {
   }, []);
 
   useSEO({
-    title: 'Tactical Vest Manufacturer | Custom Tactical Gear OEM Supplier',
-    description: 'Direct factory tactical vest manufacturer producing custom tactical vest for men, modular tactical vest systems, army vest models, and bulk OEM tactical gear.',
-    keywords: 'tactical vest, tactical vest for men, tactical tactical vest, modular tactical vest, army vest, tactical vest manufacturer, OEM tactical vest, custom tactical vest supplier, military tactical vest factory',
+    title: 'Tactical Vest Manufacturer | Custom Factory | MHA Industry',
+    description: 'Leading tactical vest manufacturer offering custom tactical vest production. Our tactical vest factory delivers modular and scalable body armor carriers.',
+    keywords: 'tactical vest manufacturer, custom tactical vest, tactical vest factory',
     canonical: 'https://www.mhaindustry.com/tactical-vest-manufacturer',
     ogImage: '/police.webp',
     jsonLd: [

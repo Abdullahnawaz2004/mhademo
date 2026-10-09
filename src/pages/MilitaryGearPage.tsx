@@ -14,9 +14,9 @@ export const MilitaryGearPage = () => {
   }, []);
 
   useSEO({
-    title: 'Military Gear Manufacturer & Defense Tactical Equipment Supplier USA | MHA Industry',
-    description: 'Premier military gear manufacturer & defense tactical equipment supplier USA. MIL-SPEC plate carrier manufacturer, body armor supplier & bulk military gear.',
-    keywords: 'military gear manufacturer, defense tactical equipment supplier, military equipment manufacturer USA, bulk military gear supplier, contract military gear manufacturer, MIL-SPEC tactical gear, military uniform manufacturer, body armor supplier, plate carrier manufacturer, military gear wholesale USA, military tactical equipment, defense contractor supplier',
+    title: 'Military Gear Manufacturer | Defense Textiles | MHA Industry',
+    description: 'Expert military gear manufacturer. Our defense equipment textile manufacturing services deliver mil-spec reliability for large-scale military contracts.',
+    keywords: 'military gear manufacturer, military equipment manufacturer, defense equipment textile manufacturing',
     canonical: 'https://www.mhaindustry.com/military-gear',
     ogImage: '/military-vest.png',
 

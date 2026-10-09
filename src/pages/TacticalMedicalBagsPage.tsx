@@ -13,9 +13,9 @@ export const TacticalMedicalBagsPage = () => {
   }, []);
 
   useSEO({
-    title: 'Tactical Medical Bags | IFAKs, Trauma Packs & Field Medic Bags | MHA Industry',
-    description: 'Comprehensive guide to tactical medical bags, tear-away IFAKs, vehicle trauma panels, and squad medic backpacks. Engineered for rapid gear deployment, systematic organization, and extreme durability.',
-    keywords: 'tactical medical bags, IFAK pouch, trauma kit bag, combat medic bag, tactical first aid bag, tear away medical pouch, emergency medical pack',
+    title: 'Tactical Medical Bags | EMS & Paramedic | MHA Industry',
+    description: 'Specialized manufacturer of tactical medical bags. We design EMS medical bags, paramedic bags, and emergency medical equipment bags for rapid field response.',
+    keywords: 'tactical medical bags, EMS medical bags, paramedic bags, emergency medical equipment bags',
     canonical: 'https://www.mhaindustry.com/tactical-medical-bags',
     ogImage: '/military-med-11.webp',
     jsonLd: [

@@ -13,9 +13,9 @@ export const BulkTacticalGearOrdersPage = () => {
   }, []);
 
   useSEO({
-    title: 'Bulk Tactical Gear Orders For Professional Buyers | MHA Industry',
-    description: 'Direct factory guide to bulk tactical gear orders for professional buyers. Discover MOQ tiers, custom OEM branding, production timelines, and global shipping.',
-    keywords: 'bulk tactical gear orders, frist tactical apply bulk, frist tactical bulk order, tactical gear wholesale, OEM tactical gear bulk, bulk plate carriers, military gear bulk order',
+    title: 'Bulk Tactical Gear Supplier | US Distributors | MHA Industry',
+    description: 'Reliable bulk tactical gear supplier for US distributors and agencies. Contact us for bulk orders of custom-manufactured tactical and military equipment.',
+    keywords: 'bulk tactical gear supplier, tactical gear supplier for US distributors, bulk orders',
     canonical: 'https://www.mhaindustry.com/bulk-tactical-gear-orders',
     ogImage: '/hero-1.webp',
     jsonLd: [

@@ -15,10 +15,10 @@ import { SlideIn } from '../components/ui';
 export const TacticalWholesalePage = () => {
   useEffect(() => { window.scrollTo(0, 0); }, []);
   useSEO({
-    title: 'Tactical Gear Wholesale Supplier | Factory-Direct Bulk Tactical Equipment | MHA Industry',
-    description: 'MHA Industry is a factory-direct tactical gear wholesale supplier offering bulk tactical vests, backpacks, MOLLE pouches, military uniforms, and law enforcement gear at wholesale pricing. Low MOQ from 50 pcs. Global shipping. OEM and private-label available.',
-    keywords: 'tactical gear wholesale, tactical gear wholesale supplier, tactical gear bulk supplier, wholesale tactical equipment, tactical gear bulk manufacturer, tactical gear wholesale USA, wholesale military gear, tactical gear distributor, tactical gear bulk pricing, wholesale police gear, wholesale law enforcement gear, tactical backpack wholesale, tactical vest wholesale, MOLLE pouch wholesale, military uniform wholesale',
-    canonical: 'https://www.mhaindustry.com/tactical-gear-wholesale',
+    title: 'Tactical Gear Wholesale | Bulk Supplier | MHA Industry',
+    description: 'Direct tactical gear wholesale and bulk supplier. We provide wholesale custom tactical gear and contract manufacturing services for US distributors and brands.',
+    keywords: 'tactical gear wholesale, tactical gear bulk supplier, wholesale custom tactical gear, tactical gear contract manufacturing',
+    canonical: 'https://www.mhaindustry.com/tactical-wholesale',
     ogImage: '/hero-1.webp',
   
     jsonLd: [

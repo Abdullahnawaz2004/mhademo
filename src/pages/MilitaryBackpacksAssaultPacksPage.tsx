@@ -13,9 +13,9 @@ export const MilitaryBackpacksAssaultPacksPage = () => {
   }, []);
 
   useSEO({
-    title: 'Military Backpacks & Assault Packs | Tactical Field Bags | MHA Industry',
-    description: 'Explore mil-spec military backpacks, assault packs, and heavy-duty army bag platforms. Engineered for combat patrol endurance, tactical mobility, and high-capacity load carriage.',
-    keywords: 'military backpacks, assault packs, army bag, marine corps backpack, tactical assault pack, combat backpack, 3 day assault pack',
+    title: 'Military Backpack Manufacturer | Assault Packs | MHA Industry',
+    description: 'Premium military backpack manufacturer specializing in assault packs, three-day assault packs, and combat backpacks built to mil-spec standards.',
+    keywords: 'military backpack manufacturer, assault pack manufacturer, three-day assault pack, combat backpack',
     canonical: 'https://www.mhaindustry.com/military-backpacks-assault-packs',
     ogImage: '/Tactical & Military Gear.webp',
     jsonLd: [

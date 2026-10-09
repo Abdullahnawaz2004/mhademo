@@ -14,9 +14,9 @@ export const TacticalGearManufacturerPage = () => {
   }, []);
 
   useSEO({
-    title: 'Tactical Gear Manufacturer | Custom Military Equipment Supplier',
-    description: 'Premier tactical gear manufacturer supplying high-performance tactical gears, military equipment, plate carriers, combat bags, and B2B OEM manufacturing.',
-    keywords: 'tactical gears, tactical gear manufacturer, military equipment supplier, tactical gear factory, custom tactical gear, OEM tactical gear manufacturer, tactical equipment manufacturer Sialkot',
+    title: 'Tactical Gear Manufacturer | Custom & OEM | MHA Industry',
+    description: 'Partner with a leading tactical gear manufacturer for custom, OEM, and private label manufacturing. We specialize in high-quality tactical equipment for B2B buyers.',
+    keywords: 'tactical gear manufacturer, custom tactical gear manufacturer, OEM tactical gear manufacturer, private label tactical gear manufacturer',
     canonical: 'https://www.mhaindustry.com/tactical-gear-manufacturer',
     ogImage: '/hero-1.webp',
     jsonLd: [

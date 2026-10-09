@@ -14,3 +14,4 @@ export { Marquee } from './Marquee';
 export { Counter } from './Counter';
 export { RevolvingStrip } from './RevolvingStrip';
 export { CookieConsent } from './CookieConsent';
+export { WelcomePopup } from './WelcomePopup';

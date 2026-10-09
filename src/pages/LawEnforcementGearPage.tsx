@@ -15,10 +15,10 @@ import { SlideIn } from '../components/ui';
 export const LawEnforcementGearPage = () => {
   useEffect(() => { window.scrollTo(0, 0); }, []);
   useSEO({
-    title: 'Law Enforcement Gear Manufacturer | Custom LE Equipment Supplier | MHA Industry',
-    description: 'MHA Industry manufactures custom law enforcement gear including duty vests, tactical carriers, LE uniforms, patrol bags, holster systems, and MOLLE accessories — supplying law enforcement gear distributors, LE equipment companies, and government procurement agencies worldwide.',
-    keywords: 'law enforcement gear manufacturer, law enforcement equipment manufacturer, law enforcement gear supplier, LE gear manufacturer, tactical law enforcement gear, law enforcement uniform manufacturer, law enforcement vest manufacturer, law enforcement bag manufacturer, custom law enforcement gear, law enforcement gear wholesale, law enforcement OEM manufacturer, LE equipment supplier, police equipment manufacturer, corrections gear manufacturer, federal law enforcement gear',
-    canonical: 'https://www.mhaindustry.com/law-enforcement-gear-manufacturer',
+    title: 'Law Enforcement Gear Manufacturer | MHA Industry',
+    description: 'Dedicated law enforcement gear manufacturer. We supply custom law enforcement equipment designed to meet the rigorous demands of active duty personnel.',
+    keywords: 'law enforcement gear manufacturer, law enforcement equipment manufacturer',
+    canonical: 'https://www.mhaindustry.com/law-enforcement-gear',
     ogImage: '/c-888.webp',
   
     jsonLd: [

@@ -11,9 +11,9 @@ export const TacticalPlatesGuidePage = () => {
   }, []);
 
   useSEO({
-    title: 'Complete Guide To Tactical Plates And Plate Carrier Systems',
-    description: 'A comprehensive operational guide on tactical plates, ltc plates, ballistic materials, composite armor, and plate carrier integration for tactical users.',
-    keywords: 'ltc plates, tactical plates, plate carrier systems, ceramic armor plates, ballistic plates, body armor plates, tactical protection gear',
+    title: 'Soft Armor and Carrier Guide | MHA Industry',
+    description: 'Comprehensive guide to distinguishing soft armor, armor inserts, and carrier products. Ensure your team uses the right tactical carriers for their mission.',
+    keywords: 'soft armor and carrier guide, armor inserts, carrier products',
     canonical: 'https://www.mhaindustry.com/tactical-plates-guide',
     ogImage: '/banner-2.webp',
     jsonLd: [

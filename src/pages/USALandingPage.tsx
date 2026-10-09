@@ -15,10 +15,10 @@ import { SlideIn } from '../components/ui';
 export const USALandingPage = () => {
   useEffect(() => { window.scrollTo(0, 0); }, []);
   useSEO({
-    title: 'Tactical Gear Manufacturer for U.S. Brands & Distributors | MHA Industry',
-    description: 'MHA Industry is a Pakistan-based tactical gear manufacturer supplying U.S. brands, distributors, importers, contractors, and organizations with custom tactical equipment, OEM manufacturing, and private-label production. Factory-direct pricing. Low MOQ from 50 pcs.',
-    keywords: 'tactical gear manufacturer USA, tactical gear OEM manufacturer, private label tactical gear USA, custom tactical gear manufacturer, tactical gear supplier USA, tactical equipment supplier USA, tactical gear wholesale USA, military gear manufacturer USA, custom tactical vest manufacturer, tactical backpack manufacturer USA, MOLLE pouch manufacturer USA, law enforcement gear manufacturer, police gear manufacturer USA, tactical gear importer USA, tactical gear distributor USA',
-    canonical: 'https://www.mhaindustry.com/tactical-gear-manufacturer-usa',
+    title: 'Tactical Gear Exporter USA | MHA Industry',
+    description: 'MHA Industry is a premier tactical gear exporter to the United States. We support US distributors with custom manufacturing and seamless USA export services.',
+    keywords: 'USA export landing page, tactical gear exporter USA, tactical gear exporter to the United States',
+    canonical: 'https://www.mhaindustry.com/usa-landing',
     ogImage: '/hero-1.webp',
   
     jsonLd: [

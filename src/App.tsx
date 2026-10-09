@@ -9,7 +9,7 @@ import { AnimatePresence } from 'motion/react';
 
 // Layout & UI Components
 import { Navbar, Footer } from './components/layout';
-import { ScrollProgress, RouteScrollReset, BackToTop, GearLoader, CookieConsent } from './components/ui';
+import { ScrollProgress, RouteScrollReset, BackToTop, GearLoader, CookieConsent, WelcomePopup } from './components/ui';
 import { QuoteDrawer } from './components/modals';
 
 // Home (static import for fast LCP)
@@ -229,6 +229,7 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
 
   return (
     <>
+      <WelcomePopup />
       <div className="scanline" />
       <ScrollProgress />
       <RouteScrollReset />

@@ -13,9 +13,9 @@ export const PlateCarrierManufacturerPage = () => {
   }, []);
 
   useSEO({
-    title: 'Plate Carrier Manufacturer | Custom Tactical Protection Equipment',
-    description: 'Factory-direct plate carrier manufacturer specializing in custom armor carriers, tactical protection equipment, and educational criteria to select the best plate carrier.',
-    keywords: 'best plate carrier, plate carrier manufacturer, tactical plate carrier, custom plate carrier, armor carrier manufacturer, military plate carrier OEM, ballistic plate carrier factory',
+    title: 'Plate Carrier Manufacturer | Custom Factory | MHA Industry',
+    description: 'Top plate carrier manufacturer producing custom plate carriers for military and law enforcement. Our plate carrier factory ensures mil-spec quality and durability.',
+    keywords: 'plate carrier manufacturer, custom plate carrier, plate carrier factory',
     canonical: 'https://www.mhaindustry.com/plate-carrier-manufacturer',
     ogImage: '/pp-12-.webp',
     jsonLd: [

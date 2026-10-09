@@ -12,9 +12,9 @@ export const MilitaryTacticalVestPage = () => {
   }, []);
 
   useSEO({
-    title: 'Military Tactical Vest | Professional Tactical Gear',
-    description: 'Explore military tactical vest platforms, load bearing vest systems, external vest carrier designs, and outer vest carrier options for professional duty.',
-    keywords: 'military tactical vest, load bearing vest, external vest carrier, outer vest carrier, tactical vest, tactical gear, military gear, police duty vest',
+    title: 'Modular Tactical Vest | Load-Bearing | MHA Industry',
+    description: 'We specialize in modular tactical vest and load-bearing vest manufacturing. Engineered for demanding military applications and heavy-duty load carriage.',
+    keywords: 'modular tactical vest, load-bearing vest, modular vest manufacturing',
     canonical: 'https://www.mhaindustry.com/military-tactical-vest',
     ogImage: '/police.webp',
     jsonLd: [

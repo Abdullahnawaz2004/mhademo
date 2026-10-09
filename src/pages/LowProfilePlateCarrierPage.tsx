@@ -13,9 +13,9 @@ export const LowProfilePlateCarrierPage = () => {
   }, []);
 
   useSEO({
-    title: 'Low Profile Plate Carrier | MHA Industry',
-    description: 'Discover the low profile plate carrier engineered for streamlined load carriage, modular MOLLE integration, elastic cummerbund fit, and B2B OEM manufacturing.',
-    keywords: 'low profile plate carrier, profile plate carrier, tactical plate carrier, ballistic plates, ballistic protection, elastic cummerbund, shoulder straps, shoulder pads, load bearing, load carriage, MOLLE webbing, laser cut, quick release, tactical equipment, tactical gear, law enforcement, mil spec',
+    title: 'Low Profile Plate Carrier | Slick & Minimalist | MHA Industry',
+    description: 'Explore our low profile plate carrier designs. We manufacture slick and minimalist plate carriers engineered for covert operations and maximum mobility.',
+    keywords: 'low profile plate carrier, slick plate carrier, minimalist plate carrier',
     canonical: 'https://www.mhaindustry.com/low-profile-plate-carrier',
     ogImage: '/Tactical & Military Gear.webp',
     jsonLd: [

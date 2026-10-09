@@ -1,0 +1,68 @@
+import React, { useState, useEffect } from 'react';
+import { motion, AnimatePresence } from 'motion/react';
+import { X } from 'lucide-react';
+
+export const WelcomePopup: React.FC = () => {
+  const [isOpen, setIsOpen] = useState(false);
+
+  useEffect(() => {
+    // Check if the popup has been shown in this session
+    const hasShown = sessionStorage.getItem('welcome_popup_shown');
+    
+    if (!hasShown) {
+      // Add a slight delay before showing the popup for better UX
+      const timer = setTimeout(() => {
+        setIsOpen(true);
+        sessionStorage.setItem('welcome_popup_shown', 'true');
+      }, 1500);
+      
+      return () => clearTimeout(timer);
+    }
+  }, []);
+
+  const handleClose = () => {
+    setIsOpen(false);
+  };
+
+  return (
+    <AnimatePresence>
+      {isOpen && (
+        <div className="fixed inset-0 z-[9999] flex items-center justify-center p-4 sm:p-6 bg-black/60 backdrop-blur-[2px]">
+          <motion.div
+            initial={{ opacity: 0, scale: 0.9, y: 20 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            exit={{ opacity: 0, scale: 0.95, y: 20 }}
+            transition={{ type: "spring", damping: 25, stiffness: 300 }}
+            className="relative flex items-center justify-center max-w-[95vw] max-h-[90vh]"
+          >
+            {/* Close button */}
+            <button
+              onClick={handleClose}
+              className="absolute top-3 right-3 z-10 p-2 rounded-full bg-black text-white hover:bg-[#ff6600] hover:text-white transition-colors focus:outline-none focus:ring-2 focus:ring-[#ff6600] shadow-lg"
+              aria-label="Close popup"
+            >
+              <X size={20} />
+            </button>
+            
+            {/* Image container */}
+            <a 
+              href="/contact" 
+              className="block rounded-xl overflow-hidden shadow-2xl bg-transparent"
+              onClick={handleClose}
+            >
+              {/* 
+                Make sure to add the image to your public folder 
+                and name it 'qw12aw.jpeg' (or update the path below)
+              */}
+              <img 
+                src="/qw12aw.jpeg" 
+                alt="MHA Tactical Exhibiting at Shot Show 2027 Booth #60608" 
+                className="w-auto h-auto max-w-[95vw] max-h-[90vh] object-contain"
+              />
+            </a>
+          </motion.div>
+        </div>
+      )}
+    </AnimatePresence>
+  );
+};

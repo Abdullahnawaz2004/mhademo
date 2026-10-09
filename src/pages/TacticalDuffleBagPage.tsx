@@ -13,9 +13,9 @@ export const TacticalDuffleBagPage = () => {
   }, []);
 
   useSEO({
-    title: 'Tactical Duffle Bag | Heavy-Duty Deployment & Loadout Bags | MHA Industry',
-    description: 'Explore heavy-duty tactical duffle bag systems engineered for military deployment, law enforcement transit, and tactical travel. Built with reinforced Cordura nylon and modular compartments.',
-    keywords: 'tactical duffle bag, highland tactical squad rolling duffel bag, deployment duffel, military gear bag, heavy duty duffle, tactical luggage',
+    title: 'Tactical Duffle Bag | Heavy-Duty Equipment Bags | MHA Industry',
+    description: 'We manufacture heavy-duty tactical duffle bags and equipment bags. Built for deployments and severe environments, ideal for wholesale distribution.',
+    keywords: 'tactical duffle bag, heavy-duty tactical duffle bag, tactical equipment bag',
     canonical: 'https://www.mhaindustry.com/tactical-duffle-bag',
     ogImage: '/duffel-bag.webp',
     jsonLd: [

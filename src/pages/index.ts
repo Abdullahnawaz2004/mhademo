@@ -23,3 +23,6 @@ export { MilitaryTacticalVestPage } from './MilitaryTacticalVestPage';
 export { LowProfilePlateCarrierPage } from './LowProfilePlateCarrierPage';
 export { TacticalPlatesGuidePage } from './TacticalPlatesGuidePage';
 export { EmsParamedicPage } from './EmsParamedicPage';
+export { TacticalPouchManufacturerPage } from './TacticalPouchManufacturerPage';
+export { IfakMedicalPouchesPage } from './IfakMedicalPouchesPage';
+export { MilitaryApparelPage } from './MilitaryApparelPage';

@@ -13,10 +13,10 @@ export const SecuritySwatEquipmentPage = () => {
   }, []);
 
   useSEO({
-    title: 'Security Vest & SWAT Gear Manufacturer | Tactical Equipment Supplier',
-    description: 'Direct factory security vest manufacturer and high-risk SWAT gear supplier. Custom law enforcement equipment, tactical entry gear, and bulk OEM supply.',
-    keywords: 'security vest, swat gear, security vest manufacturer, swat gear manufacturer, law enforcement equipment, tactical entry vest, police gear supplier, high risk tactical gear',
-    canonical: 'https://www.mhaindustry.com/security-tactical-equipment-manufacturer',
+    title: 'SWAT Tactical Gear Manufacturer | Patrol Equipment | MHA Industry',
+    description: 'Specialized SWAT tactical gear manufacturer. We build robust patrol equipment, modular gear, and specialized tactical vests for high-risk security teams.',
+    keywords: 'SWAT tactical gear manufacturer, tactical vests, patrol equipment, modular gear',
+    canonical: 'https://www.mhaindustry.com/security-swat-equipment',
     ogImage: '/c-888.webp',
     jsonLd: [
       {

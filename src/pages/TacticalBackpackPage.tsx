@@ -13,9 +13,9 @@ export const TacticalBackpackPage = () => {
   }, []);
 
   useSEO({
-    title: 'Tactical Backpack | Heavy Duty MOLLE Backpacks & Packs | MHA Industry',
-    description: 'Discover tactical backpack engineering built for demanding missions. Featuring heavy duty backpack construction, molle backpack modularity, small tactical pack setups, and extended expedition packs.',
-    keywords: 'tactical backpack, heavy duty backpack, molle backpack, backpack heavy duty, black military backpack, small tactical pack, tactical backpack 70 l camping, tactical gear',
+    title: 'Tactical Backpack Manufacturer | MOLLE Supplier | MHA Industry',
+    description: 'Trusted tactical backpack manufacturer and supplier. We produce high-capacity, durable MOLLE backpacks for military, tactical, and outdoor distributors.',
+    keywords: 'tactical backpack manufacturer, tactical backpack supplier, MOLLE backpack manufacturer',
     canonical: 'https://www.mhaindustry.com/tactical-backpack',
     ogImage: '/backpack.webp',
     jsonLd: [

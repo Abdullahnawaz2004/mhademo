@@ -13,9 +13,9 @@ export const TacticalBagPage = () => {
   }, []);
 
   useSEO({
-    title: 'Tactical Bag | Sling, Chest, Crossbody & Messenger Bags | MHA Industry',
-    description: 'Explore tactical bag designs engineered for everyday carry, field operations, and outdoor readiness. Featuring tactical sling bag, tactical chest bag, tactical crossbody bag, and tactical messenger bag configurations.',
-    keywords: 'tactical bag, tactical sling bag, tactical chest bag, tactical crossbody bag, tactical messenger bag, EDC bag, modular tactical pack, MOLLE bag',
+    title: 'Tactical Sling Bag | Chest & Crossbody Bags | MHA Industry',
+    description: 'Discover our custom tactical sling bag options. We manufacture rugged tactical chest bags and crossbody bags designed for agile, everyday carry operations.',
+    keywords: 'tactical sling bag, tactical chest bag, tactical crossbody bag',
     canonical: 'https://www.mhaindustry.com/tactical-bag',
     ogImage: '/backpack.webp',
     jsonLd: [

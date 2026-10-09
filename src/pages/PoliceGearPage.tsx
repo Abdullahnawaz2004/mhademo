@@ -15,10 +15,10 @@ import { SlideIn } from '../components/ui';
 export const PoliceGearPage = () => {
   useEffect(() => { window.scrollTo(0, 0); }, []);
   useSEO({
-    title: 'Police Gear Manufacturer | Custom Police Equipment Supplier | MHA Industry',
-    description: 'MHA Industry is a specialized police gear manufacturer producing duty vests, patrol bags, SWAT equipment, police uniforms, and law enforcement accessories for police departments, gear suppliers, and police equipment distributors worldwide.',
-    keywords: 'police gear manufacturer, police equipment manufacturer, police gear supplier, police vest manufacturer, police uniform manufacturer, SWAT gear manufacturer, police duty gear manufacturer, police tactical gear, police bag manufacturer, custom police gear, police gear wholesale, police equipment supplier, police gear OEM, patrol gear manufacturer, police accessories manufacturer',
-    canonical: 'https://www.mhaindustry.com/police-gear-manufacturer',
+    title: 'Police Duty Gear Manufacturer | Duty Belts | MHA Industry',
+    description: 'Reliable police duty gear manufacturer and equipment supplier. We offer bulk production of duty belts, pouches, and comprehensive police equipment.',
+    keywords: 'police duty gear manufacturer, police duty belt manufacturer, police equipment supplier',
+    canonical: 'https://www.mhaindustry.com/police-gear',
     ogImage: '/c-888.webp',
   
     jsonLd: [
