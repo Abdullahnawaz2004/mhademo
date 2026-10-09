@@ -122,7 +122,8 @@ const _MissionVision = () => {
             <div className={`w-1.5 h-1.5 rounded-full transition-all duration-500 ${i === current ? 'bg-brand-accent scale-150' : 'bg-text-primary/20 hover:bg-text-primary/50'}`} />
             {i === current && (
               <motion.div
-                layoutId="dot-outline-mv"
+                initial={{ opacity: 0, scale: 0.8 }}
+                animate={{ opacity: 1, scale: 1 }}
                 className="absolute -inset-0.5 border border-brand-accent rounded-full"
                 transition={{ type: "spring", stiffness: 300, damping: 30 }}
               />

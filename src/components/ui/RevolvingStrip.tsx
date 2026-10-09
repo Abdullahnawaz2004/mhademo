@@ -127,7 +127,8 @@ export const RevolvingStrip = ({ items, onSelect, activeIndex, setActiveIndex, t
 
                   {isActive && (
                     <motion.div
-                      layoutId="activeGlow"
+                      initial={{ opacity: 0 }}
+                      animate={{ opacity: 1 }}
                       className="absolute bottom-0 left-0 w-full h-[2px] bg-amber-fire shadow-[0_0_8px_rgba(255,106,0,0.5)] z-30"
                     />
                   )}

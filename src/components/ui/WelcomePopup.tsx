@@ -58,6 +58,10 @@ export const WelcomePopup: React.FC = () => {
                 src="/qw12aw.jpeg" 
                 alt="MHA Tactical Exhibiting at Shot Show 2027 Booth #60608" 
                 className="w-auto h-auto max-w-[95vw] max-h-[90vh] object-contain"
+                width="677"
+                height="846"
+                loading="eager"
+                fetchPriority="high"
               />
             </a>
           </motion.div>

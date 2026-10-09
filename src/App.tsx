@@ -8,14 +8,16 @@ import { BrowserRouter, Routes, Route, useLocation, Navigate } from 'react-route
 import { AnimatePresence } from 'motion/react';
 
 // Layout & UI Components
-import { Navbar, Footer } from './components/layout';
-import { ScrollProgress, RouteScrollReset, BackToTop, GearLoader, CookieConsent, WelcomePopup } from './components/ui';
+import { Navbar } from './components/layout';
+import { ScrollProgress, RouteScrollReset, BackToTop, GearLoader, WelcomePopup } from './components/ui';
 import { QuoteDrawer } from './components/modals';
 
 // Home (static import for fast LCP)
 import { Home } from './pages/Home';
 
 // Lazy loaded secondary pages
+const Footer = lazy(() => import('./components/layout').then(m => ({ default: m.Footer })));
+const CookieConsent = lazy(() => import('./components/ui').then(m => ({ default: m.CookieConsent })));
 const CapabilitiesPage = lazy(() => import('./pages/CapabilitiesPage').then(m => ({ default: m.CapabilitiesPage })));
 const AboutPage = lazy(() => import('./pages/AboutPage').then(m => ({ default: m.AboutPage })));
 const BlogPage = lazy(() => import('./pages/BlogPage').then(m => ({ default: m.BlogPage })));
@@ -338,9 +340,13 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
             </Routes>
           </Suspense>
         </main>
-        <Footer isPakistan={isPakistan} isUS={isUS} />
+          <Suspense fallback={null}>
+            <Footer isPakistan={isPakistan} isUS={isUS} />
+          </Suspense>
       </div>
-      <CookieConsent />
+      <Suspense fallback={null}>
+        <CookieConsent />
+      </Suspense>
       <AnimatePresence>
         {isLoading && <GearLoader key="loader" setIsLoading={setIsLoading} />}
       </AnimatePresence>

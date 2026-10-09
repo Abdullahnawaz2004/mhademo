@@ -12,20 +12,33 @@
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());
 
-    window.addEventListener('load', function() {
-      setTimeout(function() {
-        var gscript = document.createElement('script');
-        gscript.async = true;
-        gscript.src = 'https://www.googletagmanager.com/gtag/js?id=G-8RSED4JM83';
-        document.head.appendChild(gscript);
-        gtag('config', 'G-8RSED4JM83');
-      }, 2500);
+    // Delay GTM execution until first interaction to clear the main thread
+    const initGTM = () => {
+      if (window.gtagInitialized) return;
+      window.gtagInitialized = true;
+      var gscript = document.createElement('script');
+      gscript.async = true;
+      gscript.src = 'https://www.googletagmanager.com/gtag/js?id=G-8RSED4JM83';
+      document.head.appendChild(gscript);
+      gtag('config', 'G-8RSED4JM83');
+      
+      // Cleanup event listeners
+      ['scroll', 'mousemove', 'touchstart', 'keydown'].forEach(event => {
+        window.removeEventListener(event, initGTM);
+      });
+    };
+    
+    // Listen for user interactions to start GTM
+    ['scroll', 'mousemove', 'touchstart', 'keydown'].forEach(event => {
+      window.addEventListener(event, initGTM, { passive: true, once: true });
     });
+    
+    // Fallback if no interaction occurs after 5 seconds
+    setTimeout(initGTM, 5000);
   </script>
 
   <!-- ─── Performance Preloads & Preconnects ─────────────────────── -->
-  <link rel="preconnect" href="https://api.country.is" />
-  <link rel="dns-prefetch" href="https://api.country.is" />
+  <link rel="preload" as="image" href="/qw12aw.jpeg" fetchpriority="high" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Mono:wght@300;400;500&display=swap" />
