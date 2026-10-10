@@ -1,0 +1,21 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "MHA Industry",
+    "url": "https://www.mhaindustry.com"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:mhaindustry.com:site",
+      "displayName": "MHA Industry Website",
+      "type": "application/json",
+      "url": "https://www.mhaindustry.com/",
+      "description": "Main website with product information, contact, and blog.",
+      "representativeQueries": [
+        "Show me the product categories on MHA Industry",
+        "What are the contact details for MHA Industry?",
+        "Give me a list of blog posts"
+      ]
+    }
+  ]
+}
