@@ -179,14 +179,29 @@ function extractMetadata(filePath) {
   return { title, description, keywords, canonical, ogImage, jsonLd };
 }
 
-function prerender() {
+async function prerender() {
   const indexHtmlPath = path.resolve(distDir, 'index.html');
   if (!fs.existsSync(indexHtmlPath)) {
     console.error('Error: dist/index.html not found. Run vite build first.');
     process.exit(1);
   }
 
-  const baseHtml = fs.readFileSync(indexHtmlPath, 'utf-8');
+  let baseHtml = fs.readFileSync(indexHtmlPath, 'utf-8');
+  
+  // Use Critters to inline critical CSS and defer the main CSS
+  try {
+    const Critters = (await import('critters')).default;
+    const critters = new Critters({
+      path: distDir,
+      publicPath: '/',
+      preload: 'media', // Defer using link rel=preload as=style onload=...
+    });
+    baseHtml = await critters.process(baseHtml);
+    console.log('Successfully extracted and inlined critical CSS.');
+  } catch (err) {
+    console.error('Critters failed to extract critical CSS:', err);
+  }
+
   let processedCount = 0;
 
   for (const [route, config] of Object.entries(routeMap)) {

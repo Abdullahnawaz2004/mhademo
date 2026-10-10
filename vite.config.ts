@@ -20,6 +20,9 @@ export default defineConfig(({mode}) => {
         jpg: {
           quality: 80,
         },
+        webp: {
+          quality: 60,
+        },
       })
     ],
     define: {
