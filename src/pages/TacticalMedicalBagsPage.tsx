@@ -157,7 +157,7 @@ export const TacticalMedicalBagsPage = () => {
             <div className="lg:col-span-5 relative">
               <div className="relative rounded-2xl overflow-hidden border border-white/15 bg-steel-dark shadow-2xl group">
                 <img
-                  src="/medical-bagpack.png"
+                  src="/medical-bagpack.webp"
                   alt="Tactical medical bags and field trauma systems"
                   className="w-full h-auto max-h-[500px] object-cover object-top transform group-hover:scale-105 transition-transform duration-700"
                   loading="eager"

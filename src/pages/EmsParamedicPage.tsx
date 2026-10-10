@@ -18,7 +18,7 @@ export const EmsParamedicPage = () => {
     description: 'EMS medical bag manufacturer & paramedic gear OEM supplier. Custom trauma bag, tactical medical pouch, EMS backpack & bulk first responder equipment USA.',
     keywords: 'EMS medical bag manufacturer, paramedic pouch manufacturer, custom trauma bag supplier, tactical medical pouch manufacturer, MOLLE medical pouch supplier, first responder equipment manufacturer, EMS backpack manufacturer, OEM medical bag factory, first aid kit pouch manufacturer, EMT duty gear manufacturer, bulk trauma pack supplier USA, custom paramedic gear',
     canonical: 'https://www.mhaindustry.com/ems-paramedic-gear',
-    ogImage: '/tactical-bag.png',
+    ogImage: '/tactical-bag.webp',
 
     jsonLd: [
       {
@@ -26,7 +26,7 @@ export const EmsParamedicPage = () => {
         "@type": "Service",
         "name": "EMS Medical Bag & Paramedic Gear Manufacturer",
         "serviceType": "EMS & Paramedic Equipment Manufacturing",
-        "image": "https://www.mhaindustry.com/tactical-bag.png",
+        "image": "https://www.mhaindustry.com/tactical-bag.webp",
         "provider": {
           "@type": "Organization",
           "name": "MHA Industry",
@@ -41,10 +41,10 @@ export const EmsParamedicPage = () => {
         "@type": "WebPage",
         "name": "EMS Medical Bag & Paramedic Gear Manufacturer USA | MHA Industry",
         "url": "https://www.mhaindustry.com/ems-paramedic-gear",
-        "image": "https://www.mhaindustry.com/tactical-bag.png",
+        "image": "https://www.mhaindustry.com/tactical-bag.webp",
         "primaryImageOfPage": {
           "@type": "ImageObject",
-          "url": "https://www.mhaindustry.com/tactical-bag.png",
+          "url": "https://www.mhaindustry.com/tactical-bag.webp",
           "caption": "EMS Medical Bag & Paramedic Gear Manufacturing"
         }
       },

@@ -18,7 +18,7 @@ export const MilitaryApparelPage = () => {
     description: 'Premium military apparel and tactical uniform manufacturer. We provide OEM manufacturing for combat trousers, tactical polo shirts, and military uniforms.',
     keywords: 'military uniform OEM manufacturer, tactical uniform manufacturer, combat trousers manufacturer, tactical polo shirt manufacturer',
     canonical: 'https://www.mhaindustry.com/military-apparel',
-    ogImage: '/military-vest.png',
+    ogImage: '/military-vest.webp',
 
     jsonLd: [
       {
@@ -26,7 +26,7 @@ export const MilitaryApparelPage = () => {
         "@type": "Service",
         "name": "military apparel & Defense Equipment Manufacturing",
         "serviceType": "Contract Military & Defense Equipment Manufacturing",
-        "image": "https://www.mhaindustry.com/military-vest.png",
+        "image": "https://www.mhaindustry.com/military-vest.webp",
         "provider": {
           "@type": "Organization",
           "name": "MHA Industry",
@@ -41,10 +41,10 @@ export const MilitaryApparelPage = () => {
         "@type": "WebPage",
         "name": "Military Apparel Manufacturer & Defense Tactical Equipment Supplier USA | MHA Industry",
         "url": "https://www.mhaindustry.com/military-apparel",
-        "image": "https://www.mhaindustry.com/military-vest.png",
+        "image": "https://www.mhaindustry.com/military-vest.webp",
         "primaryImageOfPage": {
           "@type": "ImageObject",
-          "url": "https://www.mhaindustry.com/military-vest.png",
+          "url": "https://www.mhaindustry.com/military-vest.webp",
           "caption": "military apparel & Defense Tactical Equipment Manufacturing"
         }
       },

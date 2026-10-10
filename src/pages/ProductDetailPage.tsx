@@ -180,7 +180,7 @@ export const ProductDetailPage = () => {
           "@type": "Organization",
           "name": "MHA Industry",
           "url": "https://www.mhaindustry.com",
-          "logo": "https://www.mhaindustry.com/logo.png",
+          "logo": "https://www.mhaindustry.com/logo.webp",
           "address": {
             "@type": "PostalAddress",
             "addressLocality": "Sialkot",
@@ -270,7 +270,7 @@ export const ProductDetailPage = () => {
         "@type": "Organization",
         "name": "MHA Industry",
         "url": "https://www.mhaindustry.com",
-        "logo": "https://www.mhaindustry.com/logo.png",
+        "logo": "https://www.mhaindustry.com/logo.webp",
         "contactPoint": {
           "@type": "ContactPoint",
           "contactType": "B2B Sales & OEM Manufacturing",

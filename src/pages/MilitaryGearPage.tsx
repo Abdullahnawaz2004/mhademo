@@ -18,7 +18,7 @@ export const MilitaryGearPage = () => {
     description: 'Expert military gear manufacturer. Our defense equipment textile manufacturing services deliver mil-spec reliability for large-scale military contracts.',
     keywords: 'military gear manufacturer, military equipment manufacturer, defense equipment textile manufacturing',
     canonical: 'https://www.mhaindustry.com/military-gear-manufacturer',
-    ogImage: '/military-vest.png',
+    ogImage: '/military-vest.webp',
 
     jsonLd: [
       {
@@ -26,7 +26,7 @@ export const MilitaryGearPage = () => {
         "@type": "Service",
         "name": "Military Gear & Defense Equipment Manufacturing",
         "serviceType": "Contract Military & Defense Equipment Manufacturing",
-        "image": "https://www.mhaindustry.com/military-vest.png",
+        "image": "https://www.mhaindustry.com/military-vest.webp",
         "provider": {
           "@type": "Organization",
           "name": "MHA Industry",
@@ -41,10 +41,10 @@ export const MilitaryGearPage = () => {
         "@type": "WebPage",
         "name": "Military Gear Manufacturer & Defense Tactical Equipment Supplier USA | MHA Industry",
         "url": "https://www.mhaindustry.com/military-gear",
-        "image": "https://www.mhaindustry.com/military-vest.png",
+        "image": "https://www.mhaindustry.com/military-vest.webp",
         "primaryImageOfPage": {
           "@type": "ImageObject",
-          "url": "https://www.mhaindustry.com/military-vest.png",
+          "url": "https://www.mhaindustry.com/military-vest.webp",
           "caption": "Military Gear & Defense Tactical Equipment Manufacturing"
         }
       },

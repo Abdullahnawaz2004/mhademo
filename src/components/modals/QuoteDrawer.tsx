@@ -80,7 +80,7 @@ export const QuoteDrawer = ({ isPakistan = false }: { isPakistan?: boolean }) =>
                 <div className="mb-8 p-4 bg-steel-dark/50 border border-white/5 flex items-center gap-6 group">
                   <div className="w-24 h-24 bg-forge-black p-2 flex-shrink-0">
                     <img
-                      src={productImage || '/placeholder.png'}
+                      src={productImage || '/placeholder.webp'}
                       alt={productName}
                       className="w-full h-full object-contain"
                     />

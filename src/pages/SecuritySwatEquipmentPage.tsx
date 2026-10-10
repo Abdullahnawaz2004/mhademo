@@ -127,7 +127,7 @@ export const SecuritySwatEquipmentPage = () => {
             <div className="lg:col-span-5 relative">
               <div className="relative rounded-2xl overflow-hidden border border-white/15 bg-steel-dark shadow-2xl group">
                 <img
-                  src="/security-vest.png"
+                  src="/security-vest.webp"
                   alt="Security vest and SWAT gear manufacturer"
                   className="w-full h-auto max-h-[520px] object-cover object-top transform group-hover:scale-105 transition-transform duration-700"
                   loading="eager"

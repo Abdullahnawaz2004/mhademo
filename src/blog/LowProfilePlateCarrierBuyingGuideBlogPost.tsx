@@ -11,14 +11,14 @@ export const LowProfilePlateCarrierBuyingGuideBlogPost = () => {
     description: 'Expert buying guide for selecting a low profile plate carrier. Compare slick carriers, minimalist modular rigs, plate sizing, and covert concealment factors.',
     keywords: 'low profile plate carrier, plate carrier buying guide, minimalist plate carrier, slick plate carrier, tactical armor carrier, covert body armor, tactical gear',
     canonical: 'https://www.mhaindustry.com/blog/low-profile-plate-carrier-buying-guide',
-    ogImage: '/plate-carrier.png',
+    ogImage: '/plate-carrier.webp',
     jsonLd: [
       {
         "@context": "https://schema.org",
         "@type": "Article",
         "headline": "Low Profile Plate Carrier Buying Guide",
         "description": "Tactical operator buying guide breaking down low profile plate carrier selection criteria, sizing benchmarks, cummerbund types, and plate compatibility.",
-        "image": "https://www.mhaindustry.com/plate-carrier.png",
+        "image": "https://www.mhaindustry.com/plate-carrier.webp",
         "author": { "@type": "Organization", "name": "MHA Industry Tactical Team" },
         "publisher": {
           "@type": "Organization",

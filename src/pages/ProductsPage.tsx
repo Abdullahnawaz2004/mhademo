@@ -232,7 +232,7 @@ export const ProductsPage = () => {
           "@type": "Organization",
           "name": "MHA Industry",
           "url": "https://www.mhaindustry.com",
-          "logo": "https://www.mhaindustry.com/logo.png",
+          "logo": "https://www.mhaindustry.com/logo.webp",
           "address": {
             "@type": "PostalAddress",
             "addressLocality": "Sialkot",
