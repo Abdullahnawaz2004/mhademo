@@ -217,7 +217,10 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
       }
     };
 
-    detectLocation();
+    const timer = setTimeout(() => {
+      detectLocation();
+    }, 3000);
+    return () => clearTimeout(timer);
   }, []);
 
   useEffect(() => {

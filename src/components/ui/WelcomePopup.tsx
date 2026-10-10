@@ -6,17 +6,29 @@ export const WelcomePopup: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
 
   useEffect(() => {
-    // Check if the popup has been shown in this session
     const hasShown = sessionStorage.getItem('welcome_popup_shown');
     
     if (!hasShown) {
-      // Add a slight delay before showing the popup for better UX
-      const timer = setTimeout(() => {
+      const showPopup = () => {
         setIsOpen(true);
         sessionStorage.setItem('welcome_popup_shown', 'true');
-      }, 1500);
+        ['scroll', 'mousemove', 'touchstart', 'keydown'].forEach(event => {
+          window.removeEventListener(event, showPopup);
+        });
+      };
       
-      return () => clearTimeout(timer);
+      ['scroll', 'mousemove', 'touchstart', 'keydown'].forEach(event => {
+        window.addEventListener(event, showPopup, { passive: true, once: true });
+      });
+      
+      const timer = setTimeout(showPopup, 5000);
+      
+      return () => {
+        clearTimeout(timer);
+        ['scroll', 'mousemove', 'touchstart', 'keydown'].forEach(event => {
+          window.removeEventListener(event, showPopup);
+        });
+      };
     }
   }, []);
 
@@ -60,8 +72,8 @@ export const WelcomePopup: React.FC = () => {
                 className="w-auto h-auto max-w-[95vw] max-h-[90vh] object-contain"
                 width="677"
                 height="846"
-                loading="eager"
-                fetchPriority="high"
+                loading="lazy"
+                decoding="async"
               />
             </a>
           </motion.div>
