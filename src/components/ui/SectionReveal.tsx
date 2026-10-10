@@ -50,8 +50,8 @@ export const SlideIn = ({
   return (
     <motion.div
       {...sharedProps}
-      whileInView={{ opacity: 1, x: 0, y: 0 }}
-      viewport={{ once: true, margin: "-100px" }}
+      animate={{ opacity: 1, x: 0, y: 0 }}
+      // Removed whileInView and viewport to reduce forced reflows
     >
       {children}
     </motion.div>

@@ -150,18 +150,13 @@
   100% { transform: translateY(100vh); }
 }
 
-@keyframes pulse-glow {
-  0%, 100% { 
-    text-shadow: 0 0 5px rgba(255, 106, 0, 0.4);
-  }
-  50% { 
-    text-shadow: 0 0 15px rgba(255, 106, 0, 0.8);
-  }
+@keyframes glow-opacity {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
 }
 
 .animate-glow {
-  animation: pulse-glow 3s ease-in-out infinite;
-  will-change: text-shadow;
+  animation: glow-opacity 3s ease-in-out infinite;
 }
 
 .scanline {
