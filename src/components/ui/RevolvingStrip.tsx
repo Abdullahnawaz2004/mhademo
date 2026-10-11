@@ -31,14 +31,8 @@ export const RevolvingStrip = ({ items, onSelect, activeIndex, setActiveIndex, t
   }, [items.length, isPaused, setActiveIndex]);
 
   useEffect(() => {
-    // Asynchronously preload all featured product images in background memory cache
-    items.forEach((item: any) => {
-      if (item.img) {
-        const img = new Image();
-        img.src = item.img;
-      }
-    });
-  }, [items]);
+    // Rely on native image loading tags to avoid blocking initial network waterfall
+  }, []);
 
   const handleDragEnd = (event: any, info: any) => {
     const threshold = 50;
@@ -104,8 +98,8 @@ export const RevolvingStrip = ({ items, onSelect, activeIndex, setActiveIndex, t
                   <motion.img
                     src={item.img}
                     alt={item.name}
-                    loading={isActive || isNear ? "eager" : "lazy"}
-                    fetchPriority={isActive ? "high" : "auto"}
+                    loading="lazy"
+                    fetchPriority="auto"
                     decoding="async"
                     animate={{
                       scale: isActive ? (item.baseScale || 1) * 1.05 : (item.baseScale || 1),

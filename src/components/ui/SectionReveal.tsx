@@ -7,9 +7,9 @@ const PREMIUM_EASE = [0.16, 1, 0.3, 1] as const;
 export const SectionReveal = memo(({ children }: { children: React.ReactNode }) => {
   return (
     <motion.div
-      initial={{ opacity: 0, y: 30, scale: 0.98 }}
-      animate={{ opacity: 1, y: 0, scale: 1 }}
-      transition={{ duration: 0.8, ease: PREMIUM_EASE }}
+      initial={{ opacity: 0, y: 20 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.6, ease: PREMIUM_EASE }}
       className="transform-gpu"
     >
       {children}

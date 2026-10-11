@@ -66,12 +66,21 @@ export const Hero = ({ isPakistan = false }: { isPakistan?: boolean }) => {
   }, [heroSlides.length]);
 
   useEffect(() => {
-    // Preload hero images in the background
-    heroSlides.forEach((slide) => {
+    // Defer preloading secondary hero images until browser idle / window load
+    const preload = () => {
+      // Preload next slide only
+      const nextIdx = (currentSlide + 1) % heroSlides.length;
       const img = new Image();
-      img.src = slide.img;
-    });
-  }, []);
+      img.src = heroSlides[nextIdx].img;
+    };
+    if (typeof window !== 'undefined') {
+      if ('requestIdleCallback' in window) {
+        (window as any).requestIdleCallback(preload);
+      } else {
+        setTimeout(preload, 1000);
+      }
+    }
+  }, [currentSlide, heroSlides]);
 
   // Directional slide offsets (px) — positive = from right, negative = from left
   const SLIDE_PX = 100;
@@ -119,8 +128,8 @@ export const Hero = ({ isPakistan = false }: { isPakistan?: boolean }) => {
       </div>
 
       <div className="relative z-20 text-left px-6 sm:px-16 max-w-7xl mx-auto w-full overflow-hidden">
-        {/* Tactical Grid */}
-        <div className="absolute inset-[-100px] bg-[radial-gradient(#ffffff08_1px,transparent_1px)] [background-size:20px_20px] [mask-image:radial-gradient(ellipse_50%_50%_at_20%_50%,#000_70%,transparent_100%)] pointer-events-none" />
+        {/* Tactical Grid - Confined to inset-0 to prevent layout shift */}
+        <div className="absolute inset-0 bg-[radial-gradient(#ffffff08_1px,transparent_1px)] [background-size:20px_20px] [mask-image:radial-gradient(ellipse_50%_50%_at_20%_50%,#000_70%,transparent_100%)] pointer-events-none" />
 
         <div className="mb-8 sm:mb-12 min-h-[260px] sm:min-h-[340px] md:min-h-[320px] flex flex-col justify-end">
 

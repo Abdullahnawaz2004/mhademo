@@ -22,11 +22,7 @@ export const ExhibitionShowcase = () => {
   }, []);
 
   useEffect(() => {
-    // Preload exhibition images in background memory cache
-    images.forEach((src) => {
-      const img = new Image();
-      img.src = src;
-    });
+    // Only lazy load when rendered
   }, []);
 
   return (
