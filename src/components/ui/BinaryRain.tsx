@@ -27,19 +27,11 @@ const BinaryStream = memo(({ left, delay, duration, chars }: { left: number; del
 ));
 
 export const BinaryRain = memo(() => (
-  <>
-    <style>{`
-      @keyframes binaryDrop {
-        0%   { transform: translateY(-120%); }
-        100% { transform: translateY(110vh); }
-      }
-    `}</style>
-    <div className="absolute inset-0 overflow-hidden pointer-events-none z-10">
-      {COLUMNS.map((col) => (
-        <BinaryStream key={col.id} left={col.left} delay={col.delay} duration={col.duration} chars={col.chars} />
-      ))}
-    </div>
-  </>
+  <div className="absolute inset-0 overflow-hidden pointer-events-none z-10">
+    {COLUMNS.map((col) => (
+      <BinaryStream key={col.id} left={col.left} delay={col.delay} duration={col.duration} chars={col.chars} />
+    ))}
+  </div>
 ));
 
 // Re-export as BinaryStream for backward compat

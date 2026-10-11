@@ -34,16 +34,6 @@ export const TrustTicker = memo(() => {
           </div>
         ))}
       </div>
-      <style>{`
-        @keyframes marquee-fast {
-          0% { transform: translateX(0); }
-          100% { transform: translateX(-50%); }
-        }
-        .animate-marquee-fast {
-          animation: marquee-fast 40s linear infinite;
-          will-change: transform;
-        }
-      `}</style>
     </div>
   );
 });

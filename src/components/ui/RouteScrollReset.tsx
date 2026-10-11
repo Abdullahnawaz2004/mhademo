@@ -13,7 +13,11 @@ import { handleGlobalNavClick } from '../../utils/navigation';
 export const RouteScrollReset = () => {
   const { pathname } = useLocation();
   useEffect(() => {
-    window.scrollTo(0, 0);
+    if (typeof window !== 'undefined' && window.scrollY > 0) {
+      requestAnimationFrame(() => {
+        window.scrollTo(0, 0);
+      });
+    }
   }, [pathname]);
   return null;
 };

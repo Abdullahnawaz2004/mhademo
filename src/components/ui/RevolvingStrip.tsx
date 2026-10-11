@@ -84,7 +84,7 @@ export const RevolvingStrip = ({ items, onSelect, activeIndex, setActiveIndex, t
               animate={{
                 scale: isActive ? 1.02 : 0.9,
                 opacity: isActive ? 1 : 0.4,
-                y: isActive ? (window.innerWidth < 640 ? -5 : -10) : 0,
+                y: isActive ? (cardWidth < 340 ? -5 : -10) : 0,
               }}
               transition={{
                 type: "spring",

@@ -88,13 +88,13 @@ export const ImageMarquee = memo(() => {
 
       <div className="absolute bottom-10 right-10 z-20 pointer-events-none text-right">
         <div className="font-mono text-[8px] text-white/20 uppercase tracking-[0.5em] mb-2">Internal Diagnostics</div>
-        <div className="flex gap-1 justify-end">
+        <div className="flex gap-1 justify-end items-end h-3">
           {[1, 2, 3, 4].map(i => (
             <motion.div
               key={i}
-              animate={{ height: [4, 12, 4] }}
+              animate={{ scaleY: [0.33, 1, 0.33] }}
               transition={{ duration: 1.5, repeat: Infinity, delay: i * 0.2 }}
-              className="w-[1px] bg-amber-fire/40"
+              className="w-[1px] h-3 origin-bottom bg-amber-fire/40 transform-gpu"
             />
           ))}
         </div>

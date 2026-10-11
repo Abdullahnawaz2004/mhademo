@@ -14,7 +14,6 @@ import { Hero, StatsForge, WhyChooseUs, ServiceCards, ProductTable, MaterialsTec
 
 
 export const Home = ({ isPakistan = false }: { isPakistan?: boolean }) => {
-  useEffect(() => { window.scrollTo(0, 0); }, []);
   useSEO({
     title: 'Tactical Gear Manufacturer USA | MHA Industry',
     description: 'MHA Industry is a tactical gear manufacturer and OEM supplier serving military, law enforcement, security and tactical markets with custom bags, equipment and private-label manufacturing.',

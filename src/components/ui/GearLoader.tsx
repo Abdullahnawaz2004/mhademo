@@ -16,6 +16,7 @@ export const GearLoader = ({ setIsLoading }: { setIsLoading: (loading: boolean) 
   setIsLoadingRef.current = setIsLoading;
 
   useEffect(() => {
+    const originalOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
 
     // Phase 1: Keep gates closed briefly, then start opening fast
@@ -27,13 +28,13 @@ export const GearLoader = ({ setIsLoading }: { setIsLoading: (loading: boolean) 
     const t2 = setTimeout(() => {
       setPhase('done');
       setIsLoadingRef.current(false);
-      document.body.style.overflow = "auto";
+      document.body.style.overflow = originalOverflow || "";
     }, 1400);
 
     return () => {
       clearTimeout(t1);
       clearTimeout(t2);
-      document.body.style.overflow = "auto";
+      document.body.style.overflow = originalOverflow || "";
     };
   }, []);
 

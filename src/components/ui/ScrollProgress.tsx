@@ -11,12 +11,41 @@ import { useSEO } from '../../hooks/useSEO';
 import { handleGlobalNavClick } from '../../utils/navigation';
 
 export const ScrollProgress = memo(() => {
-  const { scrollYProgress } = useScroll();
+  const scaleX = useMotionValue(0);
+
+  useEffect(() => {
+    let ticking = false;
+    const updateProgress = () => {
+      const scrollY = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      if (docHeight > 0) {
+        scaleX.set(Math.min(1, Math.max(0, scrollY / docHeight)));
+      }
+      ticking = false;
+    };
+
+    const onScroll = () => {
+      if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(updateProgress);
+      }
+    };
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
+    updateProgress();
+
+    return () => {
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+    };
+  }, [scaleX]);
+
   return (
-    <div className="fixed top-0 left-0 w-full h-[3px] z-[10002] bg-white/5">
+    <div className="fixed top-0 left-0 w-full h-[3px] z-[10002] bg-white/5 pointer-events-none">
       <motion.div
         className="h-full bg-amber-fire shadow-[0_0_8px_rgba(255,106,0,0.6)] origin-left"
-        style={{ scaleX: scrollYProgress }}
+        style={{ scaleX }}
       />
     </div>
   );

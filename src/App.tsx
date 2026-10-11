@@ -244,7 +244,7 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
       <BackToTop />
       <Navbar isPakistan={isPakistan} />
       <QuoteDrawer isPakistan={isPakistan} />
-      <div className="overflow-x-hidden transform-gpu will-change-transform">
+      <div className="overflow-x-hidden">
         <main>
           <Suspense fallback={null}>
             <Routes>

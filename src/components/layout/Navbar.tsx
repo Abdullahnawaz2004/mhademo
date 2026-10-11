@@ -18,22 +18,37 @@ export const Navbar = ({ isPakistan = false }: { isPakistan?: boolean }) => {
   const [isVisible, setIsVisible] = useState(true);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const location = useLocation();
-  const { scrollY } = useScroll();
   const lastY = useRef(0);
 
-  useMotionValueEvent(scrollY, "change", (latest) => {
-    // Show if scrolling up or at the very top
-    if (latest < lastY.current || latest <= 20) {
-      setIsVisible(true);
-    }
-    // Hide if scrolling down more than 10px
-    else if (latest > lastY.current + 10) {
-      setIsVisible(false);
-    }
+  useEffect(() => {
+    let ticking = false;
+    const handleScroll = () => {
+      if (!ticking) {
+        requestAnimationFrame(() => {
+          const latest = window.scrollY;
 
-    lastY.current = latest;
-    setIsScrolled(latest > 50);
-  });
+          // Show if scrolling up or at the very top
+          if (latest < lastY.current || latest <= 20) {
+            setIsVisible((prev) => (!prev ? true : prev));
+          }
+          // Hide if scrolling down more than 10px
+          else if (latest > lastY.current + 10) {
+            setIsVisible((prev) => (prev ? false : prev));
+          }
+
+          lastY.current = latest;
+          const scrolled = latest > 50;
+          setIsScrolled((prev) => (prev !== scrolled ? scrolled : prev));
+          ticking = false;
+        });
+        ticking = true;
+      }
+    };
+
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    handleScroll();
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
 
   // Close menu on route change
   useEffect(() => {
@@ -68,15 +83,14 @@ export const Navbar = ({ isPakistan = false }: { isPakistan?: boolean }) => {
       transition={{ duration: 0.5, ease: PREMIUM_EASE }}
       className={`fixed top-0 left-0 w-full z-[1000] transition-colors duration-500 ${isScrolled ? 'bg-forge-black border-b border-amber-fire/20' : 'bg-transparent'}`}
     >
-      {/* Ticker - Only shows at the very top */}
-      <motion.div
-        initial={false}
-        animate={{ height: isScrolled ? 0 : 48, opacity: isScrolled ? 0 : 1 }}
-        transition={{ duration: 0.4, ease: "easeInOut" }}
-        className="overflow-hidden bg-amber-fire"
+      {/* Ticker - Only shows at the very top (pure CSS transition to prevent forced reflow) */}
+      <div
+        className={`overflow-hidden bg-amber-fire transition-all duration-400 ease-in-out ${
+          isScrolled ? 'max-h-0 opacity-0 pointer-events-none' : 'max-h-12 opacity-100'
+        }`}
       >
         <TrustTicker />
-      </motion.div>
+      </div>
 
       <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
         <a href="https://www.mhaindustry.com/" className="flex items-center gap-4 group">
