@@ -28,15 +28,38 @@ export const ImageMarquee = memo(() => {
     return () => clearInterval(timer);
   }, [images.length]);
 
-  // Throttle mousemove to one update per animation frame for buttery smoothness
-  const handleMouseMove = useCallback((e: React.MouseEvent) => {
-    if (!containerRef.current) return;
-    if (rafRef.current) return; // already scheduled
-    rafRef.current = requestAnimationFrame(() => {
-      if (!containerRef.current) { rafRef.current = null; return; }
+  const rectRef = useRef<{ left: number; top: number; width: number; height: number } | null>(null);
+
+  const handleMouseEnter = useCallback(() => {
+    if (containerRef.current) {
       const rect = containerRef.current.getBoundingClientRect();
-      const x = (e.clientX - rect.left) / rect.width;
-      const y = (e.clientY - rect.top) / rect.height;
+      rectRef.current = {
+        left: rect.left,
+        top: rect.top,
+        width: rect.width || 1,
+        height: rect.height || 1,
+      };
+    }
+  }, []);
+
+  // Throttle mousemove using cached bounding rect to prevent forced reflows
+  const handleMouseMove = useCallback((e: React.MouseEvent) => {
+    if (!rectRef.current) {
+      if (containerRef.current) {
+        const rect = containerRef.current.getBoundingClientRect();
+        rectRef.current = { left: rect.left, top: rect.top, width: rect.width || 1, height: rect.height || 1 };
+      } else {
+        return;
+      }
+    }
+    if (rafRef.current) return;
+    const clientX = e.clientX;
+    const clientY = e.clientY;
+    rafRef.current = requestAnimationFrame(() => {
+      const rect = rectRef.current;
+      if (!rect) { rafRef.current = null; return; }
+      const x = (clientX - rect.left) / rect.width;
+      const y = (clientY - rect.top) / rect.height;
       mouseX.set((x - 0.5) * 40);
       mouseY.set((y - 0.5) * 40);
       setCoords({ x: Math.floor(x * 1000), y: Math.floor(y * 1000) });
@@ -47,6 +70,7 @@ export const ImageMarquee = memo(() => {
   return (
     <div
       ref={containerRef}
+      onMouseEnter={handleMouseEnter}
       onMouseMove={handleMouseMove}
       className="bg-forge-black py-20 relative z-20 overflow-hidden border-y border-white/5 h-[600px] md:h-[850px] flex items-center justify-center cursor-crosshair group/gallery"
     >

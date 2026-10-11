@@ -15,3 +15,4 @@ export { Counter } from './Counter';
 export { RevolvingStrip } from './RevolvingStrip';
 export { CookieConsent } from './CookieConsent';
 export { WelcomePopup } from './WelcomePopup';
+export { LazySection } from './LazySection';

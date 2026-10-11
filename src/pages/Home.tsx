@@ -10,6 +10,7 @@ import {
 import { useSEO } from '../hooks/useSEO';
 import { handleGlobalNavClick } from '../utils/navigation';
 import { ImportantNotice } from '../components/modals';
+import { LazySection } from '../components/ui';
 import { Hero, StatsForge, WhyChooseUs, ServiceCards, ProductTable, MaterialsTech, Exhibitions, ExhibitionShowcase, StrategicCapabilities, CoreTechnologies, ViewCatalogue, ContactSection as Contact } from '../components/home';
 
 
@@ -26,17 +27,51 @@ export const Home = ({ isPakistan = false }: { isPakistan?: boolean }) => {
     <>
       <Hero isPakistan={isPakistan} />
       <StatsForge />
-      <WhyChooseUs />
-      <ServiceCards isPakistan={isPakistan} />
-      {!isPakistan && <ProductTable />}
-      {!isPakistan && <ViewCatalogue />}
-      <StrategicCapabilities />
-      <CoreTechnologies />
-      <MaterialsTech />
-      <Exhibitions />
-      <ExhibitionShowcase />
 
-      <Contact isPakistan={isPakistan} />
+      <LazySection minHeight="500px" id="why-choose-us">
+        <WhyChooseUs />
+      </LazySection>
+
+      <LazySection minHeight="600px" id="services">
+        <ServiceCards isPakistan={isPakistan} />
+      </LazySection>
+
+      {!isPakistan && (
+        <LazySection minHeight="700px" id="products">
+          <ProductTable />
+        </LazySection>
+      )}
+
+      {!isPakistan && (
+        <LazySection minHeight="400px" id="catalogue">
+          <ViewCatalogue />
+        </LazySection>
+      )}
+
+      <LazySection minHeight="600px" id="capabilities-specialized">
+        <StrategicCapabilities />
+      </LazySection>
+
+      <LazySection minHeight="500px" id="core-technologies">
+        <CoreTechnologies />
+      </LazySection>
+
+      <LazySection minHeight="400px" id="materials-technologies">
+        <MaterialsTech />
+      </LazySection>
+
+      <LazySection minHeight="400px" id="exhibitions">
+        <Exhibitions />
+      </LazySection>
+
+      <LazySection minHeight="500px" id="exhibition-showcase">
+        <ExhibitionShowcase />
+      </LazySection>
+
+      <LazySection minHeight="600px" id="contact">
+        <Contact isPakistan={isPakistan} />
+      </LazySection>
+
       <ImportantNotice />
     </>
   );

@@ -77,11 +77,10 @@ export const Navbar = ({ isPakistan = false }: { isPakistan?: boolean }) => {
 
 
   return (
-    <motion.nav
-      initial={{ y: 0 }}
-      animate={{ y: isVisible ? 0 : -100 }}
-      transition={{ duration: 0.5, ease: PREMIUM_EASE }}
-      className={`fixed top-0 left-0 w-full z-[1000] transition-colors duration-500 ${isScrolled ? 'bg-forge-black border-b border-amber-fire/20' : 'bg-transparent'}`}
+    <nav
+      className={`fixed top-0 left-0 w-full z-[1000] transform-gpu transition-all duration-500 ${
+        isVisible ? 'translate-y-0' : '-translate-y-full'
+      } ${isScrolled ? 'bg-forge-black border-b border-amber-fire/20' : 'bg-transparent'}`}
     >
       {/* Ticker - Only shows at the very top (pure CSS transition to prevent forced reflow) */}
       <div
@@ -128,14 +127,11 @@ export const Navbar = ({ isPakistan = false }: { isPakistan?: boolean }) => {
                     }`}
                 >
                   {item.name}
-                  <motion.div
-                    className="absolute bottom-0 left-0 h-[1.5px] bg-amber-fire"
-                    initial={false}
-                    animate={{
-                      width: isActive ? '100%' : '0%',
-                      opacity: isActive ? 1 : 0
-                    }}
-                    transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
+                  {/* Underline Indicator - Pure CSS Transform for zero layout reflow */}
+                  <div
+                    className={`absolute bottom-0 left-0 w-full h-[1.5px] bg-amber-fire origin-left transition-all duration-500 ${
+                      isActive ? 'scale-x-100 opacity-100' : 'scale-x-0 opacity-0'
+                    }`}
                   />
                   {!isActive && (
                     <div className="absolute bottom-0 left-0 h-[1.5px] w-0 bg-white/20 group-hover:w-full transition-all duration-500" />
@@ -155,15 +151,11 @@ export const Navbar = ({ isPakistan = false }: { isPakistan?: boolean }) => {
                   }`}
               >
                 {item.name}
-                {/* Underline Indicator */}
-                <motion.div
-                  className="absolute bottom-0 left-0 h-[1.5px] bg-amber-fire"
-                  initial={false}
-                  animate={{
-                    width: isActive ? '100%' : '0%',
-                    opacity: isActive ? 1 : 0
-                  }}
-                  transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
+                {/* Underline Indicator - Pure CSS Transform for zero layout reflow */}
+                <div
+                  className={`absolute bottom-0 left-0 w-full h-[1.5px] bg-amber-fire origin-left transition-all duration-500 ${
+                    isActive ? 'scale-x-100 opacity-100' : 'scale-x-0 opacity-0'
+                  }`}
                 />
                 {/* Subtle Hover Underline */}
                 {!isActive && (
@@ -246,7 +238,7 @@ export const Navbar = ({ isPakistan = false }: { isPakistan?: boolean }) => {
           </motion.div>
         )}
       </AnimatePresence>
-    </motion.nav>
+    </nav>
   );
 };
 

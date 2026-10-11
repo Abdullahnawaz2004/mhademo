@@ -142,8 +142,8 @@ export const RevolvingStrip = ({ items, onSelect, activeIndex, setActiveIndex, t
 
                   <div className="flex items-center justify-between pt-3 border-t border-white/5">
                     <div className="flex flex-col">
-                      <span className="font-mono text-[8px] text-amber-fire/40 uppercase tracking-widest">Specifications</span>
-                      <span className="font-mono text-[9px] text-steel-gray uppercase">{item.material || 'Tactical Grade'}</span>
+                      <span className="font-mono text-[8px] text-amber-fire font-semibold uppercase tracking-widest">Specifications</span>
+                      <span className="font-mono text-[9px] text-slate-300 uppercase">{item.material || 'Tactical Grade'}</span>
                     </div>
                     {onSelect ? (
                       <button
@@ -153,6 +153,7 @@ export const RevolvingStrip = ({ items, onSelect, activeIndex, setActiveIndex, t
                           onSelect(item);
                           setActiveIndex(i);
                         }}
+                        aria-label={`Enquire about ${item.name}`}
                         className={`group/btn flex items-center gap-2 font-mono text-[8px] sm:text-[9px] uppercase tracking-widest px-4 py-2 border transition-all duration-300 ${isActive
                           ? 'bg-amber-fire text-forge-black border-amber-fire font-bold hover:shadow-[0_0_15px_rgba(255,106,0,0.2)]'
                           : 'border-white/10 text-steel-gray hover:text-white-pure hover:border-amber-fire/50'
@@ -164,6 +165,7 @@ export const RevolvingStrip = ({ items, onSelect, activeIndex, setActiveIndex, t
                     ) : (
                       <Link
                         to={item.id ? `/product/${item.id}` : `/products`}
+                        aria-label={`View details for ${item.name}`}
                         className={`group/btn flex items-center gap-2 font-mono text-[8px] sm:text-[9px] uppercase tracking-widest px-4 py-2 border transition-all duration-300 ${isActive
                           ? 'bg-amber-fire text-forge-black border-amber-fire font-bold hover:shadow-[0_0_15px_rgba(255,106,0,0.2)]'
                           : 'border-white/10 text-steel-gray hover:text-white-pure hover:border-amber-fire/50'
@@ -183,15 +185,22 @@ export const RevolvingStrip = ({ items, onSelect, activeIndex, setActiveIndex, t
         })}
       </motion.div>
 
-      <div className="flex items-center justify-center gap-1.5 sm:gap-2 flex-wrap max-w-xl mx-auto mt-12 px-4 select-none">
+      <div className="flex items-center justify-center gap-1 sm:gap-1.5 flex-wrap max-w-xl mx-auto mt-12 px-4 select-none">
         {items.map((_: any, i: number) => (
           <button
             key={i}
             onClick={() => setActiveIndex(i)}
             aria-label={`Go to slide ${i + 1}: ${items[i]?.name || 'Featured Item'}`}
-            className={`transition-all duration-300 rounded-full ${i === activeIndex ? 'w-8 h-1.5 bg-amber-fire shadow-[0_0_10px_rgba(255,106,0,0.5)]' : 'w-1.5 h-1.5 bg-steel-gray/30 hover:bg-steel-gray/60'
+            className="p-2 sm:p-2.5 flex items-center justify-center min-w-[28px] min-h-[28px] focus:outline-none cursor-pointer"
+          >
+            <span
+              className={`block transition-all duration-300 rounded-full ${
+                i === activeIndex
+                  ? 'w-8 h-1.5 bg-amber-fire shadow-[0_0_10px_rgba(255,106,0,0.5)]'
+                  : 'w-1.5 h-1.5 bg-steel-gray/40 hover:bg-steel-gray/80'
               }`}
-          />
+            />
+          </button>
         ))}
       </div>
     </div>

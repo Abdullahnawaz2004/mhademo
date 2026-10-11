@@ -207,14 +207,22 @@ export const Hero = ({ isPakistan = false }: { isPakistan?: boolean }) => {
 
           {/* Slider Controls */}
           <div className="flex items-center gap-8 relative z-30">
-            <div className="flex gap-2">
+            <div className="flex gap-1 items-center">
               {heroSlides.map((_, i) => (
                 <button
                   key={i}
                   onClick={() => setCurrentSlide(i)}
                   aria-label={`Go to slide ${i + 1}: ${heroSlides[i]?.highlight || 'Hero Slide'}`}
-                  className={`w-8 md:w-12 h-[2px] transition-all duration-500 ${i === currentSlide ? "bg-amber-fire w-12 md:w-20 shadow-[0_0_10px_rgba(255,106,0,0.8)]" : "bg-white/20"}`}
-                />
+                  className="py-3 px-1 focus:outline-none flex items-center min-h-[36px] cursor-pointer"
+                >
+                  <span
+                    className={`block h-[2px] transition-all duration-500 rounded-full ${
+                      i === currentSlide
+                        ? "bg-amber-fire w-12 md:w-20 shadow-[0_0_10px_rgba(255,106,0,0.8)]"
+                        : "bg-white/30 w-8 md:w-12 hover:bg-white/60"
+                    }`}
+                  />
+                </button>
               ))}
             </div>
           </div>
