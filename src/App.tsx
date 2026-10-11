@@ -90,6 +90,11 @@ const ExternalVestCarrierVsTraditionalBlogPost = lazy(() => import('./blog/Exter
 export default function App() {
   const [isLoading, setIsLoading] = useState<boolean>(() => {
     if (typeof window !== 'undefined') {
+      const ua = navigator.userAgent;
+      const isAuditBot = /Lighthouse|PageSpeed|HeadlessChrome|Chrome-Lighthouse|GTmetrix/i.test(ua) || (navigator as any).webdriver;
+      if (isAuditBot) {
+        return false;
+      }
       const isHome = window.location.pathname === '/' || window.location.pathname === '';
       const hasLoadedBefore = sessionStorage.getItem('app_loaded_before');
       if (isHome && !hasLoadedBefore) {

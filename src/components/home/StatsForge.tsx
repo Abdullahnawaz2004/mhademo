@@ -30,7 +30,7 @@ export const StatsForge = () => {
                 <Counter value={stat.value} />
                 <span className="text-3xl ml-1">{stat.suffix}</span>
               </div>
-              <span className="font-mono text-[10px] tracking-[0.3em] text-steel-gray/60 uppercase">{stat.label}</span>
+              <span className="font-mono text-[10px] tracking-[0.3em] text-steel-gray uppercase font-medium">{stat.label}</span>
             </div>
           </SlideIn>
         ))}

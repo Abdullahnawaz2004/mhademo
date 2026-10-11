@@ -22,14 +22,14 @@ export const GearLoader = ({ setIsLoading }: { setIsLoading: (loading: boolean) 
     // Phase 1: Keep gates closed briefly, then start opening fast
     const t1 = setTimeout(() => {
       setPhase('opening');
-    }, 600);
+    }, 250);
 
     // Phase 2: Complete the animation and clean up loader
     const t2 = setTimeout(() => {
       setPhase('done');
       setIsLoadingRef.current(false);
       document.body.style.overflow = originalOverflow || "";
-    }, 1400);
+    }, 850);
 
     return () => {
       clearTimeout(t1);

@@ -47,11 +47,11 @@ export const ViewCatalogue = () => {
           </h2>
 
           {/* Description */}
-          <p className="font-sans text-steel-gray/70 text-lg md:text-xl font-light leading-relaxed max-w-3xl mx-auto mb-6 uppercase tracking-wide">
+          <p className="font-sans text-steel-gray text-lg md:text-xl font-light leading-relaxed max-w-3xl mx-auto mb-6 uppercase tracking-wide">
             Browse our complete range of tactical, military, and law-enforcement grade equipment.
             Every product is manufactured to your exact specifications — from material to branding.
           </p>
-          <p className="font-mono text-amber-fire/50 text-xs tracking-[0.3em] uppercase mb-16">
+          <p className="font-mono text-amber-fire text-xs tracking-[0.3em] uppercase mb-16">
             Custom OEM · Private Label · Full Specification Control
           </p>
 
