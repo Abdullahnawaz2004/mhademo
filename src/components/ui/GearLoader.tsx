@@ -171,26 +171,22 @@ export const GearLoader = ({ setIsLoading }: { setIsLoading: (loading: boolean) 
           {/* SVG Vector Rings for ultra crisp rendering without pixelation */}
           <svg className="absolute inset-0 w-full h-full" viewBox="0 0 360 360" fill="none">
             {/* Outer rotating dashed vector ring */}
-            <motion.circle
+            <circle
               cx="180" cy="180" r="175"
               stroke="#ff6a00"
               strokeWidth="1.5"
               strokeDasharray="6 10"
               strokeOpacity="0.4"
-              animate={{ rotate: 360 }}
-              style={{ transformOrigin: "180px 180px" }}
-              transition={{ duration: 14, repeat: Infinity, ease: "linear" }}
+              className="animate-spin-cw"
             />
             {/* Inner counter-rotating dashed vector ring */}
-            <motion.circle
+            <circle
               cx="180" cy="180" r="150"
               stroke="#ffffff"
               strokeWidth="1"
               strokeDasharray="3 12"
               strokeOpacity="0.25"
-              animate={{ rotate: -360 }}
-              style={{ transformOrigin: "180px 180px" }}
-              transition={{ duration: 22, repeat: Infinity, ease: "linear" }}
+              className="animate-spin-ccw"
             />
             {/* Middle double-accent ring */}
             <circle cx="180" cy="180" r="125" stroke="#ff6a00" strokeWidth="1" strokeOpacity="0.2" />
