@@ -13,8 +13,8 @@ import { handleGlobalNavClick } from '../../utils/navigation';
 export const Counter = memo(({ value, duration = 2 }: { value: string, duration?: number }) => {
   const [count, setCount] = useState(0);
   const ref = useRef(null);
-  // once:true — no re-animation on scroll back, avoids repeated animate() calls
-  const isInView = useInView(ref, { once: true });
+  // once:true — only trigger count animation when scrolled into view (avoids initial paint thrashing)
+  const isInView = useInView(ref, { once: true, margin: '-20px' });
   const isRange = useMemo(() => value.includes('-'), [value]);
   const numericValue = useMemo(() => {
     if (isRange) return 0;
@@ -26,9 +26,16 @@ export const Counter = memo(({ value, duration = 2 }: { value: string, duration?
 
   useEffect(() => {
     if (isInView && !isRange) {
+      let lastVal = 0;
       const controls = animate(0, numericValue, {
         duration: duration,
-        onUpdate: (latest) => setCount(Math.floor(latest)),
+        onUpdate: (latest) => {
+          const val = Math.floor(latest);
+          if (val !== lastVal) {
+            lastVal = val;
+            setCount(val);
+          }
+        },
       });
       return () => controls.stop();
     }

@@ -112,6 +112,8 @@ export const Hero = ({ isPakistan = false }: { isPakistan?: boolean }) => {
           >
             <img
               src={heroSlides[currentSlide].img}
+              srcSet={currentSlide === 0 ? "/oem-private-label-mobile.webp 800w, /oem-private-label.webp 1600w" : undefined}
+              sizes="100vw"
               className="w-full h-full object-cover sm:object-center max-sm:object-right"
               alt={`${heroSlides[currentSlide].heading} - MHA Industry Tactical Gear Manufacturer`}
               width={1920}

@@ -24,17 +24,11 @@ export const LazySection = memo(({
       return;
     }
 
-    // Safety fallback: mount all after 2.5s idle window so crawler/slow network sees content
-    const fallbackTimer = setTimeout(() => {
-      setIsVisible(true);
-    }, 2500);
-
     const observer = new IntersectionObserver(
       (entries) => {
         const [entry] = entries;
         if (entry.isIntersecting) {
           setIsVisible(true);
-          clearTimeout(fallbackTimer);
           observer.disconnect();
         }
       },
@@ -46,7 +40,6 @@ export const LazySection = memo(({
     }
 
     return () => {
-      clearTimeout(fallbackTimer);
       observer.disconnect();
     };
   }, [rootMargin]);

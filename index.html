@@ -33,8 +33,8 @@
       window.addEventListener(event, initGTM, { passive: true, once: true });
     });
     
-    // Fallback if no interaction occurs after 5 seconds
-    setTimeout(initGTM, 5000);
+    // Fallback if no interaction occurs after 10 seconds
+    setTimeout(initGTM, 10000);
   </script>
 
   <!-- ─── Performance Preloads & Preconnects ─────────────────────── -->
@@ -46,7 +46,8 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400&family=DM+Mono:wght@300;400;500&display=swap" />
   </noscript>
   <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
-  <link rel="preload" as="image" href="/oem-private-label.webp" type="image/webp" fetchpriority="high" />
+  <link rel="preload" as="image" href="/oem-private-label-mobile.webp" type="image/webp" media="(max-width: 768px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="/oem-private-label.webp" type="image/webp" media="(min-width: 769px)" fetchpriority="high" />
 
   <style>
     html, body {
