@@ -13,8 +13,8 @@ export const TacticalPouchManufacturerPage = () => {
   }, []);
 
   useSEO({
-    title: 'Tactical Pouch Manufacturer | MOLLE & Utility Pouches | MHA Industry',
-    description: 'Top tactical pouch manufacturer. We design and produce custom MOLLE pouches, magazine pouches, and utility pouches for tactical and law enforcement use.',
+    title: 'Tactical Pouch Manufacturer | Custom MOLLE Factory | MHA',
+    description: 'Custom tactical pouch manufacturer and OEM MOLLE pouch supplier. We manufacture magazine pouches, radio carriers, and utility pouches for brands.',
     keywords: 'tactical pouch manufacturer, MOLLE pouch manufacturer, magazine pouch manufacturer, utility pouch manufacturer',
     canonical: 'https://www.mhaindustry.com/tactical-pouch-manufacturer',
     ogImage: '/backpack.webp',
@@ -263,88 +263,142 @@ export const TacticalPouchManufacturerPage = () => {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {/* Tactical MOLLE pouch */}
-            <div className="p-6 rounded-xl border border-white/10 bg-steel-dark/30 hover:border-amber-fire/40 transition-all space-y-4">
-              <div className="flex items-center justify-between">
-                <div className="w-10 h-10 rounded-lg bg-amber-fire/10 border border-amber-fire/30 flex items-center justify-center text-amber-fire">
-                  <Backpack className="w-5 h-5" />
-                </div>
-                <span className="text-[10px] font-mono uppercase px-2.5 py-1 rounded bg-white/5 border border-white/10 text-amber-fire">
-                  Rapid Transition
-                </span>
-              </div>
-              <h3 className="text-xl font-bold text-white-pure font-mono">Tactical MOLLE pouch</h3>
-              <p className="text-sm text-steel-gray font-light leading-relaxed">
-                The <strong>tactical MOLLE pouch</strong> is designed with a single diagonal cross-torso shoulder strap that allows the user to rotate the pack from the back to the chest in seconds without taking the bag off. This rapid-draw motion enables seamless access to side-entry compartments, concealed carry utility pockets, and immediate trauma supplies. Ideal for patrol officers, urban commuters, and active outdoor shooters who need agile portability without the bulk of a dual-strap backpack.
-              </p>
-              <ul className="text-xs text-steel-gray space-y-1.5 font-mono pt-2 border-t border-white/10">
-                <li>• Rapid swing-around torso deployment</li>
-                <li>• Ambidextrous shoulder strap options</li>
-                <li>• Integrated CCW and organizer pockets</li>
-              </ul>
-            </div>
-
-            {/* Tactical magazine pouch */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {/* Magazine & Ammo Pouches */}
             <div className="p-6 rounded-xl border border-white/10 bg-steel-dark/30 hover:border-amber-fire/40 transition-all space-y-4">
               <div className="flex items-center justify-between">
                 <div className="w-10 h-10 rounded-lg bg-amber-fire/10 border border-amber-fire/30 flex items-center justify-center text-amber-fire">
                   <Target className="w-5 h-5" />
                 </div>
                 <span className="text-[10px] font-mono uppercase px-2.5 py-1 rounded bg-white/5 border border-white/10 text-amber-fire">
-                  Hands-Free Access
+                  Rifle &amp; Pistol
                 </span>
               </div>
-              <h3 className="text-xl font-bold text-white-pure font-mono">Tactical magazine pouch</h3>
+              <h3 className="text-xl font-bold text-white-pure font-mono">Magazine &amp; Ammo Pouches</h3>
               <p className="text-sm text-steel-gray font-light leading-relaxed">
-                A <strong>tactical magazine pouch</strong> (often referred to as a chest rig or chest utility pack) secures across the sternum with a multi-point harness system. By placing essential items directly in front of the operator, it maintains complete accessibility while driving, running, or wearing a heavy expedition backpack. The tactical magazine pouch keeps high-priority navigation gear, radios, range finders, and self-defense tools in view and within reach at all times.
+                As a premier <strong>tactical magazine pouch manufacturer</strong> and <strong>MOLLE magazine pouch manufacturer</strong>, we engineer mil-spec ammunition carriers for law enforcement and defense teams. Our factory produces <strong>rifle magazine pouch manufacturer</strong> setups, <strong>pistol magazine pouch manufacturer</strong> options, and heavy-duty <strong>tactical ammo pouch manufacturer</strong> designs.
               </p>
               <ul className="text-xs text-steel-gray space-y-1.5 font-mono pt-2 border-t border-white/10">
-                <li>• Balanced weight distribution across the upper torso</li>
-                <li>• Compatible with backpacks and vehicle seats</li>
-                <li>• Drop-down flat workstation platform</li>
+                <li>• M4 magazine pouch manufacturer &amp; AR15 magazine pouch manufacturer</li>
+                <li>• AK magazine pouch manufacturer &amp; military magazine pouch manufacturer</li>
+                <li>• Single, double magazine pouch manufacturer &amp; triple magazine pouch manufacturer</li>
+                <li>• Open top magazine pouch manufacturer with bungee retention or kydex inserts</li>
+                <li>• Custom magazine pouch manufacturer &amp; wholesale magazine pouches</li>
               </ul>
             </div>
 
-            {/* Tactical utility pouch */}
+            {/* Utility & General Purpose (GP) Pouches */}
             <div className="p-6 rounded-xl border border-white/10 bg-steel-dark/30 hover:border-amber-fire/40 transition-all space-y-4">
               <div className="flex items-center justify-between">
                 <div className="w-10 h-10 rounded-lg bg-amber-fire/10 border border-amber-fire/30 flex items-center justify-center text-amber-fire">
                   <Compass className="w-5 h-5" />
                 </div>
                 <span className="text-[10px] font-mono uppercase px-2.5 py-1 rounded bg-white/5 border border-white/10 text-amber-fire">
-                  Discreet Low-Profile
+                  Modular EDC &amp; Field
                 </span>
               </div>
-              <h3 className="text-xl font-bold text-white-pure font-mono">Tactical utility pouch</h3>
+              <h3 className="text-xl font-bold text-white-pure font-mono">Tactical Utility &amp; GP Pouches</h3>
               <p className="text-sm text-steel-gray font-light leading-relaxed">
-                Combining covert aesthetics with field readiness, the <strong>tactical utility pouch</strong> is engineered for discreet everyday carry (EDC), executive protection, and low-profile travel. Unlike overt combat packs, modern tactical utility pouchs blend cleanly into civilian settings while housing dedicated loop-lined weapon sleeves, RFID-blocking document compartments, and internal retention bands for tactical flashlights and multi-tools.
+                Recognized as a leading <strong>tactical utility pouch manufacturer</strong> and <strong>MOLLE utility pouch manufacturer</strong>, we deliver rugged load carriage for field operations. Our facility operates as a trusted <strong>general purpose pouch manufacturer</strong> and <strong>GP pouch manufacturer</strong>, providing custom internal retention and rugged weatherproofing.
               </p>
               <ul className="text-xs text-steel-gray space-y-1.5 font-mono pt-2 border-t border-white/10">
-                <li>• Minimalist urban appearance with tactical internals</li>
-                <li>• Reinforced anti-slash shoulder straps</li>
-                <li>• Quick-release security buckle systems</li>
+                <li>• Military utility pouch manufacturer &amp; tactical equipment pouch manufacturer</li>
+                <li>• Field pouch manufacturer &amp; tactical organizer pouch manufacturer</li>
+                <li>• Custom utility pouch manufacturer &amp; organizer pouch manufacturer</li>
+                <li>• Utility pouch OEM manufacturer &amp; wholesale MOLLE utility pouch orders</li>
+                <li>• Custom MOLLE utility pouch with laser-cut PALS slots</li>
               </ul>
             </div>
 
-            {/* Tactical admin pouch */}
+            {/* Tactical Radio Pouches & Comms Carriers */}
+            <div className="p-6 rounded-xl border border-white/10 bg-steel-dark/30 hover:border-amber-fire/40 transition-all space-y-4">
+              <div className="flex items-center justify-between">
+                <div className="w-10 h-10 rounded-lg bg-amber-fire/10 border border-amber-fire/30 flex items-center justify-center text-amber-fire">
+                  <Layers className="w-5 h-5" />
+                </div>
+                <span className="text-[10px] font-mono uppercase px-2.5 py-1 rounded bg-white/5 border border-white/10 text-amber-fire">
+                  Comms Hardware
+                </span>
+              </div>
+              <h3 className="text-xl font-bold text-white-pure font-mono">Tactical Radio Pouches</h3>
+              <p className="text-sm text-steel-gray font-light leading-relaxed">
+                MHA is an established <strong>tactical radio pouch manufacturer</strong> and <strong>MOLLE radio pouch manufacturer</strong>. We produce secure communication holsters for defense and patrol forces as a dedicated <strong>military radio pouch manufacturer</strong> and <strong>police radio pouch manufacturer</strong>.
+              </p>
+              <ul className="text-xs text-steel-gray space-y-1.5 font-mono pt-2 border-t border-white/10">
+                <li>• Custom radio pouch manufacturer &amp; radio carrier manufacturer</li>
+                <li>• Tactical radio carrier manufacturer with quick-disconnect retention</li>
+                <li>• Adjustable radio pouch manufacturer for multi-brand hand-held radios</li>
+                <li>• OEM radio pouch contracts &amp; wholesale radio pouches supply</li>
+                <li>• Low-snag antenna routing channels and elasticized side expansion</li>
+              </ul>
+            </div>
+
+            {/* Tourniquet & TQ Pouches */}
+            <div className="p-6 rounded-xl border border-white/10 bg-steel-dark/30 hover:border-amber-fire/40 transition-all space-y-4">
+              <div className="flex items-center justify-between">
+                <div className="w-10 h-10 rounded-lg bg-amber-fire/10 border border-amber-fire/30 flex items-center justify-center text-amber-fire">
+                  <Crosshair className="w-5 h-5" />
+                </div>
+                <span className="text-[10px] font-mono uppercase px-2.5 py-1 rounded bg-white/5 border border-white/10 text-amber-fire">
+                  Rapid Hemostasis
+                </span>
+              </div>
+              <h3 className="text-xl font-bold text-white-pure font-mono">Tourniquet &amp; TQ Holders</h3>
+              <p className="text-sm text-steel-gray font-light leading-relaxed">
+                As a specialized <strong>tourniquet pouch manufacturer</strong> and <strong>tactical tourniquet pouch manufacturer</strong>, we build high-speed trauma carriers. We serve as a trusted <strong>MOLLE tourniquet pouch manufacturer</strong>, <strong>tourniquet holder manufacturer</strong>, and <strong>TQ pouch manufacturer</strong> for rapid medical deployment.
+              </p>
+              <ul className="text-xs text-steel-gray space-y-1.5 font-mono pt-2 border-t border-white/10">
+                <li>• CAT tourniquet pouch manufacturer &amp; SOFTT-W compatible designs</li>
+                <li>• Custom tourniquet pouch manufacturer with shear slots &amp; pen loops</li>
+                <li>• Tourniquet pouch OEM contract manufacturing</li>
+                <li>• Wholesale tourniquet pouches for defense kits and patrol officers</li>
+                <li>• Hook-and-loop plate carrier dangle tabs and PALS horizontal/vertical mounting</li>
+              </ul>
+            </div>
+
+            {/* OEM / ODM & Private Label Pouches */}
             <div className="p-6 rounded-xl border border-white/10 bg-steel-dark/30 hover:border-amber-fire/40 transition-all space-y-4">
               <div className="flex items-center justify-between">
                 <div className="w-10 h-10 rounded-lg bg-amber-fire/10 border border-amber-fire/30 flex items-center justify-center text-amber-fire">
                   <Briefcase className="w-5 h-5" />
                 </div>
                 <span className="text-[10px] font-mono uppercase px-2.5 py-1 rounded bg-white/5 border border-white/10 text-amber-fire">
-                  Admin &amp; Field Duty
+                  Contract Manufacturing
                 </span>
               </div>
-              <h3 className="text-xl font-bold text-white-pure font-mono">Tactical admin pouch</h3>
+              <h3 className="text-xl font-bold text-white-pure font-mono">OEM &amp; Private Label Pouch Factory</h3>
               <p className="text-sm text-steel-gray font-light leading-relaxed">
-                The <strong>tactical admin pouch</strong> serves as a ruggedized mobile command office. Built with dedicated padded sleeves for laptops and tablets, zippered file dividers, and external PALS webbing, it is favored by investigators, field supervisors, military officers, and tactical contractors. A cross-body stabilizer strap prevents the bag from slipping when sprinting or maneuvering, while rugged waterproof bases protect electronics from wet ground.
+                Operating as a full-service <strong>OEM tactical pouch manufacturer</strong> and <strong>tactical pouch OEM supplier</strong>, we support defense brands globally. Our facility functions as a verified <strong>tactical pouch OEM factory</strong> and <strong>tactical pouch OEM ODM manufacturer</strong> delivering custom branded load carriage.
               </p>
               <ul className="text-xs text-steel-gray space-y-1.5 font-mono pt-2 border-t border-white/10">
-                <li>• Padded tech and ballistic panel compartments</li>
-                <li>• Luggage handle pass-through for air travel</li>
-                <li>• Structured admin panel with pen/tool slots</li>
+                <li>• Private label tactical pouches &amp; private label tactical pouch manufacturer</li>
+                <li>• Custom branded tactical pouches with rubber PVC, woven, or embroidered logos</li>
+                <li>• Tactical pouch manufacturer low MOQ &amp; tactical pouch manufacturer custom logo</li>
+                <li>• Custom pouch manufacturer from sample and tech pack engineering</li>
+                <li>• Tactical gear contract manufacturer &amp; tactical pouch supplier for distributors</li>
+              </ul>
+            </div>
+
+            {/* Mil-Spec Cordura & PALS Systems */}
+            <div className="p-6 rounded-xl border border-white/10 bg-steel-dark/30 hover:border-amber-fire/40 transition-all space-y-4">
+              <div className="flex items-center justify-between">
+                <div className="w-10 h-10 rounded-lg bg-amber-fire/10 border border-amber-fire/30 flex items-center justify-center text-amber-fire">
+                  <Shield className="w-5 h-5" />
+                </div>
+                <span className="text-[10px] font-mono uppercase px-2.5 py-1 rounded bg-white/5 border border-white/10 text-amber-fire">
+                  Mil-Spec Textiles
+                </span>
+              </div>
+              <h3 className="text-xl font-bold text-white-pure font-mono">Cordura® MOLLE Systems</h3>
+              <p className="text-sm text-steel-gray font-light leading-relaxed">
+                As an accredited <strong>Cordura MOLLE pouch manufacturer</strong> and <strong>500D MOLLE pouch manufacturer</strong>, we utilize certified Berry-compliant and Mil-Spec materials. We are your dedicated <strong>custom PALS pouch manufacturer</strong> and <strong>PALS compatible pouch manufacturer</strong>.
+              </p>
+              <ul className="text-xs text-steel-gray space-y-1.5 font-mono pt-2 border-t border-white/10">
+                <li>• Tactical MOLLE pouch manufacturer &amp; military MOLLE pouch manufacturer</li>
+                <li>• MOLLE gear manufacturer &amp; MOLLE equipment manufacturer</li>
+                <li>• MOLLE pouch factory with laser-cut laminates &amp; traditional webbing</li>
+                <li>• Wholesale MOLLE pouch supplier &amp; bulk MOLLE pouches manufacturing</li>
+                <li>• Private label MOLLE pouches &amp; tactical nylon gear manufacturer standards</li>
               </ul>
             </div>
           </div>

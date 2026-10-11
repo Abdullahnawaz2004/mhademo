@@ -13,8 +13,8 @@ export const IfakMedicalPouchesPage = () => {
   }, []);
 
   useSEO({
-    title: 'IFAK & Tactical Medical Pouches | MHA Industry',
-    description: 'Custom IFAK and tactical medical pouch manufacturer. We build specialized tourniquet pouches and first aid kits for rapid medical response.',
+    title: 'Custom IFAK Pouch Manufacturer | Medical Trauma Kits | MHA',
+    description: 'OEM IFAK pouch manufacturer and custom medical pouch supplier. We build tactical trauma pouches, first aid kits, and EMT pouches for brands and agencies.',
     keywords: 'IFAK pouch manufacturer, tactical medical pouch manufacturer, tourniquet pouch manufacturer',
     canonical: 'https://www.mhaindustry.com/ifak-medical-pouches',
     ogImage: '/backpack.webp',
@@ -263,88 +263,142 @@ export const IfakMedicalPouchesPage = () => {
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-            {/* Tactical IFAK pouch */}
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {/* Custom IFAK Pouches */}
             <div className="p-6 rounded-xl border border-white/10 bg-steel-dark/30 hover:border-amber-fire/40 transition-all space-y-4">
               <div className="flex items-center justify-between">
                 <div className="w-10 h-10 rounded-lg bg-amber-fire/10 border border-amber-fire/30 flex items-center justify-center text-amber-fire">
                   <Backpack className="w-5 h-5" />
                 </div>
                 <span className="text-[10px] font-mono uppercase px-2.5 py-1 rounded bg-white/5 border border-white/10 text-amber-fire">
-                  Rapid Transition
+                  Individual First Aid
                 </span>
               </div>
-              <h3 className="text-xl font-bold text-white-pure font-mono">Tactical IFAK pouch</h3>
+              <h3 className="text-xl font-bold text-white-pure font-mono">Custom IFAK Pouches</h3>
               <p className="text-sm text-steel-gray font-light leading-relaxed">
-                The <strong>tactical IFAK pouch</strong> is designed with a single diagonal cross-torso shoulder strap that allows the user to rotate the pack from the back to the chest in seconds without taking the bag off. This rapid-draw motion enables seamless access to side-entry compartments, concealed carry utility pockets, and immediate trauma supplies. Ideal for patrol officers, urban commuters, and active outdoor shooters who need agile portability without the bulk of a dual-strap backpack.
+                As a specialized <strong>custom IFAK pouch manufacturer</strong> and <strong>OEM IFAK pouch manufacturer</strong>, we engineer rapid-deployment first aid carriers. Our factory operates as a trusted <strong>tactical IFAK manufacturer</strong>, <strong>tactical IFAK pouch manufacturer</strong>, and <strong>medical IFAK pouch manufacturer</strong>.
               </p>
               <ul className="text-xs text-steel-gray space-y-1.5 font-mono pt-2 border-t border-white/10">
-                <li>• Rapid swing-around torso deployment</li>
-                <li>• Ambidextrous shoulder strap options</li>
-                <li>• Integrated CCW and organizer pockets</li>
+                <li>• Military IFAK pouch manufacturer &amp; MOLLE IFAK pouch manufacturer</li>
+                <li>• Custom IFAK supplier &amp; law enforcement IFAK pouch manufacturer</li>
+                <li>• IFAK pouch factory with tear-away rip-cord backing and ambidextrous handles</li>
+                <li>• IFAK pouch manufacturer custom design from CAD tech packs</li>
+                <li>• IFAK private label manufacturer &amp; IFAK pouch OEM supplier</li>
               </ul>
             </div>
 
-            {/* Tactical tourniquet pouch */}
+            {/* Tactical Trauma Pouches */}
             <div className="p-6 rounded-xl border border-white/10 bg-steel-dark/30 hover:border-amber-fire/40 transition-all space-y-4">
               <div className="flex items-center justify-between">
                 <div className="w-10 h-10 rounded-lg bg-amber-fire/10 border border-amber-fire/30 flex items-center justify-center text-amber-fire">
                   <Target className="w-5 h-5" />
                 </div>
                 <span className="text-[10px] font-mono uppercase px-2.5 py-1 rounded bg-white/5 border border-white/10 text-amber-fire">
-                  Hands-Free Access
+                  Severe Bleeding &amp; TCCC
                 </span>
               </div>
-              <h3 className="text-xl font-bold text-white-pure font-mono">Tactical tourniquet pouch</h3>
+              <h3 className="text-xl font-bold text-white-pure font-mono">Tactical Trauma Pouches</h3>
               <p className="text-sm text-steel-gray font-light leading-relaxed">
-                A <strong>tactical tourniquet pouch</strong> (often referred to as a chest rig or chest utility pack) secures across the sternum with a multi-point harness system. By placing essential items directly in front of the operator, it maintains complete accessibility while driving, running, or wearing a heavy expedition backpack. The tactical tourniquet pouch keeps high-priority navigation gear, radios, range finders, and self-defense tools in view and within reach at all times.
+                We are a dependable <strong>tactical trauma pouch manufacturer</strong> and <strong>medical trauma pouch manufacturer</strong>. We configure trauma carriers optimized for Tactical Combat Casualty Care (TCCC), serving as an agile <strong>custom trauma pouch manufacturer</strong>.
               </p>
               <ul className="text-xs text-steel-gray space-y-1.5 font-mono pt-2 border-t border-white/10">
-                <li>• Balanced weight distribution across the upper torso</li>
-                <li>• Compatible with backpacks and vehicle seats</li>
-                <li>• Drop-down flat workstation platform</li>
+                <li>• Custom trauma kit pouch engineering for chest seals &amp; hemostatic gauze</li>
+                <li>• Internal high-contrast red pull-tabs and elastic organizer matrices</li>
+                <li>• Laser-cut drainage grommets and water-sealed reverse zippers</li>
+                <li>• Trauma pouch manufacturer certified for defense and law enforcement</li>
+                <li>• Rapid clam-shell flat layout design for immediate treatment</li>
               </ul>
             </div>
 
-            {/* Tactical trauma pouch */}
+            {/* Tactical First Aid & Medic Pouches */}
             <div className="p-6 rounded-xl border border-white/10 bg-steel-dark/30 hover:border-amber-fire/40 transition-all space-y-4">
               <div className="flex items-center justify-between">
                 <div className="w-10 h-10 rounded-lg bg-amber-fire/10 border border-amber-fire/30 flex items-center justify-center text-amber-fire">
                   <Compass className="w-5 h-5" />
                 </div>
                 <span className="text-[10px] font-mono uppercase px-2.5 py-1 rounded bg-white/5 border border-white/10 text-amber-fire">
-                  Discreet Low-Profile
+                  Field First Aid
                 </span>
               </div>
-              <h3 className="text-xl font-bold text-white-pure font-mono">Tactical trauma pouch</h3>
+              <h3 className="text-xl font-bold text-white-pure font-mono">First Aid &amp; Medic Pouches</h3>
               <p className="text-sm text-steel-gray font-light leading-relaxed">
-                Combining covert aesthetics with field readiness, the <strong>tactical trauma pouch</strong> is engineered for discreet everyday carry (EDC), executive protection, and low-profile travel. Unlike overt combat packs, modern tactical trauma pouchs blend cleanly into civilian settings while housing dedicated loop-lined weapon sleeves, RFID-blocking document compartments, and internal retention bands for tactical flashlights and multi-tools.
+                As a leading <strong>first aid pouch manufacturer</strong> and <strong>tactical first aid pouch manufacturer</strong>, we supply rugged soft goods. We manufacture as an <strong>individual first aid kit manufacturer</strong> and <strong>tactical medical kit pouch manufacturer</strong>.
               </p>
               <ul className="text-xs text-steel-gray space-y-1.5 font-mono pt-2 border-t border-white/10">
-                <li>• Minimalist urban appearance with tactical internals</li>
-                <li>• Reinforced anti-slash shoulder straps</li>
-                <li>• Quick-release security buckle systems</li>
+                <li>• Custom first aid pouch manufacturer &amp; tactical medic pouch manufacturer</li>
+                <li>• Medic pouch manufacturer &amp; first responder pouch manufacturer</li>
+                <li>• Compact belt-mounted and vest-integrated medical setups</li>
+                <li>• Reinforced bar-tack stitching on all internal retention bands</li>
+                <li>• Mil-spec Cordura 500D nylon with polyurethane weatherproofing</li>
               </ul>
             </div>
 
-            {/* Tactical first aid pouch */}
+            {/* EMS & Paramedic Medical Bags */}
             <div className="p-6 rounded-xl border border-white/10 bg-steel-dark/30 hover:border-amber-fire/40 transition-all space-y-4">
               <div className="flex items-center justify-between">
                 <div className="w-10 h-10 rounded-lg bg-amber-fire/10 border border-amber-fire/30 flex items-center justify-center text-amber-fire">
                   <Briefcase className="w-5 h-5" />
                 </div>
                 <span className="text-[10px] font-mono uppercase px-2.5 py-1 rounded bg-white/5 border border-white/10 text-amber-fire">
-                  Admin &amp; Field Duty
+                  Rescue &amp; Paramedic
                 </span>
               </div>
-              <h3 className="text-xl font-bold text-white-pure font-mono">Tactical first aid pouch</h3>
+              <h3 className="text-xl font-bold text-white-pure font-mono">EMS &amp; EMT Medical Pouches</h3>
               <p className="text-sm text-steel-gray font-light leading-relaxed">
-                The <strong>tactical first aid pouch</strong> serves as a ruggedized mobile command office. Built with dedicated padded sleeves for laptops and tablets, zippered file dividers, and external PALS webbing, it is favored by investigators, field supervisors, military officers, and tactical contractors. A cross-body stabilizer strap prevents the bag from slipping when sprinting or maneuvering, while rugged waterproof bases protect electronics from wet ground.
+                MHA is an experienced <strong>EMS medical pouch manufacturer</strong> and <strong>EMT pouch manufacturer</strong>. Our facilities also function as a <strong>medical equipment pouch manufacturer</strong> and <strong>military medical bag manufacturer</strong>.
               </p>
               <ul className="text-xs text-steel-gray space-y-1.5 font-mono pt-2 border-t border-white/10">
-                <li>• Padded tech and ballistic panel compartments</li>
-                <li>• Luggage handle pass-through for air travel</li>
-                <li>• Structured admin panel with pen/tool slots</li>
+                <li>• Tactical medical bag manufacturer &amp; military medical pouch manufacturer</li>
+                <li>• MOLLE medical pouch manufacturer &amp; tactical medical pouch supplier</li>
+                <li>• Color-coded modular interior pouches for airway, IV, and triage sorting</li>
+                <li>• Biohazard fluid wipeable fabric interiors available</li>
+                <li>• Heavy-duty oversized YKK zipper closures and reflective ID patches</li>
+              </ul>
+            </div>
+
+            {/* OEM & Private Label Medical Pouches */}
+            <div className="p-6 rounded-xl border border-white/10 bg-steel-dark/30 hover:border-amber-fire/40 transition-all space-y-4">
+              <div className="flex items-center justify-between">
+                <div className="w-10 h-10 rounded-lg bg-amber-fire/10 border border-amber-fire/30 flex items-center justify-center text-amber-fire">
+                  <Layers className="w-5 h-5" />
+                </div>
+                <span className="text-[10px] font-mono uppercase px-2.5 py-1 rounded bg-white/5 border border-white/10 text-amber-fire">
+                  B2B Contract Production
+                </span>
+              </div>
+              <h3 className="text-xl font-bold text-white-pure font-mono">OEM &amp; Private Label Medical</h3>
+              <p className="text-sm text-steel-gray font-light leading-relaxed">
+                We provide turnkey services as an <strong>OEM tactical medical pouch manufacturer</strong> and <strong>private label medical pouch manufacturer</strong>. Brands partner with our <strong>tactical medical pouch factory</strong> for custom contract manufacturing.
+              </p>
+              <ul className="text-xs text-steel-gray space-y-1.5 font-mono pt-2 border-t border-white/10">
+                <li>• Custom medical pouch OEM &amp; custom medical pouch manufacturer</li>
+                <li>• Custom tactical medical pouch manufacturer with brand-specific labeling</li>
+                <li>• Low MOQ prototype sampling and rapid production ramp-up</li>
+                <li>• Strict multi-point ISO 9001 quality inspection for defense contracts</li>
+                <li>• Complete tech pack, CAD pattern creation, and sample duplication</li>
+              </ul>
+            </div>
+
+            {/* Wholesale & Bulk Medical Pouches */}
+            <div className="p-6 rounded-xl border border-white/10 bg-steel-dark/30 hover:border-amber-fire/40 transition-all space-y-4">
+              <div className="flex items-center justify-between">
+                <div className="w-10 h-10 rounded-lg bg-amber-fire/10 border border-amber-fire/30 flex items-center justify-center text-amber-fire">
+                  <Shield className="w-5 h-5" />
+                </div>
+                <span className="text-[10px] font-mono uppercase px-2.5 py-1 rounded bg-white/5 border border-white/10 text-amber-fire">
+                  Volume Supply
+                </span>
+              </div>
+              <h3 className="text-xl font-bold text-white-pure font-mono">Wholesale &amp; Bulk Medical Pouches</h3>
+              <p className="text-sm text-steel-gray font-light leading-relaxed">
+                We fulfill high-volume contracts as a <strong>wholesale tactical medical pouches</strong> provider and <strong>wholesale IFAK pouch supplier</strong>. Wholesalers, distributors, and government procurers rely on our bulk manufacturing capabilities.
+              </p>
+              <ul className="text-xs text-steel-gray space-y-1.5 font-mono pt-2 border-t border-white/10">
+                <li>• Bulk tactical medical pouches &amp; bulk IFAK pouches supply</li>
+                <li>• Wholesale medical pouches &amp; bulk medical pouches delivery</li>
+                <li>• Tactical gear wholesale supplier for defense and police departments</li>
+                <li>• Standardized export packaging and container load management</li>
+                <li>• Tiered volume pricing for wholesalers and distributors</li>
               </ul>
             </div>
           </div>

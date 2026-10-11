@@ -899,11 +899,13 @@ export const PRODUCTS: Product[] = [
     fullDesc: "The MHA RAPID-AID™ IFAK Pouch is an essential personal trauma carrier built for soldiers, law enforcement officers, and private defense personnel. Utilizing an ambidextrous quick-deploy tear-away design, the internal medical insert slides out smoothly with a single pull from either side, allowing wounded operators to treat themselves even in confined spaces. Manufactured by MHA Industry with reinforced 500D ballistic nylon.",
     primaryKeyword: "IFAK pouch manufacturer",
     secondaryKeywords: [
-      "individual first aid kit pouch supplier",
-      "military IFAK pouch OEM",
-      "police trauma pouch manufacturer",
-      "tear away IFAK supplier Pakistan",
-      "tactical medical gear factory"
+      "custom IFAK pouch manufacturer",
+      "OEM IFAK pouch manufacturer",
+      "tactical IFAK manufacturer",
+      "tactical trauma pouch manufacturer",
+      "individual first aid kit manufacturer",
+      "bulk IFAK pouches",
+      "IFAK pouch OEM supplier"
     ],
     img: "/pp-4-removebg-preview.webp",
     gallery: ["/pp-4-removebg-preview.webp", "/pp-4.webp", "/pp-4.jpeg"],
@@ -952,11 +954,12 @@ export const PRODUCTS: Product[] = [
     fullDesc: "The Tactical Medical Bag is an indispensable piece of gear for squad combat life-savers, tactical paramedics, and SWAT medical support officers. Constructed from 500D Nomex and ballistic nylon, this bag features configurable padded internal dividers that protect delicate diagnostic equipment and medications while ensuring immediate access to hemorrhage-control supplies. Equipped with both heavy-duty carry handles and an adjustable padded shoulder strap.",
     primaryKeyword: "tactical medical bag manufacturer",
     secondaryKeywords: [
-      "military medical bag supplier",
-      "field medic bag OEM",
-      "tactical paramedic bag factory",
-      "first responder bag manufacturer",
-      "custom tactical gear supplier"
+      "OEM tactical medical pouch manufacturer",
+      "tactical medical pouch supplier",
+      "EMS medical pouch manufacturer",
+      "EMT pouch manufacturer",
+      "military medical bag manufacturer",
+      "wholesale tactical medical pouches"
     ],
     img: "/pp-15-removebg-preview.webp",
     gallery: ["/pp-15-removebg-preview.webp", "/pp-15.webp"],
@@ -1111,11 +1114,13 @@ export const PRODUCTS: Product[] = [
     fullDesc: "The MHA Responder TQ Pouch is built to hold standard windlass tourniquets (including CAT, SOFT-T, and SAM-XT) securely while enabling immediate single-handed extraction. Fabricated from 500D MultiCam nylon with an embroidered red 'TQ' cross emblem, this pouch mounts horizontally or vertically onto duty belts, plate carriers, and tactical backpacks.",
     primaryKeyword: "tourniquet pouch manufacturer",
     secondaryKeywords: [
-      "tactical TQ pouch supplier",
-      "CAT tourniquet holder OEM",
-      "military tourniquet pouch factory",
-      "MOLLE TQ pouch manufacturer",
-      "custom tactical equipment Pakistan"
+      "tactical tourniquet pouch manufacturer",
+      "MOLLE tourniquet pouch manufacturer",
+      "tourniquet holder manufacturer",
+      "CAT tourniquet pouch manufacturer",
+      "custom tourniquet pouch manufacturer",
+      "tourniquet pouch OEM",
+      "wholesale tourniquet pouches"
     ],
     img: "/pp-22-nobg.webp",
     gallery: ["/pp-22.webp", "/pp-22.webp"],
@@ -1217,11 +1222,11 @@ export const PRODUCTS: Product[] = [
     fullDesc: "The MHA Police Range Bag is engineered specifically for law enforcement officers, firearms instructors, and tactical shooting teams. Fabricated from heavy-duty 1000D ballistic nylon, this bag features a cavernous central compartment with padded removable dividers to safeguard pistols and hearing protection, along with dual zippered side pockets for ammunition boxes and cleaning kits.",
     primaryKeyword: "police range bag manufacturer",
     secondaryKeywords: [
-      "tactical range bag supplier",
-      "OEM shooting range bag factory",
-      "law enforcement gear bag manufacturer",
-      "handgun range duffel supplier",
-      "custom tactical bag Pakistan"
+      "tactical magazine pouch manufacturer",
+      "custom magazine pouch manufacturer",
+      "ammo pouch manufacturer",
+      "tactical ammo pouch manufacturer",
+      "wholesale magazine pouches"
     ],
     img: "/pp-24-nobg.webp",
     gallery: ["/pp-24.webp", "/pp-24.webp"],

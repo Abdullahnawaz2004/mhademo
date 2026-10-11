@@ -90,10 +90,10 @@ export const MilitaryGearPage = () => {
       img: '/backpack.webp'
     },
     {
-      title: 'MOLLE Utility & Tactical Trauma Pouches',
+      title: 'Military Pouches & Load Carriage Soft Goods',
       badge: 'NATO Stock Grade',
-      desc: 'Rapid-deployment IFAK medical pouches, multi-caliber magazine shingles, radio battery carriers, and ordnance pouches built with reinforced drainage grommets.',
-      specs: 'Laser-Cut Hypalon · Mil-Spec VT-295E Stitching · Snap Plaquettes',
+      desc: 'As a military pouch manufacturer and military soft goods manufacturer, we engineer rapid-deployment IFAKs, multi-caliber magazine shingles, radio carriers, and military MOLLE pouch manufacturer systems with reinforced drainage grommets.',
+      specs: 'Laser-Cut Hypalon · Military Nylon Gear Manufacturer Standards · Mil-Spec VT-295E Stitching',
       link: '/ifak-medical-pouches',
       linkText: 'Trauma & MOLLE Pouches',
       img: '/c-55.webp'
@@ -182,6 +182,10 @@ export const MilitaryGearPage = () => {
     {
       q: 'Do you offer private label and OEM services for commercial defense brands?',
       a: 'Yes. Our private label program allows tactical gear brands, defense equipment suppliers, and law enforcement distributors to deploy custom rubber patches, woven labels, laser-engraved hardware, and retail packaging under strict non-disclosure agreements (NDAs).'
+    },
+    {
+      q: 'Are you an OEM ODM military gear manufacturer for sewn products and load carriage?',
+      a: 'Yes. Operating as a premier defense gear manufacturer and OEM ODM military gear manufacturer, we act as a dedicated military sewn products manufacturer, military load carriage manufacturer, and military textile equipment manufacturer. We supply military gear for distributors and government procurement contracts worldwide.'
     }
   ];
 

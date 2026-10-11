@@ -51,13 +51,14 @@ export const PoliceGearPage = () => {
     { name: 'SWAT Tactical Vests', desc: 'Heavy-duty SWAT plate carriers, entry vests, and team kit carriers built for high-risk operations and dynamic entry scenarios.', img: '/hero-1.webp', link: '/security-swat-equipment' },
     { name: 'Police Uniform Sets', desc: 'Class A, Class B, and tactical BDU uniform sets manufactured in polyester-cotton ripstop, available in navy, black, tan, and custom colors.', img: '/military-uniform.webp', link: '/military-apparel' },
     { name: 'Patrol & Duty Bags', desc: 'Police patrol bags, gear bags, evidence carry bags, and equipment duffels with reinforced handles and secure compartment systems.', img: '/backpack.webp', link: '/tactical-bag' },
-    { name: 'Police Pouches & Holsters', desc: 'Magazine pouches, radio pouches, handcuff pouches, and modular police belt systems compatible with standard duty belts.', img: '/headwear.webp', link: '/tactical-pouch-manufacturer' },
+    { name: 'Police Pouches & Duty Gear', desc: 'As a police duty pouch manufacturer and law enforcement pouch manufacturer, we produce tactical police gear manufacturer grade magazine, radio, and handcuff pouches.', img: '/headwear.webp', link: '/tactical-pouch-manufacturer' },
     { name: 'Police Medical Gear', desc: 'Patrol first-aid pouches, tourniquet carriers, and police trauma kits for field medical response during law enforcement operations.', img: '/c-55.webp', link: '/ifak-medical-pouches' },
   ];
 
   const faqs = [
     { q: 'Can you manufacture police gear to department specifications?', a: 'Yes. We produce to client-provided specifications, tech packs, or sample reference pieces. All design elements, colors, badge placements, and materials are customizable.' },
     { q: 'Do you supply police gear wholesale?', a: 'Yes. We supply police gear to wholesalers, distributors, and police equipment companies at factory-direct pricing. Wholesale orders start at 50 pieces per SKU.' },
+    { q: 'Are you a police gear OEM manufacturer and tactical equipment supplier?', a: 'Yes. We operate as a custom law enforcement gear manufacturer, police gear OEM manufacturer, and police tactical equipment supplier, manufacturing SWAT pouch systems and duty gear for agencies and distributors.' },
     { q: 'Can you add custom police insignia, badges, and patches?', a: 'Absolutely. We offer embroidered badges, woven patches, PVC logo panels, and screen-printed insignia. All branding is done in-house at our Sialkot production facility.' },
     { q: 'What is your lead time for police gear orders?', a: 'Sampling takes 7–14 days. Production of 50–500 units takes 3–4 weeks. Full bulk production of 1,000+ units typically takes 4–8 weeks depending on complexity.' },
   ];

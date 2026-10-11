@@ -185,18 +185,19 @@ export const RevolvingStrip = ({ items, onSelect, activeIndex, setActiveIndex, t
         })}
       </motion.div>
 
-      <div className="flex items-center justify-center gap-1 sm:gap-1.5 flex-wrap max-w-xl mx-auto mt-12 px-4 select-none">
+      {/* Dots Strictly in One Single Line */}
+      <div className="flex items-center justify-center gap-1.5 sm:gap-2 mt-12 px-4 select-none flex-nowrap overflow-x-auto no-scrollbar max-w-full">
         {items.map((_: any, i: number) => (
           <button
             key={i}
             onClick={() => setActiveIndex(i)}
             aria-label={`Go to slide ${i + 1}: ${items[i]?.name || 'Featured Item'}`}
-            className="p-2 sm:p-2.5 flex items-center justify-center min-w-[28px] min-h-[28px] focus:outline-none cursor-pointer"
+            className="py-2 px-0.5 focus:outline-none cursor-pointer shrink-0"
           >
             <span
               className={`block transition-all duration-300 rounded-full ${
                 i === activeIndex
-                  ? 'w-8 h-1.5 bg-amber-fire shadow-[0_0_10px_rgba(255,106,0,0.5)]'
+                  ? 'w-6 sm:w-8 h-1.5 bg-amber-fire shadow-[0_0_12px_rgba(255,106,0,0.6)]'
                   : 'w-1.5 h-1.5 bg-steel-gray/40 hover:bg-steel-gray/80'
               }`}
             />

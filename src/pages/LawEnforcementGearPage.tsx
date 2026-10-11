@@ -49,17 +49,17 @@ export const LawEnforcementGearPage = () => {
   const serves = [
     { icon: Shield, label: 'Federal Law Enforcement', desc: 'FBI, DEA, ATF, CBP, and federal agency equipment contractors sourcing custom tactical LE gear.' },
     { icon: Siren, label: 'Local Police Departments', desc: 'Municipal and county police departments procuring duty gear, uniforms, and field equipment.' },
-    { icon: Target, label: 'LE Gear Distributors', desc: 'Law enforcement equipment wholesalers and distributors needing factory-direct supply for multi-agency catalogs.' },
-    { icon: Globe, label: 'Government Contractors', desc: 'Prime contractors and GSA schedule holders sourcing LE gear for government procurement contracts.' },
-    { icon: Truck, label: 'Corrections Facilities', desc: 'Correctional facility operators and prison service contractors sourcing inmate management and corrections gear.' },
-    { icon: Factory, label: 'LE Equipment Brands', desc: 'Law enforcement gear brands looking for private-label manufacturing and OEM production partnerships.' },
+    { icon: Target, label: 'LE Gear Distributors', desc: 'Law enforcement tactical gear supplier and distributor partner needing factory-direct private label law enforcement gear for multi-agency catalogs.' },
+    { icon: Globe, label: 'Government Contractors', desc: 'Prime contractors sourcing police equipment manufacturer and law enforcement gear supplier for distributors specifications.' },
+    { icon: Truck, label: 'Corrections Facilities', desc: 'Correctional facility operators sourcing inmate management, duty belts, and tactical police gear manufacturer items.' },
+    { icon: Factory, label: 'LE Equipment Brands', desc: 'Operating as a custom law enforcement gear manufacturer and law enforcement gear OEM manufacturer for leading global brands.' },
   ];
 
   const faqs = [
-    { q: 'What types of law enforcement gear do you manufacture?', a: 'We produce duty vests, plate carriers, tactical uniforms, patrol bags, holster systems, MOLLE pouches, corrections gear, duty belts, and specialized field equipment for all branches of law enforcement.' },
-    { q: 'Can you manufacture to government or agency specifications?', a: 'Yes. We work directly with tech packs, agency standards documents, or physical reference samples to produce law enforcement gear to exact agency specifications.' },
-    { q: 'Do you offer private-label law enforcement gear manufacturing?', a: 'Yes. We offer full private-label manufacturing for LE gear brands and distributors — custom labels, embroidery, patches, and retail-ready packaging under your brand.' },
-    { q: 'What is the minimum order for law enforcement gear?', a: 'Our minimum order is 50 pieces per SKU. We accommodate both small department procurement orders and large-scale government contract production runs.' },
+    { q: 'What types of law enforcement gear do you manufacture?', a: 'We produce duty vests, plate carriers, tactical uniforms, patrol bags, holster systems, MOLLE pouches, SWAT pouch units, corrections gear, duty belts, and specialized field equipment.' },
+    { q: 'Can you manufacture to government or agency specifications?', a: 'Yes. As a custom law enforcement gear manufacturer and police equipment manufacturer, we work directly with tech packs, agency standards, and physical samples to meet exact operational criteria.' },
+    { q: 'Do you offer private-label law enforcement gear manufacturing?', a: 'Yes. We offer complete private label law enforcement gear and OEM contract manufacturing for LE gear brands, police duty gear manufacturers, and distributors worldwide.' },
+    { q: 'What is the minimum order for law enforcement gear?', a: 'Our minimum order is 50 pieces per SKU. We accommodate small department orders as well as large-scale government procurement runs as a high-capacity law enforcement gear OEM manufacturer.' },
   ];
 
   return (
