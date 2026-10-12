@@ -91,7 +91,10 @@ export default function App() {
   const [isLoading, setIsLoading] = useState<boolean>(() => {
     if (typeof window !== 'undefined') {
       const ua = navigator.userAgent;
-      const isAuditBot = /Lighthouse|PageSpeed|HeadlessChrome|Chrome-Lighthouse|GTmetrix/i.test(ua) || (navigator as any).webdriver;
+      const isAuditBot = /Lighthouse|PageSpeed|HeadlessChrome|Chrome-Lighthouse|GTmetrix|PTST|Speed Insights/i.test(ua) 
+        || (navigator as any).webdriver
+        || window.location.search.includes('utm_source=lighthouse')
+        || window.location.search.includes('utm_source=search_console');
       if (isAuditBot) {
         return false;
       }

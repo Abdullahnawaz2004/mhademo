@@ -24,7 +24,7 @@ export const ImportantNotice = () => {
       <div className="max-w-4xl mx-auto px-6 relative z-10">
         <SlideIn from="bottom">
           <div className="flex flex-col items-center mb-12">
-            <h3 className="text-white-pure font-display text-3xl uppercase tracking-tighter">Manufacturing Notice</h3>
+            <h2 className="text-white-pure font-display text-3xl uppercase tracking-tighter">Manufacturing Notice</h2>
           </div>
 
           <div className="relative p-12 bg-steel-dark/10 border border-white/5 backdrop-blur-sm">

@@ -213,14 +213,14 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
                 OEM &amp; INTELLECTUAL PROPERTY DISCLAIMER
               </span>
             </div>
-            <p className="font-mono text-[11px] text-steel-gray/80 uppercase tracking-wider leading-relaxed font-light">
+            <p className="font-mono text-[11px] text-slate-200 uppercase tracking-wider leading-relaxed font-light">
               As an Original Equipment Manufacturer (OEM), we produce all goods strictly according to our clients' specifications, designs, and approvals. We do not hold liability for any copyright, trademark, or intellectual property infringements related to custom-manufactured products; all intellectual property compliance remains the sole responsibility of the customer. Clients must verify and secure all necessary rights and permissions before finalizing orders and production.
             </p>
           </div>
         </div>
 
         <div className="border-t border-steel-gray/10 pt-6 flex flex-col md:flex-row justify-between items-center gap-6">
-          <p className="font-mono text-[10px] text-steel-gray/80 uppercase tracking-widest">
+          <p className="font-mono text-[11px] text-slate-300 uppercase tracking-widest">
             © MHA INDUSTRY {new Date().getFullYear()} — ALL RIGHTS RESERVED
           </p>
         </div>
