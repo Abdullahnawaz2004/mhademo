@@ -13,7 +13,6 @@ import { BackToTop } from './components/ui/BackToTop';
 
 // Lazy loaded overlays
 const QuoteDrawer = lazy(() => import('./components/modals/QuoteDrawer').then(m => ({ default: m.QuoteDrawer })));
-const GearLoader = lazy(() => import('./components/ui/GearLoader').then(m => ({ default: m.GearLoader })));
 const WelcomePopup = lazy(() => import('./components/ui/WelcomePopup').then(m => ({ default: m.WelcomePopup })));
 
 // Home (static import for fast LCP)
@@ -92,34 +91,14 @@ const LowProfilePlateCarrierBuyingGuideBlogPost = lazy(() => import('./blog/LowP
 const ExternalVestCarrierVsTraditionalBlogPost = lazy(() => import('./blog/ExternalVestCarrierVsTraditionalBlogPost').then(m => ({ default: m.ExternalVestCarrierVsTraditionalBlogPost })));
 
 export default function App() {
-  const [isLoading, setIsLoading] = useState<boolean>(() => {
-    if (typeof window !== 'undefined') {
-      const ua = navigator.userAgent;
-      const isAuditBot = /Lighthouse|PageSpeed|HeadlessChrome|Chrome-Lighthouse|GTmetrix|PTST|Speed Insights/i.test(ua) 
-        || (navigator as any).webdriver
-        || window.location.search.includes('utm_source=lighthouse')
-        || window.location.search.includes('utm_source=search_console');
-      if (isAuditBot) {
-        return false;
-      }
-      const isHome = window.location.pathname === '/' || window.location.pathname === '';
-      const hasLoadedBefore = sessionStorage.getItem('app_loaded_before');
-      if (isHome && !hasLoadedBefore) {
-        sessionStorage.setItem('app_loaded_before', 'true');
-        return true;
-      }
-    }
-    return false;
-  });
-
   return (
     <BrowserRouter>
-      <AppContent isLoading={isLoading} setIsLoading={setIsLoading} />
+      <AppContent />
     </BrowserRouter>
   );
 }
 
-function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoading: any }) {
+function AppContent() {
   useEffect(() => {
     if (typeof window !== 'undefined' && window.location.hostname === 'mhaindustry.com') {
       window.location.replace('https://www.mhaindustry.com' + window.location.pathname + window.location.search);
@@ -236,7 +215,7 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
   }, []);
 
   useEffect(() => {
-    if (!isLoading && location.hash) {
+    if (location.hash) {
       const id = location.hash.replace("#", "");
       const element = document.getElementById(id);
       if (element) {
@@ -245,7 +224,7 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
         }, 100);
       }
     }
-  }, [location, isLoading]);
+  }, [location]);
 
   return (
     <>
@@ -257,9 +236,11 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
       <RouteScrollReset />
       <BackToTop />
       <Navbar isPakistan={isPakistan} />
-      <Suspense fallback={null}>
-        <QuoteDrawer isPakistan={isPakistan} />
-      </Suspense>
+      {!isPakistan && location.search.includes('quote=open') && (
+        <Suspense fallback={null}>
+          <QuoteDrawer isPakistan={isPakistan} />
+        </Suspense>
+      )}
       <div className="overflow-x-hidden">
         <main>
           <Suspense fallback={null}>
@@ -366,11 +347,6 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
       <Suspense fallback={null}>
         <CookieConsent />
       </Suspense>
-      {isLoading && (
-        <Suspense fallback={null}>
-          <GearLoader key="loader" setIsLoading={setIsLoading} />
-        </Suspense>
-      )}
     </>
   );
 }

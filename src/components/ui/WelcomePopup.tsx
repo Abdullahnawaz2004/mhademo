@@ -1,5 +1,4 @@
 import React, { useState, useEffect } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
 import { X } from 'lucide-react';
 
 export const WelcomePopup: React.FC = () => {
@@ -17,15 +16,15 @@ export const WelcomePopup: React.FC = () => {
         });
       };
       
-      ['scroll', 'mousemove', 'touchstart', 'keydown'].forEach(event => {
+      ['scroll', 'touchstart', 'keydown'].forEach(event => {
         window.addEventListener(event, showPopup, { passive: true, once: true });
       });
       
-      const timer = setTimeout(showPopup, 5000);
+      const timer = setTimeout(showPopup, 6000);
       
       return () => {
         clearTimeout(timer);
-        ['scroll', 'mousemove', 'touchstart', 'keydown'].forEach(event => {
+        ['scroll', 'touchstart', 'keydown'].forEach(event => {
           window.removeEventListener(event, showPopup);
         });
       };
@@ -36,17 +35,18 @@ export const WelcomePopup: React.FC = () => {
     setIsOpen(false);
   };
 
+  if (!isOpen) return null;
+
   return (
-    <AnimatePresence>
-      {isOpen && (
-        <div className="fixed inset-0 z-[9999] flex items-center justify-center p-4 sm:p-6 bg-black/60 backdrop-blur-[2px]">
-          <motion.div
-            initial={{ opacity: 0, scale: 0.9, y: 20 }}
-            animate={{ opacity: 1, scale: 1, y: 0 }}
-            exit={{ opacity: 0, scale: 0.95, y: 20 }}
-            transition={{ type: "spring", damping: 25, stiffness: 300 }}
-            className="relative flex items-center justify-center max-w-[95vw] max-h-[90vh]"
-          >
+    <div className="fixed inset-0 z-[9999] flex items-center justify-center p-4 sm:p-6 bg-black/60 backdrop-blur-[2px] transition-opacity duration-300">
+      <div
+        className="relative flex items-center justify-center max-w-[95vw] max-h-[90vh] transform-gpu"
+        style={{
+          animation: 'slideInFade 0.3s cubic-bezier(0.16, 1, 0.3, 1) both',
+          '--slide-x': '0px',
+          '--slide-y': '20px',
+        } as React.CSSProperties}
+      >
             {/* Close button */}
             <button
               onClick={handleClose}
@@ -76,9 +76,7 @@ export const WelcomePopup: React.FC = () => {
                 decoding="async"
               />
             </a>
-          </motion.div>
-        </div>
-      )}
-    </AnimatePresence>
+      </div>
+    </div>
   );
 };
