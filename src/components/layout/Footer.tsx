@@ -27,7 +27,7 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
   return (
     <footer className="bg-forge-black pt-20 md:pt-32 pb-12 relative overflow-hidden border-t border-steel-gray/10">
       {/* Massive Watermark */}
-      <div aria-hidden="true" role="presentation" tabIndex={-1} className="absolute bottom-0 left-0 w-full text-[15vw] font-display text-white-pure opacity-[0.03] leading-none pointer-events-none select-none">
+      <div aria-hidden="true" className="absolute bottom-0 left-0 w-full text-[15vw] font-display text-white-pure opacity-[0.03] leading-none pointer-events-none select-none hidden md:block" style={{ contentVisibility: 'hidden' }}>
         MHA INDUSTRY
       </div>
 
