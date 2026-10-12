@@ -1,16 +1,8 @@
-import React, { useState, useEffect, useRef, FormEvent, useCallback, useMemo, memo } from 'react';
-import { Link, NavLink, useNavigate, useLocation, useSearchParams } from 'react-router-dom';
-import { motion, AnimatePresence, useInView, animate, useMotionValue, useScroll, useMotionValueEvent } from 'motion/react';
-import {
-  Shield, MapPin, Mail, Phone, Globe, Menu, X, ChevronRight, ChevronLeft, Settings,
-  Truck, Zap, Instagram, Facebook, Twitter, Linkedin, Plus, Search, ArrowRight, Factory,
-  Target, Box, Activity, Grid, PenTool, Cpu, FileText, Layers, Tag, FlaskConical,
-  Crosshair, HeartPulse, Siren, Backpack
-} from 'lucide-react';
-import { useSEO } from '../../hooks/useSEO';
+import React, { useState, useEffect, useRef, useMemo } from 'react';
+import { Link, useLocation } from 'react-router-dom';
+import { Menu, X } from 'lucide-react';
 import { handleGlobalNavClick } from '../../utils/navigation';
-import { PREMIUM_EASE } from '../../utils/constants';
-import { MagneticButton, TrustTicker } from '../../components/ui';
+import { TrustTicker } from '../ui/TrustTicker';
 
 
 export const Navbar = ({ isPakistan = false }: { isPakistan?: boolean }) => {
@@ -168,11 +160,9 @@ export const Navbar = ({ isPakistan = false }: { isPakistan?: boolean }) => {
 
         <div className="flex items-center gap-4">
           {!isPakistan && (
-            <MagneticButton>
-              <Link to="/quote" className="hidden sm:inline-flex btn-industrial px-6 py-2 text-sm">
-                <span>GET QUOTE</span>
-              </Link>
-            </MagneticButton>
+            <Link to="/quote" className="hidden sm:inline-flex btn-industrial px-6 py-2 text-sm">
+              <span>GET QUOTE</span>
+            </Link>
           )}
 
           {/* Mobile Menu Toggle */}
@@ -186,58 +176,53 @@ export const Navbar = ({ isPakistan = false }: { isPakistan?: boolean }) => {
         </div>
       </div>
 
-      {/* Mobile Menu Overlay */}
-      <AnimatePresence>
-        {isMenuOpen && (
-          <motion.div
-            initial={{ opacity: 0, height: 0 }}
-            animate={{ opacity: 1, height: 'auto' }}
-            exit={{ opacity: 0, height: 0 }}
-            className="lg:hidden bg-forge-black border-b border-amber-fire/20 overflow-hidden"
-          >
-            <div className="flex flex-col p-8 gap-6">
-              {navItems.map((item) => {
-                const isHashLink = item.path.includes('#');
-                const isAbsolute = item.path.startsWith('http');
-                const pathToCheck = isAbsolute ? (item.name === 'Home' ? '/' : '/products') : item.path;
-                const isActive = isHashLink
-                  ? (location.pathname === '/' && location.hash === item.path.substring(item.path.indexOf('#')))
-                  : (location.pathname === pathToCheck || (location.pathname === '/' && pathToCheck === '/'));
+      {/* Mobile Menu Overlay - Pure CSS transition */}
+      <div
+        className={`lg:hidden bg-forge-black border-b border-amber-fire/20 overflow-hidden transition-all duration-300 ease-in-out ${
+          isMenuOpen ? 'max-h-[500px] opacity-100' : 'max-h-0 opacity-0 pointer-events-none'
+        }`}
+      >
+        <div className="flex flex-col p-8 gap-6">
+          {navItems.map((item) => {
+            const isHashLink = item.path.includes('#');
+            const isAbsolute = item.path.startsWith('http');
+            const pathToCheck = isAbsolute ? (item.name === 'Home' ? '/' : '/products') : item.path;
+            const isActive = isHashLink
+              ? (location.pathname === '/' && location.hash === item.path.substring(item.path.indexOf('#')))
+              : (location.pathname === pathToCheck || (location.pathname === '/' && pathToCheck === '/'));
 
-                if (isAbsolute) {
-                  return (
-                    <a
-                      key={item.name}
-                      href={item.path}
-                      className={`font-display text-4xl transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] ${isActive ? 'text-amber-fire pl-4 border-l-2 border-amber-fire' : 'text-white-pure hover:text-amber-fire'
-                        }`}
-                    >
-                      {item.name}
-                    </a>
-                  );
-                }
+            if (isAbsolute) {
+              return (
+                <a
+                  key={item.name}
+                  href={item.path}
+                  className={`font-display text-4xl transition-all duration-500 ${isActive ? 'text-amber-fire pl-4 border-l-2 border-amber-fire' : 'text-white-pure hover:text-amber-fire'
+                    }`}
+                >
+                  {item.name}
+                </a>
+              );
+            }
 
-                return (
-                  <Link
-                    key={item.name}
-                    to={item.path}
-                    onClick={(e) => { handleGlobalNavClick(e, item.path); setIsMenuOpen(false); }}
-                    className={`font-display text-4xl transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] ${isActive ? 'text-amber-fire pl-4 border-l-2 border-amber-fire' : 'text-white-pure hover:text-amber-fire'
-                      }`}
-                  >
-                    {item.name}
-                  </Link>
-                );
-              })}
-              {!isPakistan && (
-                <Link to="/quote" className="btn-industrial text-center py-4 mt-4" onClick={() => setIsMenuOpen(false)}>
-                  <span>GET QUOTE</span>
-                </Link>
-              )}
-            </div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+            return (
+              <Link
+                key={item.name}
+                to={item.path}
+                onClick={(e) => { handleGlobalNavClick(e, item.path); setIsMenuOpen(false); }}
+                className={`font-display text-4xl transition-all duration-500 ${isActive ? 'text-amber-fire pl-4 border-l-2 border-amber-fire' : 'text-white-pure hover:text-amber-fire'
+                  }`}
+              >
+                {item.name}
+              </Link>
+            );
+          })}
+          {!isPakistan && (
+            <Link to="/quote" className="btn-industrial text-center py-4 mt-4" onClick={() => setIsMenuOpen(false)}>
+              <span>GET QUOTE</span>
+            </Link>
+          )}
+        </div>
+      </div>
     </nav>
   );
 };

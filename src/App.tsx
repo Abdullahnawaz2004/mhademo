@@ -5,19 +5,23 @@
 
 import React, { useState, useEffect, lazy, Suspense } from 'react';
 import { BrowserRouter, Routes, Route, useLocation, Navigate } from 'react-router-dom';
-import { AnimatePresence } from 'motion/react';
+// Layout & UI Components (direct imports to prevent barrel file bundle pollution)
+import { Navbar } from './components/layout/Navbar';
+import { ScrollProgress } from './components/ui/ScrollProgress';
+import { RouteScrollReset } from './components/ui/RouteScrollReset';
+import { BackToTop } from './components/ui/BackToTop';
 
-// Layout & UI Components
-import { Navbar } from './components/layout';
-import { ScrollProgress, RouteScrollReset, BackToTop, GearLoader, WelcomePopup } from './components/ui';
-import { QuoteDrawer } from './components/modals';
+// Lazy loaded overlays
+const QuoteDrawer = lazy(() => import('./components/modals/QuoteDrawer').then(m => ({ default: m.QuoteDrawer })));
+const GearLoader = lazy(() => import('./components/ui/GearLoader').then(m => ({ default: m.GearLoader })));
+const WelcomePopup = lazy(() => import('./components/ui/WelcomePopup').then(m => ({ default: m.WelcomePopup })));
 
 // Home (static import for fast LCP)
 import { Home } from './pages/Home';
 
 // Lazy loaded secondary pages
-const Footer = lazy(() => import('./components/layout').then(m => ({ default: m.Footer })));
-const CookieConsent = lazy(() => import('./components/ui').then(m => ({ default: m.CookieConsent })));
+const Footer = lazy(() => import('./components/layout/Footer').then(m => ({ default: m.Footer })));
+const CookieConsent = lazy(() => import('./components/ui/CookieConsent').then(m => ({ default: m.CookieConsent })));
 const CapabilitiesPage = lazy(() => import('./pages/CapabilitiesPage').then(m => ({ default: m.CapabilitiesPage })));
 const AboutPage = lazy(() => import('./pages/AboutPage').then(m => ({ default: m.AboutPage })));
 const BlogPage = lazy(() => import('./pages/BlogPage').then(m => ({ default: m.BlogPage })));
@@ -245,13 +249,17 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
 
   return (
     <>
-      <WelcomePopup />
+      <Suspense fallback={null}>
+        <WelcomePopup />
+      </Suspense>
       <div className="scanline" />
       <ScrollProgress />
       <RouteScrollReset />
       <BackToTop />
       <Navbar isPakistan={isPakistan} />
-      <QuoteDrawer isPakistan={isPakistan} />
+      <Suspense fallback={null}>
+        <QuoteDrawer isPakistan={isPakistan} />
+      </Suspense>
       <div className="overflow-x-hidden">
         <main>
           <Suspense fallback={null}>
@@ -358,9 +366,11 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
       <Suspense fallback={null}>
         <CookieConsent />
       </Suspense>
-      <AnimatePresence>
-        {isLoading && <GearLoader key="loader" setIsLoading={setIsLoading} />}
-      </AnimatePresence>
+      {isLoading && (
+        <Suspense fallback={null}>
+          <GearLoader key="loader" setIsLoading={setIsLoading} />
+        </Suspense>
+      )}
     </>
   );
 }

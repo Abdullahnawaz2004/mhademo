@@ -1,20 +1,9 @@
-import React, { useState, useEffect, useRef, FormEvent, useCallback, useMemo, memo } from 'react';
-import { Link, NavLink, useNavigate, useLocation, useSearchParams } from 'react-router-dom';
-import { motion, AnimatePresence, useInView, animate, useMotionValue, useScroll, useMotionValueEvent } from 'motion/react';
-import {
-  Shield, MapPin, Mail, Phone, Globe, Menu, X, ChevronRight, ChevronLeft, Settings,
-  Truck, Zap, Instagram, Facebook, Twitter, Linkedin, Plus, Search, ArrowRight, Factory,
-  Target, Box, Activity, Grid, PenTool, Cpu, FileText, Layers, Tag, FlaskConical,
-  Crosshair, HeartPulse, Siren, Backpack
-} from 'lucide-react';
-import { useSEO } from '../../hooks/useSEO';
-import { handleGlobalNavClick } from '../../utils/navigation';
+import React, { useState, useEffect, useRef, useMemo, memo } from 'react';
 
 export const Counter = memo(({ value, duration = 2 }: { value: string, duration?: number }) => {
   const [count, setCount] = useState(0);
-  const ref = useRef(null);
-  // once:true — only trigger count animation when scrolled into view (avoids initial paint thrashing)
-  const isInView = useInView(ref, { once: true, margin: '-20px' });
+  const ref = useRef<HTMLSpanElement>(null);
+  const [isInView, setIsInView] = useState(false);
   const isRange = useMemo(() => value.includes('-'), [value]);
   const numericValue = useMemo(() => {
     if (isRange) return 0;
@@ -25,20 +14,37 @@ export const Counter = memo(({ value, duration = 2 }: { value: string, duration?
   const hasComma = value.includes(',');
 
   useEffect(() => {
-    if (isInView && !isRange) {
-      let lastVal = 0;
-      const controls = animate(0, numericValue, {
-        duration: duration,
-        onUpdate: (latest) => {
-          const val = Math.floor(latest);
-          if (val !== lastVal) {
-            lastVal = val;
-            setCount(val);
-          }
-        },
-      });
-      return () => controls.stop();
-    }
+    if (typeof window === 'undefined') return;
+    const observer = new IntersectionObserver(([entry]) => {
+      if (entry.isIntersecting) {
+        setIsInView(true);
+        observer.disconnect();
+      }
+    }, { rootMargin: '-20px' });
+    if (ref.current) observer.observe(ref.current);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (!isInView || isRange || numericValue <= 0) return;
+    let startTime: number | null = null;
+    let animationFrameId: number;
+    const durMs = duration * 1000;
+
+    const step = (now: number) => {
+      if (!startTime) startTime = now;
+      const progress = Math.min((now - startTime) / durMs, 1);
+      // ease-out cubic
+      const ease = 1 - Math.pow(1 - progress, 3);
+      setCount(Math.floor(ease * numericValue));
+
+      if (progress < 1) {
+        animationFrameId = requestAnimationFrame(step);
+      }
+    };
+
+    animationFrameId = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(animationFrameId);
   }, [isInView, numericValue, duration, isRange]);
 
   const formattedValue = useMemo(() => {

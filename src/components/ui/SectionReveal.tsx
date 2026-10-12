@@ -1,19 +1,10 @@
 import React, { memo } from 'react';
-import { motion } from 'motion/react';
-
-const PREMIUM_EASE = [0.16, 1, 0.3, 1] as const;
-
 
 export const SectionReveal = memo(({ children }: { children: React.ReactNode }) => {
   return (
-    <motion.div
-      initial={{ opacity: 0, y: 20 }}
-      animate={{ opacity: 1, y: 0 }}
-      transition={{ duration: 0.6, ease: PREMIUM_EASE }}
-      className="transform-gpu"
-    >
+    <div className="transform-gpu">
       {children}
-    </motion.div>
+    </div>
   );
 });
 
@@ -31,30 +22,20 @@ export const SlideIn = ({
   onLoad?: boolean;
   [key: string]: any;
 }) => {
-  const xOffset = from === "left" ? -60 : from === "right" ? 60 : 0;
-  const yOffset = from === "top" ? -40 : from === "bottom" ? 40 : 0;
-  const sharedProps = {
-    initial: { opacity: 0, x: xOffset, y: yOffset },
-    transition: { duration: 0.35, delay, ease: [0.16, 1, 0.3, 1] },
-    className: `${className} transform-gpu`,
-  };
-
-  if (onLoad) {
-    return (
-      <motion.div {...sharedProps} animate={{ opacity: 1, x: 0, y: 0 }}>
-        {children}
-      </motion.div>
-    );
-  }
+  const xOffset = from === "left" ? "-40px" : from === "right" ? "40px" : "0px";
+  const yOffset = from === "top" ? "-30px" : from === "bottom" ? "30px" : "0px";
 
   return (
-    <motion.div
-      {...sharedProps}
-      animate={{ opacity: 1, x: 0, y: 0 }}
-      // Removed whileInView and viewport to reduce forced reflows
+    <div
+      style={{
+        animation: `slideInFade 0.45s cubic-bezier(0.16, 1, 0.3, 1) ${delay}s both`,
+        '--slide-x': xOffset,
+        '--slide-y': yOffset,
+      } as React.CSSProperties}
+      className={`${className} transform-gpu`}
     >
       {children}
-    </motion.div>
+    </div>
   );
 };
 

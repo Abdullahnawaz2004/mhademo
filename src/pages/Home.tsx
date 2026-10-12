@@ -1,18 +1,21 @@
-import React, { useState, useEffect, useRef, FormEvent, useCallback, useMemo, memo } from 'react';
-import { Link, NavLink, useNavigate, useLocation, useSearchParams } from 'react-router-dom';
-import { motion, AnimatePresence, useInView, animate, useMotionValue, useScroll, useMotionValueEvent } from 'motion/react';
-import {
-  Shield, MapPin, Mail, Phone, Globe, Menu, X, ChevronRight, ChevronLeft, Settings,
-  Truck, Zap, Instagram, Facebook, Twitter, Linkedin, Plus, Search, ArrowRight, Factory,
-  Target, Box, Activity, Grid, PenTool, Cpu, FileText, Layers, Tag, FlaskConical,
-  Crosshair, HeartPulse, Siren, Backpack
-} from 'lucide-react';
+import React, { lazy, Suspense } from 'react';
 import { useSEO } from '../hooks/useSEO';
-import { handleGlobalNavClick } from '../utils/navigation';
-import { ImportantNotice } from '../components/modals';
-import { LazySection } from '../components/ui';
-import { Hero, StatsForge, WhyChooseUs, ServiceCards, ProductTable, MaterialsTech, Exhibitions, ExhibitionShowcase, StrategicCapabilities, CoreTechnologies, ViewCatalogue, ContactSection as Contact } from '../components/home';
+import { LazySection } from '../components/ui/LazySection';
+import { Hero } from '../components/home/Hero';
+import { StatsForge } from '../components/home/StatsForge';
 
+// Code-split below-the-fold home sections to eliminate unused JavaScript on initial load
+const WhyChooseUs = lazy(() => import('../components/home/WhyChooseUs').then(m => ({ default: m.WhyChooseUs })));
+const ServiceCards = lazy(() => import('../components/home/ServiceCards').then(m => ({ default: m.ServiceCards })));
+const ProductTable = lazy(() => import('../components/home/ProductTable').then(m => ({ default: m.ProductTable })));
+const ViewCatalogue = lazy(() => import('../components/home/ViewCatalogue').then(m => ({ default: m.ViewCatalogue })));
+const StrategicCapabilities = lazy(() => import('../components/home/StrategicCapabilities').then(m => ({ default: m.StrategicCapabilities })));
+const CoreTechnologies = lazy(() => import('../components/home/CoreTechnologies').then(m => ({ default: m.CoreTechnologies })));
+const MaterialsTech = lazy(() => import('../components/home/MaterialsTech').then(m => ({ default: m.MaterialsTech })));
+const Exhibitions = lazy(() => import('../components/home/Exhibitions').then(m => ({ default: m.Exhibitions })));
+const ExhibitionShowcase = lazy(() => import('../components/home/ExhibitionShowcase').then(m => ({ default: m.ExhibitionShowcase })));
+const Contact = lazy(() => import('../components/home/ContactSection').then(m => ({ default: m.ContactSection })));
+const ImportantNotice = lazy(() => import('../components/modals').then(m => ({ default: m.ImportantNotice })));
 
 export const Home = ({ isPakistan = false }: { isPakistan?: boolean }) => {
   useSEO({
@@ -29,50 +32,72 @@ export const Home = ({ isPakistan = false }: { isPakistan?: boolean }) => {
       <StatsForge />
 
       <LazySection minHeight="500px" id="why-choose-us">
-        <WhyChooseUs />
+        <Suspense fallback={null}>
+          <WhyChooseUs />
+        </Suspense>
       </LazySection>
 
       <LazySection minHeight="600px" id="services">
-        <ServiceCards isPakistan={isPakistan} />
+        <Suspense fallback={null}>
+          <ServiceCards isPakistan={isPakistan} />
+        </Suspense>
       </LazySection>
 
       {!isPakistan && (
         <LazySection minHeight="700px" id="products">
-          <ProductTable />
+          <Suspense fallback={null}>
+            <ProductTable />
+          </Suspense>
         </LazySection>
       )}
 
       {!isPakistan && (
         <LazySection minHeight="400px" id="catalogue">
-          <ViewCatalogue />
+          <Suspense fallback={null}>
+            <ViewCatalogue />
+          </Suspense>
         </LazySection>
       )}
 
       <LazySection minHeight="600px" id="capabilities-specialized">
-        <StrategicCapabilities />
+        <Suspense fallback={null}>
+          <StrategicCapabilities />
+        </Suspense>
       </LazySection>
 
       <LazySection minHeight="500px" id="core-technologies">
-        <CoreTechnologies />
+        <Suspense fallback={null}>
+          <CoreTechnologies />
+        </Suspense>
       </LazySection>
 
       <LazySection minHeight="400px" id="materials-technologies">
-        <MaterialsTech />
+        <Suspense fallback={null}>
+          <MaterialsTech />
+        </Suspense>
       </LazySection>
 
       <LazySection minHeight="400px" id="exhibitions">
-        <Exhibitions />
+        <Suspense fallback={null}>
+          <Exhibitions />
+        </Suspense>
       </LazySection>
 
       <LazySection minHeight="500px" id="exhibition-showcase">
-        <ExhibitionShowcase />
+        <Suspense fallback={null}>
+          <ExhibitionShowcase />
+        </Suspense>
       </LazySection>
 
       <LazySection minHeight="600px" id="contact">
-        <Contact isPakistan={isPakistan} />
+        <Suspense fallback={null}>
+          <Contact isPakistan={isPakistan} />
+        </Suspense>
       </LazySection>
 
-      <ImportantNotice />
+      <Suspense fallback={null}>
+        <ImportantNotice />
+      </Suspense>
     </>
   );
 };

@@ -1,24 +1,21 @@
 import React, { memo } from 'react';
-import { motion } from 'motion/react';
 
 export const ScrambleText = memo(({ text, delay = 0, className = "" }: { text: string; delay?: number; className?: string }) => {
   const words = text.split(" ");
   return (
     <span className={className}>
       {words.map((word, i) => (
-        <motion.span
+        <span
           key={i}
-          initial={{ y: -20, opacity: 0 }}
-          animate={{ y: 0, opacity: 1 }}
-          transition={{
-            delay: delay + i * 0.04,
-            duration: 0.45,
-            ease: [0.16, 1, 0.3, 1],
+          style={{
+            display: 'inline-block',
+            marginRight: '0.25em',
+            animation: `heroWordFadeIn 0.45s cubic-bezier(0.16, 1, 0.3, 1) ${delay + i * 0.04}s both`,
           }}
-          className="inline-block mr-[0.25em] last:mr-0"
+          className="last:mr-0 transform-gpu"
         >
           {word}
-        </motion.span>
+        </span>
       ))}
     </span>
   );
