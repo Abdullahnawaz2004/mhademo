@@ -36,6 +36,16 @@
       "permanent": true
     },
     {
+      "source": "/ems",
+      "destination": "/ems-paramedic-gear",
+      "permanent": true
+    },
+    {
+      "source": "/tactical-vests",
+      "destination": "/tactical-vest-manufacturer",
+      "permanent": true
+    },
+    {
       "source": "/",
       "has": [
         {

@@ -61,11 +61,11 @@ pages.forEach(page => {
     const cat = catMap[page];
     if (cat === 'PLATE CARRIERS') {
       outgoingLinks[page].add('/plate-carrier-manufacturer');
-      outgoingLinks[page].add('/low-profile-plate-carriers');
+      outgoingLinks[page].add('/low-profile-plate-carrier');
       outgoingLinks[page].add('/tactical-gear-manufacturer');
     } else if (cat === 'TACTICAL VESTS') {
       outgoingLinks[page].add('/tactical-vest-manufacturer');
-      outgoingLinks[page].add('/military-tactical-vests');
+      outgoingLinks[page].add('/military-tactical-vest');
       outgoingLinks[page].add('/police-gear-manufacturer');
     } else if (cat === 'COMBAT CARRIERS') {
       outgoingLinks[page].add('/military-gear-manufacturer');
@@ -74,7 +74,7 @@ pages.forEach(page => {
     } else if (cat === 'BAGS & POUCHES') {
       outgoingLinks[page].add('/tactical-backpack');
       outgoingLinks[page].add('/military-backpacks-assault-packs');
-      outgoingLinks[page].add('/tactical-range-bags');
+      outgoingLinks[page].add('/tactical-range-bag');
       outgoingLinks[page].add('/tactical-medical-bags');
     } else if (cat === 'ACCESSORIES & EQUIPMENT') {
       outgoingLinks[page].add('/tactical-gear-manufacturer');
@@ -82,7 +82,7 @@ pages.forEach(page => {
       outgoingLinks[page].add('/police-gear-manufacturer');
     } else if (cat === 'SECURITY & RESCUE') {
       outgoingLinks[page].add('/security-tactical-equipment-manufacturer');
-      outgoingLinks[page].add('/ems');
+      outgoingLinks[page].add('/ems-paramedic-gear');
       outgoingLinks[page].add('/tactical-medical-bags');
     }
     // All products link to /quote and /contact
@@ -105,7 +105,7 @@ const pageFileMap = {
   '/materials': 'MaterialsPage.tsx',
   '/oem': 'OEMPage.tsx',
   '/bulk-tactical-gear-orders': 'BulkTacticalGearOrdersPage.tsx',
-  '/tactical-wholesale': 'TacticalWholesalePage.tsx',
+  '/tactical-gear-wholesale': 'TacticalWholesalePage.tsx',
   '/tactical-gear-exporter': 'TacticalExporterPage.tsx',
   '/tactical-gear-manufacturer': 'TacticalGearManufacturerPage.tsx',
   '/plate-carrier-manufacturer': 'PlateCarrierManufacturerPage.tsx',
@@ -116,7 +116,7 @@ const pageFileMap = {
   '/security-tactical-equipment-manufacturer': 'SecuritySwatEquipmentPage.tsx',
   '/tactical-backpack': 'TacticalBackpackPage.tsx',
   '/military-backpacks-assault-packs': 'MilitaryBackpacksAssaultPacksPage.tsx',
-  '/tactical-range-bags': 'TacticalRangeBagPage.tsx',
+  '/tactical-range-bag': 'TacticalRangeBagPage.tsx',
   '/tactical-medical-bags': 'TacticalMedicalBagsPage.tsx',
   '/ems': 'EmsParamedicPage.tsx',
   '/usa': 'USALandingPage.tsx'

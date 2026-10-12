@@ -18,7 +18,7 @@ export const TacticalWholesalePage = () => {
     title: 'Tactical Gear Wholesale | Bulk Supplier | MHA Industry',
     description: 'Direct tactical gear wholesale and bulk supplier. We provide wholesale custom tactical gear and contract manufacturing services for US distributors and brands.',
     keywords: 'tactical gear wholesale, tactical gear bulk supplier, wholesale custom tactical gear, tactical gear contract manufacturing',
-    canonical: 'https://www.mhaindustry.com/tactical-wholesale',
+    canonical: 'https://www.mhaindustry.com/tactical-gear-wholesale',
     ogImage: '/hero-1.webp',
   
     jsonLd: [

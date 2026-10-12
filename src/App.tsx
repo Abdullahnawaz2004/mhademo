@@ -255,7 +255,7 @@ function AppContent({ isLoading, setIsLoading }: { isLoading: boolean; setIsLoad
             <Routes>
               <Route path="/" element={<Home isPakistan={isPakistan} />} />
               <Route path="/capabilities" element={<CapabilitiesPage />} />
-              <Route path="/tactical-vests" element={<ProductsPage />} />
+              <Route path="/tactical-vests" element={<Navigate to="/tactical-vest-manufacturer" replace />} />
               <Route path="/products" element={<ProductsPage />} />
               <Route path="/product/:id" element={<ProductDetailPage />} />
               <Route path="/about" element={<AboutPage />} />

@@ -149,7 +149,7 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
                       transition={{ duration: 0.3, ease: 'easeInOut' }}
                       className="overflow-hidden space-y-3 font-mono text-xs text-steel-gray font-light tracking-widest"
                     >
-                      <li><Link to="/tactical-vests" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL VESTS CATALOG</Link></li>
+                      <li><Link to="/tactical-vest-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL VESTS CATALOG</Link></li>
                       <li><Link to="/military-tactical-vest" className="hover:text-amber-fire transition-colors uppercase block">MILITARY TACTICAL VEST</Link></li>
                       <li className="sr-only"><Link to="/low-profile-plate-carrier" className="hover:text-amber-fire transition-colors uppercase block">LOW PROFILE PLATE CARRIER</Link></li>
                       <li className="sr-only"><Link to="/tactical-plates-guide" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL PLATES GUIDE</Link></li>

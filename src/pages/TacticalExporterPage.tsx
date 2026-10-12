@@ -18,7 +18,7 @@ export const TacticalExporterPage = () => {
     title: 'Overseas Tactical Gear Factory | Custom Equipment Manufacturing | MHA Industry',
     description: 'Your trusted overseas tactical gear factory. We provide custom tactical equipment manufacturing and export logistics for global defense and tactical brands.',
     keywords: 'overseas tactical gear factory, custom tactical equipment manufacturing, tactical exporter',
-    canonical: 'https://www.mhaindustry.com/tactical-exporter',
+    canonical: 'https://www.mhaindustry.com/tactical-gear-exporter',
     ogImage: '/hero-1.webp',
   
     jsonLd: [

@@ -51,7 +51,7 @@ export const WhyChooseUs = () => {
       title: "Global Logistics",
       desc: "Efficient shipping and delivery systems to ensure your gear reaches you wherever the mission is.",
       icon: <Globe size={24} />,
-      link: "/tactical-exporter",
+      link: "/tactical-gear-exporter",
       linkText: "Export Info"
     }
   ];

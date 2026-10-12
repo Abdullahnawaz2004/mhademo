@@ -14,7 +14,7 @@ const routeMap = {
   '/about': { file: 'pages/AboutPage.tsx' },
   '/blog': { file: 'pages/BlogPage.tsx' },
   '/oem': { file: 'pages/OEMPage.tsx' },
-  '/ems': { file: 'pages/OEMPage.tsx' },
+  '/ems-paramedic-gear': { file: 'pages/EmsParamedicPage.tsx' },
   '/tactical-gear-manufacturer-usa': { file: 'pages/USALandingPage.tsx' },
   '/military-gear-manufacturer': { file: 'pages/MilitaryGearPage.tsx' },
   '/police-gear-manufacturer': { file: 'pages/PoliceGearPage.tsx' },
@@ -25,7 +25,6 @@ const routeMap = {
   '/contact': { file: 'pages/ContactPage.tsx' },
   '/quote': { file: 'pages/QuotePage.tsx' },
   '/products': { file: 'pages/ProductsPage.tsx' },
-  '/tactical-vests': { file: 'pages/ProductsPage.tsx' },
   '/tactical-vest-manufacturer': { file: 'pages/TacticalVestManufacturerPage.tsx' },
   '/plate-carrier-manufacturer': { file: 'pages/PlateCarrierManufacturerPage.tsx' },
   '/tactical-gear-manufacturer': { file: 'pages/TacticalGearManufacturerPage.tsx' },
@@ -40,6 +39,9 @@ const routeMap = {
   '/military-backpacks-assault-packs': { file: 'pages/MilitaryBackpacksAssaultPacksPage.tsx' },
   '/tactical-medical-bags': { file: 'pages/TacticalMedicalBagsPage.tsx' },
   '/tactical-range-bag': { file: 'pages/TacticalRangeBagPage.tsx' },
+  '/tactical-pouch-manufacturer': { file: 'pages/TacticalPouchManufacturerPage.tsx' },
+  '/ifak-medical-pouches': { file: 'pages/IfakMedicalPouchesPage.tsx' },
+  '/military-apparel': { file: 'pages/MilitaryApparelPage.tsx' },
 
   // Blog posts
   '/blog/military-tactical-vest-selection-guide': { file: 'blog/MilitaryTacticalVestSelectionGuideBlogPost.tsx' },

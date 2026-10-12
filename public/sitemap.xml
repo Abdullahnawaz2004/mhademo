@@ -13,12 +13,6 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://www.mhaindustry.com/tactical-vests</loc>
-    <lastmod>2026-08-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.95</priority>
-  </url>
-  <url>
     <loc>https://www.mhaindustry.com/products</loc>
     <lastmod>2026-08-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -67,10 +61,10 @@
     <priority>0.90</priority>
   </url>
   <url>
-    <loc>https://www.mhaindustry.com/ems</loc>
+    <loc>https://www.mhaindustry.com/ems-paramedic-gear</loc>
     <lastmod>2026-08-30</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
+    <priority>0.90</priority>
   </url>
   <url>
     <loc>https://www.mhaindustry.com/tactical-vest-manufacturer</loc>
