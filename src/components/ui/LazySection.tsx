@@ -51,7 +51,6 @@ export const LazySection = memo(({
       className={className}
       style={{
         minHeight: isVisible ? undefined : minHeight,
-        contentVisibility: isVisible ? 'visible' : 'auto',
       }}
     >
       {isVisible ? children : null}

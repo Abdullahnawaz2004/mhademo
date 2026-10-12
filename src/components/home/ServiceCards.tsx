@@ -1,16 +1,10 @@
-import React, { useState, useEffect, useRef, FormEvent, useCallback, useMemo, memo } from 'react';
-import { Link, NavLink, useNavigate, useLocation, useSearchParams } from 'react-router-dom';
-import { motion, AnimatePresence, useInView, animate, useMotionValue, useScroll, useMotionValueEvent } from 'motion/react';
-import {
-  Shield, MapPin, Mail, Phone, Globe, Menu, X, ChevronRight, ChevronLeft, Settings,
-  Truck, Zap, Instagram, Facebook, Twitter, Linkedin, Plus, Search, ArrowRight, Factory,
-  Target, Box, Activity, Grid, PenTool, Cpu, FileText, Layers, Tag, FlaskConical,
-  Crosshair, HeartPulse, Siren, Backpack
-} from 'lucide-react';
-import { useSEO } from '../../hooks/useSEO';
+import React, { useState, lazy, Suspense } from 'react';
+import { Link } from 'react-router-dom';
+import { ChevronRight, ArrowRight, Crosshair, HeartPulse, Siren, Backpack } from 'lucide-react';
 import { handleGlobalNavClick } from '../../utils/navigation';
-import { SlideIn } from '../../components/ui';
-import { CategoryEnquireModal } from '../../components/modals';
+import { SlideIn } from '../ui/SectionReveal';
+
+const CategoryEnquireModal = lazy(() => import('../modals/CategoryEnquireModal').then(m => ({ default: m.CategoryEnquireModal })));
 
 
 export const ServiceCards = ({ isPakistan = false }: { isPakistan?: boolean }) => {
@@ -83,9 +77,8 @@ export const ServiceCards = ({ isPakistan = false }: { isPakistan?: boolean }) =
                 from={i % 2 === 0 ? "left" : "right"}
                 delay={i * 0.15}
               >
-                <motion.div
-                  whileHover={{ y: -10, scale: 1.02 }}
-                  className="bg-forge-black border border-steel-gray/10 p-8 relative overflow-hidden group industrial-border h-full flex flex-col justify-between"
+                <div
+                  className="bg-forge-black border border-steel-gray/10 p-8 relative overflow-hidden group industrial-border h-full flex flex-col justify-between hover:-translate-y-2 hover:scale-[1.02] transition-transform duration-300"
                 >
                   {/* Background Image with dark overlay */}
                   <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
@@ -132,19 +125,21 @@ export const ServiceCards = ({ isPakistan = false }: { isPakistan?: boolean }) =
                   </div>
 
                   <div className="absolute bottom-0 left-0 w-0 h-1 bg-amber-fire transition-all duration-500 group-hover:w-full shadow-[0_0_15px_rgba(255,106,0,0.8)] z-20" />
-                </motion.div>
+                </div>
               </SlideIn>
             );
           })}
         </div>
       </div>
 
-      {/* Category Enquire Pop-Up Modal - Only rendered outside Pakistan */}
-      {!isPakistan && (
-        <CategoryEnquireModal
-          category={selectedCategory}
-          onClose={() => setSelectedCategory(null)}
-        />
+      {/* Category Enquire Pop-Up Modal - Only rendered when requested and outside Pakistan */}
+      {!isPakistan && selectedCategory && (
+        <Suspense fallback={null}>
+          <CategoryEnquireModal
+            category={selectedCategory}
+            onClose={() => setSelectedCategory(null)}
+          />
+        </Suspense>
       )}
     </section>
   );

@@ -1,14 +1,8 @@
-import React, { useState, useEffect, useRef, FormEvent, useCallback, useMemo, memo } from 'react';
-import { Link, NavLink, useNavigate, useLocation, useSearchParams } from 'react-router-dom';
-import { motion, AnimatePresence, useInView, animate, useMotionValue, useScroll, useMotionValueEvent } from 'motion/react';
+import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 import {
-  Shield, MapPin, Mail, Phone, Globe, Menu, X, ChevronRight, ChevronLeft, ChevronDown, Settings,
-  Truck, Zap, Instagram, Facebook, Twitter, Linkedin, Plus, Search, ArrowRight, Factory,
-  Target, Box, Activity, Grid, PenTool, Cpu, FileText, Layers, Tag, FlaskConical,
-  Crosshair, HeartPulse, Siren, Backpack
+  Shield, MapPin, Mail, Phone, ChevronDown, Facebook, Instagram, Linkedin
 } from 'lucide-react';
-import { useSEO } from '../../hooks/useSEO';
-import { handleGlobalNavClick } from '../../utils/navigation';
 
 export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: boolean; isUS?: boolean }) => {
   const [openSections, setOpenSections] = useState<Record<string, boolean>>({
@@ -105,25 +99,21 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
                     className={`text-amber-fire transition-transform duration-300 ${openSections.bags ? 'rotate-180' : 'rotate-0'}`}
                   />
                 </button>
-                <AnimatePresence initial={false}>
-                  {openSections.bags && (
-                    <motion.ul
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: 'auto', opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.3, ease: 'easeInOut' }}
-                      className="overflow-hidden space-y-3 font-mono text-xs text-steel-gray font-light tracking-widest"
-                    >
-                      <li><Link to="/tactical-bag" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL BAGS</Link></li>
-                      <li><Link to="/tactical-backpack" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL BACKPACKS</Link></li>
-                      <li><Link to="/tactical-duffle-bag" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL DUFFLE BAGS</Link></li>
-                      <li><Link to="/military-backpacks-assault-packs" className="hover:text-amber-fire transition-colors uppercase block">MILITARY ASSAULT PACKS</Link></li>
-                      <li><Link to="/tactical-medical-bags" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL MEDICAL BAGS</Link></li>
-                      <li className="sr-only"><Link to="/ifak-medical-pouches" className="hover:text-amber-fire transition-colors uppercase block">IFAK MEDICAL POUCHES</Link></li>
-                      <li><Link to="/tactical-range-bag" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL RANGE BAGS</Link></li>
-                    </motion.ul>
-                  )}
-                </AnimatePresence>
+                <div
+                  className={`overflow-hidden transition-all duration-300 ease-in-out ${
+                    openSections.bags ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0 pointer-events-none'
+                  }`}
+                >
+                  <ul className="space-y-3 font-mono text-xs text-steel-gray font-light tracking-widest pt-2">
+                    <li><Link to="/tactical-bag" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL BAGS</Link></li>
+                    <li><Link to="/tactical-backpack" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL BACKPACKS</Link></li>
+                    <li><Link to="/tactical-duffle-bag" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL DUFFLE BAGS</Link></li>
+                    <li><Link to="/military-backpacks-assault-packs" className="hover:text-amber-fire transition-colors uppercase block">MILITARY ASSAULT PACKS</Link></li>
+                    <li><Link to="/tactical-medical-bags" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL MEDICAL BAGS</Link></li>
+                    <li className="sr-only"><Link to="/ifak-medical-pouches" className="hover:text-amber-fire transition-colors uppercase block">IFAK MEDICAL POUCHES</Link></li>
+                    <li><Link to="/tactical-range-bag" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL RANGE BAGS</Link></li>
+                  </ul>
+                </div>
               </div>
 
               <div>
@@ -140,28 +130,24 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
                     className={`text-amber-fire transition-transform duration-300 ${openSections.gear ? 'rotate-180' : 'rotate-0'}`}
                   />
                 </button>
-                <AnimatePresence initial={false}>
-                  {openSections.gear && (
-                    <motion.ul
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: 'auto', opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.3, ease: 'easeInOut' }}
-                      className="overflow-hidden space-y-3 font-mono text-xs text-steel-gray font-light tracking-widest"
-                    >
-                      <li><Link to="/tactical-vest-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL VESTS CATALOG</Link></li>
-                      <li><Link to="/military-tactical-vest" className="hover:text-amber-fire transition-colors uppercase block">MILITARY TACTICAL VEST</Link></li>
-                      <li className="sr-only"><Link to="/low-profile-plate-carrier" className="hover:text-amber-fire transition-colors uppercase block">LOW PROFILE PLATE CARRIER</Link></li>
-                      <li className="sr-only"><Link to="/tactical-plates-guide" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL PLATES GUIDE</Link></li>
-                      <li><Link to="/tactical-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GEAR MANUFACTURER</Link></li>
-                      <li><Link to="/tactical-vest-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL VEST MANUFACTURER</Link></li>
-                      <li><Link to="/plate-carrier-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">PLATE CARRIER MANUFACTURER</Link></li>
-                      <li className="sr-only"><Link to="/tactical-pouch-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL POUCH MANUFACTURER</Link></li>
-                      <li className="sr-only"><Link to="/security-tactical-equipment-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">SECURITY &amp; SWAT EQUIPMENT</Link></li>
-                      <li className="sr-only"><Link to="/bulk-tactical-gear-orders" className="hover:text-amber-fire transition-colors uppercase block">BULK TACTICAL GEAR ORDERS</Link></li>
-                    </motion.ul>
-                  )}
-                </AnimatePresence>
+                <div
+                  className={`overflow-hidden transition-all duration-300 ease-in-out ${
+                    openSections.gear ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0 pointer-events-none'
+                  }`}
+                >
+                  <ul className="space-y-3 font-mono text-xs text-steel-gray font-light tracking-widest pt-2">
+                    <li><Link to="/tactical-vest-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL VESTS CATALOG</Link></li>
+                    <li><Link to="/military-tactical-vest" className="hover:text-amber-fire transition-colors uppercase block">MILITARY TACTICAL VEST</Link></li>
+                    <li className="sr-only"><Link to="/low-profile-plate-carrier" className="hover:text-amber-fire transition-colors uppercase block">LOW PROFILE PLATE CARRIER</Link></li>
+                    <li className="sr-only"><Link to="/tactical-plates-guide" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL PLATES GUIDE</Link></li>
+                    <li><Link to="/tactical-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GEAR MANUFACTURER</Link></li>
+                    <li><Link to="/tactical-vest-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL VEST MANUFACTURER</Link></li>
+                    <li><Link to="/plate-carrier-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">PLATE CARRIER MANUFACTURER</Link></li>
+                    <li className="sr-only"><Link to="/tactical-pouch-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL POUCH MANUFACTURER</Link></li>
+                    <li className="sr-only"><Link to="/security-tactical-equipment-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">SECURITY &amp; SWAT EQUIPMENT</Link></li>
+                    <li className="sr-only"><Link to="/bulk-tactical-gear-orders" className="hover:text-amber-fire transition-colors uppercase block">BULK TACTICAL GEAR ORDERS</Link></li>
+                  </ul>
+                </div>
               </div>
 
               <div>
@@ -178,27 +164,23 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
                     className={`text-amber-fire transition-transform duration-300 ${openSections.defense ? 'rotate-180' : 'rotate-0'}`}
                   />
                 </button>
-                <AnimatePresence initial={false}>
-                  {openSections.defense && (
-                    <motion.ul
-                      initial={{ height: 0, opacity: 0 }}
-                      animate={{ height: 'auto', opacity: 1 }}
-                      exit={{ height: 0, opacity: 0 }}
-                      transition={{ duration: 0.3, ease: 'easeInOut' }}
-                      className="overflow-hidden space-y-3 font-mono text-xs text-steel-gray font-light tracking-widest"
-                    >
-                      <li><Link to="/tactical-gear-manufacturer-usa" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GEAR MANUFACTURER USA</Link></li>
-                      <li><Link to="/military-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">MILITARY GEAR MANUFACTURER</Link></li>
-                      <li><Link to="/police-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">POLICE GEAR MANUFACTURER</Link></li>
-                      <li><Link to="/law-enforcement-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">LAW ENFORCEMENT GEAR</Link></li>
-                      <li className="sr-only"><Link to="/military-apparel" className="hover:text-amber-fire transition-colors uppercase block">MILITARY APPAREL</Link></li>
-                      <li className="sr-only"><Link to="/tactical-gear-wholesale" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GEAR WHOLESALE</Link></li>
-                      <li className="sr-only"><Link to="/tactical-gear-exporter" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GEAR EXPORTER</Link></li>
-                      <li><Link to="/oem" className="hover:text-amber-fire transition-colors uppercase block">OEM TACTICAL GEAR PRODUCTION</Link></li>
-                      <li><Link to="/ems-paramedic-gear" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL MEDICAL GEAR MANUFACTURER</Link></li>
-                    </motion.ul>
-                  )}
-                </AnimatePresence>
+                <div
+                  className={`overflow-hidden transition-all duration-300 ease-in-out ${
+                    openSections.defense ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0 pointer-events-none'
+                  }`}
+                >
+                  <ul className="space-y-3 font-mono text-xs text-steel-gray font-light tracking-widest pt-2">
+                    <li><Link to="/tactical-gear-manufacturer-usa" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GEAR MANUFACTURER USA</Link></li>
+                    <li><Link to="/military-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">MILITARY GEAR MANUFACTURER</Link></li>
+                    <li><Link to="/police-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">POLICE GEAR MANUFACTURER</Link></li>
+                    <li><Link to="/law-enforcement-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">LAW ENFORCEMENT GEAR</Link></li>
+                    <li className="sr-only"><Link to="/military-apparel" className="hover:text-amber-fire transition-colors uppercase block">MILITARY APPAREL</Link></li>
+                    <li className="sr-only"><Link to="/tactical-gear-wholesale" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GEAR WHOLESALE</Link></li>
+                    <li className="sr-only"><Link to="/tactical-gear-exporter" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GEAR EXPORTER</Link></li>
+                    <li><Link to="/oem" className="hover:text-amber-fire transition-colors uppercase block">OEM TACTICAL GEAR PRODUCTION</Link></li>
+                    <li><Link to="/ems-paramedic-gear" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL MEDICAL GEAR MANUFACTURER</Link></li>
+                  </ul>
+                </div>
               </div>
             </div>
           )}

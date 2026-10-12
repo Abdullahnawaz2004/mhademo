@@ -9,8 +9,9 @@ import {
 } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
 import { handleGlobalNavClick } from '../utils/navigation';
-import { SlideIn, MagneticButton } from '../components/ui';
-import { StrategicCapabilities } from '../components/home';
+import { SlideIn } from '../components/ui';
+import { MagneticButton } from '../components/ui/MagneticButton';
+import { StrategicCapabilities } from '../components/home/StrategicCapabilities';
 
 
 export const CapabilitiesPage = () => {

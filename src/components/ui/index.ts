@@ -1,18 +1,12 @@
-export { ImageMarquee } from './ImageMarquee';
 export { RouteScrollReset } from './RouteScrollReset';
 export { BackToTop } from './BackToTop';
-export { ScrambledText } from './ScrambledText';
 export { BinaryRain, BinaryStream } from './BinaryRain';
-export { FlyingDove } from './FlyingDove';
-export { GearLoader } from './GearLoader';
-export { MagneticButton } from './MagneticButton';
 export { SectionReveal, SlideIn } from './SectionReveal';
 export { ScrollProgress } from './ScrollProgress';
 export { TrustTicker } from './TrustTicker';
 export { ScrambleText } from './ScrambleText';
 export { Marquee } from './Marquee';
 export { Counter } from './Counter';
-export { RevolvingStrip } from './RevolvingStrip';
 export { CookieConsent } from './CookieConsent';
 export { WelcomePopup } from './WelcomePopup';
 export { LazySection } from './LazySection';

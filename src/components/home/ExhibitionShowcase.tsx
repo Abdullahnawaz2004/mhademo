@@ -1,14 +1,4 @@
-import React, { useState, useEffect, useRef, FormEvent, useCallback, useMemo, memo } from 'react';
-import { Link, NavLink, useNavigate, useLocation, useSearchParams } from 'react-router-dom';
-import { motion, AnimatePresence, useInView, animate, useMotionValue, useScroll, useMotionValueEvent } from 'motion/react';
-import {
-  Shield, MapPin, Mail, Phone, Globe, Menu, X, ChevronRight, ChevronLeft, Settings,
-  Truck, Zap, Instagram, Facebook, Twitter, Linkedin, Plus, Search, ArrowRight, Factory,
-  Target, Box, Activity, Grid, PenTool, Cpu, FileText, Layers, Tag, FlaskConical,
-  Crosshair, HeartPulse, Siren, Backpack
-} from 'lucide-react';
-import { useSEO } from '../../hooks/useSEO';
-import { handleGlobalNavClick } from '../../utils/navigation';
+import React, { useState, useEffect } from 'react';
 
 export const ExhibitionShowcase = () => {
   const [index, setIndex] = useState(0);
@@ -19,34 +9,28 @@ export const ExhibitionShowcase = () => {
       setIndex((prev) => (prev + 1) % images.length);
     }, 5000);
     return () => clearInterval(timer);
-  }, []);
-
-  useEffect(() => {
-    // Only lazy load when rendered
-  }, []);
+  }, [images.length]);
 
   return (
     <section className="bg-forge-black py-20 relative overflow-hidden border-b border-white/5">
       <div className="max-w-7xl mx-auto px-6 relative z-10">
         <div className="aspect-[4/5] md:aspect-[16/10] relative overflow-hidden group border border-white/10 shadow-[0_0_50px_rgba(0,0,0,0.5)]">
-          <AnimatePresence mode="wait">
-            <motion.div
-              key={index}
-              initial={{ opacity: 0, scale: 1.1 }}
-              animate={{ opacity: 1, scale: 1 }}
-              exit={{ opacity: 0, scale: 1.05 }}
-              transition={{ duration: 1.5, ease: [0.16, 1, 0.3, 1] }}
-              className="absolute inset-0 w-full h-full"
+          {images.map((imgSrc, i) => (
+            <div
+              key={i}
+              className={`absolute inset-0 w-full h-full transition-all duration-1000 ease-out ${
+                i === index ? 'opacity-100 scale-100 z-10' : 'opacity-0 scale-105 pointer-events-none z-0'
+              }`}
             >
               <img
-                src={images[index]}
+                src={imgSrc}
                 className="w-full h-full object-cover"
                 alt="MHA Tactical Defense Exhibition"
                 loading="lazy"
                 decoding="async"
               />
-            </motion.div>
-          </AnimatePresence>
+            </div>
+          ))}
 
           {/* Tactical Overlay */}
           <div className="absolute inset-0 bg-gradient-to-t from-forge-black/60 via-transparent to-forge-black/40 pointer-events-none" />

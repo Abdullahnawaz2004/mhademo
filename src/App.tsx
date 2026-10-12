@@ -10,6 +10,7 @@ import { Navbar } from './components/layout/Navbar';
 import { ScrollProgress } from './components/ui/ScrollProgress';
 import { RouteScrollReset } from './components/ui/RouteScrollReset';
 import { BackToTop } from './components/ui/BackToTop';
+import { LazySection } from './components/ui/LazySection';
 
 // Lazy loaded overlays
 const QuoteDrawer = lazy(() => import('./components/modals/QuoteDrawer').then(m => ({ default: m.QuoteDrawer })));
@@ -340,9 +341,11 @@ function AppContent() {
             </Routes>
           </Suspense>
         </main>
+        <LazySection minHeight="300px" id="site-footer">
           <Suspense fallback={null}>
             <Footer isPakistan={isPakistan} isUS={isUS} />
           </Suspense>
+        </LazySection>
       </div>
       <Suspense fallback={null}>
         <CookieConsent />

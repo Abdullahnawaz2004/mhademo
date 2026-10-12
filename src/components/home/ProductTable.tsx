@@ -1,5 +1,6 @@
 import React, { useState, useMemo } from 'react';
-import { SlideIn, RevolvingStrip } from '../../components/ui';
+import { SlideIn } from '../ui/SectionReveal';
+import { RevolvingStrip } from '../ui/RevolvingStrip';
 import { PRODUCTS } from '../../data/products';
 
 export const ProductTable = () => {

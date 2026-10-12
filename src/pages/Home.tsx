@@ -15,7 +15,7 @@ const MaterialsTech = lazy(() => import('../components/home/MaterialsTech').then
 const Exhibitions = lazy(() => import('../components/home/Exhibitions').then(m => ({ default: m.Exhibitions })));
 const ExhibitionShowcase = lazy(() => import('../components/home/ExhibitionShowcase').then(m => ({ default: m.ExhibitionShowcase })));
 const Contact = lazy(() => import('../components/home/ContactSection').then(m => ({ default: m.ContactSection })));
-const ImportantNotice = lazy(() => import('../components/modals').then(m => ({ default: m.ImportantNotice })));
+const ImportantNotice = lazy(() => import('../components/modals/ImportantNotice').then(m => ({ default: m.ImportantNotice })));
 
 export const Home = ({ isPakistan = false }: { isPakistan?: boolean }) => {
   useSEO({
@@ -95,9 +95,11 @@ export const Home = ({ isPakistan = false }: { isPakistan?: boolean }) => {
         </Suspense>
       </LazySection>
 
-      <Suspense fallback={null}>
-        <ImportantNotice />
-      </Suspense>
+      <LazySection minHeight="200px" id="important-notice">
+        <Suspense fallback={null}>
+          <ImportantNotice />
+        </Suspense>
+      </LazySection>
     </>
   );
 };
