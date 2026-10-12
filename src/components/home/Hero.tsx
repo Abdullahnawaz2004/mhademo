@@ -7,6 +7,7 @@ import { ScrambleText } from '../ui/ScrambleText';
 
 export const Hero = ({ isPakistan = false }: { isPakistan?: boolean }) => {
   const [currentSlide, setCurrentSlide] = useState(0);
+  const [visitedSlides, setVisitedSlides] = useState<number[]>([0]);
 
   const heroSlides = [
     {
@@ -51,46 +52,53 @@ export const Hero = ({ isPakistan = false }: { isPakistan?: boolean }) => {
   }, [heroSlides.length]);
 
   useEffect(() => {
-    // Defer preloading secondary hero images until browser idle / window load
-    const preload = () => {
-      const nextIdx = (currentSlide + 1) % heroSlides.length;
-      const img = new Image();
-      img.src = heroSlides[nextIdx].img;
-    };
+    setVisitedSlides((prev) => (prev.includes(currentSlide) ? prev : [...prev, currentSlide]));
+
+    // Preload next slide during idle time
+    const nextIdx = (currentSlide + 1) % heroSlides.length;
     if (typeof window !== 'undefined') {
+      const preload = () => {
+        setVisitedSlides((prev) => (prev.includes(nextIdx) ? prev : [...prev, nextIdx]));
+      };
       if ('requestIdleCallback' in window) {
-        (window as any).requestIdleCallback(preload);
+        (window as any).requestIdleCallback(preload, { timeout: 3500 });
       } else {
-        setTimeout(preload, 1000);
+        setTimeout(preload, 2500);
       }
     }
-  }, [currentSlide, heroSlides]);
+  }, [currentSlide, heroSlides.length]);
 
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden pt-48 md:pt-24 pb-20 bg-forge-black">
       {/* Background Slideshow — cross-fade with CSS transitions */}
       <div className="absolute inset-0 z-0">
-        {heroSlides.map((slide, idx) => (
-          <div
-            key={idx}
-            className={`absolute inset-0 w-full h-full transform-gpu transition-opacity duration-1000 ease-in-out ${
-              idx === currentSlide ? "opacity-100 z-10" : "opacity-0 pointer-events-none z-0"
-            }`}
-          >
-            <img
-              src={slide.img}
-              srcSet={idx === 0 ? "/oem-private-label-mobile.webp 800w, /oem-private-label.webp 1600w" : undefined}
-              sizes="100vw"
-              className="w-full h-full object-cover sm:object-center max-sm:object-right"
-              alt={`${slide.heading} - MHA Industry Tactical Gear Manufacturer`}
-              width={1920}
-              height={1080}
-              loading={idx === 0 ? "eager" : "lazy"}
-              fetchPriority={idx === 0 ? "high" : "auto"}
-              decoding="async"
-            />
-          </div>
-        ))}
+        {heroSlides.map((slide, idx) => {
+          const isCurrent = idx === currentSlide;
+          const isMounted = visitedSlides.includes(idx);
+          return (
+            <div
+              key={idx}
+              className={`absolute inset-0 w-full h-full transform-gpu transition-opacity duration-1000 ease-in-out ${
+                isCurrent ? "opacity-100 z-10" : "opacity-0 pointer-events-none z-0"
+              }`}
+            >
+              {isMounted && (
+                <img
+                  src={slide.img}
+                  srcSet={idx === 0 ? "/oem-private-label-mobile.webp 800w, /oem-private-label.webp 1600w" : undefined}
+                  sizes="100vw"
+                  className="w-full h-full object-cover sm:object-center max-sm:object-right"
+                  alt={`${slide.heading} - MHA Industry Tactical Gear Manufacturer`}
+                  width={1920}
+                  height={1080}
+                  loading={idx === 0 ? "eager" : "lazy"}
+                  fetchPriority={idx === 0 ? "high" : "auto"}
+                  decoding="async"
+                />
+              )}
+            </div>
+          );
+        })}
         {/* Optimized brightness overlay */}
         <div className="absolute inset-0 bg-forge-black/40 z-10 pointer-events-none" />
         <div className="absolute inset-0 bg-gradient-to-b from-forge-black/70 via-transparent to-forge-black/80 z-10 pointer-events-none" />

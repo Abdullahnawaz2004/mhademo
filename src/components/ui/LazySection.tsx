@@ -11,7 +11,7 @@ interface LazySectionProps {
 export const LazySection = memo(({
   children,
   minHeight = '400px',
-  rootMargin = '600px 0px',
+  rootMargin = '150px 0px',
   className = '',
   id,
 }: LazySectionProps) => {
