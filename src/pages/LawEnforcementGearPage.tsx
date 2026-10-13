@@ -119,7 +119,7 @@ export const LawEnforcementGearPage = () => {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
             <SlideIn from="left">
               <h2 className="text-4xl md:text-5xl font-display uppercase tracking-tight mb-6">FULL-SPECTRUM LAW ENFORCEMENT <span className="text-amber-fire">MANUFACTURING CAPABILITIES.</span></h2>
-              <p className="font-sans text-steel-gray leading-relaxed mb-6">From agency-spec duty vests to corrections facility gear and federal law enforcement tactical equipment — MHA Industry has the manufacturing infrastructure, material expertise, and QC systems to support LE procurement at any scale.</p>
+              <p className="font-sans text-steel-gray leading-relaxed mb-6">From agency-spec duty vests to corrections facility gear and federal law enforcement tactical equipment — MHA Industry has the manufacturing infrastructure, material expertise, and QC systems to support LE procurement at any scale. For agency specifications, read our operational guide comparing <Link to="/blog/external-vest-carrier-vs-traditional-tactical-vest" className="text-amber-fire hover:underline font-medium">external vest carriers vs traditional tactical vests</Link>.</p>
               <Link to="/capabilities" className="btn-outline px-8 py-3 inline-block">VIEW CAPABILITIES</Link>
             </SlideIn>
             <SlideIn from="right" delay={0.15}>
