@@ -114,7 +114,7 @@ export const MilitaryTacticalVestSelectionGuideBlogPost = () => {
             2. Evaluating Load Bearing Architecture &amp; MOLLE Configurations
           </h2>
           <p>
-            A high-performance <strong>military tactical vest</strong> functions as a dedicated load carriage platform. The integration of high-density PALS webbing or laser-cut laminate columns allows operators to customize pouch placement based on dominant hand, weapon system, and accessibility protocols:
+            A high-performance <strong>military tactical vest</strong> functions as a dedicated load carriage platform. The integration of high-density PALS webbing or laser-cut laminate columns allows operators to customize pouch placement based on dominant hand, weapon system, and accessibility protocols. For detailed biomechanics, 3-tier zonal layouts, and weight distribution guidelines, consult our in-depth <Link to="/blog/load-bearing-vest-guide-tactical-users" className="text-amber-fire hover:underline font-semibold">load bearing vest guide for tactical users</Link>:
           </p>
           <div className="p-6 bg-steel-dark/20 border border-white/10 my-8">
             <h3 className="font-mono text-sm uppercase text-amber-fire font-bold mb-4 flex items-center gap-2">

@@ -106,7 +106,7 @@ export const ExternalVestCarrierVsTraditionalBlogPost = () => {
             2. Ergonomic Advantages: Back Relief &amp; Thermal Comfort
           </h2>
           <p>
-            Medical studies have demonstrated that carrying a 25-pound duty belt causes significant long-term orthopedic injuries, particularly when officers sit in vehicle patrol seats for multiple hours. The external carrier addresses this directly:
+            Medical studies have demonstrated that carrying a 25-pound duty belt causes significant long-term orthopedic injuries, particularly when officers sit in vehicle patrol seats for multiple hours (for a detailed breakdown of clinical trials and the 60/40 distribution rule, consult our <Link to="/blog/load-bearing-vest-guide-tactical-users" className="text-amber-fire hover:underline font-semibold">load bearing vest guide</Link>). The external carrier addresses this directly:
           </p>
           <div className="p-6 bg-steel-dark/20 border border-white/10 my-8">
             <h3 className="font-mono text-sm uppercase text-amber-fire font-bold mb-4 flex items-center gap-2">
