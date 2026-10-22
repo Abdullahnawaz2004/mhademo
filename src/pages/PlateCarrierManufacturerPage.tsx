@@ -136,7 +136,7 @@ export const PlateCarrierManufacturerPage = () => {
   const featuredCarriers = [
     {
       id: 'mha-phantom-elite-plate-carrier',
-      name: 'MHA Phantom Elite Plate Carrier',
+      name: 'Phantom Elite Plate Carrier',
       tag: 'KINETIC POLYMER LAMINATE',
       desc: 'Advanced laser-cut plate carrier engineered from proprietary kinetic polymer laminate and 1000D Cordura for maximum weight offloading and zero moisture retention.',
       img: '/pp-12-.webp',
@@ -147,7 +147,7 @@ export const PlateCarrierManufacturerPage = () => {
     },
     {
       id: 'mha-predator-combat-carrier-system',
-      name: 'MHA Predator™ Combat Carrier System',
+      name: 'Predator™ Combat Carrier System',
       tag: 'HEAVY ASSAULT OVERT',
       desc: 'High-payload combat load-bearing platform featuring integrated triple rifle mag inserts, side plate carriage pockets, and 3D ventilation air channels.',
       img: '/pp-26-nobg.webp',
@@ -158,7 +158,7 @@ export const PlateCarrierManufacturerPage = () => {
     },
     {
       id: 'mha-sentinel-modular-plate-carrier',
-      name: 'MHA Sentinel Modular Plate Carrier',
+      name: 'Sentinel Modular Plate Carrier',
       tag: 'SWAT & LAW ENFORCEMENT',
       desc: 'Precision laser-cut tactical black carrier built for metropolitan police tactical units, SWAT operators, and rapid breach teams with ROC egress clips.',
       img: '/pp-27-nobg.webp',
@@ -169,7 +169,7 @@ export const PlateCarrierManufacturerPage = () => {
     },
     {
       id: 'mha-mission-ready-plate-carrier',
-      name: 'MHA Mission Ready Coyote Carrier',
+      name: 'Mission Ready Coyote Carrier',
       tag: 'DESERT & ARID OPS',
       desc: 'Genuine 1000D Cordura desert/arid plate carrier engineered with reinforced box-X drag handle, hydration tube routing, and multi-mission placard clips.',
       img: '/pp-30-nobg.webp',

@@ -45,7 +45,7 @@ export interface Product {
 export const PRODUCTS: Product[] = [
   {
     id: "mha-phantom-plate-carrier",
-    name: "MHA Phantom Plate Carrier",
+    name: "Phantom Plate Carrier",
     category: "PLATE CARRIERS",
     tag: "OEM FLAGSHIP",
     shortDesc: "Advanced low-profile armor carrier engineered by direct tactical vest manufacturer MHA Industry with heavy-duty laser-cut MOLLE webbing and rapid-release buckles.",
@@ -98,7 +98,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-phantom-elite-plate-carrier",
-    name: "MHA PHANTOM™ Elite Plate Carrier",
+    name: "PHANTOM™ Elite Plate Carrier",
     category: "PLATE CARRIERS",
     tag: "ELITE SERIES",
     shortDesc: "Precision-engineered ballistic plate carrier manufactured with kinetic polymer laminates and 1000D Cordura for defense procurement and elite tactical units.",
@@ -151,7 +151,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-predator-combat-carrier-system",
-    name: "MHA PREDATOR™ Combat Carrier System",
+    name: "PREDATOR™ Combat Carrier System",
     category: "COMBAT CARRIERS",
     tag: "TACTICAL HEAVY DUTY",
     shortDesc: "Heavy-duty combat carrier system built by MHA Industry with integrated magazine management and comprehensive weight-distribution architecture.",
@@ -204,7 +204,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-sentinel-modular-plate-carrier",
-    name: "MHA SENTINEL™ Modular Plate Carrier",
+    name: "SENTINEL™ Modular Plate Carrier",
     category: "PLATE CARRIERS",
     tag: "SYSTEM SPEC",
     shortDesc: "Modular tactical plate carrier designed for global wholesale distributors and private label tactical brands seeking TCCC-grade 500D Cordura reliability.",
@@ -257,7 +257,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-fusion-woodland-digital-combat-carrier",
-    name: "MHA FUSION™ Woodland Digital Combat Carrier",
+    name: "FUSION™ Woodland Digital Combat Carrier",
     category: "COMBAT CARRIERS",
     tag: "DIGITAL WOODLAND",
     shortDesc: "Military-spec digital camouflage combat carrier vest equipped with integrated magazine retention pouches and modular attachment rails.",
@@ -310,7 +310,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-first-responder-plate-carrier",
-    name: "MHA FIRST RESPONDER Plate Carrier",
+    name: "FIRST RESPONDER Plate Carrier",
     category: "SECURITY & RESCUE",
     tag: "CIVIL & RESCUE",
     shortDesc: "High-visibility civil rescue plate carrier engineered for tactical emergency medics, fire rescue responders, and active shooter response personnel.",
@@ -363,7 +363,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-mission-ready-plate-carrier",
-    name: "MHA Mission Ready Plate Carrier",
+    name: "Mission Ready Plate Carrier",
     category: "PLATE CARRIERS",
     tag: "COYOTE BROWN",
     shortDesc: "Mil-Spec Coyote Brown plate carrier manufactured with integrated elastic magazine sleeves and reinforced load-bearing cummerbund rails.",
@@ -416,7 +416,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-modular-combat-plate-carrier",
-    name: "MHA Modular Combat Plate Carrier",
+    name: "Modular Combat Plate Carrier",
     category: "PLATE CARRIERS",
     tag: "BLACK EDITION",
     shortDesc: "Sleek tactical black combat plate carrier with precision laser-cut MOLLE matrix and quick-release egress hardware for law enforcement operators.",
@@ -469,7 +469,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-defender-x-tactical-vest",
-    name: "MHA Defender-X Tactical Vest",
+    name: "Defender-X Tactical Vest",
     category: "TACTICAL VESTS",
     tag: "HEAVY DUTY",
     shortDesc: "High-durability modular tactical vest designed to distribute heavy combat loads, ammunition pouches, and hard armor ballistic plates.",
@@ -522,7 +522,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-tactical-duty-vest",
-    name: "MHA Tactical Duty Vest",
+    name: "Tactical Duty Vest",
     category: "TACTICAL VESTS",
     tag: "DUTY MESH",
     shortDesc: "High-strength breathable ballistic mesh combat vest equipped with integrated utility pockets, ammunition slots, and universal holster mount.",
@@ -575,7 +575,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-security-operations-vest",
-    name: "MHA Security Operations Vest",
+    name: "Security Operations Vest",
     category: "SECURITY & RESCUE",
     tag: "LAW ENFORCEMENT",
     shortDesc: "Heavy-duty police and security utility vest featuring ID patch panels, radio holster, tactical belt loops, and high-tenacity reinforced stitching.",
@@ -627,7 +627,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-quick-response-medical-pouch",
-    name: "MHA Quick Response Medical Pouch",
+    name: "Quick Response Medical Pouch",
     category: "BAGS & POUCHES",
     tag: "TACTICAL MEDICAL",
     shortDesc: "Compact tactical medical pouch engineered for rapid one-hand access to trauma supplies with MOLLE attachment and tear-away emergency release.",
@@ -680,7 +680,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-tacmedic-elite-pouch",
-    name: "MHA TacMedic Elite Pouch",
+    name: "TacMedic Elite Pouch",
     category: "BAGS & POUCHES",
     tag: "ELITE MEDICAL",
     shortDesc: "High-capacity combat medical pouch designed for professional tactical medics with modular interior layout and heavy-duty water-resistant coating.",
@@ -733,7 +733,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-medic-pro-pouch",
-    name: "MHA Medic Pro Pouch",
+    name: "Medic Pro Pouch",
     category: "BAGS & POUCHES",
     tag: "PRO SERIES",
     shortDesc: "Professional modular medical utility pouch for first responders with secure double-zip closure, reinforced MOLLE, and segmented interior.",
@@ -786,7 +786,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-medic-x-first-aid-backpack",
-    name: "MHA MEDIC-X™ First Aid Backpack",
+    name: "MEDIC-X™ First Aid Backpack",
     category: "BAGS & POUCHES",
     tag: "TRAUMA RESPONSE",
     shortDesc: "Battlefield-tested trauma response backpack with modular quick-access compartments for first aid kits, evacuation gear, and TCCC medical supplies.",
@@ -839,7 +839,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-medic-x-trauma-backpack",
-    name: "MHA MEDIC-X™ Trauma Backpack",
+    name: "MEDIC-X™ Trauma Backpack",
     category: "BAGS & POUCHES",
     tag: "EMS SERIES",
     shortDesc: "High-visibility emergency medical response backpack designed for paramedics, critical rescue operations, and rapid deployment in disaster zones.",
@@ -892,7 +892,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-rapid-aid-ifak-pouch",
-    name: "MHA RAPID-AID™ IFAK Pouch",
+    name: "RAPID-AID™ IFAK Pouch",
     category: "BAGS & POUCHES",
     tag: "IFAK SYSTEM",
     shortDesc: "Compact rapid-access Individual First Aid Kit (IFAK) pouch designed for quick deployment of lifesaving trauma supplies by military and police forces.",
@@ -1001,7 +1001,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-critical-care-trauma-kit-bag",
-    name: "MHA Critical Care Trauma Kit Bag",
+    name: "Critical Care Trauma Kit Bag",
     category: "BAGS & POUCHES",
     tag: "TRAUMA KIT",
     shortDesc: "Comprehensive tactical medical backpack featuring rapid-access modular color-coded organizer pouches for emergency triage and frontline care.",
@@ -1054,7 +1054,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-rapid-aid-responder-kit",
-    name: "MHA RAPID-AID™ Responder Kit",
+    name: "RAPID-AID™ Responder Kit",
     category: "BAGS & POUCHES",
     tag: "FIRST RESPONDER",
     shortDesc: "Compact quick-tear tactical medical pouch in safety red with trauma shear slot and reflective warning strips for police, EMS, and tactical medics.",
@@ -1107,7 +1107,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-responder-tq-pouch",
-    name: "MHA Responder TQ Pouch",
+    name: "Responder TQ Pouch",
     category: "BAGS & POUCHES",
     tag: "TOURNIQUET",
     shortDesc: "High-visibility MultiCam tourniquet holder with embroidered red TQ markings for rapid single-hand lifesaving medical access in combat and rescue.",
@@ -1162,7 +1162,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-medic-x-gen2-trauma-bag",
-    name: "MHA MEDIC-X™ Gen 2 Trauma Bag",
+    name: "MEDIC-X™ Gen 2 Trauma Bag",
     category: "BAGS & POUCHES",
     tag: "GEN 2 SERIES",
     shortDesc: "Expandable MultiCam modular backpack featuring detachable side organizers and lower utility compartments for combat medics and field trauma teams.",
@@ -1215,7 +1215,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-police-range-bag",
-    name: "MHA Police Range Bag",
+    name: "Police Range Bag",
     category: "BAGS & POUCHES",
     tag: "LAW ENFORCEMENT",
     shortDesc: "Spacious black tactical range bag with dual handles, side compartments, and ID panel for ammunition, sidearms, and gear transport.",
@@ -1268,7 +1268,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-titan-police-duty-bag",
-    name: "MHA TITAN Police Duty Bag",
+    name: "TITAN Police Duty Bag",
     category: "BAGS & POUCHES",
     tag: "TITAN SERIES",
     shortDesc: "Heavy-duty tactical gear bag featuring front laser-cut MOLLE panel, large loop area for ID patches, and dual zippered side pockets.",
@@ -1321,7 +1321,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-police-duty-bag",
-    name: "MHA Police Duty Bag",
+    name: "Police Duty Bag",
     category: "BAGS & POUCHES",
     tag: "PATROL DUTY",
     shortDesc: "Spacious tactical duffel bag with interior tool loops, mesh organizing pockets, and dual padded pistol sleeves for patrol officers.",
@@ -1374,7 +1374,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-deployment-gear-duffel-bag",
-    name: "MHA Deployment Gear Duffel Bag",
+    name: "Deployment Gear Duffel Bag",
     category: "BAGS & POUCHES",
     tag: "DEPLOYMENT BAG",
     shortDesc: "Heavy-duty camouflage tactical deployment gear duffel bag with reinforced carry straps, multiple compartments, and modular MOLLE webbing.",
@@ -1480,7 +1480,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-core-utility-pouch",
-    name: "MHA CORE™ Utility Pouch",
+    name: "CORE™ Utility Pouch",
     category: "BAGS & POUCHES",
     tag: "UTILITY POUCH",
     shortDesc: "Heavy-duty tactical utility pouch for organizing field gear, tools, and accessories with universal MOLLE attachment for vests and packs.",
@@ -1586,7 +1586,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-combat-rescue-stretcher",
-    name: "MHA Combat Rescue Stretcher",
+    name: "Combat Rescue Stretcher",
     category: "ACCESSORIES & EQUIPMENT",
     tag: "COMBAT RESCUE",
     shortDesc: "Heavy-duty lightweight tactical rescue stretcher designed for rapid casualty evacuation in active combat zones and tactical field operations.",
@@ -1639,7 +1639,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-tactical-rifle-transport-case",
-    name: "MHA Tactical Rifle Transport Case",
+    name: "Tactical Rifle Transport Case",
     category: "ACCESSORIES & EQUIPMENT",
     tag: "TRANSPORT CASE",
     shortDesc: "Heavy-duty MultiCam padded rifle transport case equipped with laser-cut MOLLE webbing and reinforced carry straps for military and LE operators.",
@@ -1692,7 +1692,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-gen2-police-utility-gear-belt",
-    name: "MHA Gen 2 Police Utility & Gear Belt",
+    name: "Gen 2 Police Utility & Gear Belt",
     category: "ACCESSORIES & EQUIPMENT",
     tag: "DUTY BELT",
     shortDesc: "Reinforced Gen 2 duty belt equipped with modular quick-access gear pouches for law enforcement and tactical security operators.",
@@ -1745,7 +1745,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-police-duty-belt",
-    name: "MHA Police Duty Pouch Belt",
+    name: "Police Duty Pouch Belt",
     category: "ACCESSORIES & EQUIPMENT",
     tag: "DUTY SYSTEM",
     shortDesc: "Complete law enforcement duty belt system including integrated pouch holders, handcuff sleeve, radio mount, and utility tool compartments.",
@@ -1798,7 +1798,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-full-body-riot-control-suit",
-    name: "MHA Full Body Riot Control Suit",
+    name: "Full Body Riot Control Suit",
     category: "SECURITY & RESCUE",
     tag: "RIOT CONTROL",
     shortDesc: "Comprehensive tactical body protection system for law enforcement featuring impact-resistant hard plates, trauma-dampening foam, and joint guards.",
@@ -1851,7 +1851,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-shemagh",
-    name: "MHA SHEMAGH",
+    name: "SHEMAGH",
     category: "ACCESSORIES & EQUIPMENT",
     tag: "FIELD ACCESSORY",
     shortDesc: "Traditional operator desert shemagh in classic tactical weave for climate control, sand and dust protection, and concealment.",
@@ -1903,7 +1903,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-camouflage-net-scrim-woodland",
-    name: "MHA Camouflage Net Scrim – Woodland",
+    name: "Camouflage Net Scrim – Woodland",
     category: "ACCESSORIES & EQUIPMENT",
     tag: "CONCEALMENT",
     shortDesc: "Woodland camouflage scrim net scarf designed for tactical concealment and climate protection in forested operational environments.",
@@ -1955,7 +1955,7 @@ export const PRODUCTS: Product[] = [
   },
   {
     id: "mha-camouflage-net-scrim-sniper",
-    name: "MHA Camouflage Net Scrim – Sniper Veil",
+    name: "Camouflage Net Scrim – Sniper Veil",
     category: "ACCESSORIES & EQUIPMENT",
     tag: "SNIPER VEIL",
     shortDesc: "Woodland camo sniper concealment veil designed to drape over helmets and optics for maximum stealth and silhouette disruption.",

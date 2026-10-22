@@ -118,7 +118,7 @@ export const TacticalDuffleBagPage = () => {
   const duffleModels = [
     {
       id: 'mha-deployment-gear-duffel-bag',
-      name: 'MHA 90L Deployment Gear Duffel',
+      name: '90L Deployment Gear Duffel',
       tag: 'FLAGSHIP MIL-SPEC',
       desc: 'Heavy-duty military camouflage deployment duffle featuring concealable padded backpack shoulder straps, lockable YKK #10 main compartment, and laser-cut MOLLE webbing.',
       img: '/duffel-bag.webp',
@@ -129,7 +129,7 @@ export const TacticalDuffleBagPage = () => {
     },
     {
       id: 'mha-45l-patrol-range-duffel',
-      name: 'MHA 45L Tactical Patrol & Range Duffel',
+      name: '45L Tactical Patrol & Range Duffel',
       tag: 'RAPID RESPONSE',
       desc: 'Compact 48-hour tactical duffel engineered with an isolated ventilated boot/footwear tunnel, internal padded ammo dividers, and water-repellent ripstop chassis.',
       img: '/tactical-bag.webp',
@@ -140,7 +140,7 @@ export const TacticalDuffleBagPage = () => {
     },
     {
       id: 'mha-75l-mission-loadout-duffel',
-      name: 'MHA 75L Mission Loadout Duffel',
+      name: '75L Mission Loadout Duffel',
       tag: 'ARMOR CARRIER SUITE',
       desc: 'Deep U-zip clamshell duffel designed to transport complete tactical plate carriers, ballistic helmets, and duty uniforms with reinforced Box-X webbing anchors.',
       img: '/hero-1.webp',
@@ -151,7 +151,7 @@ export const TacticalDuffleBagPage = () => {
     },
     {
       id: 'mha-120l-squad-expedition-duffel',
-      name: 'MHA 120L Heavy Squad Expedition Duffel',
+      name: '120L Heavy Squad Expedition Duffel',
       tag: 'EXTENDED OVERSEAS',
       desc: 'Maximum-capacity squad relocation duffle featuring heavy tarpaulin waterproof tub bottom, dual-operator reinforced drag handles, and compression cinch harness.',
       img: '/c-888.webp',
