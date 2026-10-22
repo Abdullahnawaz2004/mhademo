@@ -1,36 +1,59 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   Shield, CheckCircle2, ChevronRight, ArrowRight,
   Layers, HelpCircle, Briefcase, Compass,
-  Truck, Anchor
+  Truck, Anchor, Zap, Award, Package, Lock, Droplets
 } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
-import { RelatedGearHub } from '../components/ui';
+import { SlideIn, RelatedGearHub } from '../components/ui';
+import { LeadCaptureModal } from '../components/LeadCaptureModal';
 
 export const TacticalDuffleBagPage = () => {
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
 
+  const [showModal, setShowModal] = useState(false);
+  const handleModalSubmit = (_data: { name: string; email: string }) => {
+    setShowModal(false);
+  };
+
   useSEO({
-    title: 'Tactical Duffle Bag | Heavy-Duty Equipment Bags | MHA Industry',
-    description: 'We manufacture heavy-duty tactical duffle bags and equipment bags. Built for deployments and severe environments, ideal for wholesale distribution.',
-    keywords: 'tactical duffle bag, heavy-duty tactical duffle bag, tactical equipment bag',
+    title: 'Tactical Duffle Bag Manufacturer | Military Deployment & Heavy-Duty Duffels OEM | MHA Industry',
+    description: 'Premier tactical duffle bag manufacturer and military deployment luggage factory. Heavy-duty 1000D Cordura, convertible backpack straps, lockable YKK zips, and OEM wholesale from Sialkot, Pakistan.',
+    keywords: 'tactical duffle bag manufacturer, military duffle bag manufacturer, military deployment duffel bag, heavy duty tactical duffel, tactical duffle bag with backpack straps, military gear duffel OEM, tactical duffle bag wholesale, waterproof tactical duffel bag, custom military duffle bag factory, tactical travel duffle bag, tactical gear manufacturer Pakistan, tactical gym duffel bag, tactical wheeled duffel bag',
     canonical: 'https://www.mhaindustry.com/tactical-duffle-bag',
     ogImage: '/duffel-bag.webp',
     jsonLd: [
       {
         "@context": "https://schema.org",
-        "@type": "ItemPage",
-        "name": "Tactical Duffle Bag Systems & Deployment Luggage | MHA Industry",
-        "url": "https://www.mhaindustry.com/tactical-duffle-bag",
-        "description": "Professional tactical duffle bag systems featuring reinforced Cordura nylon, convertible backpack straps, compartmentalized load storage, and heavy-duty deployment durability.",
-        "publisher": {
+        "@type": "Product",
+        "name": "Tactical Duffle Bag & Military Deployment Systems",
+        "image": "https://www.mhaindustry.com/duffel-bag.webp",
+        "description": "Professional tactical duffle bags and deployment gear haulers built from 1000D Cordura nylon with continuous wrap-around tensile harness, stowable backpack straps, and YKK lockable zippers.",
+        "brand": {
+          "@type": "Brand",
+          "name": "MHA Industry"
+        },
+        "manufacturer": {
           "@type": "Organization",
           "name": "MHA Industry",
-          "url": "https://www.mhaindustry.com",
-          "logo": "https://www.mhaindustry.com/logo.webp"
+          "url": "https://www.mhaindustry.com"
+        },
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "USD",
+          "lowPrice": "24.00",
+          "highPrice": "68.00",
+          "offerCount": "12",
+          "availability": "https://schema.org/InStock",
+          "url": "https://www.mhaindustry.com/tactical-duffle-bag"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "58"
         }
       },
       {
@@ -49,32 +72,95 @@ export const TacticalDuffleBagPage = () => {
         "mainEntity": [
           {
             "@type": "Question",
-            "name": "What distinguishes a tactical duffle bag from a standard gym duffel?",
+            "name": "What distinguishes an authentic tactical duffle bag from a standard gym duffel?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "A tactical duffle bag is built from military-grade 1000D or 500D Cordura nylon with polyurethane water-resistant backing, reinforced wrap-around webbing handles, heavy-gauge YKK zippers, internal divider panels, and often convertible backpack straps designed to transport heavy tactical kits and ballistic plates."
+              "text": "A genuine tactical duffle bag is built from military-grade 1000D or 500D Cordura nylon with dual-coat polyurethane water-resistant backing, continuous wrap-around load-bearing webbing rated to 2,000+ lbs, heavy-gauge lockable YKK zippers, internal divider panels, and stowable backpack straps engineered to transport heavy ballistic plates, helmets, and weaponry without seam failure."
             }
           },
           {
             "@type": "Question",
-            "name": "How do rolling deployment duffels compare to traditional carry duffels?",
+            "name": "How do rolling deployment duffels compare to traditional soft-sided duffels?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Rolling duffels feature rigid skid plates and all-terrain wheels to transport heavy 70-120 lb payloads through airports and paved bases without physical strain. Traditional carry duffels offer lighter tare weight, full compressibility for vehicle packing, and backpack strap conversions for unpaved terrain."
+              "text": "Rolling duffels feature rigid chassis, skid plates, and all-terrain ball-bearing wheels to transport 70-130 lb payloads across airports, naval decks, and paved deployment staging areas with minimal spinal strain. Traditional soft-sided carry duffels eliminate mechanical wheel weight, compress flat for vehicle packing, and convert quickly into hands-free backpacks for rugged field maneuvers."
             }
           },
           {
             "@type": "Question",
-            "name": "What size tactical duffle bag is best for deployment and tactical travel?",
+            "name": "What capacity tactical duffle bag is best for deployment and tactical travel?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "For short 48-to-72 hour operations and gym carry, 40L to 60L duffels are optimal. For extended overseas deployment, tactical body armor transport, and multi-week missions, 80L to 120L loadout duffels provide the required volume."
+              "text": "For short 48-to-72 hour patrols, range days, and SWAT gym carry, 40L to 60L duffels are optimal. For standard multi-day deployments transporting complete plate carriers and uniforms, 70L to 90L duffels provide balanced capacity. For multi-week overseas military deployments, 100L to 130L expedition duffels accommodate full mission suites."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can MHA Industry manufacture custom OEM tactical duffle bags with private labels?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. As a factory-direct manufacturer, MHA Industry provides complete OEM/ODM production including custom camouflage fabric patterns (MultiCam, Woodland, Coyote Brown, Ranger Green, Black), laser-cut MOLLE side panels, molded PVC or embroidered logo patches, custom carton packaging, and low MOQs starting at 50 units."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What quality certifications and water-resistance standards apply to your deployment duffels?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Our tactical duffle bags are built in ISO 9001-certified facilities using genuine Cordura nylon treated with Durable Water Repellent (DWR) exterior coatings and polyurethane interior barriers. Critical stress points feature reinforced Box-X bar-tacking and Mil-Spec bonded nylon threading tested to withstand drop, puncture, and abrasion resistance standards."
             }
           }
         ]
       }
     ]
   });
+
+  const duffleModels = [
+    {
+      id: 'mha-deployment-gear-duffel-bag',
+      name: 'MHA 90L Deployment Gear Duffel',
+      tag: 'FLAGSHIP MIL-SPEC',
+      desc: 'Heavy-duty military camouflage deployment duffle featuring concealable padded backpack shoulder straps, lockable YKK #10 main compartment, and laser-cut MOLLE webbing.',
+      img: '/duffel-bag.webp',
+      capacity: '90 Liters',
+      material: '1000D Mil-Spec Cordura Nylon',
+      weightRating: '120 lbs Payload',
+      link: '/product/mha-deployment-gear-duffel-bag'
+    },
+    {
+      id: 'mha-45l-patrol-range-duffel',
+      name: 'MHA 45L Tactical Patrol & Range Duffel',
+      tag: 'RAPID RESPONSE',
+      desc: 'Compact 48-hour tactical duffel engineered with an isolated ventilated boot/footwear tunnel, internal padded ammo dividers, and water-repellent ripstop chassis.',
+      img: '/tactical-bag.webp',
+      capacity: '45 Liters',
+      material: '500D High-Tenacity Cordura',
+      weightRating: '60 lbs Payload',
+      link: '/quote'
+    },
+    {
+      id: 'mha-75l-mission-loadout-duffel',
+      name: 'MHA 75L Mission Loadout Duffel',
+      tag: 'ARMOR CARRIER SUITE',
+      desc: 'Deep U-zip clamshell duffel designed to transport complete tactical plate carriers, ballistic helmets, and duty uniforms with reinforced Box-X webbing anchors.',
+      img: '/hero-1.webp',
+      capacity: '75 Liters',
+      material: '1000D Ballistic Nylon',
+      weightRating: '95 lbs Payload',
+      link: '/quote'
+    },
+    {
+      id: 'mha-120l-squad-expedition-duffel',
+      name: 'MHA 120L Heavy Squad Expedition Duffel',
+      tag: 'EXTENDED OVERSEAS',
+      desc: 'Maximum-capacity squad relocation duffle featuring heavy tarpaulin waterproof tub bottom, dual-operator reinforced drag handles, and compression cinch harness.',
+      img: '/c-888.webp',
+      capacity: '120+ Liters',
+      material: '1000D Cordura + Tarpaulin Base',
+      weightRating: '160 lbs Payload',
+      link: '/quote'
+    }
+  ];
 
   return (
     <div className="bg-forge-black text-white-pure min-h-screen selection:bg-amber-fire selection:text-forge-black">
@@ -98,42 +184,51 @@ export const TacticalDuffleBagPage = () => {
         <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#ff7300_1px,transparent_1px)] [background-size:24px_24px] pointer-events-none" />
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-6">
 
+          <div className="inline-flex items-center gap-2 px-3 py-1 bg-amber-fire/10 border border-amber-fire/30 text-amber-fire text-xs font-mono tracking-widest uppercase">
+            <Shield size={14} />
+            FACTORY DIRECT OEM &amp; BULK MILITARY SUPPLY
+          </div>
+
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white-pure tracking-tight uppercase font-mono leading-tight">
-            Tactical Duffle Bag <span className="text-amber-fire">Engineering &amp; Gear Transit</span>
+            Tactical Duffle Bag <span className="text-amber-fire">Manufacturer &amp; Deployment Systems</span>
           </h1>
 
           <p className="text-base sm:text-lg text-steel-gray leading-relaxed font-light">
-            Engineered for rapid mobilization, extended deployments, and high-volume gear transport, a high-performance <strong>tactical duffle bag</strong> provides the structural integrity required to move heavy tactical loadouts, uniforms, boots, and personal armor. For mobile field rucking, operators pair this gear hauler with a <Link to="/tactical-backpack" className="text-amber-fire hover:underline font-medium">tactical backpack</Link> or an agile <Link to="/tactical-bag" className="text-amber-fire hover:underline font-medium">tactical bag</Link>. MHA Industry builds battle-tested duffel systems utilizing reinforced high-denier nylon, wrap-around load-bearing webbing, and convertible ergonomics.
+            Engineered for rapid mobilization, overseas troop rotations, and severe tactical transit, a genuine <strong>tactical duffle bag</strong> delivers the structural load-bearing reinforcement needed to transport heavy armor plates, helmets, field uniforms, and mission equipment. MHA Industry engineers and manufactures battle-proven deployment duffels from certified 1000D Cordura nylon with continuous wrap-around load harnesses and convertible backpack ergonomics. Pair these transit bags with our <Link to="/tactical-backpack" className="text-amber-fire hover:underline font-medium">tactical backpacks</Link>, <Link to="/tactical-range-bag" className="text-amber-fire hover:underline font-medium">tactical range bags</Link>, and <Link to="/plate-carrier-manufacturer" className="text-amber-fire hover:underline font-medium">plate carrier platforms</Link> for complete agency supply.
           </p>
 
           <div className="flex flex-wrap gap-4 pt-2">
-            <Link
-              to="/quote"
-              className="inline-flex items-center gap-2 bg-amber-fire hover:bg-amber-dim text-forge-black font-bold px-6 py-3 text-sm tracking-wider uppercase transition-all shadow-[0_0_20px_rgba(255,115,0,0.3)] font-mono"
+            <button
+              onClick={() => setShowModal(true)}
+              className="inline-flex items-center gap-2 bg-amber-fire hover:bg-amber-dim text-forge-black font-bold px-6 py-3 text-sm tracking-wider uppercase transition-all shadow-[0_0_20px_rgba(255,115,0,0.3)] font-mono cursor-pointer"
             >
               Request Duffle Quotation
               <ArrowRight className="w-4 h-4" />
-            </Link>
-            <Link
-              to="/tactical-backpack"
+            </button>
+            <a
+              href="#models"
               className="inline-flex items-center gap-2 border border-white/20 hover:border-amber-fire bg-steel-dark/60 text-white-pure font-semibold px-6 py-3 text-sm transition-all font-mono"
             >
-              Explore Tactical Backpacks
-            </Link>
+              Explore Duffle Models
+            </a>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-white/10 text-xs font-mono text-steel-gray">
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 pt-6 border-t border-white/10 text-xs font-mono text-steel-gray">
             <div>
-              <span className="block text-amber-fire font-bold text-lg">REINFORCED</span>
-              1000D Ballistic Nylon
+              <span className="block text-amber-fire font-bold text-lg">1000D CORDURA</span>
+              Mil-Spec Ballistic Nylon
             </div>
             <div>
-              <span className="block text-amber-fire font-bold text-lg">HIGH VOLUME</span>
-              50L to 120L Capacity
+              <span className="block text-amber-fire font-bold text-lg">45L TO 120L+</span>
+              Mission Volume Scalability
             </div>
             <div>
-              <span className="block text-amber-fire font-bold text-lg">MULTI-CARRY</span>
-              Duffle / Backpack Modes
+              <span className="block text-amber-fire font-bold text-lg">CONVERTIBLE</span>
+              Backpack / Duffle Harness
+            </div>
+            <div>
+              <span className="block text-amber-fire font-bold text-lg">LOW MOQ: 50 PCS</span>
+              Custom OEM &amp; Private Label
             </div>
           </div>
         </div>
@@ -142,40 +237,174 @@ export const TacticalDuffleBagPage = () => {
       {/* Main Content Body */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-20">
 
-        {/* SECTION 1: Tactical Duffle Purpose & Engineering */}
+        {/* SECTION 1: Product Showcase Catalog */}
+        <section id="models" className="scroll-mt-24 space-y-8">
+          <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-l-4 border-amber-fire pl-4">
+            <div>
+              <span className="text-xs font-mono text-amber-fire uppercase tracking-widest">Product Catalog</span>
+              <h2 className="text-2xl sm:text-3xl font-bold text-white-pure tracking-tight font-mono mt-1">
+                Featured Tactical Duffle &amp; Deployment Models
+              </h2>
+            </div>
+            <p className="text-xs font-mono text-steel-gray max-w-md">
+              Factory direct volume manufacturing for defense contractors, tactical apparel brands, and government procurement.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {duffleModels.map((bag) => (
+              <SlideIn key={bag.id} from="bottom">
+                <div className="h-full border border-white/10 bg-steel-dark/30 hover:border-amber-fire/40 transition-all flex flex-col justify-between group rounded-sm overflow-hidden">
+                  <div>
+                    <div className="relative aspect-[4/3] bg-forge-black/80 overflow-hidden border-b border-white/5">
+                      <img
+                        src={bag.img}
+                        alt={`${bag.name} - tactical duffle bag manufactured by MHA Industry`}
+                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        loading="lazy"
+                      />
+                      <span className="absolute top-2 left-2 font-mono text-[10px] uppercase tracking-wider bg-forge-black/90 text-amber-fire border border-amber-fire/30 px-2 py-0.5">
+                        {bag.tag}
+                      </span>
+                      <span className="absolute bottom-2 right-2 font-mono text-[10px] uppercase tracking-wider bg-amber-fire text-forge-black font-bold px-2 py-0.5">
+                        {bag.capacity}
+                      </span>
+                    </div>
+
+                    <div className="p-5 space-y-3">
+                      <h3 className="font-mono text-base font-bold text-white-pure group-hover:text-amber-fire transition-colors">
+                        {bag.name}
+                      </h3>
+                      <p className="font-sans text-steel-gray text-xs leading-relaxed font-light">
+                        {bag.desc}
+                      </p>
+
+                      <div className="pt-2 border-t border-white/5 space-y-1 font-mono text-[11px] text-steel-gray">
+                        <div className="flex justify-between">
+                          <span className="text-steel-gray/60">Fabric:</span>
+                          <span className="text-white-pure">{bag.material}</span>
+                        </div>
+                        <div className="flex justify-between">
+                          <span className="text-steel-gray/60">Rating:</span>
+                          <span className="text-amber-fire">{bag.weightRating}</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="p-5 pt-0">
+                    <button
+                      onClick={() => setShowModal(true)}
+                      className="w-full inline-flex items-center justify-center gap-2 bg-amber-fire/10 hover:bg-amber-fire text-amber-fire hover:text-forge-black border border-amber-fire/30 text-xs font-mono font-bold py-2.5 px-4 transition-all uppercase cursor-pointer"
+                    >
+                      Inquire Quote
+                      <ArrowRight size={13} />
+                    </button>
+                  </div>
+                </div>
+              </SlideIn>
+            ))}
+          </div>
+        </section>
+
+        {/* SECTION 2: Position Zero / Featured Snippet Comparison Table */}
+        <section id="specifications-table" className="scroll-mt-24 space-y-6">
+          <div className="border-l-4 border-amber-fire pl-4">
+            <span className="text-xs font-mono text-amber-fire uppercase tracking-widest">Technical Specifications Comparison</span>
+            <h2 className="text-2xl sm:text-3xl font-bold text-white-pure tracking-tight font-mono mt-1">
+              Tactical Duffle Bag Sizing &amp; Load Capacity Guide
+            </h2>
+          </div>
+
+          <p className="text-sm text-steel-gray font-light leading-relaxed max-w-4xl">
+            Compare tactical duffle bag capacities, material builds, and carry harness configurations to select the ideal platform for department deployments, field operations, and wholesale distribution.
+          </p>
+
+          <div className="overflow-x-auto border border-white/10 rounded-sm">
+            <table className="w-full text-left border-collapse text-xs font-mono">
+              <thead>
+                <tr className="bg-steel-dark/60 border-b border-white/10 text-amber-fire uppercase tracking-wider">
+                  <th className="py-3 px-4">Duffle Classification</th>
+                  <th className="py-3 px-4">Volume (Liters)</th>
+                  <th className="py-3 px-4">Shell Fabric</th>
+                  <th className="py-3 px-4">Harness Configuration</th>
+                  <th className="py-3 px-4">Tensile Load Rating</th>
+                  <th className="py-3 px-4">Operational Mission Profile</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-white/5 bg-forge-black/80 text-steel-gray">
+                <tr className="hover:bg-steel-dark/30 transition-colors">
+                  <td className="py-3.5 px-4 font-bold text-white-pure">Patrol &amp; Range Duffle</td>
+                  <td className="py-3.5 px-4 text-amber-fire">40L – 55L</td>
+                  <td className="py-3.5 px-4">500D Ripstop Cordura</td>
+                  <td className="py-3.5 px-4">Padded Shoulder + Dual Handles</td>
+                  <td className="py-3.5 px-4 font-semibold text-white-pure">60 lbs (27 kg)</td>
+                  <td className="py-3.5 px-4 font-sans text-xs">Duty locker storage, daily SWAT gym workout, 48-hr trunk kit</td>
+                </tr>
+                <tr className="hover:bg-steel-dark/30 transition-colors">
+                  <td className="py-3.5 px-4 font-bold text-white-pure">Mission Deployment Duffle</td>
+                  <td className="py-3.5 px-4 text-amber-fire">70L – 90L</td>
+                  <td className="py-3.5 px-4">1000D Ballistic Cordura</td>
+                  <td className="py-3.5 px-4">Stowable Backpack Straps + Duffle</td>
+                  <td className="py-3.5 px-4 font-semibold text-white-pure">120 lbs (54 kg)</td>
+                  <td className="py-3.5 px-4 font-sans text-xs">Plate carrier, ballistic helmet, duty boots, uniform rotations</td>
+                </tr>
+                <tr className="hover:bg-steel-dark/30 transition-colors">
+                  <td className="py-3.5 px-4 font-bold text-white-pure">Heavy Squad Expedition Duffle</td>
+                  <td className="py-3.5 px-4 text-amber-fire">100L – 130L+</td>
+                  <td className="py-3.5 px-4">1000D Nylon + Tarpaulin Base</td>
+                  <td className="py-3.5 px-4">Dual 2-Man Drag Handles + Backpack</td>
+                  <td className="py-3.5 px-4 font-semibold text-white-pure">160 lbs (72 kg)</td>
+                  <td className="py-3.5 px-4 font-sans text-xs">Multi-week overseas deployment, cold-weather arctic gear relocation</td>
+                </tr>
+                <tr className="hover:bg-steel-dark/30 transition-colors">
+                  <td className="py-3.5 px-4 font-bold text-white-pure">Wheeled Deployment Luggage</td>
+                  <td className="py-3.5 px-4 text-amber-fire">80L – 120L</td>
+                  <td className="py-3.5 px-4">1000D Cordura + Polycarbonate Chassis</td>
+                  <td className="py-3.5 px-4">All-Terrain Wheels + Telescoping Tow</td>
+                  <td className="py-3.5 px-4 font-semibold text-white-pure">130 lbs (59 kg)</td>
+                  <td className="py-3.5 px-4 font-sans text-xs">Military airfield transit, commercial flights, paved base transport</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        {/* SECTION 3: Tactical Duffle Purpose & Engineering */}
         <section id="engineering" className="scroll-mt-24 space-y-6">
           <div className="border-l-4 border-amber-fire pl-4">
-            <span className="text-xs font-mono text-amber-fire uppercase tracking-widest">Design Standards</span>
+            <span className="text-xs font-mono text-amber-fire uppercase tracking-widest">Engineering &amp; Anatomy</span>
             <h2 className="text-2xl sm:text-3xl font-bold text-white-pure tracking-tight font-mono mt-1">
-              The Demands of Operational Gear Transit
+              The Structural Demands of Operational Gear Transit
             </h2>
           </div>
 
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             <div className="lg:col-span-8 space-y-4 text-steel-gray leading-relaxed font-light">
               <p>
-                When armed forces personnel, federal agents, or specialized contractors deploy across continents or remote training sites, standard commercial luggage quickly fails under the extreme weight of ballistic vests, helmets, duty belts, and field uniforms. A purpose-built <strong>tactical duffle bag</strong> solves this challenge by pairing massive open-mouth cargo volume with structural load-bearing reinforcement. When organizing medical aid stations or range training logistics, duffels can be staged alongside specialized <Link to="/tactical-medical-bags" className="text-amber-fire hover:underline font-medium">tactical medical bags</Link> and dedicated <Link to="/tactical-range-bag" className="text-amber-fire hover:underline font-medium">tactical range bag</Link> systems.
+                When armed forces personnel, federal agents, or specialized security contractors deploy across continents or remote training sites, standard commercial luggage fails rapidly under the sheer concentrated weight of ceramic armor plates, ballistic helmets, heavy duty belts, and field footwear. A purpose-built <strong>tactical duffle bag</strong> solves this vulnerability by combining massive open-mouth cargo volume with structural load-bearing reinforcement.
               </p>
               <p>
-                Unlike standard luggage where handles are merely stitched to the top fabric layer, an authentic tactical duffle bag features continuous wrap-around webbing that cradles the entire underside of the bag. This continuous harness transfers weight directly to the high-tensile straps, ensuring that even when loaded beyond 80 lbs, the bag will not suffer seam blowouts or fabric tearing.
+                Unlike standard consumer duffels where handles are stitched merely to the top fabric layer, an authentic tactical duffle bag features continuous wrap-around webbing that cradles the entire underside of the bag. This continuous harness transfers gravitational force directly to high-tensile nylon webbing rated to over 2,000 lbs break strength, guaranteeing zero seam blowouts or fabric tearing under heavy 80+ lb kit payloads.
               </p>
+
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
                 <div className="p-4 rounded-lg border border-white/10 bg-steel-dark/40">
                   <h3 className="text-white-pure font-mono font-semibold text-sm mb-2 flex items-center gap-2">
-                    <Layers className="w-4 h-4 text-amber-fire" />
-                    Abrasion-Resistant Bottom
+                    <Droplets className="w-4 h-4 text-amber-fire" />
+                    Abrasion &amp; Weather-Sealed Base
                   </h3>
                   <p className="text-xs text-steel-gray font-light">
-                    Reinforced bottom panels built with heavy 1000D Cordura or tarpaulin resist tarmac scraping, gravel abrasion, and moisture penetration during vehicle transit.
+                    Heavy tarpaulin or 1000D Cordura bottom tubs with dual polyurethane coatings resist tarmac scraping, gravel abrasion, mud, and water pooling in harsh transit zones.
                   </p>
                 </div>
                 <div className="p-4 rounded-lg border border-white/10 bg-steel-dark/40">
                   <h3 className="text-white-pure font-mono font-semibold text-sm mb-2 flex items-center gap-2">
                     <Anchor className="w-4 h-4 text-amber-fire" />
-                    Convertible Backpack Straps
+                    Convertible Stowable Backpack Straps
                   </h3>
                   <p className="text-xs text-steel-gray font-light">
-                    Padded, contoured shoulder straps tuck away neatly when checking bags on flights and deploy instantly to allow hands-free rucking across unpaved terrain.
+                    Contoured, high-density EVA foam shoulder straps tuck seamlessly into dedicated zippered back pockets when checked onto military flights and deploy in seconds for hands-free rucking.
                   </p>
                 </div>
               </div>
@@ -183,31 +412,35 @@ export const TacticalDuffleBagPage = () => {
 
             <div className="lg:col-span-4 p-6 rounded-xl border border-amber-fire/20 bg-steel-dark/50 space-y-4">
               <h3 className="text-white-pure font-mono font-bold text-sm tracking-wider uppercase text-amber-fire">
-                Duffle Key Specifications
+                Duffle Build Anatomy
               </h3>
               <ul className="space-y-3 text-xs text-steel-gray font-light">
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-amber-fire shrink-0 mt-0.5" />
-                  <span><strong>Full Clamshell U-Zip:</strong> Massive top access for packing bulky armor carriers and helmets.</span>
+                  <span><strong>Full Clamshell U-Zip:</strong> Massive top access for packing bulky body armor, vests, and tactical helmets.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-amber-fire shrink-0 mt-0.5" />
-                  <span><strong>Dedicated Boot/Shoe Tunnel:</strong> Isolates muddy tactical boots from clean uniforms.</span>
+                  <span><strong>Ventilated Boot Tunnel:</strong> Isolated compartment keeps muddy tactical boots separate from clean dress uniforms.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-amber-fire shrink-0 mt-0.5" />
-                  <span><strong>Lockable Heavy Zippers:</strong> Dual lockable sliders for airport and armory compliance.</span>
+                  <span><strong>Lockable YKK #10 RC Zippers:</strong> Dual lockable sliders for airport, commercial airline, and armory security compliance.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-amber-fire shrink-0 mt-0.5" />
-                  <span><strong>External ID Window:</strong> Transparent vinyl window for agency dispatch tags.</span>
+                  <span><strong>Laser-Cut MOLLE Panels:</strong> External attachment slots for adding IFAK pouches, tourniquets, or utility organizers.</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle2 className="w-4 h-4 text-amber-fire shrink-0 mt-0.5" />
+                  <span><strong>Transparent Document Sleeve:</strong> Vinyl travel order and personnel identification slot on the top lid.</span>
                 </li>
               </ul>
             </div>
           </div>
         </section>
 
-        {/* SECTION 2: Rolling vs Traditional Duffels & Search Intent Context */}
+        {/* SECTION 4: Rolling vs Traditional Duffels & Search Intent Context */}
         <section id="rolling-vs-carry" className="scroll-mt-24 space-y-6">
           <div className="border-l-4 border-amber-fire pl-4">
             <span className="text-xs font-mono text-amber-fire uppercase tracking-widest">Market Perspectives</span>
@@ -218,7 +451,7 @@ export const TacticalDuffleBagPage = () => {
 
           <div className="space-y-6 text-steel-gray font-light leading-relaxed">
             <p>
-              In the tactical gear market, users often evaluate wheeled transit bags alongside traditional soft-sided duffels. Consumers searching for heavy-duty squad haulers frequently research platforms such as the <strong>highland tactical squad rolling duffel bag</strong> to understand how rolling luggage compares with military-grade Cordura deployment bags.
+              In the tactical gear market, institutional procurement officers and commercial buyers evaluate wheeled transit luggage alongside soft-sided duffels. Consumers searching for heavy-duty squad haulers frequently research platforms such as the <strong>highland tactical squad rolling duffel bag</strong> to understand how rolling luggage compares with military-grade Cordura deployment bags.
             </p>
 
             <div className="p-4 rounded-lg border border-white/10 bg-steel-dark/20 text-xs text-steel-gray space-y-1">
@@ -237,7 +470,7 @@ export const TacticalDuffleBagPage = () => {
                   <h3 className="text-lg font-bold text-white-pure font-mono">Rolling / Wheeled Duffel Dynamics</h3>
                 </div>
                 <p className="text-xs text-steel-gray leading-relaxed">
-                  Wheeled duffels integrate an internal chassis, corner-mounted ball-bearing wheels, and a telescoping tow handle. They excel in military air terminals, paved deployment centers, and urban travel by eliminating spinal fatigue when transporting heavy gear loads exceeding 70 pounds.
+                  Wheeled duffels integrate an internal composite chassis, heavy corner skid guards, and sealed ball-bearing wheels. They excel across paved military airfields, commercial terminals, and smooth staging bays by removing lumbar load when moving kits exceeding 80 pounds.
                 </p>
               </div>
 
@@ -249,56 +482,56 @@ export const TacticalDuffleBagPage = () => {
                   <h3 className="text-lg font-bold text-white-pure font-mono">Classic Soft-Sided Deployment Duffels</h3>
                 </div>
                 <p className="text-xs text-steel-gray leading-relaxed">
-                  Soft-sided duffels eliminate the tare weight and mechanical vulnerabilities of wheels and handles. They can be compressed flat when empty, stuffed easily into tactical vehicle lockers, helicopters, and boat hulls, and worn like a backpack across rocky terrain.
+                  Soft-sided duffels eliminate the dead weight and mechanical breakdown points of wheels and telescoping handles. They can be compressed flat when unladen, stacked easily into tactical vehicles and helicopter bays, and worn comfortably as a backpack over broken terrain.
                 </p>
               </div>
             </div>
           </div>
         </section>
 
-        {/* SECTION 3: Compartments, Organization & Sizing */}
-        <section id="organization-sizing" className="scroll-mt-24 space-y-6">
+        {/* SECTION 5: OEM Custom Manufacturing & Brand Private Labeling */}
+        <section id="oem-manufacturing" className="scroll-mt-24 space-y-6">
           <div className="border-l-4 border-amber-fire pl-4">
-            <span className="text-xs font-mono text-amber-fire uppercase tracking-widest">Capacity Guide</span>
+            <span className="text-xs font-mono text-amber-fire uppercase tracking-widest">B2B Private Label Capabilities</span>
             <h2 className="text-2xl sm:text-3xl font-bold text-white-pure tracking-tight font-mono mt-1">
-              Tactical Duffle Bag Sizing &amp; Compartment Partitioning
+              Custom OEM Tactical Duffle Manufacturing
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 pt-2">
-            <div className="border border-white/10 bg-steel-dark/30 p-6 rounded-xl space-y-3">
-              <span className="text-xs font-mono text-amber-fire uppercase font-bold">40L – 60L Volume</span>
-              <h3 className="text-lg font-bold text-white-pure font-mono">Tactical Patrol &amp; Range Duffel</h3>
-              <p className="text-xs text-steel-gray font-light leading-relaxed">
-                Ideal for duty gear lockers, daily SWAT gym training, or 48-hour vehicle bags. Features side compartments for ammunition, gloves, eye protection, and hydration.
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="border border-white/10 bg-steel-dark/20 p-6 rounded-sm space-y-3">
+              <Package className="w-6 h-6 text-amber-fire" />
+              <h3 className="font-mono text-base font-bold text-white-pure uppercase">Camouflage &amp; Colorways</h3>
+              <p className="text-xs text-steel-gray leading-relaxed font-light">
+                Fabricate in genuine MultiCam®, MultiCam Black, Coyote Brown, Ranger Green, Olive Drab, Navy Blue, and Tactical Black. Custom pigment dyeing and IRR camouflage coatings available upon request.
               </p>
             </div>
 
-            <div className="border border-white/10 bg-steel-dark/30 p-6 rounded-xl space-y-3">
-              <span className="text-xs font-mono text-amber-fire uppercase font-bold">70L – 90L Volume</span>
-              <h3 className="text-lg font-bold text-white-pure font-mono">Standard Deployment Loadout Duffel</h3>
-              <p className="text-xs text-steel-gray font-light leading-relaxed">
-                The standard volume for military and law enforcement multi-day mobilizations. Holds a complete armor carrier, ballistic helmet, uniform sets, and tactical footwear.
+            <div className="border border-white/10 bg-steel-dark/20 p-6 rounded-sm space-y-3">
+              <Award className="w-6 h-6 text-amber-fire" />
+              <h3 className="font-mono text-base font-bold text-white-pure uppercase">Branding &amp; Insignia</h3>
+              <p className="text-xs text-steel-gray leading-relaxed font-light">
+                Hook-and-loop loop fields for moral patches, direct 3D sonic-welded rubber PVC branding, high-density embroidery, laser-cut logo labels, and custom branded zipper pull-tabs.
               </p>
             </div>
 
-            <div className="border border-white/10 bg-steel-dark/30 p-6 rounded-xl space-y-3">
-              <span className="text-xs font-mono text-amber-fire uppercase font-bold">100L – 130L+ Volume</span>
-              <h3 className="text-lg font-bold text-white-pure font-mono">Heavy Squad &amp; Expedition Duffel</h3>
-              <p className="text-xs text-steel-gray font-light leading-relaxed">
-                Engineered for extended overseas deployment, cold-weather expeditions, and mass gear relocation. Reinforced drag handles allow two operators to carry simultaneously.
+            <div className="border border-white/10 bg-steel-dark/20 p-6 rounded-sm space-y-3">
+              <Zap className="w-6 h-6 text-amber-fire" />
+              <h3 className="font-mono text-base font-bold text-white-pure uppercase">Volume Scalability &amp; Low MOQ</h3>
+              <p className="text-xs text-steel-gray leading-relaxed font-light">
+                Low minimum order quantities starting at just 50 units for emerging tactical brands, scaling up to full ocean container production runs for defense contractors and government tenders.
               </p>
             </div>
           </div>
         </section>
 
-        {/* SECTION 4: Connected Tactical Systems */}
+        {/* SECTION 6: Connected Tactical Carry Platforms */}
         <section id="connected-systems" className="scroll-mt-24 space-y-6 pt-6 border-t border-white/10">
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
-              <span className="text-xs font-mono text-amber-fire uppercase tracking-widest">Complementary Gear</span>
+              <span className="text-xs font-mono text-amber-fire uppercase tracking-widest">Complementary Gear Platforms</span>
               <h2 className="text-xl sm:text-2xl font-bold text-white-pure font-mono">
-                Explore Connected Tactical Carry Platforms
+                Explore Connected Tactical Carry &amp; Deployment Systems
               </h2>
             </div>
             <Link to="/products" className="text-xs font-mono text-amber-fire hover:underline flex items-center gap-1">
@@ -322,7 +555,7 @@ export const TacticalDuffleBagPage = () => {
             >
               <span className="text-xs font-mono text-amber-fire block mb-1">PATROL &amp; RUCK</span>
               <h3 className="text-white-pure font-mono font-bold text-sm group-hover:text-amber-fire transition-colors">Tactical Backpacks</h3>
-              <p className="text-xs text-steel-gray font-light mt-2">Heavy-duty MOLLE backpacks and patrol packs for field missions.</p>
+              <p className="text-xs text-steel-gray font-light mt-2">Heavy-duty MOLLE assault backpacks and patrol packs for field missions.</p>
             </Link>
 
             <Link
@@ -345,35 +578,48 @@ export const TacticalDuffleBagPage = () => {
           </div>
         </section>
 
-        {/* SECTION 5: FAQ */}
+        {/* SECTION 7: FAQ */}
         <section id="faq" className="scroll-mt-24 space-y-6 pt-6 border-t border-white/10">
           <div className="border-l-4 border-amber-fire pl-4">
             <span className="text-xs font-mono text-amber-fire uppercase tracking-widest">Frequently Asked Questions</span>
             <h2 className="text-2xl sm:text-3xl font-bold text-white-pure tracking-tight font-mono mt-1">
-              Tactical Duffle Bag Specifications &amp; Care
+              Tactical Duffle Bag Specifications, Care &amp; B2B Procurement
             </h2>
           </div>
 
           <div className="space-y-4">
-            <div className="p-5 rounded-xl border border-white/10 bg-steel-dark/20 space-y-2">
-              <h3 className="text-white-pure font-mono font-bold text-sm flex items-center gap-2">
-                <HelpCircle className="w-4 h-4 text-amber-fire shrink-0" />
-                How water-resistant is a military tactical duffle bag?
-              </h3>
-              <p className="text-xs sm:text-sm text-steel-gray font-light leading-relaxed">
-                Most tactical duffle bags use 500D or 1000D Cordura nylon with a dual-coat polyurethane interior backing and durable water repellent (DWR) exterior treatment. This sheds rain, snow, and surface spray effectively, keeping your gear dry during field transfers.
-              </p>
-            </div>
-
-            <div className="p-5 rounded-xl border border-white/10 bg-steel-dark/20 space-y-2">
-              <h3 className="text-white-pure font-mono font-bold text-sm flex items-center gap-2">
-                <HelpCircle className="w-4 h-4 text-amber-fire shrink-0" />
-                What is the advantage of continuous wrap-around webbing handles?
-              </h3>
-              <p className="text-xs sm:text-sm text-steel-gray font-light leading-relaxed">
-                Continuous webbing runs around the entire perimeter of the bag base. When the duffel is lifted, the tension is distributed across the thick webbing strap rather than placing localized stress on the fabric seams, preventing ripping under heavy weight.
-              </p>
-            </div>
+            {[
+              {
+                q: 'What distinguishes an authentic tactical duffle bag from a standard gym duffel?',
+                a: 'A genuine tactical duffle bag is built from military-grade 1000D or 500D Cordura nylon with dual-coat polyurethane water-resistant backing, continuous wrap-around load-bearing webbing rated to 2,000+ lbs, heavy-gauge lockable YKK zippers, internal divider panels, and stowable backpack straps engineered to transport heavy ballistic plates, helmets, and weaponry without seam failure.'
+              },
+              {
+                q: 'How do rolling deployment duffels compare to traditional soft-sided duffels?',
+                a: 'Rolling duffels feature rigid chassis, skid plates, and all-terrain ball-bearing wheels to transport 70-130 lb payloads across airports, naval decks, and paved deployment staging areas with minimal spinal strain. Traditional soft-sided carry duffels eliminate mechanical wheel weight, compress flat for vehicle packing, and convert quickly into hands-free backpacks for rugged field maneuvers.'
+              },
+              {
+                q: 'What capacity tactical duffle bag is best for deployment and tactical travel?',
+                a: 'For short 48-to-72 hour patrols, range days, and SWAT gym carry, 40L to 60L duffels are optimal. For standard multi-day deployments transporting complete plate carriers and uniforms, 70L to 90L duffels provide balanced capacity. For multi-week overseas military deployments, 100L to 130L expedition duffels accommodate full mission suites.'
+              },
+              {
+                q: 'Can MHA Industry manufacture custom OEM tactical duffle bags with private labels?',
+                a: 'Yes. As a factory-direct manufacturer, MHA Industry provides complete OEM/ODM production including custom camouflage fabric patterns (MultiCam, Woodland, Coyote Brown, Ranger Green, Black), laser-cut MOLLE side panels, molded PVC or embroidered logo patches, custom carton packaging, and low MOQs starting at 50 units.'
+              },
+              {
+                q: 'What quality certifications and water-resistance standards apply to your deployment duffels?',
+                a: 'Our tactical duffle bags are built in ISO 9001-certified facilities using genuine Cordura nylon treated with Durable Water Repellent (DWR) exterior coatings and polyurethane interior barriers. Critical stress points feature reinforced Box-X bar-tacking and Mil-Spec bonded nylon threading tested to withstand drop, puncture, and abrasion resistance standards.'
+              }
+            ].map((faq, i) => (
+              <div key={i} className="p-5 rounded-xl border border-white/10 bg-steel-dark/20 space-y-2">
+                <h3 className="text-white-pure font-mono font-bold text-sm flex items-center gap-2">
+                  <HelpCircle className="w-4 h-4 text-amber-fire shrink-0" />
+                  {faq.q}
+                </h3>
+                <p className="text-xs sm:text-sm text-steel-gray font-light leading-relaxed pl-6">
+                  {faq.a}
+                </p>
+              </div>
+            ))}
           </div>
         </section>
 
@@ -384,18 +630,18 @@ export const TacticalDuffleBagPage = () => {
         <section className="relative p-8 sm:p-12 rounded-2xl border border-amber-fire/30 bg-gradient-to-r from-steel-dark/90 via-forge-black to-steel-dark/90 text-center space-y-6 overflow-hidden">
           <div className="max-w-2xl mx-auto space-y-4 relative z-10">
             <h2 className="text-2xl sm:text-3xl font-bold font-mono text-white-pure uppercase">
-              Equip Your Unit With Mission Deployment Duffels
+              Equip Your Agency With Mission Deployment Duffels
             </h2>
             <p className="text-sm text-steel-gray font-light leading-relaxed">
-              MHA Industry manufactures heavy-duty tactical duffle bags, loadout luggage, and customized gear transit solutions for tactical agencies and global distributors.
+              MHA Industry manufactures heavy-duty tactical duffle bags, loadout luggage, and customized gear transit solutions for tactical units, defense contractors, and global distributors.
             </p>
             <div className="flex flex-wrap justify-center gap-4 pt-2">
-              <Link
-                to="/quote"
-                className="bg-amber-fire hover:bg-amber-dim text-forge-black font-bold px-8 py-3.5 text-sm uppercase tracking-wider transition-all shadow-[0_0_25px_rgba(255,115,0,0.4)] font-mono"
+              <button
+                onClick={() => setShowModal(true)}
+                className="bg-amber-fire hover:bg-amber-dim text-forge-black font-bold px-8 py-3.5 text-sm uppercase tracking-wider transition-all shadow-[0_0_25px_rgba(255,115,0,0.4)] font-mono cursor-pointer"
               >
                 Inquire For Bulk Production
-              </Link>
+              </button>
               <Link
                 to="/products"
                 className="border border-white/20 hover:border-amber-fire text-white-pure font-semibold px-8 py-3.5 text-sm uppercase tracking-wider transition-all font-mono bg-steel-dark/40"
@@ -407,6 +653,19 @@ export const TacticalDuffleBagPage = () => {
         </section>
 
       </div>
+
+      {/* Lead Capture Modal */}
+      {showModal && (
+        <LeadCaptureModal
+          isOpen={showModal}
+          onClose={() => setShowModal(false)}
+          onSubmit={handleModalSubmit}
+          productContext={{
+            id: 'tactical-duffle-bag',
+            name: 'Tactical Duffle Bag Manufacturing & OEM Supply'
+          }}
+        />
+      )}
     </div>
   );
 };
