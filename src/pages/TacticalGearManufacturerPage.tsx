@@ -6,7 +6,7 @@ import {
   FileText, Activity, Wrench
 } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
-import { SlideIn } from '../components/ui';
+import { SlideIn, RelatedGearHub } from '../components/ui';
 
 export const TacticalGearManufacturerPage = () => {
   useEffect(() => {
@@ -310,6 +310,9 @@ export const TacticalGearManufacturerPage = () => {
           </div>
         </div>
       </section>
+
+      {/* Cross-Category Gear Hub */}
+      <RelatedGearHub currentPath="/tactical-gear-manufacturer" category="wholesale" />
 
       {/* Section 5: OEM & Private Label Services + CTA */}
       <section className="py-24 relative overflow-hidden">

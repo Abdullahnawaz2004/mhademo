@@ -9,15 +9,16 @@ import {
 } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
 import { handleGlobalNavClick } from '../utils/navigation';
-import { SlideIn } from '../components/ui';
+import { SlideIn, RelatedGearHub } from '../components/ui';
+import { policeGearKeywords } from '../seo/keywordGroups';
 
 
 export const PoliceGearPage = () => {
   useEffect(() => { window.scrollTo(0, 0); }, []);
   useSEO({
-    title: 'Police Duty Gear Manufacturer | Duty Belts | MHA Industry',
-    description: 'Reliable police duty gear manufacturer and equipment supplier. We offer bulk production of duty belts, pouches, and comprehensive police equipment.',
-    keywords: 'police duty gear manufacturer, police duty belt manufacturer, police equipment supplier',
+    title: 'Police Gear Manufacturer | Custom Police Equipment Supplier | MHA Industry',
+    description: 'Specialized police gear manufacturer supplying duty vests, patrol equipment, SWAT carriers, uniforms, and tactical accessories for law enforcement agencies and distributors.',
+    keywords: policeGearKeywords.join(', '),
     canonical: 'https://www.mhaindustry.com/police-gear-manufacturer',
     ogImage: '/c-888.webp',
   
@@ -166,6 +167,9 @@ export const PoliceGearPage = () => {
           </div>
         </div>
       </section>
+
+      {/* Cross-Category Gear Hub */}
+      <RelatedGearHub currentPath="/police-gear-manufacturer" category="police" />
 
       <section className="py-24 relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-forge-black via-amber-fire/5 to-forge-black" />

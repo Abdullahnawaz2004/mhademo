@@ -5,7 +5,7 @@ import {
   Layers, Settings, Award, Truck, HelpCircle, Package, Lock, Crosshair, Siren
 } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
-import { SlideIn } from '../components/ui';
+import { SlideIn, RelatedGearHub } from '../components/ui';
 
 export const SecuritySwatEquipmentPage = () => {
   useEffect(() => {
@@ -304,6 +304,9 @@ export const SecuritySwatEquipmentPage = () => {
           </div>
         </div>
       </section>
+
+      {/* Cross-Category Gear Hub */}
+      <RelatedGearHub currentPath="/security-tactical-equipment-manufacturer" category="police" />
 
       {/* Section 4: Custom Tactical Solutions & CTA */}
       <section className="py-24 relative overflow-hidden bg-steel-dark/10">

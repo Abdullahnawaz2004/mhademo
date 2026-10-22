@@ -5,6 +5,7 @@ import {
   Layers, Settings, HelpCircle, Feather, Cpu
 } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
+import { RelatedGearHub } from '../components/ui';
 
 export const MilitaryTacticalVestPage = () => {
   useEffect(() => {
@@ -579,6 +580,9 @@ export const MilitaryTacticalVestPage = () => {
             </div>
           </div>
         </section>
+
+        {/* Cross-Category Gear Hub */}
+        <RelatedGearHub currentPath="/military-tactical-vest" category="armor" />
 
         {/* Bottom CTA */}
         <section className="bg-gradient-to-r from-steel-dark via-steel-dark to-amber-fire/15 border border-amber-fire/30 rounded-2xl p-8 sm:p-12 text-center space-y-6">

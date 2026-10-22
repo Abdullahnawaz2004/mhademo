@@ -10,3 +10,5 @@ export { Counter } from './Counter';
 export { CookieConsent } from './CookieConsent';
 export { WelcomePopup } from './WelcomePopup';
 export { LazySection } from './LazySection';
+export { RelatedGearHub } from './RelatedGearHub';
+export { GloveKeywordsDirectory } from './GloveKeywordsDirectory';

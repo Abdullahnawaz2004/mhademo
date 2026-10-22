@@ -6,6 +6,7 @@ import {
   Sliders, Box, Truck, ShieldCheck, Wrench
 } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
+import { RelatedGearHub } from '../components/ui';
 
 export const LowProfilePlateCarrierPage = () => {
   useEffect(() => {
@@ -666,6 +667,9 @@ export const LowProfilePlateCarrierPage = () => {
             </div>
           </div>
         </section>
+
+        {/* Cross-Category Gear Hub */}
+        <RelatedGearHub currentPath="/low-profile-plate-carrier" category="armor" />
 
         {/* Bottom CTA */}
         <section className="bg-gradient-to-r from-steel-dark via-steel-dark to-amber-fire/15 border border-amber-fire/30 rounded-2xl p-8 sm:p-10 text-center space-y-5">

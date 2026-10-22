@@ -6,7 +6,7 @@ import {
   Zap, Globe, HelpCircle, HardHat, Radio, Compass
 } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
-import { SlideIn } from '../components/ui';
+import { SlideIn, RelatedGearHub } from '../components/ui';
 
 export const MilitaryGearPage = () => {
   useEffect(() => {
@@ -615,6 +615,9 @@ export const MilitaryGearPage = () => {
           </div>
         </div>
       </section>
+
+      {/* Cross-Category Gear Hub */}
+      <RelatedGearHub currentPath="/military-gear-manufacturer" category="defense" />
 
       {/* 9. CALL TO ACTION */}
       <section className="py-36 relative overflow-hidden text-center">

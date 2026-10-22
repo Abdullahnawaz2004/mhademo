@@ -9,7 +9,7 @@ import {
 } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
 import { handleGlobalNavClick } from '../utils/navigation';
-import { SlideIn } from '../components/ui';
+import { SlideIn, RelatedGearHub } from '../components/ui';
 
 
 export const TacticalExporterPage = () => {
@@ -157,6 +157,9 @@ export const TacticalExporterPage = () => {
           </div>
         </div>
       </section>
+
+      {/* Cross-Category Gear Hub */}
+      <RelatedGearHub currentPath="/tactical-gear-exporter" category="wholesale" />
 
       <section className="py-24 relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-forge-black via-amber-fire/5 to-forge-black" />

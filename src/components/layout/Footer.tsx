@@ -174,6 +174,11 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
                     <li><Link to="/military-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">MILITARY GEAR MANUFACTURER</Link></li>
                     <li><Link to="/police-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">POLICE GEAR MANUFACTURER</Link></li>
                     <li><Link to="/law-enforcement-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">LAW ENFORCEMENT GEAR</Link></li>
+                    <li><Link to="/police-gloves-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">POLICE GLOVES</Link></li>
+                    <li><Link to="/tactical-gloves-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GLOVES</Link></li>
+                    <li><Link to="/military-gloves-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">MILITARY GLOVES</Link></li>
+                    <li><Link to="/pilot-gloves-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">PILOT FLIGHT GLOVES</Link></li>
+                    <li><Link to="/dress-gloves-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">DRESS &amp; PARADE GLOVES</Link></li>
                     <li className="sr-only"><Link to="/military-apparel" className="hover:text-amber-fire transition-colors uppercase block">MILITARY APPAREL</Link></li>
                     <li className="sr-only"><Link to="/tactical-gear-wholesale" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GEAR WHOLESALE</Link></li>
                     <li className="sr-only"><Link to="/tactical-gear-exporter" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GEAR EXPORTER</Link></li>

@@ -5,7 +5,7 @@ import {
   Layers, Settings, Award, Truck, HelpCircle, Package, Lock, Crosshair
 } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
-import { SlideIn } from '../components/ui';
+import { SlideIn, RelatedGearHub } from '../components/ui';
 
 export const TacticalVestManufacturerPage = () => {
   useEffect(() => {
@@ -360,6 +360,9 @@ export const TacticalVestManufacturerPage = () => {
           </div>
         </div>
       </section>
+
+      {/* Internal Linking & Category Hub */}
+      <RelatedGearHub currentPath="/tactical-vest-manufacturer" category="armor" />
 
       {/* Section 5: OEM and Private Label Tactical Vest Manufacturing + CTA */}
       <section className="py-24 relative overflow-hidden">

@@ -26,3 +26,8 @@ export { EmsParamedicPage } from './EmsParamedicPage';
 export { TacticalPouchManufacturerPage } from './TacticalPouchManufacturerPage';
 export { IfakMedicalPouchesPage } from './IfakMedicalPouchesPage';
 export { MilitaryApparelPage } from './MilitaryApparelPage';
+export { PoliceGlovesPage } from './PoliceGlovesPage';
+export { TacticalGlovesPage } from './TacticalGlovesPage';
+export { MilitaryGlovesPage } from './MilitaryGlovesPage';
+export { PilotGlovesPage } from './PilotGlovesPage';
+export { DressGlovesPage } from './DressGlovesPage';

@@ -6,6 +6,7 @@ import {
   Briefcase, Crosshair
 } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
+import { RelatedGearHub } from '../components/ui';
 
 export const TacticalPouchManufacturerPage = () => {
   useEffect(() => {
@@ -569,6 +570,9 @@ export const TacticalPouchManufacturerPage = () => {
             </div>
           </div>
         </section>
+
+        {/* Cross-Category Gear Hub */}
+        <RelatedGearHub currentPath="/tactical-pouch-manufacturer" category="bags" />
 
         {/* CTA Section */}
         <section className="relative p-8 sm:p-12 rounded-2xl border border-amber-fire/30 bg-gradient-to-r from-steel-dark/90 via-forge-black to-steel-dark/90 text-center space-y-6 overflow-hidden">

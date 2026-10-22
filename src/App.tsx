@@ -29,6 +29,11 @@ const OEMPage = lazy(() => import('./pages/OEMPage').then(m => ({ default: m.OEM
 const USALandingPage = lazy(() => import('./pages/USALandingPage').then(m => ({ default: m.USALandingPage })));
 const MilitaryGearPage = lazy(() => import('./pages/MilitaryGearPage').then(m => ({ default: m.MilitaryGearPage })));
 const PoliceGearPage = lazy(() => import('./pages/PoliceGearPage').then(m => ({ default: m.PoliceGearPage })));
+const PoliceGlovesPage = lazy(() => import('./pages/PoliceGlovesPage').then(m => ({ default: m.PoliceGlovesPage })));
+const TacticalGlovesPage = lazy(() => import('./pages/TacticalGlovesPage').then(m => ({ default: m.TacticalGlovesPage })));
+const MilitaryGlovesPage = lazy(() => import('./pages/MilitaryGlovesPage').then(m => ({ default: m.MilitaryGlovesPage })));
+const PilotGlovesPage = lazy(() => import('./pages/PilotGlovesPage').then(m => ({ default: m.PilotGlovesPage })));
+const DressGlovesPage = lazy(() => import('./pages/DressGlovesPage').then(m => ({ default: m.DressGlovesPage })));
 const LawEnforcementGearPage = lazy(() => import('./pages/LawEnforcementGearPage').then(m => ({ default: m.LawEnforcementGearPage })));
 const TacticalWholesalePage = lazy(() => import('./pages/TacticalWholesalePage').then(m => ({ default: m.TacticalWholesalePage })));
 const TacticalExporterPage = lazy(() => import('./pages/TacticalExporterPage').then(m => ({ default: m.TacticalExporterPage })));
@@ -286,6 +291,22 @@ function AppContent() {
               <Route path="/military-gear-manufacturer" element={<MilitaryGearPage />} />
               <Route path="/military-gear" element={<Navigate to="/military-gear-manufacturer" replace />} />
               <Route path="/police-gear-manufacturer" element={<PoliceGearPage />} />
+        <Route path="/police-gloves-manufacturer" element={<PoliceGlovesPage />} />
+        <Route path="/police-gloves" element={<Navigate to="/police-gloves-manufacturer" replace />} />
+        <Route path="/tactical-gloves-manufacturer" element={<TacticalGlovesPage />} />
+        <Route path="/tactical-gloves" element={<Navigate to="/tactical-gloves-manufacturer" replace />} />
+        <Route path="/military-gloves-manufacturer" element={<MilitaryGlovesPage />} />
+        <Route path="/military-gloves" element={<Navigate to="/military-gloves-manufacturer" replace />} />
+        <Route path="/pilot-gloves-manufacturer" element={<PilotGlovesPage />} />
+        <Route path="/pilot-gloves" element={<Navigate to="/pilot-gloves-manufacturer" replace />} />
+        <Route path="/flight-gloves" element={<Navigate to="/pilot-gloves-manufacturer" replace />} />
+        <Route path="/aviation-gloves" element={<Navigate to="/pilot-gloves-manufacturer" replace />} />
+        <Route path="/dress-gloves-manufacturer" element={<DressGlovesPage />} />
+        <Route path="/dress-gloves" element={<Navigate to="/dress-gloves-manufacturer" replace />} />
+        <Route path="/ceremonial-gloves" element={<Navigate to="/dress-gloves-manufacturer" replace />} />
+        <Route path="/parade-gloves" element={<Navigate to="/dress-gloves-manufacturer" replace />} />
+        <Route path="/cavalry-gloves" element={<Navigate to="/dress-gloves-manufacturer" replace />} />
+
               <Route path="/police-gear" element={<Navigate to="/police-gear-manufacturer" replace />} />
               <Route path="/law-enforcement-gear-manufacturer" element={<LawEnforcementGearPage />} />
               <Route path="/law-enforcement-gear" element={<Navigate to="/law-enforcement-gear-manufacturer" replace />} />
@@ -329,7 +350,7 @@ function AppContent() {
               <Route path="/product-category/tactical-gear/police-law-enforcement-gear/*" element={<Navigate to="/police-gear-manufacturer" replace />} />
               <Route path="/product-category/tactical-gear/bags-packs/*" element={<Navigate to="/blog/tactical-backpack-bags-guide" replace />} />
               <Route path="/product-category/tactical-gear/modular-pouches/*" element={<Navigate to="/blog/tactical-molle-pouches-manufacturing-guide" replace />} />
-              <Route path="/product-category/tactical-gear/gloves/*" element={<Navigate to="/capabilities" replace />} />
+              <Route path="/product-category/tactical-gear/gloves/*" element={<Navigate to="/police-gloves-manufacturer" replace />} />
               <Route path="/product-category/tactical-gear/accessories/*" element={<Navigate to="/law-enforcement-gear-manufacturer" replace />} />
               <Route path="/product-category/tactical-gear/flannel-shirts/*" element={<Navigate to="/military-gear-manufacturer" replace />} />
               <Route path="/product-category/*" element={<Navigate to="/capabilities" replace />} />

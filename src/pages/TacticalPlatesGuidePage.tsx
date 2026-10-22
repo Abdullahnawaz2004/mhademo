@@ -4,6 +4,7 @@ import {
   ChevronRight, Layers, HelpCircle, BookOpen, AlertTriangle, Crosshair
 } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
+import { RelatedGearHub } from '../components/ui';
 
 export const TacticalPlatesGuidePage = () => {
   useEffect(() => {
@@ -385,6 +386,9 @@ export const TacticalPlatesGuidePage = () => {
             </Link>
           </div>
         </section>
+
+        {/* Related Gear Hub */}
+        <RelatedGearHub currentPath="/tactical-plates-guide" category="armor" />
 
         {/* CTA */}
         <section className="bg-gradient-to-r from-steel-dark via-steel-dark to-amber-fire/15 border border-amber-fire/30 rounded-2xl p-8 text-center space-y-4">

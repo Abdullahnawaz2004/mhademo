@@ -42,6 +42,11 @@ const routeMap = {
   '/tactical-pouch-manufacturer': { file: 'pages/TacticalPouchManufacturerPage.tsx' },
   '/ifak-medical-pouches': { file: 'pages/IfakMedicalPouchesPage.tsx' },
   '/military-apparel': { file: 'pages/MilitaryApparelPage.tsx' },
+  '/police-gloves-manufacturer': { file: 'pages/PoliceGlovesPage.tsx' },
+  '/tactical-gloves-manufacturer': { file: 'pages/TacticalGlovesPage.tsx' },
+  '/military-gloves-manufacturer': { file: 'pages/MilitaryGlovesPage.tsx' },
+  '/pilot-gloves-manufacturer': { file: 'pages/PilotGlovesPage.tsx' },
+  '/dress-gloves-manufacturer': { file: 'pages/DressGlovesPage.tsx' },
 
   // Blog posts
   '/blog/military-tactical-vest-selection-guide': { file: 'blog/MilitaryTacticalVestSelectionGuideBlogPost.tsx' },
@@ -162,7 +167,30 @@ function extractMetadata(filePath) {
 
   const title = getProp('title');
   const description = getProp('description');
-  const keywords = getProp('keywords');
+  let keywords = getProp('keywords');
+  if (!keywords) {
+    const kwVarMatch = seoBlock.match(/keywords:\s*([\s\S]*?)(?:\.join\s*\([^)]*\)|,\s*(?:canonical|ogImage|jsonLd)|\n\s*(?:canonical|ogImage|jsonLd))/);
+    if (kwVarMatch) {
+      try {
+        const kgPath = path.resolve(srcDir, 'seo/keywordGroups.ts');
+        if (fs.existsSync(kgPath)) {
+          const kgContent = fs.readFileSync(kgPath, 'utf-8');
+          const foundKeywords = [];
+          const varNames = kwVarMatch[1].match(/[a-zA-Z0-9_]+/g) || [];
+          for (const vName of varNames) {
+            const arrMatch = kgContent.match(new RegExp(`export const ${vName}\\s*=\\s*\\[([\\s\\S]*?)\\];`));
+            if (arrMatch) {
+              const items = arrMatch[1].match(/['"`](.*?)['"`]/g) || [];
+              items.forEach(it => foundKeywords.push(it.replace(/['"`]/g, '')));
+            }
+          }
+          if (foundKeywords.length > 0) {
+            keywords = Array.from(new Set(foundKeywords)).join(', ');
+          }
+        }
+      } catch (e) {}
+    }
+  }
   const canonical = getProp('canonical');
   const ogImage = getProp('ogImage') || '/hero-1.webp';
 
@@ -242,8 +270,12 @@ async function prerender() {
     // Replace Description
     html = html.replace(/<meta\s+name="description"\s+content="[\s\S]*?"\s*\/?>/i, `<meta name="description" content="${pageDesc.replace(/"/g, '&quot;')}" />`);
 
-    // Replace Keywords
-    html = html.replace(/<meta\s+name="keywords"\s+content="[\s\S]*?"\s*\/?>/i, `<meta name="keywords" content="${pageKeywords.replace(/"/g, '&quot;')}" />`);
+    // Replace or Inject Keywords
+    if (html.includes('name="keywords"')) {
+      html = html.replace(/<meta\s+name="keywords"\s+content="[\s\S]*?"\s*\/?>/i, `<meta name="keywords" content="${pageKeywords.replace(/"/g, '&quot;')}" />`);
+    } else {
+      html = html.replace('</head>', `  <meta name="keywords" content="${pageKeywords.replace(/"/g, '&quot;')}" />\n</head>`);
+    }
 
     // Replace or Inject Canonical
     if (html.includes('rel="canonical"')) {

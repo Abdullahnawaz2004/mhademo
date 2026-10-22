@@ -9,7 +9,7 @@ import {
 } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
 import { handleGlobalNavClick } from '../utils/navigation';
-import { SlideIn } from '../components/ui';
+import { SlideIn, RelatedGearHub } from '../components/ui';
 
 
 export const USALandingPage = () => {
@@ -388,6 +388,9 @@ export const USALandingPage = () => {
           </div>
         </div>
       </section>
+
+      {/* Cross-Category Gear Hub */}
+      <RelatedGearHub currentPath="/tactical-gear-manufacturer-usa" category="wholesale" />
 
       {/* ── 8. CTA ───────────────────────────────────────────────────────────── */}
       <section className="py-28 relative overflow-hidden">

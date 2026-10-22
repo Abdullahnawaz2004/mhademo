@@ -9,7 +9,8 @@ import {
 } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
 import { handleGlobalNavClick } from '../utils/navigation';
-import { SlideIn } from '../components/ui';
+import { SlideIn, RelatedGearHub } from '../components/ui';
+import { tacticalGlovesKeywords } from '../seo/keywordGroups';
 
 
 export const TacticalWholesalePage = () => {
@@ -17,7 +18,7 @@ export const TacticalWholesalePage = () => {
   useSEO({
     title: 'Tactical Gear Wholesale | Bulk Supplier | MHA Industry',
     description: 'Direct tactical gear wholesale and bulk supplier. We provide wholesale custom tactical gear and contract manufacturing services for US distributors and brands.',
-    keywords: 'tactical gear wholesale, tactical gear bulk supplier, wholesale custom tactical gear, tactical gear contract manufacturing',
+    keywords: tacticalGlovesKeywords.join(', '),
     canonical: 'https://www.mhaindustry.com/tactical-gear-wholesale',
     ogImage: '/hero-1.webp',
   
@@ -151,6 +152,9 @@ export const TacticalWholesalePage = () => {
           </div>
         </div>
       </section>
+
+      {/* Cross-Category Gear Hub */}
+      <RelatedGearHub currentPath="/tactical-gear-wholesale" category="wholesale" />
 
       <section className="py-24 relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-forge-black via-amber-fire/5 to-forge-black" />

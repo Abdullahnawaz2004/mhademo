@@ -5,7 +5,7 @@ import {
   Layers, Settings, Award, Truck, HelpCircle, Package, Lock, FileText, Clock, DollarSign
 } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
-import { SlideIn } from '../components/ui';
+import { SlideIn, RelatedGearHub } from '../components/ui';
 
 export const BulkTacticalGearOrdersPage = () => {
   useEffect(() => {
@@ -322,6 +322,9 @@ export const BulkTacticalGearOrdersPage = () => {
           </div>
         </div>
       </section>
+
+      {/* Cross-Category Gear Hub */}
+      <RelatedGearHub currentPath="/bulk-tactical-gear-orders" category="wholesale" />
 
       {/* CTA Section */}
       <section className="py-24 relative overflow-hidden">

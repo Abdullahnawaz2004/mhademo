@@ -6,7 +6,7 @@ import {
   Briefcase, Stethoscope, Droplets, ChevronRight
 } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
-import { SlideIn } from '../components/ui';
+import { SlideIn, RelatedGearHub } from '../components/ui';
 
 export const EmsParamedicPage = () => {
   useEffect(() => {
@@ -492,6 +492,9 @@ export const EmsParamedicPage = () => {
           </div>
         </div>
       </section>
+
+      {/* Cross-Category Gear Hub */}
+      <RelatedGearHub currentPath="/ems-paramedic-gear" category="medical" />
 
       {/* 8. CALL TO ACTION */}
       <section className="py-36 relative overflow-hidden text-center">

@@ -9,15 +9,17 @@ import {
 } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
 import { handleGlobalNavClick } from '../utils/navigation';
-import { SlideIn } from '../components/ui';
+import { SlideIn, RelatedGearHub } from '../components/ui';
+import { lawEnforcementKeywords } from '../seo/keywordGroups';
+import { LeadCaptureModal } from '../components/LeadCaptureModal';
 
 
 export const LawEnforcementGearPage = () => {
   useEffect(() => { window.scrollTo(0, 0); }, []);
   useSEO({
-    title: 'Law Enforcement Gear Manufacturer | MHA Industry',
-    description: 'Dedicated law enforcement gear manufacturer. We supply custom law enforcement equipment designed to meet the rigorous demands of active duty personnel.',
-    keywords: 'law enforcement gear manufacturer, law enforcement equipment manufacturer',
+    title: 'Law Enforcement Gear Manufacturer | OEM & Wholesale Supply | MHA Industry',
+    description: 'Premier law enforcement gear manufacturer delivering custom duty vests, patrol gear, tactical uniforms, and agency equipment for defense contractors and police departments.',
+    keywords: lawEnforcementKeywords.join(', '),
     canonical: 'https://www.mhaindustry.com/law-enforcement-gear-manufacturer',
     ogImage: '/c-888.webp',
   
@@ -151,6 +153,9 @@ export const LawEnforcementGearPage = () => {
           </div>
         </div>
       </section>
+
+      {/* Cross-Category Gear Hub */}
+      <RelatedGearHub currentPath="/law-enforcement-gear-manufacturer" category="police" />
 
       <section className="py-24 relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-forge-black via-amber-fire/5 to-forge-black" />

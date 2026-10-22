@@ -5,7 +5,7 @@ import {
   Layers, Settings, Award, Truck, HelpCircle, Package, Lock, Crosshair, Cpu
 } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
-import { SlideIn } from '../components/ui';
+import { SlideIn, RelatedGearHub } from '../components/ui';
 
 export const PlateCarrierManufacturerPage = () => {
   useEffect(() => {
@@ -407,6 +407,9 @@ export const PlateCarrierManufacturerPage = () => {
           </div>
         </div>
       </section>
+
+      {/* Internal Linking & Category Hub */}
+      <RelatedGearHub currentPath="/plate-carrier-manufacturer" category="armor" />
 
       {/* Section 6: OEM Manufacturing Services & CTA */}
       <section className="py-24 relative overflow-hidden">
