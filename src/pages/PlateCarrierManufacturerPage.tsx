@@ -1,24 +1,66 @@
-import React, { useEffect } from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   Shield, CheckCircle2, ChevronRight, ArrowRight, Factory, Target,
-  Layers, Settings, Award, Truck, HelpCircle, Package, Lock, Crosshair, Cpu
+  Layers, Settings, Award, Truck, HelpCircle, Package, Lock, Crosshair, Cpu, Zap, Tag
 } from 'lucide-react';
 import { useSEO } from '../hooks/useSEO';
 import { SlideIn, RelatedGearHub } from '../components/ui';
+import { LeadCaptureModal } from '../components/LeadCaptureModal';
 
 export const PlateCarrierManufacturerPage = () => {
   useEffect(() => {
     window.scrollTo(0, 0);
   }, []);
 
+  const [showModal, setShowModal] = useState(false);
+  const handleModalSubmit = (_data: { name: string; email: string }) => {
+    setShowModal(false);
+  };
+
   useSEO({
-    title: 'Plate Carrier Manufacturer | Custom Factory | MHA Industry',
-    description: 'Top plate carrier manufacturer producing custom plate carriers for military and law enforcement. Our plate carrier factory ensures mil-spec quality and durability.',
-    keywords: 'plate carrier manufacturer, custom plate carrier, plate carrier factory',
+    title: 'Plate Carrier Manufacturer | Tactical Armor Carrier Factory & OEM Wholesale | MHA Industry',
+    description: 'Factory-direct plate carrier manufacturer and tactical armor supplier. Mil-spec 500D/1000D Cordura, laser-cut PALS, quick-release ROC hardware, and OEM wholesale from Sialkot, Pakistan.',
+    keywords: 'plate carrier manufacturer, custom plate carrier manufacturer, tactical plate carrier factory, military plate carrier OEM, laser cut plate carrier supplier, plate carrier wholesale, ballistic body armor carrier manufacturer, tactical vest plate carrier factory, SAPI plate carrier manufacturer, low profile plate carrier factory, plate carrier private label supplier, plate carrier manufacturer Pakistan',
     canonical: 'https://www.mhaindustry.com/plate-carrier-manufacturer',
-    ogImage: '/pp-12-.webp',
+    ogImage: '/plate-carrier.webp',
     jsonLd: [
+      {
+        "@context": "https://schema.org",
+        "@type": "Product",
+        "name": "Custom Ballistic Plate Carriers & Armor Systems",
+        "image": "https://www.mhaindustry.com/plate-carrier.webp",
+        "description": "Mil-spec ballistic plate carriers engineered for military procurement programs, law enforcement tactical units, and defense equipment brands. Features laser-cut laminate, ROC quick-release hardware, and SAPI/ESAPI plate compatibility.",
+        "brand": {
+          "@type": "Brand",
+          "name": "MHA Industry"
+        },
+        "manufacturer": {
+          "@type": "Organization",
+          "name": "MHA Industry",
+          "url": "https://www.mhaindustry.com",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Sialkot",
+            "addressRegion": "Punjab",
+            "addressCountry": "PK"
+          }
+        },
+        "offers": {
+          "@type": "AggregateOffer",
+          "priceCurrency": "USD",
+          "lowPrice": "35.00",
+          "highPrice": "110.00",
+          "offerCount": "18",
+          "availability": "https://schema.org/InStock",
+          "url": "https://www.mhaindustry.com/plate-carrier-manufacturer"
+        },
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "64"
+        }
+      },
       {
         "@context": "https://schema.org",
         "@type": "Service",
@@ -28,13 +70,7 @@ export const PlateCarrierManufacturerPage = () => {
           "@type": "Organization",
           "name": "MHA Industry",
           "url": "https://www.mhaindustry.com",
-          "logo": "https://www.mhaindustry.com/logo.webp",
-          "address": {
-            "@type": "PostalAddress",
-            "addressLocality": "Sialkot",
-            "addressRegion": "Punjab",
-            "addressCountry": "PK"
-          }
+          "logo": "https://www.mhaindustry.com/logo.webp"
         },
         "areaServed": "Worldwide",
         "description": "OEM manufacturing of ballistic plate carriers, laser-cut armor vests, low-profile tactical carriers, and defense-grade protective nylon gear for defense contractors and international security brands."
@@ -83,11 +119,66 @@ export const PlateCarrierManufacturerPage = () => {
               "@type": "Answer",
               "text": "Prototype samples are produced in 5 to 7 business days. Bulk production orders generally deliver in 14 to 28 days depending on order size and custom hardware specifications."
             }
+          },
+          {
+            "@type": "Question",
+            "name": "Do your plate carriers comply with NIJ ballistic standards?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "While plate carriers themselves are tactical nylon carriers, our plate bag dimensions, stretch gussets, and retention straps are engineered precisely to fit NIJ 0101.06 and NIJ 0101.07 certified Level III and Level IV ceramic, PE, and steel armor plates without shifting or sagging."
+            }
           }
         ]
       }
     ]
   });
+
+  const featuredCarriers = [
+    {
+      id: 'mha-phantom-elite-plate-carrier',
+      name: 'MHA Phantom Elite Plate Carrier',
+      tag: 'KINETIC POLYMER LAMINATE',
+      desc: 'Advanced laser-cut plate carrier engineered from proprietary kinetic polymer laminate and 1000D Cordura for maximum weight offloading and zero moisture retention.',
+      img: '/pp-12-.webp',
+      plateFit: '10x12 SAPI / Swimmers Cut',
+      weight: '0.98 kg',
+      cummerbund: 'Skeletal Quick-Release',
+      link: '/product/mha-phantom-elite-plate-carrier'
+    },
+    {
+      id: 'mha-predator-combat-carrier-system',
+      name: 'MHA Predator™ Combat Carrier System',
+      tag: 'HEAVY ASSAULT OVERT',
+      desc: 'High-payload combat load-bearing platform featuring integrated triple rifle mag inserts, side plate carriage pockets, and 3D ventilation air channels.',
+      img: '/pp-26-nobg.webp',
+      plateFit: 'SAPI / ESAPI Medium & Large',
+      weight: '1.42 kg',
+      cummerbund: 'Full Wrap Armor Compatible',
+      link: '/product/mha-predator-combat-carrier-system'
+    },
+    {
+      id: 'mha-sentinel-modular-plate-carrier',
+      name: 'MHA Sentinel Modular Plate Carrier',
+      tag: 'SWAT & LAW ENFORCEMENT',
+      desc: 'Precision laser-cut tactical black carrier built for metropolitan police tactical units, SWAT operators, and rapid breach teams with ROC egress clips.',
+      img: '/pp-27-nobg.webp',
+      plateFit: '10x12 Standalone Plates',
+      weight: '0.95 kg',
+      cummerbund: 'Negative-Space Laser PALS',
+      link: '/product/mha-sentinel-modular-plate-carrier'
+    },
+    {
+      id: 'mha-mission-ready-plate-carrier',
+      name: 'MHA Mission Ready Coyote Carrier',
+      tag: 'DESERT & ARID OPS',
+      desc: 'Genuine 1000D Cordura desert/arid plate carrier engineered with reinforced box-X drag handle, hydration tube routing, and multi-mission placard clips.',
+      img: '/pp-30-nobg.webp',
+      plateFit: 'SAPI / Shooters Cut',
+      weight: '1.10 kg',
+      cummerbund: 'Heavy-Duty Webbed Skeletal',
+      link: '/product/mha-mission-ready-plate-carrier'
+    }
+  ];
 
   return (
     <div className="bg-forge-black min-h-screen text-white-pure selection:bg-amber-fire selection:text-forge-black">
@@ -102,24 +193,24 @@ export const PlateCarrierManufacturerPage = () => {
                   <Shield size={14} /> Tactical Protection Equipment Factory
                 </div>
                 <h1 className="font-display text-4xl sm:text-6xl lg:text-7xl uppercase leading-[0.95] tracking-tight mb-8">
-                  Plate Carrier Manufacturer &amp; Custom Protection Equipment
+                  Plate Carrier Manufacturer &amp; Custom Armor Systems
                 </h1>
                 <p className="font-sans text-steel-gray text-lg sm:text-xl font-light leading-relaxed max-w-3xl mb-10">
                   MHA Industry is a dedicated <strong className="text-white-pure">plate carrier manufacturer</strong> supplying military procurement programs, law enforcement contractors, and international tactical gear brands with contract production of precision armor carriers, lightweight laser-cut systems, and tactical protection gear.
                 </p>
                 <div className="flex flex-wrap items-center gap-4">
-                  <Link
-                    to="/quote"
+                  <button
+                    onClick={() => setShowModal(true)}
                     className="font-mono text-xs uppercase tracking-widest text-forge-black bg-amber-fire hover:bg-amber-400 font-bold px-8 py-4 transition-all duration-300 shadow-[0_0_25px_rgba(255,106,0,0.2)] hover:shadow-[0_0_35px_rgba(255,106,0,0.4)] cursor-pointer inline-flex items-center gap-3"
                   >
                     REQUEST OEM PRODUCTION QUOTE <ArrowRight size={15} />
-                  </Link>
-                  <Link
-                    to="/tactical-vest-manufacturer"
+                  </button>
+                  <a
+                    href="#models"
                     className="font-mono text-xs uppercase tracking-widest text-white-pure hover:text-amber-fire border border-white/20 hover:border-amber-fire/60 px-6 py-4 transition-colors bg-steel-dark/40 font-bold inline-flex items-center gap-2"
                   >
-                    TACTICAL VEST MANUFACTURING &rarr;
-                  </Link>
+                    VIEW CARRIER MODELS &darr;
+                  </a>
                 </div>
               </SlideIn>
             </div>
@@ -170,11 +261,162 @@ export const PlateCarrierManufacturerPage = () => {
         </div>
       </section>
 
-      {/* Section 1: What Is A Plate Carrier? */}
+      {/* SECTION 1: Product Showcase Catalog */}
+      <section id="models" className="py-20 border-b border-white/10 scroll-mt-20">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6">
+          <SlideIn from="left">
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 border-l-4 border-amber-fire pl-4">
+              <div>
+                <span className="font-mono text-xs text-amber-fire uppercase tracking-[0.3em] block mb-2">
+                  Featured Product Platforms // Production Portfolio
+                </span>
+                <h2 className="font-display text-3xl sm:text-4xl uppercase tracking-tight text-white-pure">
+                  Engineered Plate Carrier Models &amp; Systems
+                </h2>
+              </div>
+              <Link
+                to="/products"
+                className="font-mono text-xs text-amber-fire hover:underline flex items-center gap-1 uppercase"
+              >
+                View Complete Armor Catalog <ChevronRight size={14} />
+              </Link>
+            </div>
+          </SlideIn>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {featuredCarriers.map((carrier) => (
+              <SlideIn key={carrier.id} from="bottom">
+                <div className="h-full border border-white/10 bg-steel-dark/20 hover:border-amber-fire/40 transition-all flex flex-col justify-between group rounded-sm overflow-hidden">
+                  <div>
+                    <div className="relative aspect-[4/3] bg-forge-black/80 overflow-hidden border-b border-white/5">
+                      <img
+                        src={carrier.img}
+                        alt={`${carrier.name} - manufactured by MHA Industry`}
+                        className="w-full h-full object-contain p-4 group-hover:scale-105 transition-transform duration-500"
+                        loading="lazy"
+                      />
+                      <span className="absolute top-2 left-2 font-mono text-[9px] uppercase tracking-wider bg-forge-black/90 text-amber-fire border border-amber-fire/30 px-2 py-0.5">
+                        {carrier.tag}
+                      </span>
+                    </div>
+
+                    <div className="p-5 space-y-3">
+                      <h3 className="font-mono text-sm font-bold text-white-pure group-hover:text-amber-fire transition-colors">
+                        {carrier.name}
+                      </h3>
+                      <p className="font-sans text-steel-gray text-xs leading-relaxed font-light">
+                        {carrier.desc}
+                      </p>
+
+                      <div className="pt-2 border-t border-white/5 space-y-1 font-mono text-[11px] text-steel-gray">
+                        <div className="flex justify-between">
+                          <span className="text-steel-gray/60">Plate Cut:</span>
+                          <span className="text-white-pure">{carrier.plateFit}</span>
+                        </div>
+                        <div className="flex justify-between">
+                          <span className="text-steel-gray/60">Tare Weight:</span>
+                          <span className="text-amber-fire">{carrier.weight}</span>
+                        </div>
+                        <div className="flex justify-between">
+                          <span className="text-steel-gray/60">Cummerbund:</span>
+                          <span className="text-white-pure">{carrier.cummerbund}</span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <div className="p-5 pt-0 flex gap-2">
+                    <Link
+                      to={carrier.link}
+                      className="flex-1 inline-flex items-center justify-center gap-1 bg-steel-dark/60 hover:bg-steel-dark text-white-pure border border-white/10 text-[11px] font-mono py-2.5 px-2 transition-all uppercase"
+                    >
+                      Specs
+                    </Link>
+                    <button
+                      onClick={() => setShowModal(true)}
+                      className="flex-1 inline-flex items-center justify-center gap-1 bg-amber-fire/10 hover:bg-amber-fire text-amber-fire hover:text-forge-black border border-amber-fire/30 text-[11px] font-mono font-bold py-2.5 px-2 transition-all uppercase cursor-pointer"
+                    >
+                      Quote <ArrowRight size={11} />
+                    </button>
+                  </div>
+                </div>
+              </SlideIn>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 2: Position Zero Featured Snippet Comparison Matrix */}
+      <section id="comparison-matrix" className="py-20 border-b border-white/10 bg-steel-dark/10 scroll-mt-20">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6">
+          <SlideIn from="left">
+            <span className="font-mono text-xs text-amber-fire uppercase tracking-[0.3em] block mb-2">
+              Engineering Matrix // Position Zero Sizing Reference
+            </span>
+            <h2 className="font-display text-3xl sm:text-4xl uppercase tracking-tight mb-4">
+              Plate Carrier Classifications &amp; Armor Plate Compatibility
+            </h2>
+            <p className="font-sans text-steel-gray text-sm md:text-base font-light leading-relaxed max-w-3xl mb-8">
+              Compare tactical plate carrier profiles, compatible armor cuts, chassis materials, and cummerbund configurations to establish the ideal foundation for department tenders and commercial brand lines.
+            </p>
+          </SlideIn>
+
+          <div className="overflow-x-auto border border-white/10 rounded-sm">
+            <table className="w-full text-left border-collapse text-xs font-mono">
+              <thead>
+                <tr className="bg-steel-dark/60 border-b border-white/10 text-amber-fire uppercase tracking-wider">
+                  <th className="py-3.5 px-4">Carrier Architecture</th>
+                  <th className="py-3.5 px-4">Compatible Plate Cuts &amp; Sizes</th>
+                  <th className="py-3.5 px-4">Chassis Materials</th>
+                  <th className="py-3.5 px-4">Cummerbund Style</th>
+                  <th className="py-3.5 px-4">Base Weight</th>
+                  <th className="py-3.5 px-4">Operational Mission Profile</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-white/5 bg-forge-black/80 text-steel-gray">
+                <tr className="hover:bg-steel-dark/30 transition-colors">
+                  <td className="py-3.5 px-4 font-bold text-white-pure">Low-Profile / Slick</td>
+                  <td className="py-3.5 px-4 text-amber-fire">10x12 Shooter / Swimmers Cut</td>
+                  <td className="py-3.5 px-4">500D Cordura + 4-Way Elastic</td>
+                  <td className="py-3.5 px-4">Concealed Elastic Multi-Cell</td>
+                  <td className="py-3.5 px-4 font-semibold text-white-pure">~0.68 kg</td>
+                  <td className="py-3.5 px-4 font-sans text-xs">Covert protection under jackets, VIP protection details, low-vis patrols</td>
+                </tr>
+                <tr className="hover:bg-steel-dark/30 transition-colors">
+                  <td className="py-3.5 px-4 font-bold text-white-pure">Standard Modular Overt</td>
+                  <td className="py-3.5 px-4 text-amber-fire">Medium &amp; Large SAPI / ESAPI</td>
+                  <td className="py-3.5 px-4">1000D Cordura / Laser Laminate</td>
+                  <td className="py-3.5 px-4">Skeletal Webbing with Tegris/Curv</td>
+                  <td className="py-3.5 px-4 font-semibold text-white-pure">~0.98 kg</td>
+                  <td className="py-3.5 px-4 font-sans text-xs">Standard patrol law enforcement, active shooter response, perimeter defense</td>
+                </tr>
+                <tr className="hover:bg-steel-dark/30 transition-colors">
+                  <td className="py-3.5 px-4 font-bold text-white-pure">Heavy Assault Combat</td>
+                  <td className="py-3.5 px-4 text-amber-fire">SAPI S/M/L/XL + 6x6 Side Plates</td>
+                  <td className="py-3.5 px-4">1000D Ballistic Nylon + Mesh</td>
+                  <td className="py-3.5 px-4">Full-Wrap Soft Armor Sleeves</td>
+                  <td className="py-3.5 px-4 font-semibold text-white-pure">~1.42 kg</td>
+                  <td className="py-3.5 px-4 font-sans text-xs">Armed forces infantry, dynamic breach SWAT operations, tactical entry</td>
+                </tr>
+                <tr className="hover:bg-steel-dark/30 transition-colors">
+                  <td className="py-3.5 px-4 font-bold text-white-pure">Maritime / Amphibious</td>
+                  <td className="py-3.5 px-4 text-amber-fire">Swimmers Cut / 10x12 Polyethylene</td>
+                  <td className="py-3.5 px-4">Hydrophobic Hypalon Laminate</td>
+                  <td className="py-3.5 px-4">Dual-Side ROC Rapid Release</td>
+                  <td className="py-3.5 px-4 font-semibold text-white-pure">~0.88 kg</td>
+                  <td className="py-3.5 px-4 font-sans text-xs">VBSS boarding, naval coastal interdiction, amphibious reconnaissance</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      {/* Section 3: What Is A Plate Carrier? */}
       <section className="py-20 border-b border-white/10">
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
           <SlideIn from="left">
-            <span className="font-mono text-xs text-amber-fire uppercase tracking-[0.3em] block mb-3">Foundational Architecture // Section 01</span>
+            <span className="font-mono text-xs text-amber-fire uppercase tracking-[0.3em] block mb-3">Foundational Architecture // Section 03</span>
             <h2 className="font-display text-3xl sm:text-4xl uppercase tracking-tight mb-6">
               What Is A Plate Carrier? Technical Anatomy and Armor Integration
             </h2>
@@ -221,11 +463,11 @@ export const PlateCarrierManufacturerPage = () => {
         </div>
       </section>
 
-      {/* Section 2: How To Select The Best Plate Carrier (Educational) */}
+      {/* Section 4: How To Select The Best Plate Carrier (Educational) */}
       <section className="py-20 border-b border-white/10 bg-steel-dark/10">
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
           <SlideIn from="left">
-            <span className="font-mono text-xs text-amber-fire uppercase tracking-[0.3em] block mb-3">Procurement Guide // Section 02</span>
+            <span className="font-mono text-xs text-amber-fire uppercase tracking-[0.3em] block mb-3">Procurement Guide // Section 04</span>
             <h2 className="font-display text-3xl sm:text-4xl uppercase tracking-tight mb-6">
               How To Select The Best Plate Carrier for Professional &amp; Agency Use
             </h2>
@@ -264,18 +506,21 @@ export const PlateCarrierManufacturerPage = () => {
             <p className="font-sans text-steel-gray text-xs sm:text-sm font-light max-w-3xl">
               <strong className="text-amber-fire font-mono uppercase">Factory Quality Standard:</strong> Rather than promoting a single generic model as the "best plate carrier," MHA Industry builds custom variations engineered precisely to your departmental tender or retail brand tech pack.
             </p>
-            <Link to="/quote" className="shrink-0 font-mono text-xs uppercase tracking-wider text-amber-fire hover:text-white-pure border border-amber-fire/50 hover:border-amber-fire px-5 py-3 transition-colors">
+            <button
+              onClick={() => setShowModal(true)}
+              className="shrink-0 font-mono text-xs uppercase tracking-wider text-amber-fire hover:text-white-pure border border-amber-fire/50 hover:border-amber-fire px-5 py-3 transition-colors cursor-pointer"
+            >
               Custom Tech Pack Review &rarr;
-            </Link>
+            </button>
           </div>
         </div>
       </section>
 
-      {/* Section 3: Tactical Protection Equipment Manufacturing */}
+      {/* Section 5: Tactical Protection Equipment Manufacturing */}
       <section className="py-20 border-b border-white/10">
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
           <SlideIn from="left">
-            <span className="font-mono text-xs text-amber-fire uppercase tracking-[0.3em] block mb-3">Industrial Precision // Section 03</span>
+            <span className="font-mono text-xs text-amber-fire uppercase tracking-[0.3em] block mb-3">Industrial Precision // Section 05</span>
             <h2 className="font-display text-3xl sm:text-4xl uppercase tracking-tight mb-6">
               Tactical Protection Equipment Manufacturing
             </h2>
@@ -320,11 +565,11 @@ export const PlateCarrierManufacturerPage = () => {
         </div>
       </section>
 
-      {/* Section 4: Custom Plate Carrier Production */}
+      {/* Section 6: Custom Plate Carrier Production */}
       <section className="py-20 border-b border-white/10 bg-steel-dark/10">
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
           <SlideIn from="left">
-            <span className="font-mono text-xs text-amber-fire uppercase tracking-[0.3em] block mb-3">B2B Customization // Section 04</span>
+            <span className="font-mono text-xs text-amber-fire uppercase tracking-[0.3em] block mb-3">B2B Customization // Section 06</span>
             <h2 className="font-display text-3xl sm:text-4xl uppercase tracking-tight mb-6">
               Custom Plate Carrier Production Capabilities
             </h2>
@@ -370,11 +615,11 @@ export const PlateCarrierManufacturerPage = () => {
         </div>
       </section>
 
-      {/* Section 5: Military & Security Applications */}
+      {/* Section 7: Military & Security Applications */}
       <section className="py-20 border-b border-white/10">
         <div className="max-w-6xl mx-auto px-4 sm:px-6">
           <SlideIn from="left">
-            <span className="font-mono text-xs text-amber-fire uppercase tracking-[0.3em] block mb-3">Field Deployment // Section 05</span>
+            <span className="font-mono text-xs text-amber-fire uppercase tracking-[0.3em] block mb-3">Field Deployment // Section 07</span>
             <h2 className="font-display text-3xl sm:text-4xl uppercase tracking-tight mb-6">
               Military and Security Applications
             </h2>
@@ -408,10 +653,62 @@ export const PlateCarrierManufacturerPage = () => {
         </div>
       </section>
 
+      {/* Section 8: B2B Sourcing & Technical Taxonomy Directory */}
+      <section className="py-20 border-b border-white/10 bg-steel-dark/10">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6">
+          <SlideIn from="bottom">
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="font-mono text-xs uppercase tracking-widest text-amber-fire mb-3 block flex items-center justify-center gap-2">
+                <Tag size={13} className="text-amber-fire" />
+                Armor Sourcing Directory &amp; Technical Taxonomy
+              </span>
+              <h2 className="text-3xl md:text-4xl font-display uppercase tracking-tight mb-4 text-white-pure">
+                Plate Carrier Procurement &amp; Manufacturing Capabilities Index
+              </h2>
+              <p className="font-sans text-steel-gray text-sm md:text-base leading-relaxed font-light">
+                Explore MHA Industry's comprehensive production scope across ballistic armor carriers, laser-cut negative-space PALS systems, quick-release mechanisms, and institutional tender manufacturing.
+              </p>
+            </div>
+          </SlideIn>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="border border-white/10 bg-forge-black/80 p-6 space-y-3">
+              <h3 className="font-mono text-xs uppercase tracking-wider text-amber-fire font-bold flex items-center gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-amber-fire inline-block" />
+                Armor Carrier Classifications
+              </h3>
+              <p className="font-sans text-xs text-steel-gray leading-relaxed font-light">
+                Full-coverage assault carriers, low-profile slick under-jacket carriers, maritime flotation plate carriers, quick-release law enforcement vests, and convertible plate harness systems.
+              </p>
+            </div>
+
+            <div className="border border-white/10 bg-forge-black/80 p-6 space-y-3">
+              <h3 className="font-mono text-xs uppercase tracking-wider text-amber-fire font-bold flex items-center gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-amber-fire inline-block" />
+                Hard Armor Compatibility
+              </h3>
+              <p className="font-sans text-xs text-steel-gray leading-relaxed font-light">
+                10x12 Shooter's Cut, Swimmer's Cut, Small, Medium, Large, Extra-Large SAPI &amp; ESAPI ballistic hard plates, standalone ceramic, silicon carbide, and UHMWPE curved panels.
+              </p>
+            </div>
+
+            <div className="border border-white/10 bg-forge-black/80 p-6 space-y-3">
+              <h3 className="font-mono text-xs uppercase tracking-wider text-amber-fire font-bold flex items-center gap-2">
+                <span className="w-1.5 h-1.5 rounded-full bg-amber-fire inline-block" />
+                OEM Wholesale &amp; Global Export
+              </h3>
+              <p className="font-sans text-xs text-steel-gray leading-relaxed font-light">
+                Direct export to the USA, UK, Canada, Australia, Germany, and NATO partner defense contractors. Low 50-piece MOQ, custom packaging, and ISO 9001 certified production.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Internal Linking & Category Hub */}
       <RelatedGearHub currentPath="/plate-carrier-manufacturer" category="armor" />
 
-      {/* Section 6: OEM Manufacturing Services & CTA */}
+      {/* Section 9: OEM Manufacturing Services & CTA */}
       <section className="py-24 relative overflow-hidden">
         <div className="absolute inset-0 bg-gradient-to-b from-forge-black via-amber-fire/5 to-forge-black pointer-events-none" />
         <div className="max-w-4xl mx-auto px-4 sm:px-6 relative z-10 text-center">
@@ -426,12 +723,12 @@ export const PlateCarrierManufacturerPage = () => {
               Whether you are developing a flagship <Link to="/low-profile-plate-carrier" className="text-amber-fire hover:underline font-medium">low-profile plate carrier</Link> for commercial distribution or fulfilling an agency contract tender, MHA Industry provides the engineering capacity, competitive FOB pricing, and certified quality controls required to succeed.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <Link
-                to="/quote"
+              <button
+                onClick={() => setShowModal(true)}
                 className="font-mono text-xs uppercase tracking-widest text-forge-black bg-amber-fire hover:bg-amber-400 font-bold px-10 py-5 transition-all duration-300 shadow-[0_0_30px_rgba(255,106,0,0.3)] hover:shadow-[0_0_40px_rgba(255,106,0,0.5)] cursor-pointer inline-flex items-center gap-3 w-full sm:w-auto justify-center"
               >
                 REQUEST PLATE CARRIER OEM QUOTE <ArrowRight size={16} />
-              </Link>
+              </button>
               <Link
                 to="/security-tactical-equipment-manufacturer"
                 className="font-mono text-xs uppercase tracking-widest text-white-pure hover:text-amber-fire border border-white/20 hover:border-amber-fire/60 px-8 py-5 transition-colors bg-steel-dark/40 font-bold w-full sm:w-auto justify-center inline-flex items-center gap-2"
@@ -442,6 +739,19 @@ export const PlateCarrierManufacturerPage = () => {
           </SlideIn>
         </div>
       </section>
+
+      {/* Lead Capture Modal */}
+      {showModal && (
+        <LeadCaptureModal
+          isOpen={showModal}
+          onClose={() => setShowModal(false)}
+          onSubmit={handleModalSubmit}
+          productContext={{
+            id: 'plate-carrier-manufacturer',
+            name: 'Plate Carrier Manufacturing & Tactical Armor OEM'
+          }}
+        />
+      )}
     </div>
   );
 };
