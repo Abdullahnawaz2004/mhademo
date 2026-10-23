@@ -30,13 +30,14 @@ export const Home = ({ isPakistan = false }: { isPakistan?: boolean }) => {
   return (
     <>
       <Hero isPakistan={isPakistan} />
-      <StatsForge />
 
       <LazySection minHeight="280px" id="shot-show-banner">
         <Suspense fallback={null}>
           <ShotShowBanner />
         </Suspense>
       </LazySection>
+
+      <StatsForge />
 
       <LazySection minHeight="500px" id="why-choose-us">
         <Suspense fallback={null}>

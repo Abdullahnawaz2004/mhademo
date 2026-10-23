@@ -143,24 +143,14 @@ export const Hero = ({ isPakistan = false }: { isPakistan?: boolean }) => {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-12">
           <SlideIn from="left" delay={0.5} onLoad>
             <div className="flex flex-col sm:flex-row items-start justify-start gap-8">
-              {isPakistan ? (
-                <a href="#contact" onClick={(e) => handleGlobalNavClick(e, '#contact')} className="btn-industrial px-12 py-4 group">
-                  <span className="flex items-center gap-3">
-                    CONNECT DIRECTLY <ChevronRight size={20} className="group-hover:translate-x-2 transition-transform" />
-                  </span>
-                </a>
-              ) : (
-                <>
-                  <Link to="/contact" className="btn-industrial px-12 py-4 group">
-                    <span className="flex items-center gap-3">
-                      REQUEST CATALOGUE <ChevronRight size={20} className="group-hover:translate-x-2 transition-transform" />
-                    </span>
-                  </Link>
-                  <Link to="?quote=open" className="btn-industrial !bg-transparent border border-amber-fire/40 text-amber-fire hover:!bg-amber-fire/10 backdrop-blur-sm transition-all">
-                    <span>GET QUOTE</span>
-                  </Link>
-                </>
-              )}
+              <Link to="/contact" className="btn-industrial px-12 py-4 group">
+                <span className="flex items-center gap-3">
+                  REQUEST CATALOGUE <ChevronRight size={20} className="group-hover:translate-x-2 transition-transform" />
+                </span>
+              </Link>
+              <Link to="?quote=open" className="btn-industrial !bg-transparent border border-amber-fire/40 text-amber-fire hover:!bg-amber-fire/10 backdrop-blur-sm transition-all">
+                <span>GET QUOTE</span>
+              </Link>
             </div>
           </SlideIn>
 

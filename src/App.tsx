@@ -124,6 +124,9 @@ function AppContent() {
         return cached === 'true';
       }
       try {
+        if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
+          return false;
+        }
         const tz = Intl.DateTimeFormat().resolvedOptions().timeZone;
         if (tz === 'Asia/Karachi') {
           return true;
