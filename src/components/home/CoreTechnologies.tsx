@@ -35,7 +35,7 @@ export const CoreTechnologies = () => {
       <div className="relative z-10 max-w-7xl mx-auto px-6">
         <div className="flex flex-col items-center text-center mb-24">
           <SlideIn from="right">
-            <h2 className="text-5xl md:text-7xl">CORE <span className="text-amber-fire animate-glow">TECHNOLOGIES.</span></h2>
+            <h2 className="text-5xl md:text-7xl">CORE <span className="text-amber-fire text-glow">TECHNOLOGIES.</span></h2>
           </SlideIn>
         </div>
 

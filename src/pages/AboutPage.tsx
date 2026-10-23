@@ -137,7 +137,7 @@ export const AboutPage = () => {
           <SlideIn from="bottom">
             <div className="space-y-12">
               <div className="flex flex-col items-center text-center gap-6">
-                <h3 className="text-4xl md:text-6xl font-display text-white-pure uppercase tracking-tighter leading-none">MESSAGE FROM <span className="text-amber-fire animate-glow">THE OWNER.</span></h3>
+                <h3 className="text-4xl md:text-6xl font-display text-white-pure uppercase tracking-tighter leading-none">MESSAGE FROM <span className="text-amber-fire text-glow">THE OWNER.</span></h3>
               </div>
 
               <div className="space-y-10">
@@ -223,7 +223,7 @@ export const AboutPage = () => {
           <div className="flex flex-col items-center text-center">
             <SlideIn from="bottom">
               <div>
-                <h2 className="text-5xl md:text-7xl mb-12 uppercase leading-tight">PRECISION <br />IS NOT <span className="text-white-pure animate-glow">OPTIONAL.</span></h2>
+                <h2 className="text-5xl md:text-7xl mb-12 uppercase leading-tight">PRECISION <br />IS NOT <span className="text-white-pure text-glow-white">OPTIONAL.</span></h2>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-6 text-left">
                   {[
                     "Stringent Material stress testing",

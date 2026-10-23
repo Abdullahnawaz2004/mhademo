@@ -44,7 +44,7 @@ export const ExhibitionShowcase = () => {
               <div className="relative z-10 px-5 py-3 md:px-8 md:py-4 flex flex-col items-center gap-1.5">
                 {/* Main Highlighted Headline */}
                 <h3 className="font-display text-xl md:text-3xl text-white-pure tracking-widest uppercase drop-shadow-[0_2px_8px_rgba(0,0,0,0.9)] font-bold">
-                  EMS WORLD <span className="text-amber-fire animate-glow">EXPO USA 2025</span>
+                  EMS WORLD <span className="text-amber-fire text-glow">EXPO USA 2025</span>
                 </h3>
 
                 {/* Accent separator line */}

@@ -16,7 +16,7 @@ export const StatsForge = () => {
         {stats.map((stat, i) => (
           <SlideIn key={i} from={i % 2 === 0 ? "left" : "right"} delay={i * 0.1}>
             <div className="text-center group py-4 transition-all duration-500 transform-gpu">
-              <div className="font-display text-5xl md:text-6xl lg:text-7xl text-amber-fire mb-3 flex items-center justify-center animate-glow">
+              <div className="font-display text-5xl md:text-6xl lg:text-7xl text-amber-fire mb-3 flex items-center justify-center text-glow">
                 <Counter value={stat.value} />
                 <span className="text-3xl ml-1">{stat.suffix}</span>
               </div>

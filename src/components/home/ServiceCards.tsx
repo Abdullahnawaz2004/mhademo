@@ -54,7 +54,7 @@ export const ServiceCards = ({ isPakistan = false }: { isPakistan?: boolean }) =
         <div className="flex flex-col items-center text-center mb-12 md:mb-24 gap-8">
           <SlideIn from="bottom">
             <div className="pt-4 md:pt-0">
-              <h2 className="text-4xl md:text-7xl leading-tight mb-6 md:mb-8">FEATURED <span className="text-amber-fire animate-glow">CATEGORIES.</span></h2>
+              <h2 className="text-4xl md:text-7xl leading-tight mb-6 md:mb-8">FEATURED <span className="text-amber-fire text-glow">CATEGORIES.</span></h2>
               <p className="font-sans text-steel-gray text-base md:text-lg font-light leading-relaxed max-w-2xl mx-auto">
                 All manufacturing is performed in-house using heavy-duty industrial machinery, ensuring zero-tolerance precision for defense, law enforcement, and medical forces.
               </p>

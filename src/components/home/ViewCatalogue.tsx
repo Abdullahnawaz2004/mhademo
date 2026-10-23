@@ -36,7 +36,7 @@ export const ViewCatalogue = () => {
 
           {/* Heading */}
           <h2 className="text-5xl sm:text-6xl md:text-8xl font-display uppercase tracking-tighter mb-8 leading-none">
-            OUR <span className="text-amber-fire animate-glow">CATALOGUE</span>
+            OUR <span className="text-amber-fire text-glow">CATALOGUE</span>
           </h2>
 
           {/* Description */}

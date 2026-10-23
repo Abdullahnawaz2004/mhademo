@@ -59,7 +59,7 @@ export const WhyChooseUs = () => {
         <div className="flex flex-col items-center text-center mb-20">
           <SlideIn from="bottom">
             <h2 className="text-6xl md:text-8xl font-display uppercase leading-none tracking-tighter mb-8">
-              WHY CHOOSE <span className="text-amber-fire animate-glow">MHA INDUSTRY?</span>
+              WHY CHOOSE <span className="text-amber-fire text-glow">MHA INDUSTRY?</span>
             </h2>
             <div className="h-[2px] w-24 bg-amber-fire mx-auto mb-8" />
             <p className="font-sans text-steel-gray text-lg max-w-2xl font-light leading-relaxed mb-6">

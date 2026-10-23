@@ -21,7 +21,7 @@ export const SeoManufacturingContent = () => {
               <div className="h-[1px] w-12 bg-amber-fire/40" />
             </div>
             <h2 className="text-4xl sm:text-5xl md:text-7xl font-display uppercase tracking-tight mb-6">
-              TACTICAL GEAR MANUFACTURING &amp; <span className="text-amber-fire animate-glow">CUSTOM EQUIPMENT SOLUTIONS.</span>
+              TACTICAL GEAR MANUFACTURING &amp; <span className="text-amber-fire text-glow">CUSTOM EQUIPMENT SOLUTIONS.</span>
             </h2>
             <p className="font-sans text-steel-gray text-base md:text-lg font-light leading-relaxed max-w-4xl mx-auto">
               MHA Industry operates a modern direct-factory manufacturing facility dedicated to producing high-tenacity tactical gear, custom load carriage equipment, and OEM military solutions for commercial equipment brands, defense contractors, government suppliers, and law enforcement distributors across the United States and international markets.

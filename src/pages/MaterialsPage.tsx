@@ -149,7 +149,7 @@ export const MaterialsPage = () => {
             <div className="flex flex-col items-center gap-6 mb-32 justify-center">
               <div className="h-[1px] w-24 bg-white/5" />
               <h2 className="text-4xl md:text-6xl font-display uppercase tracking-tighter text-white-pure text-center leading-none">
-                MANUFACTURING <span className="text-amber-fire animate-glow">PROTOCOL.</span>
+                MANUFACTURING <span className="text-amber-fire text-glow">PROTOCOL.</span>
               </h2>
             </div>
           </SlideIn>

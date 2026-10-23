@@ -38,7 +38,7 @@ export const ProductTable = () => {
           <div className="mb-16 border-b border-white/5 pb-8 flex items-center justify-center">
             <SlideIn from="bottom">
               <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-display text-white-pure tracking-tight whitespace-nowrap uppercase text-center">
-                FEATURED <span className="text-amber-fire animate-glow">PRODUCTS.</span>
+                FEATURED <span className="text-amber-fire text-glow">PRODUCTS.</span>
               </h2>
             </SlideIn>
           </div>
