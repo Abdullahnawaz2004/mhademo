@@ -100,6 +100,7 @@ export const Contact = ({ isPakistan = false }: { isPakistan?: boolean }) => {
                 <div className="flex-1">
                   <span className="spec-label block mb-1">EMAIL NODES</span>
                   <div className="font-mono text-white-pure flex flex-col gap-1">
+                    <a href="https://mail.google.com/mail/?view=cm&fs=1&to=sales@mhaindustry.com" target="_blank" rel="noopener noreferrer" className="hover:text-amber-fire transition-colors w-fit">sales@mhaindustry.com</a>
                     <a href="https://mail.google.com/mail/?view=cm&fs=1&to=Info@mhaindustry.com" target="_blank" rel="noopener noreferrer" className="hover:text-amber-fire transition-colors w-fit">Info@mhaindustry.com</a>
                     <a href="https://mail.google.com/mail/?view=cm&fs=1&to=mhatactical@gmail.com" target="_blank" rel="noopener noreferrer" className="hover:text-amber-fire transition-colors w-fit">mhatactical@gmail.com</a>
                   </div>
