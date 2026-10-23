@@ -11,3 +11,4 @@ export { CoreTechnologies } from './CoreTechnologies';
 export { ContactSection } from './ContactSection';
 export { ViewCatalogue } from './ViewCatalogue';
 export { SeoManufacturingContent } from './SeoManufacturingContent';
+export { ShotShowBanner } from './ShotShowBanner';

@@ -5,6 +5,7 @@ import { Hero } from '../components/home/Hero';
 import { StatsForge } from '../components/home/StatsForge';
 
 // Code-split below-the-fold home sections to eliminate unused JavaScript on initial load
+const ShotShowBanner = lazy(() => import('../components/home/ShotShowBanner').then(m => ({ default: m.ShotShowBanner })));
 const WhyChooseUs = lazy(() => import('../components/home/WhyChooseUs').then(m => ({ default: m.WhyChooseUs })));
 const ServiceCards = lazy(() => import('../components/home/ServiceCards').then(m => ({ default: m.ServiceCards })));
 const ProductTable = lazy(() => import('../components/home/ProductTable').then(m => ({ default: m.ProductTable })));
@@ -30,6 +31,12 @@ export const Home = ({ isPakistan = false }: { isPakistan?: boolean }) => {
     <>
       <Hero isPakistan={isPakistan} />
       <StatsForge />
+
+      <LazySection minHeight="280px" id="shot-show-banner">
+        <Suspense fallback={null}>
+          <ShotShowBanner />
+        </Suspense>
+      </LazySection>
 
       <LazySection minHeight="500px" id="why-choose-us">
         <Suspense fallback={null}>
