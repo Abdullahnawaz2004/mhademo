@@ -1,36 +1,33 @@
-import React, { useState } from 'react';
-import { Link } from 'react-router-dom';
+import React from 'react';
 import {
-  Shield, MapPin, Mail, Phone, ChevronDown, Facebook, Instagram, Linkedin
+  Shield, MapPin, Mail, Phone, ChevronUp, Facebook, Instagram, Linkedin
 } from 'lucide-react';
 
 export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: boolean; isUS?: boolean }) => {
-  const [openSections, setOpenSections] = useState<Record<string, boolean>>({
-    bags: false,
-    gear: false,
-    defense: false,
-  });
-
-  const toggleSection = (section: string) => {
-    setOpenSections(prev => ({
-      ...prev,
-      [section]: !prev[section]
-    }));
+  const scrollToTop = () => {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    });
   };
 
   return (
-    <footer className="bg-forge-black pt-20 md:pt-32 pb-12 relative overflow-hidden border-t border-steel-gray/10">
+    <footer className="bg-forge-black pt-20 md:pt-32 pb-16 relative overflow-hidden border-t border-steel-gray/10">
       {/* Massive Watermark */}
-      <div aria-hidden="true" className="absolute bottom-0 left-0 w-full text-[15vw] font-display text-white-pure opacity-[0.03] leading-none pointer-events-none select-none hidden md:block" style={{ contentVisibility: 'hidden' }}>
+      <div
+        aria-hidden="true"
+        className="absolute bottom-0 left-0 w-full text-[15vw] font-display text-white-pure opacity-[0.03] leading-none pointer-events-none select-none hidden md:block"
+        style={{ contentVisibility: 'hidden' }}
+      >
         MHA INDUSTRY
       </div>
 
       <div className="max-w-7xl mx-auto px-6 relative z-10">
-
-
-        <div className={`grid grid-cols-1 sm:grid-cols-2 ${isPakistan ? 'lg:grid-cols-5' : 'lg:grid-cols-5'} gap-8 mb-16`}>
-          <div className="col-span-1 sm:col-span-2 lg:col-span-1">
-            <a href="https://www.mhaindustry.com/" className="flex items-center mb-8 group">
+        {/* 4-Column Layout with Left-Aligned Text */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 md:gap-8 mb-16 text-left">
+          {/* Column 1: Logo & Tagline */}
+          <div className="text-left">
+            <a href="https://www.mhaindustry.com/" className="inline-block mb-6">
               <img
                 src="/logo.webp"
                 alt="MHA Industry Tactical Gear Manufacturer Sialkot Pakistan"
@@ -38,157 +35,120 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
                 height={80}
                 loading="lazy"
                 decoding="async"
-                className="h-20 w-auto object-contain opacity-90 group-hover:opacity-100 transition-opacity"
-                style={{ imageRendering: 'auto' }}
+                className="h-20 w-auto object-contain opacity-100"
+                style={{
+                  imageRendering: 'auto',
+                  filter: 'drop-shadow(0 0 14px rgba(255, 115, 0, 0.55))'
+                }}
               />
             </a>
-            <p className="font-sans text-slate-300 font-normal text-base tracking-wide max-w-sm leading-relaxed mb-8">
-              Customer satisfaction is our priority. We deliver quality with Economy.
+            <p className="font-sans text-slate-300 font-normal text-base tracking-wide leading-relaxed">
+              Your Satisfaction. our priority.
             </p>
-            <div className="flex gap-4">
-              <a href={"https://www.facebook.com/share/18yAc7sx7x/?mibextid=wwXIfr"} target="_blank" rel="noopener noreferrer" aria-label="Follow MHA Industry on Facebook" className="w-10 h-10 border border-steel-gray/20 flex items-center justify-center text-steel-gray hover:border-amber-fire hover:text-amber-fire transition-all">
+          </div>
+
+          {/* Column 2: CONTACT US */}
+          <div className="text-left">
+            <span className="font-mono text-xs md:text-sm text-amber-fire font-bold tracking-widest block mb-6 uppercase">
+              CONTACT US
+            </span>
+            <ul className="space-y-4 text-slate-300 font-sans text-sm leading-relaxed">
+              <li className="flex items-start gap-3">
+                <MapPin size={18} className="text-amber-fire shrink-0 mt-1" strokeWidth={1.75} />
+                <div className="space-y-0.5">
+                  <p>MHA Industry</p>
+                  <p>Paris Road</p>
+                  <p>51310 Sialkot</p>
+                  <p>Pakistan</p>
+                </div>
+              </li>
+              <li className="flex items-center gap-3">
+                <Phone size={18} className="text-amber-fire shrink-0" strokeWidth={1.75} />
+                <a
+                  href="https://wa.me/923206358849"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-amber-fire transition-colors"
+                >
+                  +92 320 635 8849
+                </a>
+              </li>
+              <li className="flex items-center gap-3">
+                <Mail size={18} className="text-amber-fire shrink-0" strokeWidth={1.75} />
+                <a
+                  href="mailto:sales@mhaindustry.com"
+                  className="hover:text-amber-fire transition-colors"
+                >
+                  sales@mhaindustry.com
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          {/* Column 3: ABOUT US */}
+          <div className="text-left">
+            <span className="font-mono text-xs md:text-sm text-amber-fire font-bold tracking-widest block mb-6 uppercase">
+              ABOUT US
+            </span>
+            <ul className="space-y-3 list-disc list-outside pl-4 text-slate-300 font-sans text-sm leading-relaxed marker:text-amber-fire">
+              <li>
+                With over 30 years of experience in design and manufacturing of tactical garments and equipment, we at MHA Industry are ready to assist you.
+              </li>
+              <li>
+                We are an ISO certified company with high standards and quality control.
+              </li>
+              <li>
+                If you have any questions, please contact us, and we will do our best to help you out.
+              </li>
+            </ul>
+          </div>
+
+          {/* Column 4: FOLLOW US */}
+          <div className="text-left">
+            <span className="font-mono text-xs md:text-sm text-amber-fire font-bold tracking-widest block mb-6 uppercase">
+              FOLLOW US
+            </span>
+            <div className="flex flex-wrap gap-3 items-center">
+              <a
+                href="https://www.facebook.com/share/18yAc7sx7x/?mibextid=wwXIfr"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow MHA Industry on Facebook"
+                className="w-10 h-10 rounded-full border border-steel-gray/30 bg-steel-dark/40 flex items-center justify-center text-steel-gray hover:border-amber-fire hover:text-amber-fire hover:bg-amber-fire/10 transition-all"
+              >
                 <Facebook size={18} />
               </a>
-              <a href={"https://www.instagram.com/mha_tactical?igsh=MTcxajZoa3dqdG9uNg%3D%3D&utm_source=qr"} target="_blank" rel="noopener noreferrer" aria-label="Follow MHA Industry on Instagram" className="w-10 h-10 border border-steel-gray/20 flex items-center justify-center text-steel-gray hover:border-amber-fire hover:text-amber-fire transition-all">
+              <a
+                href="https://www.instagram.com/mha_tactical?igsh=MTcxajZoa3dqdG9uNg%3D%3D&utm_source=qr"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow MHA Industry on Instagram"
+                className="w-10 h-10 rounded-full border border-steel-gray/30 bg-steel-dark/40 flex items-center justify-center text-steel-gray hover:border-amber-fire hover:text-amber-fire hover:bg-amber-fire/10 transition-all"
+              >
                 <Instagram size={18} />
               </a>
-              <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" aria-label="Follow MHA Industry on X (Twitter)" className="w-10 h-10 border border-steel-gray/20 flex items-center justify-center text-steel-gray hover:border-amber-fire hover:text-amber-fire transition-all">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <a
+                href="https://x.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow MHA Industry on X (Twitter)"
+                className="w-10 h-10 rounded-full border border-steel-gray/30 bg-steel-dark/40 flex items-center justify-center text-steel-gray hover:border-amber-fire hover:text-amber-fire hover:bg-amber-fire/10 transition-all"
+              >
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
                   <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
                 </svg>
               </a>
-              <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" aria-label="Follow MHA Industry on LinkedIn" className="w-10 h-10 border border-steel-gray/20 flex items-center justify-center text-steel-gray hover:border-amber-fire hover:text-amber-fire transition-all">
+              <a
+                href="https://linkedin.com"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Follow MHA Industry on LinkedIn"
+                className="w-10 h-10 rounded-full border border-steel-gray/30 bg-steel-dark/40 flex items-center justify-center text-steel-gray hover:border-amber-fire hover:text-amber-fire hover:bg-amber-fire/10 transition-all"
+              >
                 <Linkedin size={18} />
               </a>
             </div>
           </div>
-
-          <div className="lg:col-start-5">
-            <span className="font-mono text-xs text-amber-fire font-bold tracking-widest block mb-6 uppercase">NAVIGATE</span>
-            <ul className="space-y-3 font-mono text-xs text-white-pure font-light tracking-widest">
-              <li><a href="https://www.mhaindustry.com/" className="hover:text-amber-fire transition-colors uppercase">HOME</a></li>
-              {!isPakistan && (
-                <>
-                  <li><Link to="/capabilities" className="hover:text-amber-fire transition-colors uppercase">CAPABILITIES</Link></li>
-                  <li><a href="https://www.mhaindustry.com/products" className="hover:text-amber-fire transition-colors uppercase">PRODUCTS</a></li>
-                  <li><Link to="/blog" className="hover:text-amber-fire transition-colors uppercase">BLOGS</Link></li>
-                  <li><Link to="/process" className="hover:text-amber-fire transition-colors uppercase">SERVICES</Link></li>
-                  <li><Link to="/quote" className="hover:text-amber-fire transition-colors uppercase">REQUEST A QUOTE</Link></li>
-                </>
-              )}
-              <li><Link to="/contact" className="hover:text-amber-fire transition-colors uppercase">CONTACT</Link></li>
-              {!isPakistan && (
-                <li><Link to="/about" className="hover:text-amber-fire transition-colors uppercase">ABOUT US</Link></li>
-              )}
-            </ul>
-          </div>
-
-          {!isPakistan && (
-            <div className="sr-only">
-              <div>
-                <button
-                  onClick={() => toggleSection('bags')}
-                  className="w-full flex items-center justify-between text-left mb-6 focus:outline-none group cursor-pointer"
-                  aria-expanded={openSections.bags}
-                >
-                  <span className="font-mono text-xs text-amber-fire font-bold tracking-widest uppercase group-hover:text-white transition-colors">
-                    TACTICAL BAGS &amp; PACKS
-                  </span>
-                  <ChevronDown
-                    size={16}
-                    className={`text-amber-fire transition-transform duration-300 ${openSections.bags ? 'rotate-180' : 'rotate-0'}`}
-                  />
-                </button>
-                <div
-                  className={`overflow-hidden transition-all duration-300 ease-in-out ${
-                    openSections.bags ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0 pointer-events-none'
-                  }`}
-                >
-                  <ul className="space-y-3 font-mono text-xs text-steel-gray font-light tracking-widest pt-2">
-                    <li><Link to="/tactical-bag" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL BAGS</Link></li>
-                    <li><Link to="/tactical-backpack" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL BACKPACKS</Link></li>
-                    <li><Link to="/tactical-duffle-bag" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL DUFFLE BAGS</Link></li>
-                    <li><Link to="/military-backpacks-assault-packs" className="hover:text-amber-fire transition-colors uppercase block">MILITARY ASSAULT PACKS</Link></li>
-                    <li><Link to="/tactical-medical-bags" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL MEDICAL BAGS</Link></li>
-                    <li className="sr-only"><Link to="/ifak-medical-pouches" className="hover:text-amber-fire transition-colors uppercase block">IFAK MEDICAL POUCHES</Link></li>
-                    <li><Link to="/tactical-range-bag" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL RANGE BAGS</Link></li>
-                  </ul>
-                </div>
-              </div>
-
-              <div>
-                <button
-                  onClick={() => toggleSection('gear')}
-                  className="w-full flex items-center justify-between text-left mb-6 focus:outline-none group cursor-pointer"
-                  aria-expanded={openSections.gear}
-                >
-                  <span className="font-mono text-xs text-amber-fire font-bold tracking-widest uppercase group-hover:text-white transition-colors">
-                    TACTICAL GEAR &amp; VESTS
-                  </span>
-                  <ChevronDown
-                    size={16}
-                    className={`text-amber-fire transition-transform duration-300 ${openSections.gear ? 'rotate-180' : 'rotate-0'}`}
-                  />
-                </button>
-                <div
-                  className={`overflow-hidden transition-all duration-300 ease-in-out ${
-                    openSections.gear ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0 pointer-events-none'
-                  }`}
-                >
-                  <ul className="space-y-3 font-mono text-xs text-steel-gray font-light tracking-widest pt-2">
-                    <li><Link to="/tactical-vest-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL VESTS CATALOG</Link></li>
-                    <li><Link to="/military-tactical-vest" className="hover:text-amber-fire transition-colors uppercase block">MILITARY TACTICAL VEST</Link></li>
-                    <li className="sr-only"><Link to="/low-profile-plate-carrier" className="hover:text-amber-fire transition-colors uppercase block">LOW PROFILE PLATE CARRIER</Link></li>
-                    <li className="sr-only"><Link to="/tactical-plates-guide" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL PLATES GUIDE</Link></li>
-                    <li><Link to="/tactical-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GEAR MANUFACTURER</Link></li>
-                    <li><Link to="/tactical-vest-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL VEST MANUFACTURER</Link></li>
-                    <li><Link to="/plate-carrier-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">PLATE CARRIER MANUFACTURER</Link></li>
-                    <li className="sr-only"><Link to="/tactical-pouch-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL POUCH MANUFACTURER</Link></li>
-                    <li className="sr-only"><Link to="/security-tactical-equipment-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">SECURITY &amp; SWAT EQUIPMENT</Link></li>
-                    <li className="sr-only"><Link to="/bulk-tactical-gear-orders" className="hover:text-amber-fire transition-colors uppercase block">BULK TACTICAL GEAR ORDERS</Link></li>
-                  </ul>
-                </div>
-              </div>
-
-              <div>
-                <button
-                  onClick={() => toggleSection('defense')}
-                  className="w-full flex items-center justify-between text-left mb-6 focus:outline-none group cursor-pointer"
-                  aria-expanded={openSections.defense}
-                >
-                  <span className="font-mono text-xs text-amber-fire font-bold tracking-widest uppercase group-hover:text-white transition-colors">
-                    DEFENSE &amp; WHOLESALE
-                  </span>
-                  <ChevronDown
-                    size={16}
-                    className={`text-amber-fire transition-transform duration-300 ${openSections.defense ? 'rotate-180' : 'rotate-0'}`}
-                  />
-                </button>
-                <div
-                  className={`overflow-hidden transition-all duration-300 ease-in-out ${
-                    openSections.defense ? 'max-h-96 opacity-100' : 'max-h-0 opacity-0 pointer-events-none'
-                  }`}
-                >
-                  <ul className="space-y-3 font-mono text-xs text-steel-gray font-light tracking-widest pt-2">
-                    <li><Link to="/tactical-gear-manufacturer-usa" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GEAR MANUFACTURER USA</Link></li>
-                    <li><Link to="/military-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">MILITARY GEAR MANUFACTURER</Link></li>
-                    <li><Link to="/police-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">POLICE GEAR MANUFACTURER</Link></li>
-                    <li><Link to="/law-enforcement-gear-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">LAW ENFORCEMENT GEAR</Link></li>
-                    <li><Link to="/police-gloves-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">POLICE GLOVES</Link></li>
-                    <li><Link to="/tactical-gloves-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GLOVES</Link></li>
-                    <li><Link to="/military-gloves-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">MILITARY GLOVES</Link></li>
-                    <li><Link to="/pilot-gloves-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">PILOT FLIGHT GLOVES</Link></li>
-                    <li><Link to="/dress-gloves-manufacturer" className="hover:text-amber-fire transition-colors uppercase block">DRESS &amp; PARADE GLOVES</Link></li>
-                    <li className="sr-only"><Link to="/military-apparel" className="hover:text-amber-fire transition-colors uppercase block">MILITARY APPAREL</Link></li>
-                    <li className="sr-only"><Link to="/tactical-gear-wholesale" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GEAR WHOLESALE</Link></li>
-                    <li className="sr-only"><Link to="/tactical-gear-exporter" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL GEAR EXPORTER</Link></li>
-                    <li><Link to="/oem" className="hover:text-amber-fire transition-colors uppercase block">OEM TACTICAL GEAR PRODUCTION</Link></li>
-                    <li><Link to="/ems-paramedic-gear" className="hover:text-amber-fire transition-colors uppercase block">TACTICAL MEDICAL GEAR MANUFACTURER</Link></li>
-                  </ul>
-                </div>
-              </div>
-            </div>
-          )}
         </div>
 
         {/* OEM & IP Disclaimer — static, centered, at bottom */}
@@ -206,13 +166,23 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
           </div>
         </div>
 
-        <div className="border-t border-steel-gray/10 pt-6 flex flex-col md:flex-row justify-between items-center gap-6">
-          <p className="font-mono text-[11px] text-slate-300 uppercase tracking-widest">
+        {/* Bottom Bar with Copyright */}
+        <div className="border-t border-steel-gray/10 pt-6 flex flex-col md:flex-row justify-between items-center gap-6 pr-14 md:pr-16">
+          <p className="font-mono text-[11px] text-slate-300 uppercase tracking-widest text-left">
             © MHA INDUSTRY {new Date().getFullYear()} — ALL RIGHTS RESERVED
           </p>
         </div>
       </div>
+
+      {/* Floating Element: Circular Scroll to Top button anchored to bottom right of footer */}
+      <button
+        type="button"
+        onClick={scrollToTop}
+        aria-label="Scroll to top"
+        className="absolute bottom-6 right-6 md:bottom-8 md:right-8 w-11 h-11 rounded-full border border-steel-gray/30 bg-steel-dark/80 hover:bg-amber-fire hover:border-amber-fire text-steel-gray hover:text-forge-black flex items-center justify-center transition-all duration-300 shadow-xl group cursor-pointer z-20"
+      >
+        <ChevronUp size={20} className="transition-transform group-hover:-translate-y-0.5" />
+      </button>
     </footer>
   );
 };
-

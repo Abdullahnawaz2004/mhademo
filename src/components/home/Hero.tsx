@@ -148,7 +148,7 @@ export const Hero = ({ isPakistan = false }: { isPakistan?: boolean }) => {
                   REQUEST CATALOGUE <ChevronRight size={20} className="group-hover:translate-x-2 transition-transform" />
                 </span>
               </Link>
-              <Link to="?quote=open" className="btn-industrial !bg-transparent border border-amber-fire/40 text-amber-fire hover:!bg-amber-fire/10 backdrop-blur-sm transition-all">
+              <Link to="/quote" className="btn-industrial !bg-transparent border border-amber-fire/40 text-amber-fire hover:!bg-amber-fire/10 backdrop-blur-sm transition-all">
                 <span>GET QUOTE</span>
               </Link>
             </div>

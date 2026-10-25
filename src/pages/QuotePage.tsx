@@ -21,7 +21,7 @@ export const QuotePage = () => {
     keywords: 'tactical gear manufacturer, tactical gear manufacturer USA, tactical gear OEM manufacturer, tactical gear supplier, military gear manufacturer, military equipment manufacturer, tactical equipment supplier, tactical gear wholesale, private label tactical gear, custom tactical gear manufacturer, tactical bags manufacturer, tactical vest manufacturer, military uniform manufacturer, police gear manufacturer, law enforcement gear manufacturer, tactical pouch manufacturer, tactical backpack manufacturer, MOLLE pouch manufacturer, Sialkot tactical exporter',
     canonical: 'https://www.mhaindustry.com/quote',
     ogImage: '/hero-1.webp',
-  
+
     jsonLd: [
       {
         "@context": "https://schema.org",
@@ -65,7 +65,7 @@ export const QuotePage = () => {
               {productName ? <>INQUIRY FOR <span className="text-amber-fire">{productName}</span></> : <>REQUEST A <span className="text-amber-fire">QUOTE.</span></>}
             </h1>
             <p className="font-sans text-steel-gray text-lg md:text-xl font-light uppercase tracking-widest max-w-2xl mx-auto">
-              Provide your project specifications below. Our engineering team will review your requirements and provide a detailed manufacturing estimate.
+              REQUEST A QUOTE TODAY -TELL US YOUR REQUIREMENTS, AND LET OUR TEAM PROVIDE THE RIGHT SOLUTION AT A COMPETITIVE PRICE.
             </p>
           </SlideIn>
         </div>

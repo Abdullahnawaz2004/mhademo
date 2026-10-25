@@ -61,7 +61,6 @@ export const QuoteDrawer = ({ isPakistan = false }: { isPakistan?: boolean }) =>
             {/* Header */}
             <div className="sticky top-0 z-30 bg-forge-black/90 backdrop-blur-md border-b border-white/5 p-8 flex items-center justify-between">
               <div>
-                <span className="font-mono text-[10px] tracking-[0.4em] text-amber-fire uppercase block mb-1">Secure Protocol</span>
                 <h2 className="text-3xl font-display text-white-pure tracking-tighter uppercase">Request <span className="text-amber-fire">Quote</span></h2>
               </div>
               <button
@@ -98,7 +97,7 @@ export const QuoteDrawer = ({ isPakistan = false }: { isPakistan?: boolean }) =>
                   <Shield size={100} />
                 </div>
                 <p className="font-mono text-[10px] leading-relaxed text-steel-gray uppercase tracking-widest">
-                  Our engineering team reviews all specifications within 24 hours. Provide detailed metrics for accurate manufacturing estimates.
+                  REQUEST A QUOTE TODAY -TELL US YOUR REQUIREMENTS, AND LET OUR TEAM PROVIDE THE RIGHT SOLUTION AT A COMPETITIVE PRICE.
                 </p>
               </div>
 
