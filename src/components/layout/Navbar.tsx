@@ -158,12 +158,48 @@ export const Navbar = ({ isPakistan = false }: { isPakistan?: boolean }) => {
           })}
         </div>
 
-        <div className="flex items-center gap-4">
+        <div className="flex items-center gap-3 sm:gap-4">
           {!isPakistan && (
-            <Link to="/quote" className="hidden sm:inline-flex btn-industrial px-6 py-2 text-sm">
+            <Link
+              to="?quote=open"
+              className="hidden sm:inline-flex btn-industrial px-6 py-2 text-sm"
+            >
               <span>GET QUOTE</span>
             </Link>
           )}
+
+          {/* WhatsApp Logo Button - Right Corner Top (Official App Icon Style) */}
+          <a
+            href="https://wa.me/923206358849"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Chat on WhatsApp (+92 320 635 8849)"
+            title="Chat on WhatsApp: +92 320 635 8849"
+            className="flex items-center justify-center w-9 h-9 sm:w-10 sm:h-10 transition-transform duration-300 hover:scale-110 drop-shadow-[0_2px_8px_rgba(37,211,102,0.4)] hover:drop-shadow-[0_4px_16px_rgba(37,211,102,0.7)] group cursor-pointer"
+          >
+            <svg
+              viewBox="0 0 44 44"
+              width="100%"
+              height="100%"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              className="w-full h-full"
+            >
+              <defs>
+                <linearGradient id="waAppBadgeGrad" x1="22" y1="0" x2="22" y2="44" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stopColor="#35E877" />
+                  <stop offset="100%" stopColor="#1EBD5A" />
+                </linearGradient>
+              </defs>
+              {/* Green Squircle App Icon Badge */}
+              <rect width="44" height="44" rx="10" fill="url(#waAppBadgeGrad)" />
+              {/* White Speech Bubble & Phone Handset */}
+              <path
+                fill="#FFFFFF"
+                d="M22 8.5c-7.45 0-13.5 6.05-13.5 13.5 0 2.6.76 5.08 2.16 7.13L9 35.5l6.53-1.71c1.97 1.18 4.23 1.83 6.47 1.83 7.45 0 13.5-6.05 13.5-13.5S29.45 8.5 22 8.5zm0 24.67c-2.07 0-4.1-.56-5.87-1.63l-.42-.25-4.36 1.14 1.16-4.25-.28-.44c-1.29-1.94-1.98-4.22-1.98-6.57 0-6.27 5.1-11.37 11.37-11.37 6.27 0 11.37 5.1 11.37 11.37 0 6.27-5.1 11.37-11.37 11.37zm6.23-8.52c-.34-.17-2.01-.99-2.32-1.1-.31-.11-.54-.17-.77.17-.23.34-.88 1.1-1.08 1.33-.2.23-.4.26-.74.09-.34-.17-1.44-.53-2.74-1.69-1.01-.9-1.69-2.01-1.89-2.35-.2-.34-.02-.52.15-.69.15-.15.34-.4.51-.6.17-.2.23-.34.34-.57.11-.23.06-.43-.03-.6-.09-.17-.77-1.85-1.05-2.54-.28-.67-.56-.58-.77-.59l-.66-.01c-.23 0-.6.09-.91.43-.31.34-1.2 1.17-1.2 2.86s1.23 3.31 1.4 3.54c.17.23 2.42 3.7 5.86 5.18.82.35 1.46.56 1.96.72.82.26 1.57.22 2.16.14.66-.1 2.01-.82 2.3-1.62.28-.8.28-1.48.2-1.62-.09-.15-.31-.23-.65-.4z"
+              />
+            </svg>
+          </a>
 
           {/* Mobile Menu Toggle */}
           <button
@@ -216,8 +252,30 @@ export const Navbar = ({ isPakistan = false }: { isPakistan?: boolean }) => {
               </Link>
             );
           })}
+          <a
+            href="https://wa.me/923206358849"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="flex items-center justify-center gap-3 py-3 border border-[#25D366]/40 bg-[#25D366]/10 text-[#25D366] font-mono text-sm tracking-widest uppercase hover:bg-[#25D366] hover:text-forge-black transition-all group"
+            onClick={() => setIsMenuOpen(false)}
+          >
+            <div className="w-6 h-6 flex-shrink-0">
+              <svg viewBox="0 0 44 44" width="100%" height="100%" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="44" height="44" rx="10" fill="#25D366" />
+                <path
+                  fill="#FFFFFF"
+                  d="M22 8.5c-7.45 0-13.5 6.05-13.5 13.5 0 2.6.76 5.08 2.16 7.13L9 35.5l6.53-1.71c1.97 1.18 4.23 1.83 6.47 1.83 7.45 0 13.5-6.05 13.5-13.5S29.45 8.5 22 8.5zm0 24.67c-2.07 0-4.1-.56-5.87-1.63l-.42-.25-4.36 1.14 1.16-4.25-.28-.44c-1.29-1.94-1.98-4.22-1.98-6.57 0-6.27 5.1-11.37 11.37-11.37 6.27 0 11.37 5.1 11.37 11.37 0 6.27-5.1 11.37-11.37 11.37zm6.23-8.52c-.34-.17-2.01-.99-2.32-1.1-.31-.11-.54-.17-.77.17-.23.34-.88 1.1-1.08 1.33-.2.23-.4.26-.74.09-.34-.17-1.44-.53-2.74-1.69-1.01-.9-1.69-2.01-1.89-2.35-.2-.34-.02-.52.15-.69.15-.15.34-.4.51-.6.17-.2.23-.34.34-.57.11-.23.06-.43-.03-.6-.09-.17-.77-1.85-1.05-2.54-.28-.67-.56-.58-.77-.59l-.66-.01c-.23 0-.6.09-.91.43-.31.34-1.2 1.17-1.2 2.86s1.23 3.31 1.4 3.54c.17.23 2.42 3.7 5.86 5.18.82.35 1.46.56 1.96.72.82.26 1.57.22 2.16.14.66-.1 2.01-.82 2.3-1.62.28-.8.28-1.48.2-1.62-.09-.15-.31-.23-.65-.4z"
+                />
+              </svg>
+            </div>
+            <span>CHAT ON WHATSAPP</span>
+          </a>
           {!isPakistan && (
-            <Link to="/quote" className="btn-industrial text-center py-4 mt-4" onClick={() => setIsMenuOpen(false)}>
+            <Link
+              to="?quote=open"
+              className="btn-industrial text-center py-4 mt-2"
+              onClick={() => setIsMenuOpen(false)}
+            >
               <span>GET QUOTE</span>
             </Link>
           )}

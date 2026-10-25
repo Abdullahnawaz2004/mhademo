@@ -245,7 +245,7 @@ function AppContent() {
       <RouteScrollReset />
       <BackToTop />
       <Navbar isPakistan={isPakistan} />
-      {!isPakistan && location.search.includes('quote=open') && (
+      {location.search.includes('quote=open') && (
         <Suspense fallback={null}>
           <QuoteDrawer isPakistan={isPakistan} />
         </Suspense>

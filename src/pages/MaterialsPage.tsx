@@ -20,7 +20,7 @@ export const MaterialsPage = () => {
     keywords: 'tactical gear manufacturer, tactical gear manufacturer USA, tactical gear OEM manufacturer, tactical gear supplier, military gear manufacturer, military equipment manufacturer, tactical equipment supplier, tactical gear wholesale, private label tactical gear, custom tactical gear manufacturer, tactical bags manufacturer, tactical vest manufacturer, military uniform manufacturer, police gear manufacturer, law enforcement gear manufacturer, tactical pouch manufacturer, tactical backpack manufacturer, MOLLE pouch manufacturer, Sialkot tactical exporter',
     canonical: 'https://www.mhaindustry.com/process',
     ogImage: '/hero-2.webp',
-  
+
     jsonLd: [
       {
         "@context": "https://schema.org",
@@ -143,57 +143,54 @@ export const MaterialsPage = () => {
       </section>
 
       {/* MANUFACTURING WORKFLOW */}
-      <section className="bg-[#151816] py-32 relative z-10 overflow-hidden border-y border-white/5">
+      <section className="bg-[#151816] py-16 md:py-20 relative z-10 overflow-hidden border-y border-white/5">
         <div className="max-w-7xl mx-auto px-6">
           <SlideIn from="right">
-            <div className="flex flex-col items-center gap-6 mb-32 justify-center">
+            <div className="flex flex-col items-center gap-6 mb-12 md:mb-16 justify-center">
               <div className="h-[1px] w-24 bg-white/5" />
               <h2 className="text-4xl md:text-6xl font-display uppercase tracking-tighter text-white-pure text-center leading-none">
-                MANUFACTURING <span className="text-amber-fire text-glow">PROTOCOL.</span>
+                MANUFACTURING <span className="text-amber-fire text-glow">PROCESS.</span>
               </h2>
             </div>
           </SlideIn>
 
           <div className="relative">
             {/* Main Path Connector (Vertical on mobile, zigzag path logical on desktop) */}
-            <div className="absolute left-[15px] top-0 bottom-0 w-[1px] bg-white/5 md:left-1/2 md:-translate-x-1/2 z-0" />
+            <div className="absolute left-[15px] top-0 bottom-0 w-[2px] bg-gradient-to-b from-amber-fire/30 via-white/15 to-amber-fire/30 md:left-1/2 md:-translate-x-1/2 z-0" />
 
-            <div className="space-y-24 relative z-10">
+            <div className="space-y-6 md:space-y-8 relative z-10">
               {[
-                { num: "01", title: "INQUIRY", desc: "Initial consultation on tactical requirements and operational objectives." },
-                { num: "02", title: "ANALYSIS", desc: "Evaluating load-bearing factors, environmental stressors, and material viability." },
-                { num: "03", title: "DESIGN", desc: "Technical sketches, visual blueprints, and CAD drafting of prototypes." },
-                { num: "04", title: "SELECTION", desc: "Sourcing mission-critical fabrics, high-tensile hardware, and specialized coatings." },
-                { num: "05", title: "PATTERNING", desc: "Precision drafting, size grading, and automated marker optimization." },
-                { num: "06", title: "PROTOTYPE", desc: "Physical samples engineered for rigorous field testing and ergonomic verification." },
-                { num: "07", title: "QC PHASE I", desc: "Initial multi-point inspection of materials, stitch density, and pattern accuracy." },
-                { num: "08", title: "ADJUSTMENT", desc: "Refining designs based on physical prototype data and field feedback loops." },
-                { num: "09", title: "PACKAGING", desc: "Secure, moisture-controlled packing engineered for international transit." },
-                { num: "10", title: "DEPLOYMENT", desc: "Coordinating global shipping through secure logistics and tracking networks." },
-                { num: "11", title: "SUPPORT", desc: "Continuous technical feedback and post-deployment operational support." },
+                { num: "01", title: "INQUIRY", desc: "Initial consultation on your tactical gear requirements, specifications, and quantity." },
+                { num: "02", title: "DESIGN", desc: "Technical sketches, 3D visualization, material selection, and CAD development as per your requirements." },
+                { num: "03", title: "PATTERNING", desc: "Precision pattern making, size grading, and sample development for approval." },
+                { num: "04", title: "CUTTING", desc: "High-precision cutting with advanced machines to ensure accurate dimensions and consistent quality." },
+                { num: "05", title: "STITCHING", desc: "Precision drafting, size grading, and automated marker optimization." },
+                { num: "06", title: "QUALITY CONTROL", desc: "Detailed inspection at multiple stages for materials, stitching, dimensions, and overall functionality." },
+                { num: "07", title: "PACKING", desc: "Secure and customized packaging with branding, labeling, and export standards." },
+                { num: "08", title: "DISPATCH", desc: "Final documentation, secure shipment, and global delivery through trusted logistics partners." },
               ].map((step, i) => (
                 <SlideIn key={i} from={i % 2 === 0 ? "left" : "right"} delay={i * 0.05}>
                   <div className={`flex items-start md:items-center gap-10 group ${i % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'}`}>
                     {/* The Node Dot */}
                     <div className="relative z-20 mt-1.5 md:mt-0">
-                      <div className="w-8 h-8 rounded-full border border-white/10 bg-[#202522] flex items-center justify-center group-hover:border-amber-fire/50 transition-all duration-500 shadow-[0_0_20px_rgba(255,106,0,0)] group-hover:shadow-[0_0_20px_rgba(255,106,0,0.2)]">
-                        <div className="w-2 h-2 rounded-full bg-white/20 group-hover:bg-amber-fire transition-colors duration-500" />
+                      <div className="w-9 h-9 rounded-full border-2 border-white/20 bg-[#202522] flex items-center justify-center group-hover:border-amber-fire transition-all duration-500 shadow-[0_0_20px_rgba(255,106,0,0)] group-hover:shadow-[0_0_20px_rgba(255,106,0,0.3)]">
+                        <div className="w-3 h-3 rounded-full bg-white/30 group-hover:bg-amber-fire transition-colors duration-500" />
                       </div>
                       {/* Horizontal Connector Line for Desktop */}
-                      <div className={`hidden md:block absolute top-1/2 -translate-y-1/2 w-12 lg:w-20 h-[1px] bg-white/5 group-hover:bg-amber-fire/30 transition-all duration-500 ${i % 2 === 0 ? 'left-8' : 'right-8'}`} />
+                      <div className={`hidden md:block absolute top-1/2 -translate-y-1/2 w-12 lg:w-20 h-[2px] bg-white/15 group-hover:bg-amber-fire/50 transition-all duration-500 ${i % 2 === 0 ? 'left-9' : 'right-9'}`} />
                     </div>
 
                     {/* Content Card */}
-                    <div className={`flex-1 max-w-md ${i % 2 === 0 ? 'md:text-left' : 'md:text-right'}`}>
-                      <div className={`p-8 border border-white/5 bg-[#202522]/80 backdrop-blur-sm group-hover:border-amber-fire/20 transition-all duration-500 relative ${i % 2 === 0 ? 'hover:translate-x-2' : 'hover:-translate-x-2'}`}>
+                    <div className={`flex-1 max-w-lg ${i % 2 === 0 ? 'md:text-left' : 'md:text-right'}`}>
+                      <div className={`p-6 md:p-7 border border-white/10 bg-[#202522]/90 backdrop-blur-md group-hover:border-amber-fire/40 transition-all duration-500 relative shadow-xl ${i % 2 === 0 ? 'hover:translate-x-2' : 'hover:-translate-x-2'}`}>
                         {/* Corner Accents */}
-                        <div className={`absolute top-0 w-4 h-4 border-t border-white/10 group-hover:border-amber-fire/40 transition-colors ${i % 2 === 0 ? 'left-0 border-l' : 'right-0 border-r'}`} />
+                        <div className={`absolute top-0 w-5 h-5 border-t-2 border-white/20 group-hover:border-amber-fire transition-colors ${i % 2 === 0 ? 'left-0 border-l-2' : 'right-0 border-r-2'}`} />
 
-                        <div className={`flex items-baseline gap-4 mb-3 ${i % 2 === 0 ? 'justify-start' : 'md:justify-end'}`}>
-                          <span className="font-mono text-xs text-amber-fire/40 tracking-widest">{step.num}</span>
-                          <h5 className="font-display text-white-pure text-2xl tracking-tighter uppercase">{step.title}</h5>
+                        <div className={`flex items-baseline gap-3 mb-3 ${i % 2 === 0 ? 'justify-start' : 'md:justify-end'}`}>
+                          <span className="font-mono text-xs md:text-sm text-amber-fire font-bold tracking-widest">{step.num}</span>
+                          <h5 className="font-display text-white-pure text-xl md:text-2xl tracking-tight uppercase font-bold">{step.title}</h5>
                         </div>
-                        <p className="text-steel-gray text-xs font-light leading-relaxed uppercase tracking-widest opacity-80">
+                        <p className="text-slate-200 text-sm md:text-[15px] font-semibold leading-relaxed tracking-wider uppercase">
                           {step.desc}
                         </p>
                       </div>

@@ -43,7 +43,7 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
               />
             </a>
             <p className="font-sans text-slate-300 font-normal text-base tracking-wide leading-relaxed">
-              Your Satisfaction. our priority.
+              Your Satisfaction. Our Commitment.
             </p>
           </div>
 
@@ -79,7 +79,7 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
                   href="mailto:sales@mhaindustry.com"
                   className="hover:text-amber-fire transition-colors"
                 >
-                  sales@mhaindustry.com
+                  info@mhaindustry.com
                 </a>
               </li>
             </ul>
@@ -92,11 +92,9 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
             </span>
             <ul className="space-y-3 list-disc list-outside pl-4 text-slate-300 font-sans text-sm leading-relaxed marker:text-amber-fire">
               <li>
-                With over 30 years of experience in design and manufacturing of tactical garments and equipment, we at MHA Industry are ready to assist you.
+                With More then 3 Decades of experience in design and manufacturing of tactical garments and equipment, we at MHA Industry are ready to assist you.
               </li>
-              <li>
-                We are an ISO certified company with high standards and quality control.
-              </li>
+
               <li>
                 If you have any questions, please contact us, and we will do our best to help you out.
               </li>

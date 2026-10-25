@@ -18,7 +18,6 @@ export const QuoteDrawer = ({ isPakistan = false }: { isPakistan?: boolean }) =>
   const productName = searchParams.get('product');
   const productImage = searchParams.get('image');
 
-  if (isPakistan) return null;
 
   const closeDrawer = () => {
     const newParams = new URLSearchParams(searchParams);
