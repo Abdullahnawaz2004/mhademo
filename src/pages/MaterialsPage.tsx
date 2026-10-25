@@ -186,9 +186,9 @@ export const MaterialsPage = () => {
                         {/* Corner Accents */}
                         <div className={`absolute top-0 w-5 h-5 border-t-2 border-white/20 group-hover:border-amber-fire transition-colors ${i % 2 === 0 ? 'left-0 border-l-2' : 'right-0 border-r-2'}`} />
 
-                        <div className={`flex items-baseline gap-3 mb-3 ${i % 2 === 0 ? 'justify-start' : 'md:justify-end'}`}>
+                        <div className={`flex items-baseline gap-4 mb-3 ${i % 2 === 0 ? 'justify-start' : 'md:justify-end'}`}>
                           <span className="font-mono text-xs md:text-sm text-amber-fire font-bold tracking-widest">{step.num}</span>
-                          <h5 className="font-display text-white-pure text-xl md:text-2xl tracking-tight uppercase font-bold">{step.title}</h5>
+                          <h5 className="font-display text-white-pure text-xl md:text-2xl tracking-[0.14em] uppercase font-bold">{step.title}</h5>
                         </div>
                         <p className="text-slate-200 text-sm md:text-[15px] font-semibold leading-relaxed tracking-wider uppercase">
                           {step.desc}

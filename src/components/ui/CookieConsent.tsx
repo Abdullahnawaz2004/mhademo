@@ -6,27 +6,32 @@ export const CookieConsent = () => {
 
   useEffect(() => {
     const hasConsented = localStorage.getItem('cookie-consent');
-    if (!hasConsented) {
-      // Defer cookie banner so it doesn't interfere with initial page load / audits
-      const showConsent = () => {
-        setIsVisible(true);
-        ['scroll', 'mousemove', 'touchstart', 'keydown'].forEach(event => {
-          window.removeEventListener(event, showConsent);
-        });
-      };
+    if (hasConsented) return;
 
-      ['scroll', 'touchstart', 'keydown'].forEach(event => {
-        window.addEventListener(event, showConsent, { passive: true, once: true });
-      });
+    let timer: ReturnType<typeof setTimeout> | null = null;
 
-      const timer = setTimeout(showConsent, 4000);
-      return () => {
+    const cleanup = () => {
+      if (timer) {
         clearTimeout(timer);
-        ['scroll', 'touchstart', 'keydown'].forEach(event => {
-          window.removeEventListener(event, showConsent);
-        });
-      };
-    }
+        timer = null;
+      }
+      ['scroll', 'mousemove', 'touchstart', 'keydown'].forEach(event => {
+        window.removeEventListener(event, showConsent);
+      });
+    };
+
+    const showConsent = () => {
+      cleanup();
+      if (localStorage.getItem('cookie-consent')) return;
+      setIsVisible(true);
+    };
+
+    ['scroll', 'touchstart', 'keydown'].forEach(event => {
+      window.addEventListener(event, showConsent, { passive: true, once: true });
+    });
+
+    timer = setTimeout(showConsent, 4000);
+    return cleanup;
   }, []);
 
   const handleAccept = () => {
