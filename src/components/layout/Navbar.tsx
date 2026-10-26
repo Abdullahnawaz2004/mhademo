@@ -91,7 +91,6 @@ export const Navbar = ({ isPakistan = false }: { isPakistan?: boolean }) => {
             width={196}
             height={48}
             loading="eager"
-            fetchPriority="high"
             decoding="async"
             className="h-12 w-auto object-contain group-hover:opacity-80 transition-opacity"
             style={{ imageRendering: 'auto' }}

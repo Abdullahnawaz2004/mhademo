@@ -314,6 +314,35 @@ async function prerender() {
       html = html.replace('</head>', `${jsonLdScript}</head>`);
     }
 
+    // Route-specific static HTML and LCP image discovery for EMS page
+    if (route === '/ems-paramedic-gear') {
+      // Remove unrelated hero image preloads from template and inject genuine LCP image preload
+      html = html.replace(/<link\s+rel="preload"\s+as="image"\s+href="\/oem-private-label[^>]*>\s*/gi, '');
+      html = html.replace(
+        '</head>',
+        '  <link rel="preload" as="image" href="/ems-trauma-kits.webp" type="image/webp" fetchpriority="high" />\n</head>'
+      );
+
+      // Pre-render static hero section ensuring LCP image is discoverable in initial HTML
+      const emsStaticContent = `
+      <main>
+        <section>
+          <div>
+            <img
+              src="/ems-trauma-kits.webp"
+              alt="EMS Medical Bag Manufacturer &amp; Paramedic Gear OEM Supplier"
+              loading="eager"
+              fetchpriority="high"
+            />
+          </div>
+          <h1>Tactical Medical Bag Manufacturer &amp; Paramedic Gear OEM Supplier</h1>
+          <p>Direct factory manufacturer of EMS medical bags, paramedic trauma backpacks, modular IFAK pouches, and tactical first aid gear for ambulance fleets, emergency services, and defense contractors worldwide.</p>
+        </section>
+      </main>
+      `;
+      html = html.replace(/<main>[\s\S]*?<\/main>/, emsStaticContent);
+    }
+
     // Route-specific static HTML and schema enhancement for LBV blog post
     if (route === '/blog/load-bearing-vest-guide-tactical-users') {
       // Remove duplicate conflicting global FAQPage and BreadcrumbList from base template
@@ -479,11 +508,20 @@ async function prerender() {
     if (route === '/') {
       fs.writeFileSync(indexHtmlPath, html, 'utf-8');
     } else {
-      const targetDir = path.resolve(distDir, route.replace(/^\//, ''));
+      const cleanRoute = route.replace(/^\//, '');
+      const targetDir = path.resolve(distDir, cleanRoute);
       if (!fs.existsSync(targetDir)) {
         fs.mkdirSync(targetDir, { recursive: true });
       }
       fs.writeFileSync(path.resolve(targetDir, 'index.html'), html, 'utf-8');
+
+      // Also generate clean route .html file (e.g., dist/ems-paramedic-gear.html) for static cleanUrls routing
+      const cleanHtmlPath = path.resolve(distDir, `${cleanRoute}.html`);
+      const cleanParentDir = path.dirname(cleanHtmlPath);
+      if (!fs.existsSync(cleanParentDir)) {
+        fs.mkdirSync(cleanParentDir, { recursive: true });
+      }
+      fs.writeFileSync(cleanHtmlPath, html, 'utf-8');
     }
 
     processedCount++;

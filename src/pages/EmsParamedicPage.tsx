@@ -194,6 +194,8 @@ export const EmsParamedicPage = () => {
             src="/ems-trauma-kits.webp"
             className="w-full h-full object-cover opacity-20 grayscale scale-105 animate-pulse-slow"
             alt="EMS Medical Bag Manufacturer & Paramedic Gear OEM Supplier"
+            loading="eager"
+            fetchPriority="high"
           />
           <div className="absolute inset-0 bg-gradient-to-b from-forge-black via-forge-black/60 to-forge-black" />
           <div className="absolute inset-0 bg-[radial-gradient(#ff6a0008_1px,transparent_1px)] [background-size:24px_24px]" />
