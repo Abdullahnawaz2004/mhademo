@@ -343,18 +343,19 @@ export const ProductDetailPage = () => {
 
           {/* LEFT — Product Image */}
           <SlideIn from="left">
-            <div className="relative w-full aspect-square bg-steel-dark/20 border border-white/10 flex items-center justify-center overflow-hidden group">
-              {/* Ambient glow */}
-              <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(255,106,0,0.1)_0%,transparent_70%)] pointer-events-none" />
+            <div className="relative w-full aspect-square bg-steel-dark/20 border border-white/10 group-hover:border-amber-fire/30 flex items-center justify-center overflow-hidden group transition-all duration-500">
+              {/* Subtle Ambient Orange Glow */}
+              <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(255,115,0,0.18)_0%,rgba(255,106,0,0.06)_45%,transparent_70%)] pointer-events-none group-hover:scale-105 transition-transform duration-700 ease-out" />
+              <div className="absolute w-1/2 h-1/2 rounded-full bg-amber-fire/10 blur-3xl pointer-events-none" />
 
               {/* Corner accents */}
-              <div className="absolute top-0 left-0 w-5 h-5 border-t-2 border-l-2 border-amber-fire" />
-              <div className="absolute top-0 right-0 w-5 h-5 border-t-2 border-r-2 border-amber-fire" />
-              <div className="absolute bottom-0 left-0 w-5 h-5 border-b-2 border-l-2 border-amber-fire" />
-              <div className="absolute bottom-0 right-0 w-5 h-5 border-b-2 border-r-2 border-amber-fire" />
+              <div className="absolute top-0 left-0 w-5 h-5 border-t-2 border-l-2 border-amber-fire z-20" />
+              <div className="absolute top-0 right-0 w-5 h-5 border-t-2 border-r-2 border-amber-fire z-20" />
+              <div className="absolute bottom-0 left-0 w-5 h-5 border-b-2 border-l-2 border-amber-fire z-20" />
+              <div className="absolute bottom-0 right-0 w-5 h-5 border-b-2 border-r-2 border-amber-fire z-20" />
 
               {/* Tag */}
-              <span className="absolute top-5 left-5 z-10 font-mono text-[10px] px-3 py-1 bg-amber-fire/20 border border-amber-fire/50 text-amber-fire font-bold uppercase tracking-widest">
+              <span className="absolute top-5 left-5 z-20 font-mono text-[10px] px-3 py-1 bg-amber-fire/20 border border-amber-fire/50 text-amber-fire font-bold uppercase tracking-widest">
                 {product.tag || 'OEM PRODUCTION'}
               </span>
 
@@ -363,7 +364,7 @@ export const ProductDetailPage = () => {
                 alt={product.altText || product.name}
                 loading="eager"
                 decoding="async"
-                className="w-full h-full object-contain p-10 filter drop-shadow-[0_15px_30px_rgba(0,0,0,0.9)] group-hover:scale-105 transition-transform duration-700 ease-out"
+                className="relative z-10 w-full h-full object-contain p-10 filter drop-shadow-[0_15px_30px_rgba(0,0,0,0.9)] group-hover:scale-105 transition-transform duration-700 ease-out"
               />
             </div>
 
@@ -589,12 +590,13 @@ export const ProductDetailPage = () => {
               >
                 <div>
                   {/* Image */}
-                  <div className="w-full aspect-square bg-forge-black/60 border border-white/5 mb-5 p-5 flex items-center justify-center overflow-hidden">
+                  <div className="relative w-full aspect-square bg-forge-black/60 border border-white/5 group-hover:border-amber-fire/30 mb-5 p-5 flex items-center justify-center overflow-hidden transition-all duration-500">
+                    <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(255,115,0,0.15)_0%,transparent_65%)] opacity-60 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none" />
                     <img
                       src={rel.img}
                       alt={rel.altText || rel.name}
                       loading="lazy"
-                      className="w-full h-full object-contain filter drop-shadow-[0_5px_15px_rgba(0,0,0,0.8)] group-hover:scale-105 transition-transform duration-500"
+                      className="relative z-10 w-full h-full object-contain filter drop-shadow-[0_5px_15px_rgba(0,0,0,0.8)] group-hover:scale-105 transition-transform duration-500"
                     />
                   </div>
                   {/* Meta */}

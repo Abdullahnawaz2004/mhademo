@@ -542,11 +542,14 @@ export const ProductsPage = () => {
 
                       {/* Image Column */}
                       <div className={`lg:col-span-6 flex justify-center items-center ${isEven ? 'lg:order-1' : 'lg:order-2'}`}>
-                        <div className="relative w-full max-w-lg aspect-square p-6 sm:p-8 bg-forge-black/60 border border-white/5 flex items-center justify-center overflow-hidden group/img">
-                          <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(255,106,0,0.15)_0%,transparent_70%)] opacity-50 group-hover/img:opacity-100 transition-opacity duration-700 pointer-events-none" />
+                        <div className="relative w-full max-w-lg aspect-square p-6 sm:p-8 bg-forge-black/60 border border-white/5 group-hover/img:border-amber-fire/30 flex items-center justify-center overflow-hidden group/img transition-all duration-500">
+                          {/* Subtle Ambient Orange Glow */}
+                          <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_50%,rgba(255,115,0,0.18)_0%,rgba(255,106,0,0.06)_45%,transparent_70%)] opacity-70 group-hover/img:opacity-100 transition-opacity duration-700 pointer-events-none" />
+                          <div className="absolute w-1/2 h-1/2 rounded-full bg-amber-fire/10 blur-3xl pointer-events-none" />
+
                           <Link
                             to={`/product/${product.id}`}
-                            className="w-full h-full flex items-center justify-center"
+                            className="relative z-10 w-full h-full flex items-center justify-center"
                             aria-label={`View ${product.name} specifications`}
                           >
                             <img
@@ -557,7 +560,7 @@ export const ProductsPage = () => {
                               className="w-full h-full object-contain filter drop-shadow-[0_10px_25px_rgba(0,0,0,0.8)] group-hover/img:scale-105 transition-transform duration-700 ease-out"
                             />
                           </Link>
-                          <span className="absolute top-4 left-4 font-mono text-[9px] px-3 py-1 bg-amber-fire/20 border border-amber-fire/40 text-amber-fire uppercase tracking-widest font-bold">
+                          <span className="absolute top-4 left-4 z-20 font-mono text-[9px] px-3 py-1 bg-amber-fire/20 border border-amber-fire/40 text-amber-fire uppercase tracking-widest font-bold">
                             {product.tag || 'OEM PRODUCTION'}
                           </span>
                         </div>
