@@ -169,7 +169,13 @@ export const MaterialsPage = () => {
                 { num: "07", title: "PACKING", desc: "Secure and customized packaging with branding, labeling, and export standards." },
                 { num: "08", title: "DISPATCH", desc: "Final documentation, secure shipment, and global delivery through trusted logistics partners." },
               ].map((step, i) => (
-                <SlideIn key={i} from={i % 2 === 0 ? "left" : "right"} delay={i * 0.05}>
+                <motion.div
+                  key={i}
+                  initial={{ opacity: 0, x: i % 2 === 0 ? -100 : 100 }}
+                  whileInView={{ opacity: 1, x: 0 }}
+                  viewport={{ once: true, amount: 0.2 }}
+                  transition={{ duration: 0.65, ease: [0.16, 1, 0.3, 1] }}
+                >
                   <div className={`flex items-start md:items-center gap-10 group ${i % 2 === 0 ? 'md:flex-row' : 'md:flex-row-reverse'}`}>
                     {/* The Node Dot */}
                     <div className="relative z-20 mt-1.5 md:mt-0">
@@ -199,7 +205,7 @@ export const MaterialsPage = () => {
                     {/* Spacer for Staggered Look */}
                     <div className="hidden md:block flex-1" />
                   </div>
-                </SlideIn>
+                </motion.div>
               ))}
             </div>
           </div>
