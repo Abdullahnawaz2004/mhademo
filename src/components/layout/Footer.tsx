@@ -76,7 +76,7 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
               <li className="flex items-center gap-3">
                 <Mail size={18} className="text-amber-fire shrink-0" strokeWidth={1.75} />
                 <a
-                  href="mailto:sales@mhaindustry.com"
+                  href="mailto:info@mhaindustry.com"
                   className="hover:text-amber-fire transition-colors"
                 >
                   info@mhaindustry.com

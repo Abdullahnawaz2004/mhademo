@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "concurrently \"node server.js\" \"vite --port 3000\"",
-    "build": "vite build && node scripts/prerender.js",
+    "generate:favicons": "node scripts/generate-favicons.cjs",
+    "build": "node scripts/generate-favicons.cjs && vite build && node scripts/prerender.js",
     "preview": "vite preview",
     "clean": "rm -rf dist",
     "lint": "tsc --noEmit"
