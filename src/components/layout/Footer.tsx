@@ -37,8 +37,7 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
                 decoding="async"
                 className="h-20 w-auto object-contain opacity-100"
                 style={{
-                  imageRendering: 'auto',
-                  filter: 'drop-shadow(0 0 14px rgba(255, 115, 0, 0.55))'
+                  imageRendering: 'auto'
                 }}
               />
             </a>
