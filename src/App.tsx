@@ -25,6 +25,7 @@ const CookieConsent = lazy(() => import('./components/ui/CookieConsent').then(m 
 const CapabilitiesPage = lazy(() => import('./pages/CapabilitiesPage').then(m => ({ default: m.CapabilitiesPage })));
 const AboutPage = lazy(() => import('./pages/AboutPage').then(m => ({ default: m.AboutPage })));
 const BlogPage = lazy(() => import('./pages/BlogPage').then(m => ({ default: m.BlogPage })));
+const GalleryPage = lazy(() => import('./pages/GalleryPage').then(m => ({ default: m.GalleryPage })));
 const OEMPage = lazy(() => import('./pages/OEMPage').then(m => ({ default: m.OEMPage })));
 const USALandingPage = lazy(() => import('./pages/USALandingPage').then(m => ({ default: m.USALandingPage })));
 const MilitaryGearPage = lazy(() => import('./pages/MilitaryGearPage').then(m => ({ default: m.MilitaryGearPage })));
@@ -261,6 +262,7 @@ function AppContent() {
               <Route path="/product/:id" element={<ProductDetailPage />} />
               <Route path="/about" element={<AboutPage />} />
               <Route path="/blog" element={<BlogPage />} />
+              <Route path="/gallery" element={isPakistan ? <Navigate to="/" replace /> : <GalleryPage />} />
               <Route path="/blog/ultimate-guide-tactical-gears-and-bags" element={<TacticalGearsAndBagsGuideBlogPost />} />
               <Route path="/blog/essential-tactical-gear-buyers-guide" element={<TacticalGearBuyersGuideBlogPost />} />
               <Route path="/blog/tactical-gear-manufacturing-for-us-brands" element={<TacticalGearManufacturingUSBrandsBlogPost />} />

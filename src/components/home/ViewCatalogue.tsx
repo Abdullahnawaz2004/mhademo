@@ -84,13 +84,6 @@ export const ViewCatalogue = () => {
               <Mail size={18} />
               REQUEST CATALOGUE
             </Link>
-            <a
-              href="#contact"
-              className="inline-flex items-center gap-3 border border-amber-fire/30 text-amber-fire font-mono text-sm uppercase tracking-[0.2em] px-10 py-5 hover:bg-amber-fire/10 hover:border-amber-fire transition-all duration-300"
-            >
-              <Mail size={16} />
-              REQUEST PHYSICAL COPY
-            </a>
           </div>
 
           {/* Fine print */}

@@ -3,6 +3,7 @@ export { AboutPage } from './AboutPage';
 export { CapabilitiesPage } from './CapabilitiesPage';
 export { MaterialsPage } from './MaterialsPage';
 export { BlogPage } from './BlogPage';
+export { GalleryPage } from './GalleryPage';
 export { ContactPage } from './ContactPage';
 export { QuotePage } from './QuotePage';
 export { OEMPage } from './OEMPage';

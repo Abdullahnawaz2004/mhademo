@@ -13,6 +13,7 @@ const routeMap = {
   '/capabilities': { file: 'pages/CapabilitiesPage.tsx' },
   '/about': { file: 'pages/AboutPage.tsx' },
   '/blog': { file: 'pages/BlogPage.tsx' },
+  '/gallery': { file: 'pages/GalleryPage.tsx' },
   '/oem': { file: 'pages/OEMPage.tsx' },
   '/ems-paramedic-gear': { file: 'pages/EmsParamedicPage.tsx' },
   '/tactical-gear-manufacturer-usa': { file: 'pages/USALandingPage.tsx' },

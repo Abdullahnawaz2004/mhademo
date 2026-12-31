@@ -63,7 +63,7 @@ export const WhyChooseUs = () => {
             </h2>
             <div className="h-[2px] w-24 bg-amber-fire mx-auto mb-8" />
             <p className="font-sans text-steel-gray text-lg max-w-2xl font-light leading-relaxed mb-6">
-              Combining decades of industrial expertise with cutting-edge manufacturing to deliver uncompromising tactical equipment tailored to your mission.
+              With extensive manufacturing experience and a commitment to quality, we deliver dependable tactical equipment and customized manufacturing solutions tailored to your business requirements.
             </p>
           </SlideIn>
         </div>
@@ -90,7 +90,7 @@ export const WhyChooseUs = () => {
 
                   {point.link && (
                     <div className="mt-auto pt-4 border-t border-white/5 relative z-10">
-                      <Link 
+                      <Link
                         to={point.link}
                         className="inline-flex items-center gap-2 font-mono text-[9px] text-amber-fire uppercase tracking-widest hover:text-white transition-colors group/link"
                       >

@@ -60,7 +60,7 @@ export const Navbar = ({ isPakistan = false }: { isPakistan?: boolean }) => {
       { name: 'Capabilities', path: '/capabilities' },
       { name: 'Products', path: 'https://www.mhaindustry.com/products' },
       { name: 'Services', path: '/process' },
-      { name: 'Blogs', path: '/blog' },
+      { name: 'Gallery', path: '/gallery' },
       { name: 'OEM', path: '/oem' },
       { name: 'About', path: '/about' },
       { name: 'Contact', path: '/contact' },
@@ -98,7 +98,7 @@ export const Navbar = ({ isPakistan = false }: { isPakistan?: boolean }) => {
         </a>
 
         {/* Desktop Menu */}
-        <div className="hidden lg:flex items-center gap-10">
+        <div className="hidden lg:flex items-center gap-6 xl:gap-8">
           {navItems.map((item) => {
             const isHashLink = item.path.includes('#');
             const isAbsolute = item.path.startsWith('http');
@@ -214,7 +214,7 @@ export const Navbar = ({ isPakistan = false }: { isPakistan?: boolean }) => {
       {/* Mobile Menu Overlay - Pure CSS transition */}
       <div
         className={`lg:hidden bg-forge-black border-b border-amber-fire/20 overflow-hidden transition-all duration-300 ease-in-out ${
-          isMenuOpen ? 'max-h-[500px] opacity-100' : 'max-h-0 opacity-0 pointer-events-none'
+          isMenuOpen ? 'max-h-[700px] opacity-100' : 'max-h-0 opacity-0 pointer-events-none'
         }`}
       >
         <div className="flex flex-col p-8 gap-6">
