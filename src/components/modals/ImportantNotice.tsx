@@ -27,12 +27,13 @@ export const ImportantNotice = () => {
             </div>
 
             <p className="font-sans text-white/60 text-sm md:text-base leading-relaxed text-center uppercase tracking-widest font-light">
-              MHA Industry operates as a custom manufacturing unit. We do not sell proprietary styles or branded products;
-              instead, we manufacture and ship goods strictly according to customer specifications and private branding requirements.
-              All images on this website are for reference purposes only, demonstrating the general scope of our craftsmanship.
-              We advise all valued customers to ensure that any styles or products requested for production do not infringe upon
-              third-party intellectual property rights. MHA Industry shall not be held liable for such infringements and
-              reserves the right to discontinue production if any intellectual property conflict arises.
+              MHA INDUSTRY operates exclusively as a custom manufacturer, producing goods according to customer-provided
+              specifications, designs, and private-label requirements. We do not market or sell proprietary designs or
+              branded products. All website images are for illustrative purposes only and represent our manufacturing
+              capabilities, workmanship, and product range. Customers are solely responsible for ensuring that all
+              submitted designs, specifications, trademarks, logos, and products do not infringe third-party intellectual
+              property rights. MHA INDUSTRY reserves the right to refuse, suspend, or discontinue any order involving
+              potential intellectual property infringement or related legal concerns.
             </p>
           </div>
         </SlideIn>

@@ -1,6 +1,6 @@
 import React from 'react';
 import {
-  Shield, MapPin, Mail, Phone, ChevronUp, Facebook, Instagram, Linkedin
+  MapPin, Mail, Phone, ChevronUp, Facebook, Instagram, Linkedin
 } from 'lucide-react';
 
 export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: boolean; isUS?: boolean }) => {
@@ -91,11 +91,11 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
             </span>
             <ul className="space-y-3 list-disc list-outside pl-4 text-slate-300 font-sans text-sm leading-relaxed marker:text-amber-fire">
               <li>
-                With More then 3 Decades of experience in design and manufacturing of tactical garments and equipment, we at MHA Industry are ready to assist you.
+                With over three decades of industry experience, MHA INDUSTRY specializes in the custom manufacturing of tactical equipment, military gear, and tactical medical products. We provide tailored OEM and private-label solutions, delivering quality manufacturing in accordance with our customers' specifications and requirements. Our commitment to quality, precision, and reliability makes us a trusted manufacturing partner for businesses worldwide.
               </li>
 
               <li>
-                If you have any questions, please contact us, and we will do our best to help you out.
+                Every order is produced in-house at our Sialkot facility with direct oversight from pattern development to final inspection and global dispatch.
               </li>
             </ul>
           </div>
@@ -145,21 +145,6 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
                 <Linkedin size={18} />
               </a>
             </div>
-          </div>
-        </div>
-
-        {/* OEM & IP Disclaimer — static, centered, at bottom */}
-        <div className="border-t border-steel-gray/10 pt-10 mb-8">
-          <div className="max-w-4xl mx-auto text-center px-4 py-6 border border-amber-fire/20 bg-steel-dark/20">
-            <div className="flex items-center justify-center gap-2 mb-4">
-              <Shield size={14} className="text-amber-fire shrink-0" />
-              <span className="font-mono text-[11px] text-amber-fire uppercase tracking-[0.3em] font-bold">
-                OEM &amp; INTELLECTUAL PROPERTY DISCLAIMER
-              </span>
-            </div>
-            <p className="font-mono text-[11px] text-slate-200 uppercase tracking-wider leading-relaxed font-light">
-              As an Original Equipment Manufacturer (OEM), we produce all goods strictly according to our clients' specifications, designs, and approvals. We do not hold liability for any copyright, trademark, or intellectual property infringements related to custom-manufactured products; all intellectual property compliance remains the sole responsibility of the customer. Clients must verify and secure all necessary rights and permissions before finalizing orders and production.
-            </p>
           </div>
         </div>
 

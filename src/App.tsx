@@ -9,7 +9,6 @@ import { BrowserRouter, Routes, Route, useLocation, Navigate } from 'react-route
 import { Navbar } from './components/layout/Navbar';
 import { ScrollProgress } from './components/ui/ScrollProgress';
 import { RouteScrollReset } from './components/ui/RouteScrollReset';
-import { BackToTop } from './components/ui/BackToTop';
 import { LazySection } from './components/ui/LazySection';
 
 // Lazy loaded overlays
@@ -244,7 +243,6 @@ function AppContent() {
       <div className="scanline" />
       <ScrollProgress />
       <RouteScrollReset />
-      <BackToTop />
       <Navbar isPakistan={isPakistan} />
       {location.search.includes('quote=open') && (
         <Suspense fallback={null}>

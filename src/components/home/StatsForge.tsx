@@ -4,15 +4,13 @@ import { Counter } from '../ui/Counter';
 
 export const StatsForge = () => {
   const stats = [
-    { label: "WORKING SPACE AREA", value: "5,574", suffix: "" },
-    { label: "SATISFIED CUSTOMERS", value: "2,000", suffix: " +" },
     { label: "MINIMUM ORDER QUANTITY", value: "50", suffix: " PCS" },
     { label: "LEAD TIME", value: "7-21", suffix: " DAYS" },
   ];
 
   return (
     <section id="capabilities" className="bg-forge-black relative z-20 border-t border-amber-fire/20 diagonal-cut-bottom py-10 md:py-16">
-      <div className="max-w-7xl mx-auto px-6 grid grid-cols-2 lg:grid-cols-4 gap-12 sm:gap-8">
+      <div className="max-w-4xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 gap-12 sm:gap-8">
         {stats.map((stat, i) => (
           <SlideIn key={i} from={i % 2 === 0 ? "left" : "right"} delay={i * 0.1}>
             <div className="text-center group py-4 transition-all duration-500 transform-gpu">
