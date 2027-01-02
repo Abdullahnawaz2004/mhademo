@@ -51,7 +51,7 @@ export const ViewCatalogue = () => {
           {/* Stats row */}
           <div className="flex flex-wrap justify-center gap-12 mb-16 border-y border-white/5 py-10">
             {[
-              { val: '200+', label: 'SKUs Available' },
+              { val: '200+', label: 'Products Available' },
               { val: '50+', label: 'Material Options' },
               { val: '100%', label: 'Custom Branding' },
               { val: '7-21', label: 'Days Lead Time', isRange: true },

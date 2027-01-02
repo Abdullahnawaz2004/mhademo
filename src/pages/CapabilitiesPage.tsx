@@ -11,7 +11,7 @@ import { useSEO } from '../hooks/useSEO';
 import { handleGlobalNavClick } from '../utils/navigation';
 import { SlideIn } from '../components/ui';
 import { MagneticButton } from '../components/ui/MagneticButton';
-import { StrategicCapabilities } from '../components/home/StrategicCapabilities';
+import { ServiceCards } from '../components/home/ServiceCards';
 
 
 export const CapabilitiesPage = () => {
@@ -141,7 +141,7 @@ export const CapabilitiesPage = () => {
         </div>
       </section>
 
-      <StrategicCapabilities />
+      <ServiceCards />
 
       {/* Detailed Capabilities */}
       <section className="bg-steel-dark/10 py-32 border-y border-white/5 relative overflow-hidden">

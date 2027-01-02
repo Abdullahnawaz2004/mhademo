@@ -7,10 +7,8 @@ import { StatsForge } from '../components/home/StatsForge';
 // Code-split below-the-fold home sections to eliminate unused JavaScript on initial load
 const ShotShowBanner = lazy(() => import('../components/home/ShotShowBanner').then(m => ({ default: m.ShotShowBanner })));
 const WhyChooseUs = lazy(() => import('../components/home/WhyChooseUs').then(m => ({ default: m.WhyChooseUs })));
-const ServiceCards = lazy(() => import('../components/home/ServiceCards').then(m => ({ default: m.ServiceCards })));
 const ProductTable = lazy(() => import('../components/home/ProductTable').then(m => ({ default: m.ProductTable })));
 const ViewCatalogue = lazy(() => import('../components/home/ViewCatalogue').then(m => ({ default: m.ViewCatalogue })));
-const StrategicCapabilities = lazy(() => import('../components/home/StrategicCapabilities').then(m => ({ default: m.StrategicCapabilities })));
 const CoreTechnologies = lazy(() => import('../components/home/CoreTechnologies').then(m => ({ default: m.CoreTechnologies })));
 const MaterialsTech = lazy(() => import('../components/home/MaterialsTech').then(m => ({ default: m.MaterialsTech })));
 const Exhibitions = lazy(() => import('../components/home/Exhibitions').then(m => ({ default: m.Exhibitions })));
@@ -45,12 +43,6 @@ export const Home = ({ isPakistan = false }: { isPakistan?: boolean }) => {
         </Suspense>
       </LazySection>
 
-      <LazySection minHeight="600px" id="services">
-        <Suspense fallback={null}>
-          <ServiceCards isPakistan={isPakistan} />
-        </Suspense>
-      </LazySection>
-
       {!isPakistan && (
         <LazySection minHeight="700px" id="products">
           <Suspense fallback={null}>
@@ -66,12 +58,6 @@ export const Home = ({ isPakistan = false }: { isPakistan?: boolean }) => {
           </Suspense>
         </LazySection>
       )}
-
-      <LazySection minHeight="600px" id="capabilities-specialized">
-        <Suspense fallback={null}>
-          <StrategicCapabilities />
-        </Suspense>
-      </LazySection>
 
       <LazySection minHeight="500px" id="core-technologies">
         <Suspense fallback={null}>

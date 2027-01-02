@@ -10,7 +10,6 @@ export { PrivateLabelVsOEMBlogPost } from './PrivateLabelVsOEMBlogPost';
 export { TacticalFabricSelectionGuideBlogPost } from './TacticalFabricSelectionGuideBlogPost';
 export { DesigningEMSParamedicBagsBlogPost } from './DesigningEMSParamedicBagsBlogPost';
 export { EMSWorldExpoUSATakeawaysBlogPost } from './EMSWorldExpoUSATakeawaysBlogPost';
-export { SevenStageQCProcessBlogPost } from './SevenStageQCProcessBlogPost';
 export { TacticalGearManufacturingUSBrandsBlogPost } from './TacticalGearManufacturingUSBrandsBlogPost';
 export { TacticalGearSupplierUSDistributorsBlogPost } from './TacticalGearSupplierUSDistributorsBlogPost';
 export { TacticalGearOEMAmericanBrandsBlogPost } from './TacticalGearOEMAmericanBrandsBlogPost';

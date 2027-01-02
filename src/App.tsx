@@ -74,7 +74,6 @@ const PrivateLabelVsOEMBlogPost = lazy(() => import('./blog/PrivateLabelVsOEMBlo
 const TacticalFabricSelectionGuideBlogPost = lazy(() => import('./blog/TacticalFabricSelectionGuideBlogPost').then(m => ({ default: m.TacticalFabricSelectionGuideBlogPost })));
 const DesigningEMSParamedicBagsBlogPost = lazy(() => import('./blog/DesigningEMSParamedicBagsBlogPost').then(m => ({ default: m.DesigningEMSParamedicBagsBlogPost })));
 const EMSWorldExpoUSATakeawaysBlogPost = lazy(() => import('./blog/EMSWorldExpoUSATakeawaysBlogPost').then(m => ({ default: m.EMSWorldExpoUSATakeawaysBlogPost })));
-const SevenStageQCProcessBlogPost = lazy(() => import('./blog/SevenStageQCProcessBlogPost').then(m => ({ default: m.SevenStageQCProcessBlogPost })));
 const TacticalGearManufacturingUSBrandsBlogPost = lazy(() => import('./blog/TacticalGearManufacturingUSBrandsBlogPost').then(m => ({ default: m.TacticalGearManufacturingUSBrandsBlogPost })));
 const TacticalGearSupplierUSDistributorsBlogPost = lazy(() => import('./blog/TacticalGearSupplierUSDistributorsBlogPost').then(m => ({ default: m.TacticalGearSupplierUSDistributorsBlogPost })));
 const TacticalGearOEMAmericanBrandsBlogPost = lazy(() => import('./blog/TacticalGearOEMAmericanBrandsBlogPost').then(m => ({ default: m.TacticalGearOEMAmericanBrandsBlogPost })));
@@ -283,7 +282,6 @@ function AppContent() {
               <Route path="/blog/tactical-fabric-selection-guide" element={<TacticalFabricSelectionGuideBlogPost />} />
               <Route path="/blog/designing-ems-paramedic-bags" element={<DesigningEMSParamedicBagsBlogPost />} />
               <Route path="/blog/ems-world-expo-usa-takeaways" element={<EMSWorldExpoUSATakeawaysBlogPost />} />
-              <Route path="/blog/7-stage-qc-process-tactical-gear" element={<SevenStageQCProcessBlogPost />} />
               <Route path="/oem" element={<OEMPage />} />
               <Route path="/ems-paramedic-gear" element={<EmsParamedicPage />} />
               <Route path="/ems" element={<Navigate to="/ems-paramedic-gear" replace />} />

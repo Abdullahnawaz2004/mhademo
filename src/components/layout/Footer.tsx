@@ -95,7 +95,7 @@ export const Footer = ({ isPakistan = false, isUS = false }: { isPakistan?: bool
               </li>
 
               <li>
-                Every order is produced in-house at our Sialkot facility with direct oversight from pattern development to final inspection and global dispatch.
+                Built on direct factory craftsmanship, transparent communication, and consistent quality control from prototype to final shipment.
               </li>
             </ul>
           </div>

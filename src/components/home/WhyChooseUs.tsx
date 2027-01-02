@@ -10,6 +10,7 @@ export const WhyChooseUs = () => {
       title: "Professional Design Services",
       desc: "Our expert design team is available to support your needs with precision and creativity.",
       icon: <PenTool size={24} />,
+      bgImg: "/why-choose-us/design-services.webp",
       link: "/oem",
       linkText: "Explore OEM Design"
     },
@@ -17,18 +18,21 @@ export const WhyChooseUs = () => {
       title: "In-House Production",
       desc: "MHA Tactical in-house production ensures top-tier tactical and military gear, crafted with precision and advanced technology. Our commitment to quality guarantees gear that meets the toughest industry standards.",
       icon: <Cpu size={24} />,
+      bgImg: "/why-choose-us/in-house-production.webp",
       link: "/capabilities",
       linkText: "View Capabilities"
     },
     {
       title: "Metal Hardware",
       desc: "A wide array of clips, fasteners, and buckles engineered for durability in extreme conditions.",
-      icon: <Shield size={24} />
+      icon: <Shield size={24} />,
+      bgImg: "/why-choose-us/metal-hardware.webp"
     },
     {
       title: "Submit Your Draft",
       desc: "We provide optimal solutions tailored to your requirements. Share your vision and we'll build it.",
       icon: <FileText size={24} />,
+      bgImg: "/why-choose-us/submit-draft.webp",
       link: "/quote",
       linkText: "Submit Tech Pack"
     },
@@ -36,6 +40,7 @@ export const WhyChooseUs = () => {
       title: "Premium Materials",
       desc: "High-quality, durable materials for top-tier tactical and OEM products, ensuring long-lasting performance.",
       icon: <Layers size={24} />,
+      bgImg: "/why-choose-us/premium-materials.webp",
       link: "/process",
       linkText: "Material Specs"
     },
@@ -43,6 +48,7 @@ export const WhyChooseUs = () => {
       title: "Global Logistics",
       desc: "Efficient shipping and delivery systems to ensure your gear reaches you wherever the mission is.",
       icon: <Globe size={24} />,
+      bgImg: "/why-choose-us/global-logistics.webp",
       link: "/tactical-gear-exporter",
       linkText: "Export Info"
     }
@@ -71,9 +77,21 @@ export const WhyChooseUs = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
           {points.map((point, i) => (
             <SlideIn key={i} from="bottom" delay={i * 0.1} className="h-full">
-              <div className="group h-full p-8 md:p-10 bg-steel-dark/10 border border-white/5 hover:border-amber-fire/30 transition-all duration-500 relative overflow-hidden industrial-border">
+              <div className="group h-full p-8 md:p-10 bg-forge-black border border-white/5 hover:border-amber-fire/40 transition-all duration-500 relative overflow-hidden industrial-border">
+                {/* Background Image with dark readability overlay */}
+                <div className="absolute inset-0 z-0 pointer-events-none overflow-hidden">
+                  <img
+                    src={point.bgImg}
+                    alt={point.title}
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-full object-cover opacity-[0.38] group-hover:opacity-[0.65] group-hover:scale-110 transition-all duration-700 ease-out"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-forge-black via-forge-black/75 to-forge-black/35" />
+                </div>
+
                 {/* Hover Glow */}
-                <div className="absolute -inset-1 bg-gradient-to-br from-amber-fire/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                <div className="absolute -inset-1 bg-gradient-to-br from-amber-fire/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-[1] pointer-events-none" />
 
                 <div className="relative z-10 flex flex-col h-full">
                   <div className="w-14 h-14 rounded bg-steel-dark flex items-center justify-center text-amber-fire border border-amber-fire/10 group-hover:bg-amber-fire group-hover:text-forge-black transition-all duration-500 shadow-[0_0_20px_rgba(255,106,0,0.1)] mb-8">

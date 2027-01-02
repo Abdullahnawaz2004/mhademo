@@ -140,46 +140,37 @@ export const AboutPage = () => {
                 <h3 className="text-4xl md:text-6xl font-display text-white-pure uppercase tracking-tighter leading-none">MESSAGE FROM <span className="text-amber-fire text-glow">THE OWNER.</span></h3>
               </div>
 
-              <div className="space-y-10">
+              <div className="space-y-8">
                 <div className="relative text-center md:text-left">
                   <span className="hidden md:block absolute -left-12 top-0 text-7xl font-display text-amber-fire/10 leading-none select-none">"</span>
-                  <p className="text-white-pure text-xl md:text-2xl font-light leading-relaxed uppercase tracking-wide italic">
-                    I, Muhammad Hammad Arif, Owner of MHA Industry, entered to this business field in 2010. I dedicated much of my early career to the product development department that includes enhancing my skills in draft design, pattern making and product stitching.
+                  <p className="text-white-pure text-xl md:text-2xl font-light leading-relaxed tracking-wide">
+                    My journey in the tactical equipment industry began in 2010, with hands-on experience in product development, including technical drafting, pattern making, and stitching. This practical foundation provided me with an in-depth understanding of product design, materials, and manufacturing processes, enabling me to turn customer requirements into quality products and effectively guide our production team.
                   </p>
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
-                  <p className="text-steel-gray text-sm md:text-base font-light leading-relaxed uppercase tracking-widest opacity-80">
-                    This hands-on experience had been invaluable, allowing me to understand the intricacies of our products and communicate effectively with our customers to meet their exact needs. It also enabled me to guide our staff efficiently when they face challenges.
+                  <p className="text-steel-gray text-sm md:text-base font-light leading-relaxed tracking-wide opacity-90">
+                    After several years of working under my father's supervision, I established my own firm in 2014, expanding my focus to marketing and business development. Today, I lead MHA Industry with a commitment to quality, innovation, and customer satisfaction.
                   </p>
-                  <p className="text-steel-gray text-sm md:text-base font-light leading-relaxed uppercase tracking-widest opacity-80">
-                    After spending several years under my father’s supervision, I officially entered the marketing field in 2014 and started my own firm. With over 10 years of field experience, I now lead MHA Industry with complete focus on quality, innovation, and customer satisfaction.
+                  <p className="text-steel-gray text-sm md:text-base font-light leading-relaxed tracking-wide opacity-90">
+                    At MHA Industry, we prioritize understanding each client's specific requirements and delivering solutions that meet their expectations. Our dedication to consistent quality, competitive pricing, and timely delivery has enabled us to build lasting business relationships with clients across the globe.
                   </p>
                 </div>
 
-                <div className="p-10 bg-amber-fire/5 border border-amber-fire/20 relative overflow-hidden group">
+                <div className="p-8 md:p-10 bg-amber-fire/5 border border-amber-fire/20 relative overflow-hidden group">
                   <div className="absolute top-0 right-0 p-2 opacity-5">
                     <Shield size={120} className="text-amber-fire" />
                   </div>
-                  <p className="text-white-pure text-lg font-light leading-relaxed uppercase tracking-widest text-center relative z-10">
-                    "Since our inception, we have concentrated on developing and producing superior quality tactical gear for <Link to="/military-gear-manufacturer" className="text-amber-fire hover:underline font-medium">military</Link>, <Link to="/police-gear-manufacturer" className="text-amber-fire hover:underline font-medium">police</Link>, law enforcement, airsoft, paintball, hunting, and the outdoor industry."
+                  <p className="text-white-pure text-base md:text-lg font-light leading-relaxed tracking-wide text-center relative z-10">
+                    Combining practical manufacturing experience with technical knowledge and industry expertise, we simplify the product development process for our clients. Whether working from technical drawings, product specifications, or reference samples, we strive to deliver products that align with their exact requirements.
                   </p>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-10">
-                  <p className="text-steel-gray text-sm md:text-base font-light leading-relaxed uppercase tracking-widest opacity-80">
-                    We are fully committed to comprehend and then meet the exact requirements of our valued clients, consistently exceeding their expectations. Our adherence to timely delivery schedules and competitive pricing has earned us a large and loyal client base worldwide.
-                  </p>
-                  <p className="text-steel-gray text-sm md:text-base font-light leading-relaxed uppercase tracking-widest opacity-80">
-                    Customers find us easy to work with due to our understanding of industry terms, styles, and materials. Often, we can develop products using only photos, website links, and spec sheets, demonstrating our expertise and efficiency.
-                  </p>
-                </div>
-
-                <div className="pt-16 border-t border-white/5">
+                <div className="pt-12 border-t border-white/5">
                   <div className="flex flex-col md:flex-row items-center justify-between gap-8">
                     <div className="flex flex-col gap-2 text-center md:text-left">
-                      <div className="font-display text-4xl text-white-pure uppercase tracking-tighter mb-1">MUHAMMAD HAMMAD ARIF</div>
-                      <div className="font-mono text-xs text-amber-fire uppercase tracking-[0.3em]">OWNER, MHA Industry</div>
+                      <div className="font-display text-4xl text-white-pure uppercase tracking-tighter mb-1">Muhammad Hammad Arif</div>
+                      <div className="font-mono text-xs text-amber-fire uppercase tracking-[0.3em]">Owner, MHA Industry</div>
                     </div>
                   </div>
                 </div>
@@ -212,34 +203,6 @@ export const AboutPage = () => {
               </div>
             </SlideIn>
           ))}
-        </div>
-      </section>
-
-      {/* Quality Control Section */}
-      <section className="bg-blueprint-blue/10 py-32 overflow-hidden relative z-10 border-t border-white/5">
-        <div className="absolute inset-0 bg-[radial-gradient(#ff730005_1px,transparent_1px)] [background-size:20px_20px]" />
-
-        <div className="max-w-4xl mx-auto px-6 relative z-10">
-          <div className="flex flex-col items-center text-center">
-            <SlideIn from="bottom">
-              <div>
-                <h2 className="text-5xl md:text-7xl mb-12 uppercase leading-tight">PRECISION <br />IS NOT <span className="text-white-pure text-glow-white">OPTIONAL.</span></h2>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-x-16 gap-y-6 text-left">
-                  {[
-                    "Stringent Material stress testing",
-                    "Computerized Stitch density verification",
-                    "Advanced CAD/CAM pattern accuracy",
-                    "Final deployment-ready visual inspection"
-                  ].map((qc, i) => (
-                    <div key={i} className="flex items-center gap-4">
-                      <div className="w-2 h-2 bg-amber-fire rounded-full" />
-                      <span className="font-mono text-sm tracking-widest text-steel-gray uppercase">{qc}</span>
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </SlideIn>
-          </div>
         </div>
       </section>
     </div>

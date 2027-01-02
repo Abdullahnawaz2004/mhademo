@@ -82,7 +82,6 @@ const routeMap = {
   '/blog/tactical-fabric-selection-guide': { file: 'blog/TacticalFabricSelectionGuideBlogPost.tsx' },
   '/blog/designing-ems-paramedic-bags': { file: 'blog/DesigningEMSParamedicBagsBlogPost.tsx' },
   '/blog/ems-world-expo-usa-takeaways': { file: 'blog/EMSWorldExpoUSATakeawaysBlogPost.tsx' },
-  '/blog/7-stage-qc-process-tactical-gear': { file: 'blog/SevenStageQCProcessBlogPost.tsx' },
 };
 
 // Dynamically extract all product detail pages from src/data/products.ts

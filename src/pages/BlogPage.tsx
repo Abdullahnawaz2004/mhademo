@@ -444,16 +444,6 @@ export const BlogPage = () => {
       readTime: '4 MIN READ',
       link: '/blog/ems-world-expo-usa-takeaways',
     },
-    {
-      id: 9,
-      tag: 'QUALITY CONTROL',
-      date: 'JAN 2025',
-      title: 'Our 7-Stage QC Process: Why Every MHA Product Passes International Standards',
-      excerpt: 'Quality is not a checkpoint — it\'s embedded in every stage of our production. From pattern grading to stress testing, we explain how we maintain zero-defect output.',
-      img: '/pp-6.jpeg',
-      readTime: '6 MIN READ',
-      link: '/blog/7-stage-qc-process-tactical-gear',
-    },
   ];
 
   const categories = [
